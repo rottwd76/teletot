@@ -1,562 +1,3666 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updated_at": "2026-11-29T14:15:00+03:00",
-    "source": "seed_demo (GitHub Actions ilk çalışmasında canlı güncellenir)",
-    "odds_credits_remaining": 500,
-    "odds_credits_used": 0,
-    "week_label": "2026–2027 · 18. Hafta"
+    "updated_at": "2026-11-29T15:07:23+03:00",
+    "source": "The Odds API (eu/h2h) + Open-Meteo",
+    "odds_credits_remaining": 489,
+    "odds_credits_used": 11,
+    "week_label": "Güncel Program (87 maç)"
   },
   "matches": [
     {
-      "id": "m_corum_kocaeli",
+      "id": "3e9a89fc7f5bd95d70e6fd3faaccf5d2",
       "league_key": "soccer_turkey_super_league",
       "league_name": "Süper Lig",
       "group": "tr",
-      "in_sportoto": true,
-      "toto_no": 5,
-      "commence_time": "2026-11-29T13:30:00+03:00",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T13:31:00+03:00",
       "home": "Çorum FK",
       "away": "Kocaelispor",
-      "sharp_book": "Pinnacle / EU",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.93,
-        "X": 3.77,
-        "2": 4.2
+        "1": 13.84,
+        "X": 3.93,
+        "2": 1.37
       },
-      "overround_pct": 2.1,
+      "overround_pct": 5.66,
       "prob_sharp": {
-        "1": 50.7,
-        "X": 26.0,
-        "2": 23.3
+        "1": 6.8,
+        "X": 24.1,
+        "2": 69.1
       },
       "opening_prob": {
-        "1": 48.2,
-        "X": 27.0,
-        "2": 24.8
+        "1": 6.8,
+        "X": 24.1,
+        "2": 69.1
       },
       "delta_pp": {
-        "1": 2.5,
-        "X": -1.0,
-        "2": -1.5
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
       },
-      "public_pct": {
-        "1": 44.0,
-        "X": 29.0,
-        "2": 27.0
-      },
-      "edge": {
-        "1": 1.15,
-        "X": 0.9,
-        "2": 0.86
-      },
-      "weather": {
-        "temp_c": 9,
-        "rain_prob": 25,
-        "wind_kmh": 14,
-        "flag": "Normal"
-      },
-      "notes": "Açılış sonrası ev sahibine +2,5 puan keskin para kayması."
-    },
-    {
-      "id": "m_eyup_bfk",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": true,
-      "toto_no": 6,
-      "commence_time": "2026-11-29T16:00:00+03:00",
-      "home": "Eyüpspor",
-      "away": "Başakşehir FK",
-      "sharp_book": "Pinnacle / EU",
-      "odds": {
-        "1": 5.9,
-        "X": 4.48,
-        "2": 1.57
-      },
-      "overround_pct": 2.9,
-      "prob_sharp": {
-        "1": 16.5,
-        "X": 21.7,
-        "2": 61.8
-      },
-      "opening_prob": {
-        "1": 18.0,
-        "X": 22.5,
-        "2": 59.5
-      },
-      "delta_pp": {
-        "1": -1.5,
-        "X": -0.8,
-        "2": 2.3
-      },
-      "public_pct": {
-        "1": 3.0,
-        "X": 9.0,
-        "2": 87.0
-      },
-      "edge": {
-        "1": 5.5,
-        "X": 2.41,
-        "2": 0.71
-      },
-      "weather": {
-        "temp_c": 12,
-        "rain_prob": 35,
-        "wind_kmh": 18,
-        "flag": "Normal"
-      },
-      "notes": "Halk Başakşehir'e %87 yığılmış (gerçek %61,8). Büyük şişmiş banko."
-    },
-    {
-      "id": "m_fb_erzurum",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": true,
-      "toto_no": 7,
-      "commence_time": "2026-11-29T19:00:00+03:00",
-      "home": "Fenerbahçe",
-      "away": "Erzurumspor FK",
-      "sharp_book": "Pinnacle / EU",
-      "odds": {
-        "1": 1.23,
-        "X": 6.4,
-        "2": 12.5
-      },
-      "overround_pct": 4.9,
-      "prob_sharp": {
-        "1": 82.0,
-        "X": 11.0,
-        "2": 7.0
-      },
-      "opening_prob": {
-        "1": 81.2,
-        "X": 11.5,
-        "2": 7.3
-      },
-      "delta_pp": {
-        "1": 0.8,
-        "X": -0.5,
-        "2": -0.3
-      },
-      "public_pct": {
-        "1": 97.0,
-        "X": 2.0,
-        "2": 1.0
-      },
-      "edge": {
-        "1": 0.85,
-        "X": 5.5,
-        "2": 7.0
-      },
-      "weather": {
-        "temp_c": 11,
-        "rain_prob": 20,
-        "wind_kmh": 15,
-        "flag": "Normal"
-      },
-      "notes": "Haftanın en net bankosu; halk %97 ile aşırı yoğunlaşmış."
-    },
-    {
-      "id": "m_goztepe_ts",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": true,
-      "toto_no": 8,
-      "commence_time": "2026-11-30T19:00:00+03:00",
-      "home": "Göztepe",
-      "away": "Trabzonspor",
-      "sharp_book": "Pinnacle / EU",
-      "odds": {
-        "1": 3.4,
-        "X": 3.9,
-        "2": 2.12
-      },
-      "overround_pct": 2.2,
-      "prob_sharp": {
-        "1": 28.8,
-        "X": 25.1,
-        "2": 46.1
-      },
-      "opening_prob": {
-        "1": 27.5,
-        "X": 25.0,
-        "2": 47.5
-      },
-      "delta_pp": {
-        "1": 1.3,
-        "X": 0.1,
-        "2": -1.4
-      },
-      "public_pct": {
-        "1": 20.0,
-        "X": 28.0,
-        "2": 51.0
-      },
-      "edge": {
-        "1": 1.44,
-        "X": 0.9,
-        "2": 0.9
-      },
-      "weather": {
-        "temp_c": 14,
-        "rain_prob": 15,
-        "wind_kmh": 19,
-        "flag": "Normal"
-      },
-      "notes": "Trabzonspor Perşembe Sofya deplasmanından dönüyor; Göztepe 1'de 1,44x değer var."
-    },
-    {
-      "id": "m_bjk_gs",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": true,
-      "toto_no": 9,
-      "commence_time": "2026-11-30T21:00:00+03:00",
-      "home": "Beşiktaş",
-      "away": "Galatasaray",
-      "sharp_book": "Pinnacle / EU",
-      "odds": {
-        "1": 2.03,
-        "X": 3.78,
-        "2": 3.08
-      },
-      "overround_pct": 8.2,
-      "prob_sharp": {
-        "1": 47.0,
-        "X": 23.0,
-        "2": 30.0
-      },
-      "opening_prob": {
-        "1": 48.5,
-        "X": 24.4,
-        "2": 27.1
-      },
-      "delta_pp": {
-        "1": -1.5,
-        "X": -1.4,
-        "2": 2.9
-      },
-      "public_pct": {
-        "1": 41.0,
-        "X": 26.0,
-        "2": 33.0
-      },
-      "edge": {
-        "1": 1.15,
-        "X": 0.88,
-        "2": 0.91
-      },
+      "public_pct": null,
+      "edge": null,
       "weather": {
         "temp_c": 10,
         "rain_prob": 40,
-        "wind_kmh": 22,
-        "flag": "Rüzgarlı"
+        "wind_kmh": 37,
+        "flag": "Rüzgar"
       },
-      "notes": "Galatasaray'a +2,9 puan kapanış kayması; Beşiktaş Perşembe Avrupa'dan dönüyor."
+      "notes": ""
     },
     {
-      "id": "m_freiburg_leipzig",
-      "league_key": "soccer_germany_bundesliga",
-      "league_name": "Bundesliga",
-      "group": "top5",
-      "in_sportoto": true,
-      "toto_no": 10,
-      "commence_time": "2026-11-29T17:30:00+03:00",
-      "home": "Freiburg",
-      "away": "RB Leipzig",
-      "sharp_book": "Pinnacle / EU",
+      "id": "d77c244bd9dd91534c40b863e44cf905",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T14:18:00+03:00",
+      "home": "ADO Den Haag",
+      "away": "FC Utrecht",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.82,
-        "X": 3.92,
-        "2": 2.42
+        "1": 3.05,
+        "X": 2.98,
+        "2": 2.53
       },
-      "overround_pct": 2.3,
+      "overround_pct": 5.87,
       "prob_sharp": {
-        "1": 34.7,
-        "X": 24.9,
-        "2": 40.4
+        "1": 31.0,
+        "X": 31.7,
+        "2": 37.3
       },
       "opening_prob": {
-        "1": 36.0,
-        "X": 25.0,
-        "2": 39.0
+        "1": 31.0,
+        "X": 31.7,
+        "2": 37.3
       },
       "delta_pp": {
-        "1": -1.3,
-        "X": -0.1,
-        "2": 1.4
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
       },
-      "public_pct": {
-        "1": 33.0,
-        "X": 27.0,
-        "2": 40.0
-      },
-      "edge": {
-        "1": 1.05,
-        "X": 0.92,
-        "2": 1.01
-      },
+      "public_pct": null,
+      "edge": null,
       "weather": {
-        "temp_c": 6,
-        "rain_prob": 60,
-        "wind_kmh": 16,
-        "flag": "Yağmur Riski"
+        "temp_c": 2,
+        "rain_prob": 98,
+        "wind_kmh": 17,
+        "flag": "Yağmur"
       },
-      "notes": "Freiburg Perşembe Konferans Ligi'nden çıkıyor; Leipzig 2 gün daha dinlenmiş."
+      "notes": ""
     },
     {
-      "id": "m_bvb_b04",
-      "league_key": "soccer_germany_bundesliga",
-      "league_name": "Bundesliga",
+      "id": "d3d47b94324eb7cde85bd93993437d1c",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
       "group": "top5",
-      "in_sportoto": true,
-      "toto_no": 11,
-      "commence_time": "2026-11-29T21:30:00+03:00",
-      "home": "Borussia Dortmund",
-      "away": "Bayer Leverkusen",
-      "sharp_book": "Pinnacle / EU",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T14:30:00+03:00",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "sharp_book": "Pinnacle",
       "odds": {
         "1": 2.05,
-        "X": 3.85,
-        "2": 3.45
+        "X": 3.18,
+        "2": 4.01
       },
-      "overround_pct": 3.7,
+      "overround_pct": 5.16,
       "prob_sharp": {
-        "1": 46.0,
-        "X": 25.5,
-        "2": 28.5
+        "1": 46.4,
+        "X": 29.9,
+        "2": 23.7
       },
       "opening_prob": {
-        "1": 44.0,
-        "X": 26.0,
-        "2": 30.0
+        "1": 46.4,
+        "X": 29.9,
+        "2": 23.7
       },
       "delta_pp": {
-        "1": 2.0,
-        "X": -0.5,
-        "2": -1.5
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
       },
-      "public_pct": {
-        "1": 52.0,
-        "X": 24.0,
-        "2": 24.0
-      },
-      "edge": {
-        "1": 0.88,
-        "X": 1.06,
-        "2": 1.19
-      },
+      "public_pct": null,
+      "edge": null,
       "weather": {
-        "temp_c": 5,
-        "rain_prob": 45,
-        "wind_kmh": 12,
+        "temp_c": 6,
+        "rain_prob": 0,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
-      "notes": "Leverkusen Perşembe Dinamo Zagreb deplasmanından dönüyor; BVB iç sahada namağlup."
+      "notes": ""
     },
     {
-      "id": "m_lyon_monaco",
-      "league_key": "soccer_france_ligue_one",
-      "league_name": "Ligue 1",
-      "group": "top5",
-      "in_sportoto": true,
-      "toto_no": 12,
-      "commence_time": "2026-11-29T22:45:00+03:00",
-      "home": "Olympique Lyon",
-      "away": "Monaco",
-      "sharp_book": "Pinnacle / EU",
-      "odds": {
-        "1": 2.41,
-        "X": 3.59,
-        "2": 3.1
-      },
-      "overround_pct": 1.6,
-      "prob_sharp": {
-        "1": 40.8,
-        "X": 27.4,
-        "2": 31.8
-      },
-      "opening_prob": {
-        "1": 41.0,
-        "X": 27.5,
-        "2": 31.5
-      },
-      "delta_pp": {
-        "1": -0.2,
-        "X": -0.1,
-        "2": 0.3
-      },
-      "public_pct": {
-        "1": 43.0,
-        "X": 28.0,
-        "2": 29.0
-      },
-      "edge": {
-        "1": 0.95,
-        "X": 0.98,
-        "2": 1.1
-      },
-      "weather": {
-        "temp_c": 7,
-        "rain_prob": 20,
-        "wind_kmh": 10,
-        "flag": "Normal"
-      },
-      "notes": "Dengeli 3 ihtimalli maç; keskin piyasa marjı çok düşük (%1,6)."
-    },
-    {
-      "id": "m_eve_liv",
+      "id": "f45e9062c2f755b977c98d496c22697b",
       "league_key": "soccer_epl",
       "league_name": "Premier Lig",
       "group": "top5",
-      "in_sportoto": true,
-      "toto_no": 13,
+      "in_sportoto": false,
+      "toto_no": null,
       "commence_time": "2026-11-29T15:00:00+03:00",
       "home": "Everton",
       "away": "Liverpool",
-      "sharp_book": "Pinnacle / EU",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.21,
-        "X": 4.06,
-        "2": 1.88
+        "1": 4.73,
+        "X": 4.1,
+        "2": 1.74
       },
-      "overround_pct": 1.6,
+      "overround_pct": 3.0,
       "prob_sharp": {
-        "1": 23.4,
-        "X": 24.2,
-        "2": 52.4
+        "1": 20.5,
+        "X": 23.7,
+        "2": 55.8
       },
       "opening_prob": {
-        "1": 22.0,
-        "X": 24.0,
-        "2": 54.0
+        "1": 20.5,
+        "X": 23.7,
+        "2": 55.8
       },
       "delta_pp": {
-        "1": 1.4,
-        "X": 0.2,
-        "2": -1.6
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
       },
-      "public_pct": {
-        "1": 14.0,
-        "X": 21.0,
-        "2": 65.0
-      },
-      "edge": {
-        "1": 1.67,
-        "X": 1.15,
-        "2": 0.81
-      },
-      "weather": {
-        "temp_c": 8,
-        "rain_prob": 55,
-        "wind_kmh": 27,
-        "flag": "Yağmur + Rüzgar"
-      },
-      "notes": "Merseyside derbisi: Halk Liverpool'a %65 yığıldı; Everton 1'de 1,67x değer var."
-    },
-    {
-      "id": "m_ars_mci",
-      "league_key": "soccer_epl",
-      "league_name": "Premier Lig",
-      "group": "top5",
-      "in_sportoto": true,
-      "toto_no": 14,
-      "commence_time": "2026-11-29T19:30:00+03:00",
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "sharp_book": "Pinnacle / EU",
-      "odds": {
-        "1": 2.06,
-        "X": 3.87,
-        "2": 3.7
-      },
-      "overround_pct": 1.4,
-      "prob_sharp": {
-        "1": 47.9,
-        "X": 25.6,
-        "2": 26.5
-      },
-      "opening_prob": {
-        "1": 45.5,
-        "X": 26.0,
-        "2": 28.5
-      },
-      "delta_pp": {
-        "1": 2.4,
-        "X": -0.4,
-        "2": -2.0
-      },
-      "public_pct": {
-        "1": 50.0,
-        "X": 25.0,
-        "2": 25.0
-      },
-      "edge": {
-        "1": 0.96,
-        "X": 1.02,
-        "2": 1.06
-      },
+      "public_pct": null,
+      "edge": null,
       "weather": {
         "temp_c": 9,
-        "rain_prob": 30,
-        "wind_kmh": 17,
+        "rain_prob": 0,
+        "wind_kmh": 12,
         "flag": "Normal"
       },
-      "notes": "Arsenal lider; keskin para Arsenal'e +2,4 puan kaydı."
+      "notes": ""
     },
     {
-      "id": "m_rso_sev",
+      "id": "c93dfa2135f55e761dc577ae61eca31f",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T16:00:00+03:00",
+      "home": "Eyüpspor",
+      "away": "Basaksehir",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 7.77,
+        "X": 5.77,
+        "2": 1.36
+      },
+      "overround_pct": 3.73,
+      "prob_sharp": {
+        "1": 12.4,
+        "X": 16.7,
+        "2": 70.9
+      },
+      "opening_prob": {
+        "1": 12.4,
+        "X": 16.7,
+        "2": 70.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 9,
+        "rain_prob": 60,
+        "wind_kmh": 33,
+        "flag": "Yağmur + Rüzgar"
+      },
+      "notes": ""
+    },
+    {
+      "id": "1ab9541320cecbe9f043565fd4a141e0",
       "league_key": "soccer_spain_la_liga",
       "league_name": "La Liga",
       "group": "top5",
-      "in_sportoto": true,
-      "toto_no": 15,
-      "commence_time": "2026-11-29T23:00:00+03:00",
-      "home": "Real Sociedad",
-      "away": "Sevilla",
-      "sharp_book": "Pinnacle / EU",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T16:00:00+03:00",
+      "home": "Valencia",
+      "away": "CA Osasuna",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.18,
-        "X": 3.72,
-        "2": 3.35
+        "1": 2.23,
+        "X": 3.17,
+        "2": 3.82
+      },
+      "overround_pct": 2.57,
+      "prob_sharp": {
+        "1": 43.7,
+        "X": 30.8,
+        "2": 25.5
+      },
+      "opening_prob": {
+        "1": 43.7,
+        "X": 30.8,
+        "2": 25.5
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 11,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "a846e6934bbb0f1a707bae28d3c52e9b",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T16:30:00+03:00",
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.22,
+        "X": 4.11,
+        "2": 2.96
+      },
+      "overround_pct": 3.16,
+      "prob_sharp": {
+        "1": 43.7,
+        "X": 23.6,
+        "2": 32.7
+      },
+      "opening_prob": {
+        "1": 43.7,
+        "X": 23.6,
+        "2": 32.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 2,
+        "rain_prob": 96,
+        "wind_kmh": 16,
+        "flag": "Yağmur"
+      },
+      "notes": ""
+    },
+    {
+      "id": "2bebeea09c64f8187e5b44dd6ab27b53",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T16:30:00+03:00",
+      "home": "Fortuna Sittard",
+      "away": "Heerenveen",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 3.77,
+        "X": 3.96,
+        "2": 1.94
+      },
+      "overround_pct": 3.32,
+      "prob_sharp": {
+        "1": 25.7,
+        "X": 24.4,
+        "2": 49.9
+      },
+      "opening_prob": {
+        "1": 25.7,
+        "X": 24.4,
+        "2": 49.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 2,
+        "rain_prob": 96,
+        "wind_kmh": 16,
+        "flag": "Yağmur"
+      },
+      "notes": ""
+    },
+    {
+      "id": "dc63586a1b1d938a461d71bf5b36d982",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T17:00:00+03:00",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 4.83,
+        "X": 4.11,
+        "2": 1.72
+      },
+      "overround_pct": 3.17,
+      "prob_sharp": {
+        "1": 20.1,
+        "X": 23.6,
+        "2": 56.4
+      },
+      "opening_prob": {
+        "1": 20.1,
+        "X": 23.6,
+        "2": 56.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 9,
+        "rain_prob": 0,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T17:00:00+03:00",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 4.04,
+        "X": 3.83,
+        "2": 1.93
+      },
+      "overround_pct": 2.68,
+      "prob_sharp": {
+        "1": 24.1,
+        "X": 25.4,
+        "2": 50.5
+      },
+      "opening_prob": {
+        "1": 24.1,
+        "X": 25.4,
+        "2": 50.5
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 8,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "56ea91809ff11d3a67557a21b3371cb9",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T17:05:00+03:00",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.91,
+        "X": 3.48,
+        "2": 2.54
+      },
+      "overround_pct": 2.47,
+      "prob_sharp": {
+        "1": 33.5,
+        "X": 28.0,
+        "2": 38.4
+      },
+      "opening_prob": {
+        "1": 33.5,
+        "X": 28.0,
+        "2": 38.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 12,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "e9c2b74ecaafd494e3b2d8521b52216a",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T17:05:00+03:00",
+      "home": "Brighton and Hove Albion",
+      "away": "Newcastle United",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.56,
+        "X": 4.47,
+        "2": 5.99
+      },
+      "overround_pct": 3.17,
+      "prob_sharp": {
+        "1": 62.1,
+        "X": 21.7,
+        "2": 16.2
+      },
+      "opening_prob": {
+        "1": 62.1,
+        "X": 21.7,
+        "2": 16.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 12,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "e12585885a7f135127f276b7f1ecdf89",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T17:05:00+03:00",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.02,
+        "X": 3.76,
+        "2": 3.76
+      },
+      "overround_pct": 2.7,
+      "prob_sharp": {
+        "1": 48.2,
+        "X": 25.9,
+        "2": 25.9
+      },
+      "opening_prob": {
+        "1": 48.2,
+        "X": 25.9,
+        "2": 25.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 12,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "09bb0ba9a9025d64fed410375c0c8f80",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T17:05:00+03:00",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 4.25,
+        "X": 3.47,
+        "2": 1.99
       },
       "overround_pct": 2.6,
       "prob_sharp": {
-        "1": 45.0,
-        "X": 26.0,
-        "2": 29.0
+        "1": 22.9,
+        "X": 28.1,
+        "2": 49.0
       },
       "opening_prob": {
-        "1": 46.2,
-        "X": 25.8,
-        "2": 28.0
+        "1": 22.9,
+        "X": 28.1,
+        "2": 49.0
       },
       "delta_pp": {
-        "1": -1.2,
-        "X": 0.2,
-        "2": 1.0
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
       },
-      "public_pct": {
-        "1": 48.0,
-        "X": 27.0,
-        "2": 25.0
-      },
-      "edge": {
-        "1": 0.94,
-        "X": 0.96,
-        "2": 1.16
-      },
+      "public_pct": null,
+      "edge": null,
       "weather": {
-        "temp_c": 13,
-        "rain_prob": 15,
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 12,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "2aa9aa95157eb36fed45135c995cdd80",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T17:30:00+03:00",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.63,
+        "X": 3.77,
+        "2": 2.64
+      },
+      "overround_pct": 2.43,
+      "prob_sharp": {
+        "1": 37.1,
+        "X": 25.9,
+        "2": 37.0
+      },
+      "opening_prob": {
+        "1": 37.1,
+        "X": 25.9,
+        "2": 37.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 4,
+        "rain_prob": 0,
+        "wind_kmh": 13,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "69fc06d019491be2aa1bf69b8f8041e3",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T18:15:00+03:00",
+      "home": "Deportivo La Coruña",
+      "away": "Barcelona",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 10.27,
+        "X": 7.09,
+        "2": 1.26
+      },
+      "overround_pct": 3.21,
+      "prob_sharp": {
+        "1": 9.4,
+        "X": 13.7,
+        "2": 76.9
+      },
+      "opening_prob": {
+        "1": 9.4,
+        "X": 13.7,
+        "2": 76.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 12,
+        "rain_prob": 0,
+        "wind_kmh": 1,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "523fa336e1cf685100957e5e6359fc4c",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T18:45:00+03:00",
+      "home": "FC Zwolle",
+      "away": "AZ Alkmaar",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 5.91,
+        "X": 4.87,
+        "2": 1.52
+      },
+      "overround_pct": 3.24,
+      "prob_sharp": {
+        "1": 16.4,
+        "X": 19.9,
+        "2": 63.7
+      },
+      "opening_prob": {
+        "1": 16.4,
+        "X": 19.9,
+        "2": 63.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 2,
+        "rain_prob": 86,
+        "wind_kmh": 15,
+        "flag": "Yağmur"
+      },
+      "notes": ""
+    },
+    {
+      "id": "84823d7f9d7deb307b17327b31aefa51",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T19:00:00+03:00",
+      "home": "Fenerbahce",
+      "away": "Erzurum BB",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.24,
+        "X": 6.64,
+        "2": 11.74
+      },
+      "overround_pct": 4.22,
+      "prob_sharp": {
+        "1": 77.4,
+        "X": 14.4,
+        "2": 8.2
+      },
+      "opening_prob": {
+        "1": 77.4,
+        "X": 14.4,
+        "2": 8.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 68,
+        "wind_kmh": 31,
+        "flag": "Yağmur + Rüzgar"
+      },
+      "notes": ""
+    },
+    {
+      "id": "71c08940a73e9f42d503449f052a1bdf",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T19:15:00+03:00",
+      "home": "Toulouse",
+      "away": "Rennes",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.27,
+        "X": 3.81,
+        "2": 3.11
+      },
+      "overround_pct": 2.45,
+      "prob_sharp": {
+        "1": 43.0,
+        "X": 25.6,
+        "2": 31.4
+      },
+      "opening_prob": {
+        "1": 43.0,
+        "X": 25.6,
+        "2": 31.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "d20ede55e54ed7b55fdc36ca373727c0",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T19:30:00+03:00",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.0,
+        "X": 3.79,
+        "2": 3.82
+      },
+      "overround_pct": 2.56,
+      "prob_sharp": {
+        "1": 48.8,
+        "X": 25.7,
+        "2": 25.5
+      },
+      "opening_prob": {
+        "1": 48.8,
+        "X": 25.7,
+        "2": 25.5
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 10,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "98dc79e39433bb4c59bf9753e35a5cdf",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T19:30:00+03:00",
+      "home": "TSG Hoffenheim",
+      "away": "Augsburg",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.87,
+        "X": 4.59,
+        "2": 3.66
+      },
+      "overround_pct": 2.58,
+      "prob_sharp": {
+        "1": 52.1,
+        "X": 21.2,
+        "2": 26.6
+      },
+      "opening_prob": {
+        "1": 52.1,
+        "X": 21.2,
+        "2": 26.6
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 4,
+        "rain_prob": 29,
         "wind_kmh": 11,
         "flag": "Normal"
       },
-      "notes": "Sevilla daha dinlenmiş; deplasman galibiyetinde 1,16x hafif değer var."
+      "notes": ""
+    },
+    {
+      "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T20:00:00+03:00",
+      "home": "AS Roma",
+      "away": "Monza",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.24,
+        "X": 7.29,
+        "2": 11.37
+      },
+      "overround_pct": 3.16,
+      "prob_sharp": {
+        "1": 78.2,
+        "X": 13.3,
+        "2": 8.5
+      },
+      "opening_prob": {
+        "1": 78.2,
+        "X": 13.3,
+        "2": 8.5
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 7,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T20:30:00+03:00",
+      "home": "Celta Vigo",
+      "away": "Villarreal",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.75,
+        "X": 3.52,
+        "2": 2.65
+      },
+      "overround_pct": 2.51,
+      "prob_sharp": {
+        "1": 35.5,
+        "X": 27.7,
+        "2": 36.8
+      },
+      "opening_prob": {
+        "1": 35.5,
+        "X": 27.7,
+        "2": 36.8
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 11,
+        "rain_prob": 0,
+        "wind_kmh": 1,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "588984eaf08b356b49055b534cef52e6",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T21:00:00+03:00",
+      "home": "Gil Vicente",
+      "away": "Estoril",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.77,
+        "X": 3.92,
+        "2": 4.68
+      },
+      "overround_pct": 3.37,
+      "prob_sharp": {
+        "1": 54.7,
+        "X": 24.7,
+        "2": 20.7
+      },
+      "opening_prob": {
+        "1": 54.7,
+        "X": 24.7,
+        "2": 20.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 14,
+        "rain_prob": 5,
+        "wind_kmh": 11,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "98415e21c147d701bd81e70b1af0f3a7",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T21:30:00+03:00",
+      "home": "Borussia Dortmund",
+      "away": "Bayer Leverkusen",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.14,
+        "X": 4.09,
+        "2": 3.19
+      },
+      "overround_pct": 2.53,
+      "prob_sharp": {
+        "1": 45.6,
+        "X": 23.8,
+        "2": 30.6
+      },
+      "opening_prob": {
+        "1": 45.6,
+        "X": 23.8,
+        "2": 30.6
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 78,
+        "wind_kmh": 10,
+        "flag": "Yağmur"
+      },
+      "notes": ""
+    },
+    {
+      "id": "8b09095f4f6b0fe4d90d591fa38daa61",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T22:00:00+03:00",
+      "home": "NEC Nijmegen",
+      "away": "FC Twente Enschede",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 3.91,
+        "X": 4.28,
+        "2": 1.84
+      },
+      "overround_pct": 3.29,
+      "prob_sharp": {
+        "1": 24.8,
+        "X": 22.6,
+        "2": 52.6
+      },
+      "opening_prob": {
+        "1": 24.8,
+        "X": 22.6,
+        "2": 52.6
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 0,
+        "wind_kmh": 11,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "3876ad367184af2f8fc04a544fc894aa",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T22:45:00+03:00",
+      "home": "Como",
+      "away": "Juventus",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.97,
+        "X": 3.54,
+        "2": 4.25
+      },
+      "overround_pct": 2.54,
+      "prob_sharp": {
+        "1": 49.5,
+        "X": 27.5,
+        "2": 22.9
+      },
+      "opening_prob": {
+        "1": 49.5,
+        "X": 27.5,
+        "2": 22.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 6,
+        "rain_prob": 0,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T22:45:00+03:00",
+      "home": "Lyon",
+      "away": "AS Monaco",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.29,
+        "X": 3.59,
+        "2": 3.22
+      },
+      "overround_pct": 2.58,
+      "prob_sharp": {
+        "1": 42.6,
+        "X": 27.2,
+        "2": 30.3
+      },
+      "opening_prob": {
+        "1": 42.6,
+        "X": 27.2,
+        "2": 30.3
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 6,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "f892ea6d5eca105c36ca9468b12857f2",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T23:00:00+03:00",
+      "home": "Real Sociedad",
+      "away": "Sevilla",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.17,
+        "X": 3.65,
+        "2": 3.46
+      },
+      "overround_pct": 2.38,
+      "prob_sharp": {
+        "1": 45.0,
+        "X": 26.8,
+        "2": 28.2
+      },
+      "opening_prob": {
+        "1": 45.0,
+        "X": 26.8,
+        "2": 28.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "e2c82af8f115ac10036b905eb29e4f37",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-29T23:30:00+03:00",
+      "home": "FC Porto",
+      "away": "Sporting Lisbon",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.94,
+        "X": 3.38,
+        "2": 4.53
+      },
+      "overround_pct": 3.21,
+      "prob_sharp": {
+        "1": 49.9,
+        "X": 28.7,
+        "2": 21.4
+      },
+      "opening_prob": {
+        "1": 49.9,
+        "X": 28.7,
+        "2": 21.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 13,
+        "rain_prob": 0,
+        "wind_kmh": 6,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "61e4741f21230122441a7a07f53f4341",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-30T19:00:00+03:00",
+      "home": "Goztepe",
+      "away": "Trabzonspor",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 3.34,
+        "X": 3.93,
+        "2": 2.02
+      },
+      "overround_pct": 4.89,
+      "prob_sharp": {
+        "1": 28.5,
+        "X": 24.3,
+        "2": 47.2
+      },
+      "opening_prob": {
+        "1": 28.5,
+        "X": 24.3,
+        "2": 47.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 7,
+        "rain_prob": 45,
+        "wind_kmh": 29,
+        "flag": "Rüzgar"
+      },
+      "notes": ""
+    },
+    {
+      "id": "f1d2a6064d1452074570bbc656d36a20",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-30T20:30:00+03:00",
+      "home": "Lecce",
+      "away": "Atalanta BC",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 4.2,
+        "X": 3.94,
+        "2": 1.85
+      },
+      "overround_pct": 3.24,
+      "prob_sharp": {
+        "1": 23.1,
+        "X": 24.6,
+        "2": 52.4
+      },
+      "opening_prob": {
+        "1": 23.1,
+        "X": 24.6,
+        "2": 52.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 5,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-30T21:00:00+03:00",
+      "home": "Besiktas JK",
+      "away": "Galatasaray",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.2,
+        "X": 3.67,
+        "2": 3.12
+      },
+      "overround_pct": 4.75,
+      "prob_sharp": {
+        "1": 43.4,
+        "X": 26.0,
+        "2": 30.6
+      },
+      "opening_prob": {
+        "1": 43.4,
+        "X": 26.0,
+        "2": 30.6
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 7,
+        "rain_prob": 45,
+        "wind_kmh": 28,
+        "flag": "Rüzgar"
+      },
+      "notes": ""
+    },
+    {
+      "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-30T22:45:00+03:00",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 5.07,
+        "X": 3.94,
+        "2": 1.72
+      },
+      "overround_pct": 3.24,
+      "prob_sharp": {
+        "1": 19.1,
+        "X": 24.6,
+        "2": 56.3
+      },
+      "opening_prob": {
+        "1": 19.1,
+        "X": 24.6,
+        "2": 56.3
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 4,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "b648a7246af1d3a839b0fcd212849a7c",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-30T23:00:00+03:00",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.0,
+        "X": 3.2,
+        "2": 4.54
+      },
+      "overround_pct": 3.28,
+      "prob_sharp": {
+        "1": 48.4,
+        "X": 30.3,
+        "2": 21.3
+      },
+      "opening_prob": {
+        "1": 48.4,
+        "X": 30.3,
+        "2": 21.3
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 9,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "cbe76870424e24c03bf811910914148f",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-30T23:15:00+03:00",
+      "home": "Benfica",
+      "away": "Famalicão",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.17,
+        "X": 7.88,
+        "2": 13.33
+      },
+      "overround_pct": 5.66,
+      "prob_sharp": {
+        "1": 80.9,
+        "X": 12.0,
+        "2": 7.1
+      },
+      "opening_prob": {
+        "1": 80.9,
+        "X": 12.0,
+        "2": 7.1
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 12,
+        "rain_prob": 0,
+        "wind_kmh": 6,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "61b7d270b965f9804d2d2ed500f41214",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-11-30T23:15:00+03:00",
+      "home": "Casa Pia",
+      "away": "Braga",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 6.98,
+        "X": 4.29,
+        "2": 1.48
+      },
+      "overround_pct": 5.2,
+      "prob_sharp": {
+        "1": 13.6,
+        "X": 22.2,
+        "2": 64.2
+      },
+      "opening_prob": {
+        "1": 13.6,
+        "X": 22.2,
+        "2": 64.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 12,
+        "rain_prob": 0,
+        "wind_kmh": 6,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "c7aff6bfea3ca1c4b177694977831b85",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-01T23:00:00+03:00",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.27,
+        "X": 3.57,
+        "2": 3.05
+      },
+      "overround_pct": 4.85,
+      "prob_sharp": {
+        "1": 42.0,
+        "X": 26.7,
+        "2": 31.3
+      },
+      "opening_prob": {
+        "1": 42.0,
+        "X": 26.7,
+        "2": 31.3
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 12,
+        "rain_prob": 56,
+        "wind_kmh": 21,
+        "flag": "Yağmur"
+      },
+      "notes": ""
+    },
+    {
+      "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T21:00:00+03:00",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 5.74,
+        "X": 5.06,
+        "2": 1.47
+      },
+      "overround_pct": 5.21,
+      "prob_sharp": {
+        "1": 16.6,
+        "X": 18.8,
+        "2": 64.7
+      },
+      "opening_prob": {
+        "1": 16.6,
+        "X": 18.8,
+        "2": 64.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 1,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "836ad618789e171f7357649ce8e62b49",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.65,
+        "X": 4.29,
+        "2": 4.69
+      },
+      "overround_pct": 5.24,
+      "prob_sharp": {
+        "1": 57.6,
+        "X": 22.1,
+        "2": 20.3
+      },
+      "opening_prob": {
+        "1": 57.6,
+        "X": 22.1,
+        "2": 20.3
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 45,
+        "wind_kmh": 13,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 4.15,
+        "X": 3.63,
+        "2": 1.88
+      },
+      "overround_pct": 4.84,
+      "prob_sharp": {
+        "1": 23.0,
+        "X": 26.3,
+        "2": 50.7
+      },
+      "opening_prob": {
+        "1": 23.0,
+        "X": 26.3,
+        "2": 50.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 45,
+        "wind_kmh": 13,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "10abd18165c999264777913e42c9f96c",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.65,
+        "X": 4.27,
+        "2": 4.78
+      },
+      "overround_pct": 4.95,
+      "prob_sharp": {
+        "1": 57.7,
+        "X": 22.3,
+        "2": 19.9
+      },
+      "opening_prob": {
+        "1": 57.7,
+        "X": 22.3,
+        "2": 19.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 45,
+        "wind_kmh": 13,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "9629fcc970336d106d144eaa25cec853",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.37,
+        "X": 5.16,
+        "2": 7.51
+      },
+      "overround_pct": 5.69,
+      "prob_sharp": {
+        "1": 69.1,
+        "X": 18.3,
+        "2": 12.6
+      },
+      "opening_prob": {
+        "1": 69.1,
+        "X": 18.3,
+        "2": 12.6
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 45,
+        "wind_kmh": 13,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "5f5235df01a384e23ff224101ff175e1",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 4.08,
+        "X": 3.72,
+        "2": 1.87
+      },
+      "overround_pct": 4.87,
+      "prob_sharp": {
+        "1": 23.4,
+        "X": 25.6,
+        "2": 51.0
+      },
+      "opening_prob": {
+        "1": 23.4,
+        "X": 25.6,
+        "2": 51.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 43,
+        "wind_kmh": 14,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.96,
+        "X": 3.7,
+        "2": 3.72
+      },
+      "overround_pct": 4.93,
+      "prob_sharp": {
+        "1": 48.6,
+        "X": 25.8,
+        "2": 25.6
+      },
+      "opening_prob": {
+        "1": 48.6,
+        "X": 25.8,
+        "2": 25.6
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 43,
+        "wind_kmh": 14,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "home": "Bournemouth",
+      "away": "Brighton and Hove Albion",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.46,
+        "X": 3.6,
+        "2": 2.75
+      },
+      "overround_pct": 4.79,
+      "prob_sharp": {
+        "1": 38.8,
+        "X": 26.5,
+        "2": 34.7
+      },
+      "opening_prob": {
+        "1": 38.8,
+        "X": 26.5,
+        "2": 34.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 43,
+        "wind_kmh": 14,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "0c405290d0f977236962e55ba90c2c04",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.32,
+        "X": 3.89,
+        "2": 2.78
+      },
+      "overround_pct": 4.78,
+      "prob_sharp": {
+        "1": 41.1,
+        "X": 24.5,
+        "2": 34.3
+      },
+      "opening_prob": {
+        "1": 41.1,
+        "X": 24.5,
+        "2": 34.3
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 43,
+        "wind_kmh": 14,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "b8a455b28ca30fd95640228161c7c5c5",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-02T23:30:00+03:00",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.37,
+        "X": 5.71,
+        "2": 6.59
+      },
+      "overround_pct": 5.68,
+      "prob_sharp": {
+        "1": 69.1,
+        "X": 16.6,
+        "2": 14.4
+      },
+      "opening_prob": {
+        "1": 69.1,
+        "X": 16.6,
+        "2": 14.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 9,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "0c1ccc010b185ada698661a21316696c",
+      "league_key": "soccer_epl",
+      "league_name": "Premier Lig",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-03T23:00:00+03:00",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.85,
+        "X": 3.76,
+        "2": 4.11
+      },
+      "overround_pct": 4.98,
+      "prob_sharp": {
+        "1": 51.5,
+        "X": 25.3,
+        "2": 23.2
+      },
+      "opening_prob": {
+        "1": 51.5,
+        "X": 25.3,
+        "2": 23.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 7,
+        "rain_prob": 0,
+        "wind_kmh": 12,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "1a0b104e0d1de4302de2ed3be2e8f9af",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-04T20:00:00+03:00",
+      "home": "Galatasaray",
+      "away": "Çaykur Rizespor",
+      "sharp_book": "EU Medyan (15 büro)",
+      "odds": {
+        "1": 1.2,
+        "X": 6.3,
+        "2": 10.25
+      },
+      "overround_pct": 8.96,
+      "prob_sharp": {
+        "1": 76.5,
+        "X": 14.6,
+        "2": 9.0
+      },
+      "opening_prob": {
+        "1": 76.5,
+        "X": 14.6,
+        "2": 9.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 7,
+        "rain_prob": 28,
+        "wind_kmh": 12,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "992217cc628328f9d2cd16b8e670ddb1",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-04T22:00:00+03:00",
+      "home": "SC Telstar",
+      "away": "Groningen",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.73,
+        "X": 3.83,
+        "2": 2.38
+      },
+      "overround_pct": 4.76,
+      "prob_sharp": {
+        "1": 35.0,
+        "X": 24.9,
+        "2": 40.1
+      },
+      "opening_prob": {
+        "1": 35.0,
+        "X": 24.9,
+        "2": 40.1
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 1,
+        "rain_prob": 0,
+        "wind_kmh": 7,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "4535d59d6670cc8342d5e6b40ce76fb4",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-04T22:30:00+03:00",
+      "home": "Bayern Munich",
+      "away": "SC Paderborn",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.18,
+        "X": 8.61,
+        "2": 10.45
+      },
+      "overround_pct": 5.93,
+      "prob_sharp": {
+        "1": 80.0,
+        "X": 11.0,
+        "2": 9.0
+      },
+      "opening_prob": {
+        "1": 80.0,
+        "X": 11.0,
+        "2": 9.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 0,
+        "rain_prob": 0,
+        "wind_kmh": 5,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "7a3763ed676aa657abff78f841bb851c",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-04T22:45:00+03:00",
+      "home": "Bologna",
+      "away": "AS Roma",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 4.3,
+        "X": 3.94,
+        "2": 1.77
+      },
+      "overround_pct": 5.13,
+      "prob_sharp": {
+        "1": 22.1,
+        "X": 24.1,
+        "2": 53.7
+      },
+      "opening_prob": {
+        "1": 22.1,
+        "X": 24.1,
+        "2": 53.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 4,
+        "rain_prob": 1,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-04T22:45:00+03:00",
+      "home": "Toulouse",
+      "away": "Paris Saint Germain",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 5.53,
+        "X": 4.83,
+        "2": 1.5
+      },
+      "overround_pct": 5.45,
+      "prob_sharp": {
+        "1": 17.1,
+        "X": 19.6,
+        "2": 63.2
+      },
+      "opening_prob": {
+        "1": 17.1,
+        "X": 19.6,
+        "2": 63.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 2,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "ae879dadcd548f1a496b6751b4d85bff",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-04T23:00:00+03:00",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.91,
+        "X": 3.51,
+        "2": 4.16
+      },
+      "overround_pct": 4.88,
+      "prob_sharp": {
+        "1": 49.9,
+        "X": 27.2,
+        "2": 22.9
+      },
+      "opening_prob": {
+        "1": 49.9,
+        "X": 27.2,
+        "2": 22.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 7,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "56a02a03982a905c03953d377b5c6fca",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-04T23:15:00+03:00",
+      "home": "Sporting Lisbon",
+      "away": "CS Maritimo",
+      "sharp_book": "EU Medyan (8 büro)",
+      "odds": {
+        "1": 1.11,
+        "X": 7.0,
+        "2": 15.0
+      },
+      "overround_pct": 11.04,
+      "prob_sharp": {
+        "1": 81.1,
+        "X": 12.9,
+        "2": 6.0
+      },
+      "opening_prob": {
+        "1": 81.1,
+        "X": 12.9,
+        "2": 6.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 11,
+        "rain_prob": 0,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "56c8e2a62c106a6753d1216205dfe5c9",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T13:30:00+03:00",
+      "home": "Torku Konyaspor",
+      "away": "Gazişehir Gaziantep",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.9,
+        "X": 3.67,
+        "2": 4.0
+      },
+      "overround_pct": 4.88,
+      "prob_sharp": {
+        "1": 50.2,
+        "X": 26.0,
+        "2": 23.8
+      },
+      "opening_prob": {
+        "1": 50.2,
+        "X": 26.0,
+        "2": 23.8
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 8,
+        "rain_prob": 25,
+        "wind_kmh": 20,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "9db945fb9b6d02d00118e0556979887d",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T16:00:00+03:00",
+      "home": "Amed SK",
+      "away": "Alanyaspor",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.53,
+        "X": 4.39,
+        "2": 5.86
+      },
+      "overround_pct": 5.2,
+      "prob_sharp": {
+        "1": 62.1,
+        "X": 21.7,
+        "2": 16.2
+      },
+      "opening_prob": {
+        "1": 62.1,
+        "X": 21.7,
+        "2": 16.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 7,
+        "rain_prob": 25,
+        "wind_kmh": 18,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "48c892928774ec33befa04f76c52cb4a",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T16:00:00+03:00",
+      "home": "Real Racing Club de Santander",
+      "away": "Deportivo La Coruña",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.32,
+        "X": 3.72,
+        "2": 2.88
+      },
+      "overround_pct": 4.71,
+      "prob_sharp": {
+        "1": 41.2,
+        "X": 25.7,
+        "2": 33.2
+      },
+      "opening_prob": {
+        "1": 41.2,
+        "X": 25.7,
+        "2": 33.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 11,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "a57d8cacc423d2a63545b240790dcdba",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T17:00:00+03:00",
+      "home": "Monza",
+      "away": "Como",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 7.07,
+        "X": 4.45,
+        "2": 1.45
+      },
+      "overround_pct": 5.58,
+      "prob_sharp": {
+        "1": 13.4,
+        "X": 21.3,
+        "2": 65.3
+      },
+      "opening_prob": {
+        "1": 13.4,
+        "X": 21.3,
+        "2": 65.3
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 4,
+        "rain_prob": 0,
+        "wind_kmh": 5,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "5089643216359c9456d425930e6c57d9",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T17:30:00+03:00",
+      "home": "Augsburg",
+      "away": "1. FC Köln",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.17,
+        "X": 3.84,
+        "2": 3.06
+      },
+      "overround_pct": 4.8,
+      "prob_sharp": {
+        "1": 44.0,
+        "X": 24.8,
+        "2": 31.2
+      },
+      "opening_prob": {
+        "1": 44.0,
+        "X": 24.8,
+        "2": 31.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 1,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "a7ef7acc0225e0ff03816f515299f248",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T17:30:00+03:00",
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Monchengladbach",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.27,
+        "X": 6.41,
+        "2": 8.41
+      },
+      "overround_pct": 6.23,
+      "prob_sharp": {
+        "1": 74.1,
+        "X": 14.7,
+        "2": 11.2
+      },
+      "opening_prob": {
+        "1": 74.1,
+        "X": 14.7,
+        "2": 11.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 1,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "cd71180a378c01105112f52d2764b922",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T17:30:00+03:00",
+      "home": "RB Leipzig",
+      "away": "FSV Mainz 05",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.56,
+        "X": 4.77,
+        "2": 4.94
+      },
+      "overround_pct": 5.31,
+      "prob_sharp": {
+        "1": 60.9,
+        "X": 19.9,
+        "2": 19.2
+      },
+      "opening_prob": {
+        "1": 60.9,
+        "X": 19.9,
+        "2": 19.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 1,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "08bc048e18105e5b3e41fae5d67a0500",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T17:30:00+03:00",
+      "home": "Union Berlin",
+      "away": "Hamburger SV",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.52,
+        "X": 3.51,
+        "2": 2.74
+      },
+      "overround_pct": 4.67,
+      "prob_sharp": {
+        "1": 37.9,
+        "X": 27.2,
+        "2": 34.9
+      },
+      "opening_prob": {
+        "1": 37.9,
+        "X": 27.2,
+        "2": 34.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 1,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "2d1c66b6eb335336d2dd0739e090ed37",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T17:30:00+03:00",
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.15,
+        "X": 3.79,
+        "2": 3.13
+      },
+      "overround_pct": 4.85,
+      "prob_sharp": {
+        "1": 44.4,
+        "X": 25.2,
+        "2": 30.5
+      },
+      "opening_prob": {
+        "1": 44.4,
+        "X": 25.2,
+        "2": 30.5
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 1,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "188e30796d25595e117480df1cfb19b8",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T18:15:00+03:00",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.8,
+        "X": 3.85,
+        "2": 4.25
+      },
+      "overround_pct": 5.06,
+      "prob_sharp": {
+        "1": 52.9,
+        "X": 24.7,
+        "2": 22.4
+      },
+      "opening_prob": {
+        "1": 52.9,
+        "X": 24.7,
+        "2": 22.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 12,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "69aa141b233fae9be6e462098250a8ad",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T18:30:00+03:00",
+      "home": "Willem II",
+      "away": "Feyenoord",
+      "sharp_book": "EU Medyan (16 büro)",
+      "odds": {
+        "1": 13.0,
+        "X": 7.5,
+        "2": 1.15
+      },
+      "overround_pct": 7.98,
+      "prob_sharp": {
+        "1": 7.1,
+        "X": 12.3,
+        "2": 80.5
+      },
+      "opening_prob": {
+        "1": 7.1,
+        "X": 12.3,
+        "2": 80.5
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 0,
+        "rain_prob": 0,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "db356900ca7369849202796ddb2f4de3",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T18:30:00+03:00",
+      "home": "Nacional",
+      "away": "Benfica",
+      "sharp_book": "EU Medyan (4 büro)",
+      "odds": {
+        "1": 19.0,
+        "X": 9.0,
+        "2": 1.07
+      },
+      "overround_pct": 9.83,
+      "prob_sharp": {
+        "1": 4.8,
+        "X": 10.1,
+        "2": 85.1
+      },
+      "opening_prob": {
+        "1": 4.8,
+        "X": 10.1,
+        "2": 85.1
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 14,
+        "rain_prob": 0,
+        "wind_kmh": 7,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "4ba4e54c3b1b8f062b018f0269025dd7",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T19:00:00+03:00",
+      "home": "Basaksehir",
+      "away": "Fenerbahce",
+      "sharp_book": "EU Medyan (15 büro)",
+      "odds": {
+        "1": 3.6,
+        "X": 3.78,
+        "2": 1.85
+      },
+      "overround_pct": 8.29,
+      "prob_sharp": {
+        "1": 25.7,
+        "X": 24.4,
+        "2": 49.9
+      },
+      "opening_prob": {
+        "1": 25.7,
+        "X": 24.4,
+        "2": 49.9
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 6,
+        "rain_prob": 26,
+        "wind_kmh": 13,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "0664eb46841c1e73a465bfca504b9b54",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T19:15:00+03:00",
+      "home": "Lille",
+      "away": "Auxerre",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.55,
+        "X": 4.22,
+        "2": 5.93
+      },
+      "overround_pct": 5.08,
+      "prob_sharp": {
+        "1": 61.4,
+        "X": 22.6,
+        "2": 16.0
+      },
+      "opening_prob": {
+        "1": 61.4,
+        "X": 22.6,
+        "2": 16.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 3,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "11e1b8546651036ec5c70eb8e91bb622",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T20:00:00+03:00",
+      "home": "Frosinone",
+      "away": "Inter Milan",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 5.64,
+        "X": 5.44,
+        "2": 1.44
+      },
+      "overround_pct": 5.56,
+      "prob_sharp": {
+        "1": 16.8,
+        "X": 17.4,
+        "2": 65.8
+      },
+      "opening_prob": {
+        "1": 16.8,
+        "X": 17.4,
+        "2": 65.8
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 2,
+        "rain_prob": 1,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "378d4432ce400c83859123281c1189de",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T20:30:00+03:00",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.72,
+        "X": 4.4,
+        "2": 4.1
+      },
+      "overround_pct": 5.26,
+      "prob_sharp": {
+        "1": 55.2,
+        "X": 21.6,
+        "2": 23.2
+      },
+      "opening_prob": {
+        "1": 55.2,
+        "X": 21.6,
+        "2": 23.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 10,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "550c0c298df8a95f8c64eba817ec8f55",
+      "league_key": "soccer_germany_bundesliga",
+      "league_name": "Bundesliga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T20:30:00+03:00",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.12,
+        "X": 3.87,
+        "2": 3.13
+      },
+      "overround_pct": 4.96,
+      "prob_sharp": {
+        "1": 44.9,
+        "X": 24.6,
+        "2": 30.4
+      },
+      "opening_prob": {
+        "1": 44.9,
+        "X": 24.6,
+        "2": 30.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": -1,
+        "rain_prob": 0,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "eec20b5e9fc4a8160b3e5833d4c7674f",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T20:45:00+03:00",
+      "home": "Sparta Rotterdam",
+      "away": "NEC Nijmegen",
+      "sharp_book": "EU Medyan (16 büro)",
+      "odds": {
+        "1": 2.58,
+        "X": 3.6,
+        "2": 2.39
+      },
+      "overround_pct": 8.38,
+      "prob_sharp": {
+        "1": 35.8,
+        "X": 25.6,
+        "2": 38.6
+      },
+      "opening_prob": {
+        "1": 35.8,
+        "X": 25.6,
+        "2": 38.6
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 0,
+        "rain_prob": 0,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "215201a5d9c8850949b82127fcb6f441",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T21:00:00+03:00",
+      "home": "Santa Clara",
+      "away": "FC Porto",
+      "sharp_book": "EU Medyan (9 büro)",
+      "odds": {
+        "1": 6.94,
+        "X": 3.85,
+        "2": 1.41
+      },
+      "overround_pct": 11.31,
+      "prob_sharp": {
+        "1": 12.9,
+        "X": 23.3,
+        "2": 63.7
+      },
+      "opening_prob": {
+        "1": 12.9,
+        "X": 23.3,
+        "2": 63.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 13,
+        "rain_prob": 0,
+        "wind_kmh": 5,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "ecfbbd9537f81d25746539e719d015a0",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T22:00:00+03:00",
+      "home": "AZ Alkmaar",
+      "away": "PSV Eindhoven",
+      "sharp_book": "EU Medyan (16 büro)",
+      "odds": {
+        "1": 3.0,
+        "X": 3.99,
+        "2": 2.03
+      },
+      "overround_pct": 7.66,
+      "prob_sharp": {
+        "1": 31.0,
+        "X": 23.3,
+        "2": 45.8
+      },
+      "opening_prob": {
+        "1": 31.0,
+        "X": 23.3,
+        "2": 45.8
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 0,
+        "rain_prob": 0,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "7d32e6e9bbd769e7d505467971c4d7ca",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T22:45:00+03:00",
+      "home": "Napoli",
+      "away": "Lecce",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.33,
+        "X": 5.47,
+        "2": 8.45
+      },
+      "overround_pct": 5.3,
+      "prob_sharp": {
+        "1": 71.4,
+        "X": 17.4,
+        "2": 11.2
+      },
+      "opening_prob": {
+        "1": 71.4,
+        "X": 17.4,
+        "2": 11.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 1,
+        "rain_prob": 2,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T22:45:00+03:00",
+      "home": "AS Monaco",
+      "away": "Angers",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.29,
+        "X": 5.83,
+        "2": 9.07
+      },
+      "overround_pct": 5.7,
+      "prob_sharp": {
+        "1": 73.3,
+        "X": 16.2,
+        "2": 10.4
+      },
+      "opening_prob": {
+        "1": 73.3,
+        "X": 16.2,
+        "2": 10.4
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 6,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "162927041eba2297840966c6f7955053",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T22:45:00+03:00",
+      "home": "RC Lens",
+      "away": "Le Havre",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.42,
+        "X": 4.94,
+        "2": 6.8
+      },
+      "overround_pct": 5.37,
+      "prob_sharp": {
+        "1": 66.8,
+        "X": 19.2,
+        "2": 14.0
+      },
+      "opening_prob": {
+        "1": 66.8,
+        "X": 19.2,
+        "2": 14.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 6,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "ebe354c9e9e99226e30939d97baeca99",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T22:45:00+03:00",
+      "home": "Paris FC",
+      "away": "Le Mans FC",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.44,
+        "X": 4.74,
+        "2": 6.68
+      },
+      "overround_pct": 5.51,
+      "prob_sharp": {
+        "1": 65.8,
+        "X": 20.0,
+        "2": 14.2
+      },
+      "opening_prob": {
+        "1": 65.8,
+        "X": 20.0,
+        "2": 14.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 6,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "219b1f7a6a968c14cb9777d7b994cdb9",
+      "league_key": "soccer_france_ligue_one",
+      "league_name": "Ligue 1",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T22:45:00+03:00",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.07,
+        "X": 3.43,
+        "2": 3.66
+      },
+      "overround_pct": 4.79,
+      "prob_sharp": {
+        "1": 46.1,
+        "X": 27.8,
+        "2": 26.1
+      },
+      "opening_prob": {
+        "1": 46.1,
+        "X": 27.8,
+        "2": 26.1
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 3,
+        "rain_prob": 6,
+        "wind_kmh": 3,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "a6378d2226c38068085412dcfe6ed2c9",
+      "league_key": "soccer_spain_la_liga",
+      "league_name": "La Liga",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T23:00:00+03:00",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 1.1,
+        "X": 11.28,
+        "2": 16.55
+      },
+      "overround_pct": 5.82,
+      "prob_sharp": {
+        "1": 85.9,
+        "X": 8.4,
+        "2": 5.7
+      },
+      "opening_prob": {
+        "1": 85.9,
+        "X": 8.4,
+        "2": 5.7
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 9,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "fa3db722f03c13fb73e6042d689e9c23",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T23:00:00+03:00",
+      "home": "Fortuna Sittard",
+      "away": "FC Zwolle",
+      "sharp_book": "EU Medyan (16 büro)",
+      "odds": {
+        "1": 2.01,
+        "X": 3.58,
+        "2": 3.3
+      },
+      "overround_pct": 7.99,
+      "prob_sharp": {
+        "1": 46.1,
+        "X": 25.9,
+        "2": 28.1
+      },
+      "opening_prob": {
+        "1": 46.1,
+        "X": 25.9,
+        "2": 28.1
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 0,
+        "rain_prob": 0,
+        "wind_kmh": 2,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "d643fda3f3e74054baee44caef13047b",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-05T23:30:00+03:00",
+      "home": "Braga",
+      "away": "Arouca",
+      "sharp_book": "EU Medyan (9 büro)",
+      "odds": {
+        "1": 1.43,
+        "X": 4.0,
+        "2": 5.92
+      },
+      "overround_pct": 11.82,
+      "prob_sharp": {
+        "1": 62.5,
+        "X": 22.4,
+        "2": 15.1
+      },
+      "opening_prob": {
+        "1": 62.5,
+        "X": 22.4,
+        "2": 15.1
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": 13,
+        "rain_prob": 0,
+        "wind_kmh": 4,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "238dc538071aa9842fa51ade280e27f7",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-06T13:30:00+03:00",
+      "home": "Erzurum BB",
+      "away": "Kocaelispor",
+      "sharp_book": "EU Medyan (13 büro)",
+      "odds": {
+        "1": 2.3,
+        "X": 3.15,
+        "2": 2.85
+      },
+      "overround_pct": 10.31,
+      "prob_sharp": {
+        "1": 39.4,
+        "X": 28.8,
+        "2": 31.8
+      },
+      "opening_prob": {
+        "1": 39.4,
+        "X": 28.8,
+        "2": 31.8
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "77532da89d3808d31296c0cb40c1e936",
+      "league_key": "soccer_netherlands_eredivisie",
+      "league_name": "Eredivisie",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-06T14:15:00+03:00",
+      "home": "Heerenveen",
+      "away": "SC Cambuur",
+      "sharp_book": "EU Medyan (16 büro)",
+      "odds": {
+        "1": 1.5,
+        "X": 4.5,
+        "2": 5.2
+      },
+      "overround_pct": 8.12,
+      "prob_sharp": {
+        "1": 61.7,
+        "X": 20.6,
+        "2": 17.8
+      },
+      "opening_prob": {
+        "1": 61.7,
+        "X": 20.6,
+        "2": 17.8
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "notes": ""
+    },
+    {
+      "id": "388c70bbc3bc49af4a2245b4caebd730",
+      "league_key": "soccer_italy_serie_a",
+      "league_name": "Serie A",
+      "group": "top5",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-06T14:30:00+03:00",
+      "home": "Genoa",
+      "away": "Torino",
+      "sharp_book": "Pinnacle",
+      "odds": {
+        "1": 2.25,
+        "X": 3.18,
+        "2": 3.47
+      },
+      "overround_pct": 4.71,
+      "prob_sharp": {
+        "1": 42.4,
+        "X": 30.0,
+        "2": 27.5
+      },
+      "opening_prob": {
+        "1": 42.4,
+        "X": 30.0,
+        "2": 27.5
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "notes": ""
     }
   ]
 }
