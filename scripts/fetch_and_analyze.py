@@ -126,6 +126,7 @@ def main():
 
     matches_out = []
     active_ids = set()
+    matched_toto_nos = set()
     credits_rem = credits_used = None
     w_cache = {}
     all_profiles = {}
@@ -213,9 +214,15 @@ def main():
             pub = public_map.get(eid) or public_map.get(f"{ev['home_team']} - {ev['away_team']}") or match_sportoto_entry(ev["home_team"], ev["away_team"], st_bulletin)
             edge = None
             in_toto, toto_no = False, None
-            if pub and all(k in pub for k in ("1", "X", "2")):
-                in_toto, toto_no = True, pub.get("no")
-                edge = {k: round(prob_sharp[k] / max(float(pub[k]), 0.5), 2) for k in ("1", "X", "2")}
+            has_pct = False
+            if pub:
+                in_toto = True
+                toto_no = pub.get("no")
+                if toto_no is not None:
+                    matched_toto_nos.add(toto_no)
+                if all(pub.get(k) is not None for k in ("1", "X", "2")):
+                    has_pct = True
+                    edge = {k: round(prob_sharp[k] / max(float(pub[k]), 0.5), 2) for k in ("1", "X", "2")}
 
             # Faz 2 Tactical
             hk = match_team_key(ev["home_team"], league_pool.keys()) if league_pool else None
@@ -269,7 +276,7 @@ def main():
                 "prob_sharp": prob_sharp,
                 "opening_prob": open_prob,
                 "delta_pp": delta_pp,
-                "public_pct": {k: pub[k] for k in ("1", "X", "2")} if pub else None,
+                "public_pct": {k: pub[k] for k in ("1", "X", "2")} if has_pct else None,
                 "edge": edge,
                 "weather": w_obj,
                 "tactical": tactical,
@@ -277,7 +284,45 @@ def main():
                 "notes": ""
             })
 
-    matches_out.sort(key=lambda m: (0 if m["in_sportoto"] else 1, m["commence_time"]))
+    # Odds API'de olmayan resmî Spor Toto kupa maçlarını (DFB-Pokal, Coppa Italia vb.) da ekle
+    for bm in st_bulletin:
+        no = bm.get("no")
+        if no in matched_toto_nos:
+            continue
+        ct_iso = bm.get("commence_time")
+        if ct_iso:
+            try:
+                if datetime.fromisoformat(ct_iso).astimezone(timezone.utc) <= now_utc:
+                    continue
+            except Exception:
+                pass
+        has_p = all(bm.get(k) is not None for k in ("1", "X", "2"))
+        p_est = {k: bm[k] for k in ("1", "X", "2")} if has_p else {"1": 40.0, "X": 28.0, "2": 32.0}
+        matches_out.append({
+            "id": f"st_official_{no}",
+            "league_key": "sportoto_cup",
+            "league_name": "Spor Toto (Kupa)",
+            "group": "euro",
+            "in_sportoto": True,
+            "toto_no": no,
+            "commence_time": ct_iso or (datetime.now(tsi) + timedelta(days=2)).isoformat(),
+            "home": bm["home"],
+            "away": bm["away"],
+            "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+            "odds": {"1": 0.0, "X": 0.0, "2": 0.0},
+            "overround_pct": 0.0,
+            "prob_sharp": p_est,
+            "opening_prob": p_est,
+            "delta_pp": {"1": 0.0, "X": 0.0, "2": 0.0},
+            "public_pct": {k: bm[k] for k in ("1", "X", "2")} if has_p else None,
+            "edge": None,
+            "weather": {"temp_c": None, "rain_prob": 0, "wind_kmh": 0, "flag": "Normal"},
+            "tactical": None,
+            "h2h": None,
+            "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+        })
+
+    matches_out.sort(key=lambda m: (0 if m["in_sportoto"] else 1, m["toto_no"] or 99, m["commence_time"]))
 
     # Başlayan/geçmiş maçları history_odds.json'dan da anında temizle!
     history = {k: v for k, v in history.items() if k in active_ids}
@@ -286,7 +331,7 @@ def main():
 
     payload = {
         "meta": {
-            "version": "3.1",
+            "version": "3.3",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
             "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
@@ -298,7 +343,7 @@ def main():
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v3.1: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v3.3: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":
