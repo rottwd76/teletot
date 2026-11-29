@@ -1,0 +1,32 @@
+name: TotoRadar Veri Güncelleme
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+    - cron: "0 16 * * 5,6,0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verileri çek ve analiz et
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/fetch_and_analyze.py
+      - name: Güncel veriyi kaydet
+        run: |
+          git config user.name "TotoRadar Bot"
+          git config user.email "bot@totoradar.local"
+          git add docs/data/latest.json docs/data/history_odds.json
+          git diff --staged --quiet || git commit -m "Veri güncellemesi"
+          git push
