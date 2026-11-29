@@ -1,11 +1,12 @@
 {
   "meta": {
-    "version": "3.3",
-    "updated_at": "2026-11-30T01:06:49+03:00",
+    "version": "3.4",
+    "updated_at": "2026-11-30T01:31:08+03:00",
     "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
-    "odds_credits_remaining": 423,
-    "odds_credits_used": 77,
-    "week_label": "110 Aktif Maç",
+    "odds_credits_remaining": 412,
+    "odds_credits_used": 88,
+    "week_label": "125 Aktif Maç",
+    "sportoto_status": "masteranaliz.com (15 maç)",
     "rps_backtest": [
       {
         "league": "Süper Lig",
@@ -82,6 +83,666 @@
     ]
   },
   "matches": [
+    {
+      "id": "st_official_1",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 1,
+      "commence_time": "2027-12-01T22:45:00+03:00",
+      "home": "Bayern Münih",
+      "away": "Hertha BSC Berlin",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_2",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 2,
+      "commence_time": "2027-12-02T20:00:00+03:00",
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_3",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 3,
+      "commence_time": "2027-12-02T22:45:00+03:00",
+      "home": "Eintracht Frankfurt",
+      "away": "Borussia Dortmund",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_4",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 4,
+      "commence_time": "2027-12-02T22:30:00+03:00",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_5",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 5,
+      "commence_time": "2027-12-02T22:30:00+03:00",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_6",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 6,
+      "commence_time": "2027-12-02T22:30:00+03:00",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_7",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 7,
+      "commence_time": "2027-12-02T22:30:00+03:00",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_8",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 8,
+      "commence_time": "2027-12-02T23:15:00+03:00",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_9",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 9,
+      "commence_time": "2027-12-02T23:15:00+03:00",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_10",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 10,
+      "commence_time": "2027-12-02T23:15:00+03:00",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_11",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 11,
+      "commence_time": "2027-12-02T23:15:00+03:00",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_12",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 12,
+      "commence_time": "2027-12-02T21:00:00+03:00",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_13",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 13,
+      "commence_time": "2027-12-02T23:30:00+03:00",
+      "home": "Barcelona",
+      "away": "Atletico Madrid",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_14",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 14,
+      "commence_time": "2027-12-01T23:00:00+03:00",
+      "home": "Inter",
+      "away": "Genoa",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
+    {
+      "id": "st_official_15",
+      "league_key": "sportoto_cup",
+      "league_name": "Spor Toto (Kupa)",
+      "group": "euro",
+      "in_sportoto": true,
+      "toto_no": 15,
+      "commence_time": "2027-12-02T23:00:00+03:00",
+      "home": "Como",
+      "away": "Cremonese",
+      "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+      "odds": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "overround_pct": 0.0,
+      "prob_sharp": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "opening_prob": {
+        "1": 40.0,
+        "X": 28.0,
+        "2": 32.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": null,
+      "h2h": null,
+      "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+    },
     {
       "id": "61e4741f21230122441a7a07f53f4341",
       "league_key": "soccer_turkey_super_league",
@@ -417,9 +1078,9 @@
       "edge": null,
       "weather": {
         "temp_c": 6,
-        "rain_prob": 50,
+        "rain_prob": 55,
         "wind_kmh": 27,
-        "flag": "Rüzgar"
+        "flag": "Yağmur + Rüzgar"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
@@ -1608,15 +2269,15 @@
       "away": "Nottingham Forest",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.08,
+        "1": 3.94,
         "X": 3.66,
-        "2": 1.95
+        "2": 1.98
       },
-      "overround_pct": 3.11,
+      "overround_pct": 3.21,
       "prob_sharp": {
-        "1": 23.8,
+        "1": 24.6,
         "X": 26.5,
-        "2": 49.7
+        "2": 48.9
       },
       "opening_prob": {
         "1": 23.0,
@@ -1624,9 +2285,9 @@
         "2": 50.7
       },
       "delta_pp": {
-        "1": 0.8,
+        "1": 1.6,
         "X": 0.2,
-        "2": -1.0
+        "2": -1.8
       },
       "public_pct": null,
       "edge": null,
@@ -1749,13 +2410,13 @@
       "away": "Leeds United",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.65,
-        "X": 4.25,
-        "2": 4.73
+        "1": 1.68,
+        "X": 4.33,
+        "2": 4.8
       },
-      "overround_pct": 5.28,
+      "overround_pct": 3.45,
       "prob_sharp": {
-        "1": 57.6,
+        "1": 57.5,
         "X": 22.3,
         "2": 20.1
       },
@@ -1765,7 +2426,7 @@
         "2": 19.9
       },
       "delta_pp": {
-        "1": -0.1,
+        "1": -0.2,
         "X": 0.0,
         "2": 0.2
       },
@@ -1856,22 +2517,22 @@
         }
       },
       "h2h": {
-        "n_matches": 6,
-        "raw_record": "6G - 0B - 0M",
+        "n_matches": 7,
+        "raw_record": "3G - 3B - 1M",
         "weighted_pct": {
-          "1": 100.0,
-          "X": 0.0,
-          "2": 0.0
+          "1": 10.4,
+          "X": 62.2,
+          "2": 27.4
         },
-        "avg_goals": 3.23,
+        "avg_goals": 2.6,
         "regime_shifted": true,
         "ref_anomalies": [
           {
             "team": "Manchester City",
-            "referee": "S Hooper",
-            "n": 13,
-            "z": -3.37,
-            "bias": "lehine (düşük kart)"
+            "referee": "A Taylor",
+            "n": 21,
+            "z": 3.19,
+            "bias": "aleyhine (sert kart)"
           },
           {
             "team": "Leeds United",
@@ -2071,14 +2732,14 @@
       "away": "Arsenal",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.04,
-        "X": 3.8,
+        "1": 4.02,
+        "X": 3.81,
         "2": 1.92
       },
-      "overround_pct": 3.15,
+      "overround_pct": 3.21,
       "prob_sharp": {
-        "1": 24.0,
-        "X": 25.5,
+        "1": 24.1,
+        "X": 25.4,
         "2": 50.5
       },
       "opening_prob": {
@@ -2087,8 +2748,8 @@
         "2": 51.0
       },
       "delta_pp": {
-        "1": 0.6,
-        "X": -0.1,
+        "1": 0.7,
+        "X": -0.2,
         "2": -0.5
       },
       "public_pct": null,
@@ -2385,15 +3046,15 @@
       "away": "Brighton and Hove Albion",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.22,
-        "X": 3.64,
-        "2": 3.27
+        "1": 2.18,
+        "X": 3.65,
+        "2": 3.34
       },
-      "overround_pct": 3.1,
+      "overround_pct": 3.21,
       "prob_sharp": {
-        "1": 43.7,
-        "X": 26.6,
-        "2": 29.7
+        "1": 44.4,
+        "X": 26.5,
+        "2": 29.0
       },
       "opening_prob": {
         "1": 38.8,
@@ -2401,9 +3062,9 @@
         "2": 34.7
       },
       "delta_pp": {
-        "1": 4.9,
-        "X": 0.1,
-        "2": -5.0
+        "1": 5.6,
+        "X": 0.0,
+        "2": -5.7
       },
       "public_pct": null,
       "edge": null,
@@ -2665,13 +3326,13 @@
       },
       "h2h": {
         "n_matches": 10,
-        "raw_record": "1G - 2B - 7M",
+        "raw_record": "5G - 2B - 3M",
         "weighted_pct": {
-          "1": 17.4,
-          "X": 17.2,
-          "2": 65.4
+          "1": 59.2,
+          "X": 9.9,
+          "2": 30.9
         },
-        "avg_goals": 3.29,
+        "avg_goals": 2.63,
         "regime_shifted": false,
         "ref_anomalies": [
           {
@@ -2683,10 +3344,10 @@
           },
           {
             "team": "Manchester United",
-            "referee": "S Hooper",
-            "n": 13,
-            "z": -3.37,
-            "bias": "lehine (düşük kart)"
+            "referee": "A Taylor",
+            "n": 21,
+            "z": 3.19,
+            "bias": "aleyhine (sert kart)"
           }
         ]
       },
@@ -2856,15 +3517,15 @@
       "away": "Fulham",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.79,
-        "X": 3.94,
-        "2": 4.5
+        "1": 1.73,
+        "X": 4.05,
+        "2": 4.81
       },
-      "overround_pct": 3.47,
+      "overround_pct": 3.28,
       "prob_sharp": {
-        "1": 54.0,
-        "X": 24.5,
-        "2": 21.5
+        "1": 56.0,
+        "X": 23.9,
+        "2": 20.1
       },
       "opening_prob": {
         "1": 51.5,
@@ -2872,9 +3533,9 @@
         "2": 23.2
       },
       "delta_pp": {
-        "1": 2.5,
-        "X": -0.8,
-        "2": -1.7
+        "1": 4.5,
+        "X": -1.4,
+        "2": -3.1
       },
       "public_pct": null,
       "edge": null,
@@ -3047,7 +3708,7 @@
       "edge": null,
       "weather": {
         "temp_c": 5,
-        "rain_prob": 18,
+        "rain_prob": 17,
         "wind_kmh": 6,
         "flag": "Normal"
       },
@@ -3904,15 +4565,15 @@
       "away": "CS Maritimo",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.2,
-        "X": 7.41,
-        "2": 12.34
+        "1": 1.18,
+        "X": 7.85,
+        "2": 13.65
       },
-      "overround_pct": 4.93,
+      "overround_pct": 4.81,
       "prob_sharp": {
-        "1": 79.4,
-        "X": 12.9,
-        "2": 7.7
+        "1": 80.9,
+        "X": 12.2,
+        "2": 7.0
       },
       "opening_prob": {
         "1": 81.1,
@@ -3920,9 +4581,9 @@
         "2": 6.0
       },
       "delta_pp": {
-        "1": -1.7,
-        "X": 0.0,
-        "2": 1.7
+        "1": -0.2,
+        "X": -0.7,
+        "2": 1.0
       },
       "public_pct": null,
       "edge": null,
@@ -5850,26 +6511,7 @@
           ]
         }
       },
-      "h2h": {
-        "n_matches": 1,
-        "raw_record": "1G - 0B - 0M",
-        "weighted_pct": {
-          "1": 100.0,
-          "X": 0.0,
-          "2": 0.0
-        },
-        "avg_goals": 1.0,
-        "regime_shifted": false,
-        "ref_anomalies": [
-          {
-            "team": "Manchester United",
-            "referee": "S Hooper",
-            "n": 13,
-            "z": -3.37,
-            "bias": "lehine (düşük kart)"
-          }
-        ]
-      },
+      "h2h": null,
       "notes": ""
     },
     {
@@ -5884,15 +6526,15 @@
       "away": "Ipswich Town",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.56,
-        "X": 4.16,
-        "2": 5.42
+        "1": 1.52,
+        "X": 4.29,
+        "2": 5.76
       },
-      "overround_pct": 6.59,
+      "overround_pct": 6.46,
       "prob_sharp": {
-        "1": 60.1,
-        "X": 22.6,
-        "2": 17.3
+        "1": 61.8,
+        "X": 21.9,
+        "2": 16.3
       },
       "opening_prob": {
         "1": 60.1,
@@ -5900,9 +6542,9 @@
         "2": 17.3
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.7,
+        "X": -0.7,
+        "2": -1.0
       },
       "public_pct": null,
       "edge": null,
@@ -6137,15 +6779,15 @@
       "away": "Feyenoord",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 11.03,
-        "X": 7.63,
-        "2": 1.2
+        "1": 9.92,
+        "X": 7.18,
+        "2": 1.23
       },
-      "overround_pct": 5.51,
+      "overround_pct": 5.31,
       "prob_sharp": {
-        "1": 8.6,
-        "X": 12.4,
-        "2": 79.0
+        "1": 9.6,
+        "X": 13.2,
+        "2": 77.2
       },
       "opening_prob": {
         "1": 7.1,
@@ -6153,9 +6795,9 @@
         "2": 80.5
       },
       "delta_pp": {
-        "1": 1.5,
-        "X": 0.1,
-        "2": -1.5
+        "1": 2.5,
+        "X": 0.9,
+        "2": -3.3
       },
       "public_pct": null,
       "edge": null,
@@ -6754,15 +7396,15 @@
         }
       },
       "h2h": {
-        "n_matches": 2,
-        "raw_record": "0G - 0B - 2M",
+        "n_matches": 3,
+        "raw_record": "0G - 0B - 3M",
         "weighted_pct": {
           "1": 0.0,
           "X": 0.0,
           "2": 100.0
         },
-        "avg_goals": 3.63,
-        "regime_shifted": false,
+        "avg_goals": 5.6,
+        "regime_shifted": true,
         "ref_anomalies": []
       },
       "notes": ""
@@ -6779,15 +7421,15 @@
       "away": "Brighton and Hove Albion",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.96,
+        "1": 2.92,
         "X": 3.42,
-        "2": 2.34
+        "2": 2.37
       },
-      "overround_pct": 5.76,
+      "overround_pct": 5.68,
       "prob_sharp": {
-        "1": 31.9,
-        "X": 27.6,
-        "2": 40.4
+        "1": 32.4,
+        "X": 27.7,
+        "2": 39.9
       },
       "opening_prob": {
         "1": 31.9,
@@ -6795,9 +7437,9 @@
         "2": 40.4
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.5,
+        "X": 0.1,
+        "2": -0.5
       },
       "public_pct": null,
       "edge": null,
@@ -7412,15 +8054,15 @@
       "away": "FC Porto",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 6.77,
-        "X": 4.23,
-        "2": 1.5
+        "1": 7.29,
+        "X": 4.36,
+        "2": 1.45
       },
-      "overround_pct": 5.08,
+      "overround_pct": 5.62,
       "prob_sharp": {
-        "1": 14.1,
-        "X": 22.5,
-        "2": 63.4
+        "1": 13.0,
+        "X": 21.7,
+        "2": 65.3
       },
       "opening_prob": {
         "1": 12.9,
@@ -7428,9 +8070,9 @@
         "2": 63.7
       },
       "delta_pp": {
-        "1": 1.2,
-        "X": -0.8,
-        "2": -0.3
+        "1": 0.1,
+        "X": -1.6,
+        "2": 1.6
       },
       "public_pct": null,
       "edge": null,
@@ -8298,18 +8940,7 @@
           ]
         }
       },
-      "h2h": {
-        "n_matches": 1,
-        "raw_record": "1G - 0B - 0M",
-        "weighted_pct": {
-          "1": 100.0,
-          "X": 0.0,
-          "2": 0.0
-        },
-        "avg_goals": 4.0,
-        "regime_shifted": false,
-        "ref_anomalies": []
-      },
+      "h2h": null,
       "notes": ""
     },
     {
@@ -8599,14 +9230,14 @@
       },
       "h2h": {
         "n_matches": 10,
-        "raw_record": "2G - 1B - 7M",
+        "raw_record": "3G - 1B - 6M",
         "weighted_pct": {
-          "1": 13.0,
-          "X": 12.6,
-          "2": 74.4
+          "1": 40.5,
+          "X": 5.9,
+          "2": 53.6
         },
-        "avg_goals": 2.43,
-        "regime_shifted": false,
+        "avg_goals": 3.81,
+        "regime_shifted": true,
         "ref_anomalies": [
           {
             "team": "Brentford",
@@ -8617,10 +9248,10 @@
           },
           {
             "team": "Manchester City",
-            "referee": "S Hooper",
-            "n": 13,
-            "z": -3.37,
-            "bias": "lehine (düşük kart)"
+            "referee": "A Taylor",
+            "n": 21,
+            "z": 3.19,
+            "bias": "aleyhine (sert kart)"
           }
         ]
       },
@@ -10194,15 +10825,15 @@
       "away": "Fulham",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.47,
+        "1": 2.33,
         "X": 3.36,
-        "2": 2.82
+        "2": 3.01
       },
-      "overround_pct": 5.71,
+      "overround_pct": 5.9,
       "prob_sharp": {
-        "1": 38.3,
-        "X": 28.2,
-        "2": 33.5
+        "1": 40.5,
+        "X": 28.1,
+        "2": 31.4
       },
       "opening_prob": {
         "1": 38.3,
@@ -10210,9 +10841,9 @@
         "2": 33.5
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.2,
+        "X": -0.1,
+        "2": -2.1
       },
       "public_pct": null,
       "edge": null,
@@ -11802,15 +12433,15 @@
       "away": "Arsenal",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.4,
-        "X": 3.53,
-        "2": 2.07
+        "1": 3.42,
+        "X": 3.55,
+        "2": 2.05
       },
-      "overround_pct": 6.05,
+      "overround_pct": 6.19,
       "prob_sharp": {
-        "1": 27.7,
-        "X": 26.7,
-        "2": 45.6
+        "1": 27.5,
+        "X": 26.5,
+        "2": 45.9
       },
       "opening_prob": {
         "1": 27.7,
@@ -11818,9 +12449,9 @@
         "2": 45.6
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.2,
+        "X": -0.2,
+        "2": 0.3
       },
       "public_pct": null,
       "edge": null,
@@ -12414,15 +13045,15 @@
       "away": "Vitória SC",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.68,
-        "X": 3.73,
-        "2": 1.96
+        "1": 3.46,
+        "X": 3.64,
+        "2": 2.06
       },
-      "overround_pct": 5.0,
+      "overround_pct": 4.92,
       "prob_sharp": {
-        "1": 25.9,
-        "X": 25.5,
-        "2": 48.6
+        "1": 27.5,
+        "X": 26.2,
+        "2": 46.3
       },
       "opening_prob": {
         "1": 25.9,
@@ -12430,9 +13061,9 @@
         "2": 48.6
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.6,
+        "X": 0.7,
+        "2": -2.3
       },
       "public_pct": null,
       "edge": null,
