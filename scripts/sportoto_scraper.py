@@ -1,14 +1,32 @@
 #!/usr/bin/env python3
 """
-TotoRadar v3.3 — Çift Kaynaklı Spor Toto Bülten & Halk Yüzdesi Motoru (0 TL)
-1. Birincil Kaynak: https://www.sportoto.gov.tr/spor-toto-listeler (resmî 15 maçlık en güncel program, yayınlandığı anda gelir)
-2. İkincil Kaynak:  https://www.sportotohedef15.com/ (Nesine / Bilyoner / Misli oynanma yüzdelerini eşleştirir)
+TotoRadar v3.4 — Çok Kaynaklı Dayanıklı Spor Toto Bülten & Halk Yüzdesi Motoru (0 TL)
+1. Birincil: https://www.sportoto.gov.tr/spor-toto-listeler (resmî 15 maçlık program)
+2. İkincil:  https://masteranaliz.com/spor-toto-programi (bulut sunuculardan erişilebilen canlı ayna)
+3. Yüzdeler: https://www.sportotohedef15.com/ (Nesine/Bilyoner/Misli ortalama oynanma yüzdeleri)
+4. Yedek:    docs/data/sportoto_bulletin.json (tüm canlı kaynaklar engellenirse yerel güncel program)
 """
 
+import html as html_lib
+import json
+import os
 import re
+import ssl
 from datetime import datetime, timezone, timedelta
 from difflib import SequenceMatcher
 from urllib.request import urlopen, Request
+
+CHROME_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Cache-Control": "no-cache",
+}
+
+TR_MONTHS = {
+    "oca": 1, "sub": 2, "mar": 3, "nis": 4, "may": 5, "haz": 6,
+    "tem": 7, "agu": 8, "eyl": 9, "eki": 10, "kas": 11, "ara": 12,
+}
 
 TR_ALIASES = {
     "fenerbahce": "fenerbahce", "galatasaray": "galatasaray", "besiktas": "besiktas",
@@ -24,50 +42,64 @@ TR_ALIASES = {
     "bayern munih": "bayernmunich", "bayern munich": "bayernmunich",
     "hertha bsc berlin": "herthaberlin", "afc bournemouth": "bournemouth",
     "brighton hove albion": "brighton", "brighton & hove albion": "brighton",
+    "brighton and hove albion": "brighton",
+    "nottingham forest": "nottinghamforest", "hull city": "hullcity",
+    "leeds united": "leedsunited", "crystal palace": "crystalpalace",
+    "newcastle united": "newcastleunited", "manchester united": "manchesterunited",
+    "manchester city": "manchestercity", "aston villa": "astonvilla",
+    "eintracht frankfurt": "eintrachtfrankfurt", "borussia dortmund": "borussiadortmund",
+    "bayer leverkusen": "bayerleverkusen", "rb leipzig": "rbleipzig",
+    "real sociedad": "realsociedad", "real madrid": "realmadrid",
+    "atletico madrid": "atleticomadrid", "inter": "intermilan", "inter milan": "intermilan",
 }
 
-def _clean_team(name):
-    s = name.lower().strip()
-    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ç","c"),("ı","i"),("é","e"),("á","a"),("ñ","n"),("."," "),("&"," ")]:
+def _norm_tr(s):
+    s = s.lower().strip()
+    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ç","c"),("ı","i"),("İ","i"),("é","e"),("á","a"),("ñ","n")]:
         s = s.replace(a, b)
+    return s
+
+def _clean_team(name):
+    s = _norm_tr(name)
+    s = s.replace(".", " ").replace("&", " ").replace("-", " ")
     s = re.sub(r"\s+", " ", s).strip()
     if s in TR_ALIASES:
         return TR_ALIASES[s]
-    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|sportif|faaliyetler|spor|olympique)\b", "", s)
+    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|sportif|faaliyetler|spor|olympique|and)\b", "", s)
     return re.sub(r"[^a-z0-9]", "", s)
 
-def _fetch_html(url, timeout=14):
-    req = Request(url, headers={"User-Agent": "Mozilla/5.0 (TotoRadar/3.3)"})
-    with urlopen(req, timeout=timeout) as r:
+def _fetch_html(url, timeout=15):
+    req = Request(url, headers=CHROME_HEADERS)
+    ctx = ssl._create_unverified_context()
+    with urlopen(req, timeout=timeout, context=ctx) as r:
         return r.read().decode("utf-8", errors="ignore")
 
-def fetch_official_sportoto():
-    """sportoto.gov.tr/spor-toto-listeler tablosundan resmî 15 maçlık programı çeker."""
-    url = "https://www.sportoto.gov.tr/spor-toto-listeler"
-    try:
-        html = _fetch_html(url)
-    except Exception as e:
-        print(f"[SPORTOTO RESMI ATLA] {e}")
-        return []
-
-    # Tablo satırlarını ayrıştır: <tr> içinde sıra (1..15), "Ev - Deplasman", tarih (dd.mm.yyyy), saat (HH:MM)
+def parse_official_sportoto_html(html):
+    """sportoto.gov.tr/spor-toto-listeler HTML tablosundan resmî 15 maçı ayrıştırır."""
     tsi = timezone(timedelta(hours=3))
     matches = []
+    seen = set()
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, flags=re.S | re.I):
-        tds = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", td)).strip() for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, flags=re.S | re.I)]
-        if len(tds) < 4:
+        tds = [
+            re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", " ", td))).strip()
+            for td in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, flags=re.S | re.I)
+        ]
+        if len(tds) < 3:
             continue
-        if not re.match(r"^\d{1,2}$", tds[0]):
+        m_no = re.match(r"^(\d{1,2})\.?$", tds[0])
+        if not m_no:
             continue
-        no = int(tds[0])
-        if not (1 <= no <= 15):
+        no = int(m_no.group(1))
+        if not (1 <= no <= 15) or no in seen:
             continue
-        match_str = tds[1]
-        if " - " not in match_str:
+        # "Ev - Deplasman" veya "Ev – Deplasman" biçimini bul
+        match_cell = next((c for c in tds[1:4] if re.search(r"\s[-–—]\s", c) and not re.match(r"^\d{2}\.\d{2}", c)), None)
+        if not match_cell:
             continue
-        home, away = [x.strip() for x in match_str.split(" - ", 1)]
-        m_date = re.search(r"(\d{2}\.\d{2}\.\d{4})", " ".join(tds[2:]))
-        m_time = re.search(r"(\d{2}:\d{2})", " ".join(tds[2:]))
+        home, away = [x.strip() for x in re.split(r"\s[-–—]\s", match_cell, maxsplit=1)]
+        row_rest = " ".join(tds[1:])
+        m_date = re.search(r"(\d{2}\.\d{2}\.\d{4})", row_rest)
+        m_time = re.search(r"(\d{2}:\d{2})", row_rest)
         commence_iso = None
         if m_date and m_time:
             try:
@@ -75,12 +107,99 @@ def fetch_official_sportoto():
                 commence_iso = dt.isoformat()
             except Exception:
                 pass
+        seen.add(no)
         matches.append({
             "no": no, "home": home, "away": away,
             "commence_time": commence_iso,
             "1": None, "X": None, "2": None
         })
+    matches.sort(key=lambda x: x["no"])
     return matches
+
+def fetch_official_sportoto():
+    url = "https://www.sportoto.gov.tr/spor-toto-listeler"
+    try:
+        html = _fetch_html(url)
+        res = parse_official_sportoto_html(html)
+        return res, (None if res else "tablo ayrıştırılamadı")
+    except Exception as e:
+        print(f"[SPORTOTO RESMI ATLA] {e}")
+        return [], str(e)[:80]
+
+def parse_masteranaliz_html(html, now_utc=None):
+    """masteranaliz.com/spor-toto-programi sayfasından 15 maçı ayrıştırır."""
+    tsi = timezone(timedelta(hours=3))
+    now_dt = (now_utc or datetime.now(timezone.utc)).astimezone(tsi)
+    # Metin satırlarına dönüştür
+    txt = re.sub(r"<script[^>]*>.*?</script>", "\n", html, flags=re.S | re.I)
+    txt = re.sub(r"<style[^>]*>.*?</style>", "\n", txt, flags=re.S | re.I)
+    txt = re.sub(r"<[^>]+>", "\n", txt)
+    txt = html_lib.unescape(txt)
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in txt.splitlines() if ln.strip()]
+
+    # Yıl bilgisini başlıktan yakala (ör. 2026/2027 · 1–2 Aralık 2026)
+    yr_match = re.search(r"(20\d{2})\s*(?:$|\n|·)", " ".join(lines[:40]))
+    base_year = int(yr_match.group(1)) if yr_match else now_dt.year
+
+    # Format: [no] [HH:MM] [Pzt/Sal/Çar/Per/Cum/Cmt/Paz DD Ay] [Home] [Away]
+    day_pat = re.compile(r"^(?:Pzt|Sal|Çar|Car|Per|Cum|Cmt|Paz)\s+(\d{1,2})\s+([A-Za-zçğıöşüÇĞİÖŞÜ]{3,})$", re.I)
+    matches = []
+    seen = set()
+    i = 0
+    while i < len(lines) - 4:
+        if re.match(r"^\d{1,2}$", lines[i]) and re.match(r"^\d{2}:\d{2}$", lines[i + 1]):
+            no = int(lines[i])
+            dm = day_pat.match(lines[i + 2])
+            if 1 <= no <= 15 and no not in seen and dm:
+                hhmm = lines[i + 1]
+                day_num = int(dm.group(1))
+                mon_key = _norm_tr(dm.group(2))[:3]
+                mon_num = TR_MONTHS.get(mon_key)
+                # Takım isimlerini topla (tek harfli ikon/badge satırlarını atla)
+                teams = []
+                j = i + 3
+                while j < min(len(lines), i + 9) and len(teams) < 2:
+                    cand = lines[j]
+                    if re.match(r"^\d{1,2}$", cand) or re.match(r"^\d{2}:\d{2}$", cand):
+                        break
+                    if len(cand) >= 3 and "stat bilgisi" not in cand.lower():
+                        teams.append(cand)
+                    j += 1
+                if len(teams) == 2:
+                    commence_iso = None
+                    if mon_num:
+                        yr = base_year
+                        # Aralık->Ocak geçişi kontrolü
+                        if now_dt.month == 12 and mon_num == 1:
+                            yr = now_dt.year + 1
+                        elif now_dt.month == 1 and mon_num == 12:
+                            yr = now_dt.year - 1
+                        try:
+                            hh, mm = map(int, hhmm.split(":"))
+                            commence_iso = datetime(yr, mon_num, day_num, hh, mm, tzinfo=tsi).isoformat()
+                        except Exception:
+                            pass
+                    seen.add(no)
+                    matches.append({
+                        "no": no, "home": teams[0], "away": teams[1],
+                        "commence_time": commence_iso,
+                        "1": None, "X": None, "2": None
+                    })
+                    i = j
+                    continue
+        i += 1
+    matches.sort(key=lambda x: x["no"])
+    return matches
+
+def fetch_masteranaliz_sportoto():
+    url = "https://masteranaliz.com/spor-toto-programi"
+    try:
+        html = _fetch_html(url)
+        res = parse_masteranaliz_html(html)
+        return res, (None if res else "program ayrıştırılamadı")
+    except Exception as e:
+        print(f"[MASTERANALIZ ATLA] {e}")
+        return [], str(e)[:80]
 
 def fetch_hedef15_pcts():
     """sportotohedef15.com'dan Nesine/Bilyoner/Misli ortalama yüzdelerini çeker."""
@@ -93,6 +212,7 @@ def fetch_hedef15_pcts():
     txt = re.sub(r"<script[^>]*>.*?</script>", " ", html, flags=re.S | re.I)
     txt = re.sub(r"<style[^>]*>.*?</style>", " ", txt, flags=re.S | re.I)
     txt = re.sub(r"<[^>]+>", "\n", txt)
+    txt = html_lib.unescape(txt)
     lines = [ln.strip() for ln in txt.splitlines() if ln.strip()]
 
     results = []
@@ -134,24 +254,100 @@ def fetch_hedef15_pcts():
             dedup[item["no"]] = item
     return list(dedup.values())
 
-def fetch_sportoto_bulletin():
-    """Resmî 15 maçlık bülteni (sportoto.gov.tr) çeker, Hedef15 yüzdeleri aynı haftaysa birleştirir."""
-    official = fetch_official_sportoto()
-    h15 = fetch_hedef15_pcts()
-    if not official:
-        return h15
-    for om in official:
-        matched = match_sportoto_entry(om["home"], om["away"], h15)
-        if matched:
-            om["1"], om["X"], om["2"] = matched["1"], matched["X"], matched["2"]
-    return official
+def _filter_future(items, now_utc):
+    out = []
+    for it in items:
+        ct = it.get("commence_time")
+        if ct:
+            try:
+                if datetime.fromisoformat(ct).astimezone(timezone.utc) <= now_utc:
+                    continue
+            except Exception:
+                pass
+        out.append(it)
+    return out
 
-def match_sportoto_entry(home_api, away_api, bulletin_list):
+def fetch_sportoto_bulletin(cache_path=None):
+    """
+    Çok kaynaklı Spor Toto bülteni çeker ve (matches_list, status_text) döndürür.
+    Sıra: sportoto.gov.tr -> masteranaliz.com -> yerel sportoto_bulletin.json -> hedef15.
+    """
+    now_utc = datetime.now(timezone.utc)
+    errs = []
+    bulletin = []
+    source_used = None
+
+    # 1. Resmî sportoto.gov.tr
+    off, err1 = fetch_official_sportoto()
+    if len(_filter_future(off, now_utc)) >= 5:
+        bulletin = off
+        source_used = f"sportoto.gov.tr ({len(off)} maç)"
+    elif err1:
+        errs.append(f"gov.tr: {err1}")
+
+    # 2. Canlı ayna: masteranaliz.com
+    if not bulletin:
+        ma, err2 = fetch_masteranaliz_sportoto()
+        if len(_filter_future(ma, now_utc)) >= 5:
+            bulletin = ma
+            source_used = f"masteranaliz.com ({len(ma)} maç)"
+        elif err2:
+            errs.append(f"masteranaliz: {err2}")
+
+    # Canlı başarı olduysa yerel yedeği tazele
+    if bulletin and cache_path:
+        try:
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump({"source": source_used, "updated_at": now_utc.isoformat(), "matches": bulletin}, f, ensure_ascii=False, indent=2)
+        except Exception:
+            pass
+
+    # 3. Yerel doğrulanmış yedek (docs/data/sportoto_bulletin.json)
+    if not bulletin and cache_path and os.path.exists(cache_path):
+        try:
+            cached = json.load(open(cache_path, encoding="utf-8"))
+            c_matches = cached.get("matches", []) if isinstance(cached, dict) else cached
+            fut = _filter_future(c_matches, now_utc)
+            if fut:
+                bulletin = c_matches
+                source_used = f"Yerel bülten ({len(fut)} aktif maç)" + (f" · {'; '.join(errs)}" if errs else "")
+        except Exception as e:
+            errs.append(f"yedek: {e}")
+
+    # 4. Hedef15 halk yüzdelerini çek ve eşleştir (veya son çare olarak kullan)
+    h15 = fetch_hedef15_pcts()
+    if not bulletin and h15:
+        bulletin = h15
+        source_used = f"hedef15.com ({len(h15)} maç)"
+    elif bulletin and h15:
+        matched_pct = 0
+        for om in bulletin:
+            m = match_sportoto_entry(om["home"], om["away"], h15)
+            if m and all(m.get(k) is not None for k in ("1", "X", "2")):
+                om["1"], om["X"], om["2"] = m["1"], m["X"], m["2"]
+                matched_pct += 1
+        if matched_pct:
+            source_used += f" + Hedef15 ({matched_pct} maç yüzdesi)"
+
+    if not source_used:
+        source_used = "Bülten çekilemedi" + (f" ({'; '.join(errs)})" if errs else "")
+
+    return bulletin, source_used
+
+def match_sportoto_entry(home_api, away_api, bulletin_list, commence_utc=None):
     if not bulletin_list:
         return None
     nh, na = _clean_team(home_api), _clean_team(away_api)
     best, best_sc = None, 0.0
     for item in bulletin_list:
+        # Tarih yakınlığı koruması: ±30 saat dışındaki aynı takım eşleşmesini (lig vs kupa) reddet
+        if commence_utc is not None and item.get("commence_time"):
+            try:
+                it_utc = datetime.fromisoformat(item["commence_time"]).astimezone(timezone.utc)
+                if abs((commence_utc - it_utc).total_seconds()) > 30 * 3600:
+                    continue
+            except Exception:
+                pass
         ih, ia = _clean_team(item["home"]), _clean_team(item["away"])
         sh = 1.0 if (nh == ih or nh in ih or ih in nh) else SequenceMatcher(None, nh, ih).ratio()
         sa = 1.0 if (na == ia or na in ia or ia in na) else SequenceMatcher(None, na, ia).ratio()

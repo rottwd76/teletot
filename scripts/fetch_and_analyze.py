@@ -26,6 +26,7 @@ LATEST_PATH = os.path.join(DATA_DIR, "latest.json")
 HISTORY_PATH = os.path.join(DATA_DIR, "history_odds.json")
 PUBLIC_PATH = os.path.join(DATA_DIR, "sportoto_public.json")
 INJURIES_PATH = os.path.join(DATA_DIR, "injuries.json")
+BULLETIN_PATH = os.path.join(DATA_DIR, "sportoto_bulletin.json")
 
 ODDS_API_KEY = os.environ.get("ODDS_API_KEY", "").strip()
 
@@ -133,8 +134,8 @@ def main():
     all_faz3 = {}
     all_injuries = {}
     rps_by_league = []
-    st_bulletin = fetch_sportoto_bulletin()
-    print(f"Spor Toto bülteninden {len(st_bulletin)} maç çekildi.")
+    st_bulletin, st_status = fetch_sportoto_bulletin(BULLETIN_PATH)
+    print(f"Spor Toto bülteninden {len(st_bulletin)} maç çekildi. Kaynak: {st_status}")
 
     # Yerel liglerin Faz 2 (taktik) + Faz 3 (6Y H2H, Hakem Z, RPS) verilerini hazırla
     for sk, lname, _ in LEAGUES[:8]:
@@ -211,7 +212,7 @@ def main():
             if w_raw.get("wind_kmh", 0) >= 25: flags.append("Rüzgar")
             w_obj = {**w_raw, "flag": " + ".join(flags) if flags else "Normal"}
 
-            pub = public_map.get(eid) or public_map.get(f"{ev['home_team']} - {ev['away_team']}") or match_sportoto_entry(ev["home_team"], ev["away_team"], st_bulletin)
+            pub = public_map.get(eid) or public_map.get(f"{ev['home_team']} - {ev['away_team']}") or match_sportoto_entry(ev["home_team"], ev["away_team"], st_bulletin, commence_utc=ct_utc)
             edge = None
             in_toto, toto_no = False, None
             has_pct = False
@@ -301,7 +302,7 @@ def main():
         matches_out.append({
             "id": f"st_official_{no}",
             "league_key": "sportoto_cup",
-            "league_name": "Spor Toto (Kupa)",
+            "league_name": bm.get("league_hint") or "Spor Toto (Kupa)",
             "group": "euro",
             "in_sportoto": True,
             "toto_no": no,
@@ -331,19 +332,20 @@ def main():
 
     payload = {
         "meta": {
-            "version": "3.3",
+            "version": "3.4",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
             "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
             "odds_credits_used": int(credits_used) if credits_used is not None else None,
             "week_label": f"{len(matches_out)} Aktif Maç",
+            "sportoto_status": st_status,
             "rps_backtest": rps_by_league
         },
         "matches": matches_out
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v3.3: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v3.4: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":

@@ -1,0 +1,157 @@
+{
+  "week": "19. Oyun Programı (1–2 Aralık 2026)",
+  "deadline": "2026-12-01T22:40:00+03:00",
+  "source": "sportoto.gov.tr (doğrulanmış yedek)",
+  "matches": [
+    {
+      "no": 1,
+      "home": "Bayern Münih",
+      "away": "Hertha BSC Berlin",
+      "commence_time": "2026-12-01T22:45:00+03:00",
+      "league_hint": "DFB-Pokal",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 2,
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "commence_time": "2026-12-02T20:00:00+03:00",
+      "league_hint": "DFB-Pokal",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 3,
+      "home": "Eintracht Frankfurt",
+      "away": "Borussia Dortmund",
+      "commence_time": "2026-12-02T22:45:00+03:00",
+      "league_hint": "DFB-Pokal",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 4,
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 5,
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 6,
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 7,
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "commence_time": "2026-12-02T22:30:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 8,
+      "home": "Aston Villa",
+      "away": "Everton",
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 9,
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 10,
+      "home": "Brentford",
+      "away": "Arsenal",
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 11,
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "commence_time": "2026-12-02T23:15:00+03:00",
+      "league_hint": "Premier Lig",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 12,
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "commence_time": "2026-12-02T21:00:00+03:00",
+      "league_hint": "La Liga",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 13,
+      "home": "Barcelona",
+      "away": "Atletico Madrid",
+      "commence_time": "2026-12-02T23:30:00+03:00",
+      "league_hint": "La Liga",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 14,
+      "home": "Inter",
+      "away": "Genoa",
+      "commence_time": "2026-12-01T23:00:00+03:00",
+      "league_hint": "Coppa Italia",
+      "1": null,
+      "X": null,
+      "2": null
+    },
+    {
+      "no": 15,
+      "home": "Como",
+      "away": "Cremonese",
+      "commence_time": "2026-12-02T23:00:00+03:00",
+      "league_hint": "Coppa Italia",
+      "1": null,
+      "X": null,
+      "2": null
+    }
+  ]
+}
