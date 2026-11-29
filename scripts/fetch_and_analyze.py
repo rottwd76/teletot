@@ -15,8 +15,9 @@ from urllib.request import urlopen, Request
 from urllib.error import HTTPError, URLError
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tactical_engine import build_league_profiles, match_team_key
-from faz3_engine import build_faz3_league_data, compute_h2h_for_match
+import math
+from tactical_engine import build_league_profiles, build_secondary_profiles, match_team_key
+from faz3_engine import build_faz3_league_data, compute_h2h_for_match, compute_h2h_any_league
 from sportoto_scraper import fetch_sportoto_bulletin, match_sportoto_entry
 from injuries_scraper import fetch_league_injuries, lookup_team_injuries
 
@@ -111,6 +112,72 @@ def fetch_weather(lat, lon):
     except Exception:
         return {}
 
+
+LEAGUE_NAME_TO_META = {
+    "Süper Lig": ("soccer_turkey_super_league", "tr"),
+    "Premier Lig": ("soccer_epl", "top5"),
+    "La Liga": ("soccer_spain_la_liga", "top5"),
+    "Serie A": ("soccer_italy_serie_a", "top5"),
+    "Bundesliga": ("soccer_germany_bundesliga", "top5"),
+    "Ligue 1": ("soccer_france_ligue_one", "top5"),
+    "Eredivisie": ("soccer_netherlands_eredivisie", "other"),
+    "Primeira Liga": ("soccer_portugal_primeira_liga", "other"),
+    "DFB-Pokal": ("sportoto_cup", "euro"),
+    "Coppa Italia": ("sportoto_cup", "euro"),
+}
+
+def detect_league_for_unmatched(home, away, league_hint, all_profiles):
+    """Eşleşmeyen Spor Toto maçının gerçek ligini (La Liga, EPL vb.) tespit eder; lig maçını asla Kupa yapmaz."""
+    if league_hint in LEAGUE_NAME_TO_META:
+        lk, grp = LEAGUE_NAME_TO_META[league_hint]
+        return lk, league_hint, grp
+    for sk, lname, grp in LEAGUES[:8]:
+        profs = all_profiles.get(sk) or {}
+        if profs and match_team_key(home, profs.keys()) and match_team_key(away, profs.keys()):
+            return sk, lname, grp
+    return "sportoto_cup", (league_hint or "Spor Toto (Kupa)"), "euro"
+
+def build_tactical_block(home_name, away_name, hp, ap, opp_inj_pool, injuries_map):
+    if not hp and not ap:
+        return None
+    def pack_side(p, opp_p, team_name, venue_key):
+        if not p:
+            return None
+        return {
+            "rank": p["rank"], "pts": p["pts"],
+            "form_all": p["form_all"], "form_venue": p[venue_key],
+            "npxg_pg": p["npxg_pg"], "npxga_pg": p["npxga_pg"],
+            "luck_goals": p["luck_goals"], "archetype": p["archetype"],
+            "styles": p["styles"], "rest_days": p["rest_days"],
+            "matches_14d": p["matches_14d"],
+            "stakes_label": p["stakes_label"], "stakes_score": p["stakes_score"],
+            "residual_vs_opp_style": p.get("arch_residuals", {}).get(opp_p["archetype"]) if opp_p else None,
+            "injuries": lookup_team_injuries(team_name, opp_inj_pool, injuries_map)
+        }
+    xg_src = (hp or ap)["xg_source"]
+    return {
+        "xg_source": xg_src,
+        "home": pack_side(hp, ap, home_name, "form_h"),
+        "away": pack_side(ap, hp, away_name, "form_a"),
+    }
+
+def estimate_probs_from_tactical(hp, ap):
+    """Oranlar henüz açılmadıysa iki takımın npxG/npxGA farkından Poisson tabanlı 1/X/2 tahmini üretir."""
+    if not hp or not ap:
+        return {"1": 40.0, "X": 28.0, "2": 32.0}
+    lam_h = max(0.35, min(3.4, (hp["npxg_pg"] + ap["npxga_pg"]) / 2.0 * 1.12))
+    lam_a = max(0.30, min(3.2, (ap["npxg_pg"] + hp["npxga_pg"]) / 2.0 * 0.90))
+    p1 = px = p2 = 0.0
+    for gh in range(7):
+        ph = math.exp(-lam_h) * (lam_h ** gh) / math.factorial(gh)
+        for ga in range(7):
+            pa = math.exp(-lam_a) * (lam_a ** ga) / math.factorial(ga)
+            if gh > ga: p1 += ph * pa
+            elif gh == ga: px += ph * pa
+            else: p2 += ph * pa
+    tot = p1 + px + p2 or 1.0
+    return {"1": round(p1 / tot * 100, 1), "X": round(px / tot * 100, 1), "2": round(p2 / tot * 100, 1)}
+
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     if not ODDS_API_KEY:
@@ -158,12 +225,18 @@ def main():
             print(f"[INJ ATLA] {sk}: {e}")
             all_injuries[sk] = {}
 
-    flat_profiles = {}
+    secondary_profiles = build_secondary_profiles(now_utc)
+    flat_profiles = dict(secondary_profiles)
     for profs in all_profiles.values():
         flat_profiles.update(profs)
     flat_injuries = {}
     for injs in all_injuries.values():
         flat_injuries.update(injs)
+    n_profs = sum(len(v) for v in all_profiles.values()) + len(secondary_profiles)
+    n_f3 = sum(1 for v in all_faz3.values() if v.get("h2h_rows"))
+    n_inj = len(flat_injuries)
+    engine_status = f"xG/Form: {n_profs} takım · H2H: {n_f3} lig · Sakatlık: {n_inj} takım"
+    print(f"Motor durumu: {engine_status}")
 
     for sport_key, league_name, grp in LEAGUES:
         url = (
@@ -225,38 +298,12 @@ def main():
                     has_pct = True
                     edge = {k: round(prob_sharp[k] / max(float(pub[k]), 0.5), 2) for k in ("1", "X", "2")}
 
-            # Faz 2 Tactical
+            # Faz 2 Tactical (eksik/yeni çıkan takım varsa ikincil havuzdan tamamla)
             hk = match_team_key(ev["home_team"], league_pool.keys()) if league_pool else None
             ak = match_team_key(ev["away_team"], league_pool.keys()) if league_pool else None
-            hp = league_pool[hk] if hk else None
-            ap = league_pool[ak] if ak else None
-            tactical = None
-            if hp and ap:
-                tactical = {
-                    "xg_source": hp["xg_source"],
-                    "home": {
-                        "rank": hp["rank"], "pts": hp["pts"],
-                        "form_all": hp["form_all"], "form_venue": hp["form_h"],
-                        "npxg_pg": hp["npxg_pg"], "npxga_pg": hp["npxga_pg"],
-                        "luck_goals": hp["luck_goals"], "archetype": hp["archetype"],
-                        "styles": hp["styles"], "rest_days": hp["rest_days"],
-                        "matches_14d": hp["matches_14d"],
-                        "stakes_label": hp["stakes_label"], "stakes_score": hp["stakes_score"],
-                        "residual_vs_opp_style": hp.get("arch_residuals", {}).get(ap["archetype"]),
-                        "injuries": lookup_team_injuries(ev["home_team"], all_injuries.get(sport_key) or flat_injuries, injuries_map)
-                    },
-                    "away": {
-                        "rank": ap["rank"], "pts": ap["pts"],
-                        "form_all": ap["form_all"], "form_venue": ap["form_a"],
-                        "npxg_pg": ap["npxg_pg"], "npxga_pg": ap["npxga_pg"],
-                        "luck_goals": ap["luck_goals"], "archetype": ap["archetype"],
-                        "styles": ap["styles"], "rest_days": ap["rest_days"],
-                        "matches_14d": ap["matches_14d"],
-                        "stakes_label": ap["stakes_label"], "stakes_score": ap["stakes_score"],
-                        "residual_vs_opp_style": ap.get("arch_residuals", {}).get(hp["archetype"]),
-                        "injuries": lookup_team_injuries(ev["away_team"], all_injuries.get(sport_key) or flat_injuries, injuries_map)
-                    }
-                }
+            hp = league_pool[hk] if hk else (flat_profiles.get(match_team_key(ev["home_team"], flat_profiles.keys())) if flat_profiles else None)
+            ap = league_pool[ak] if ak else (flat_profiles.get(match_team_key(ev["away_team"], flat_profiles.keys())) if flat_profiles else None)
+            tactical = build_tactical_block(ev["home_team"], ev["away_team"], hp, ap, all_injuries.get(sport_key) or flat_injuries, injuries_map)
 
             # Faz 3 H2H (6Y + Time-Decay + Regime) & Referee Z-Score
             h2h_data = compute_h2h_for_match(ev["home_team"], ev["away_team"], f3_league) if f3_league else None
@@ -285,42 +332,64 @@ def main():
                 "notes": ""
             })
 
-    # Odds API'de olmayan resmî Spor Toto kupa maçlarını (DFB-Pokal, Coppa Italia vb.) da ekle
+    # Odds API'de henüz olmayan resmî Spor Toto maçlarını (kupa + erken/ek lig maçları) tam taktik/H2H ile ekle
     for bm in st_bulletin:
         no = bm.get("no")
         if no in matched_toto_nos:
             continue
         ct_iso = bm.get("commence_time")
+        ct_utc_bm = None
         if ct_iso:
             try:
-                if datetime.fromisoformat(ct_iso).astimezone(timezone.utc) <= now_utc:
+                ct_utc_bm = datetime.fromisoformat(ct_iso).astimezone(timezone.utc)
+                if ct_utc_bm <= now_utc:
                     continue
             except Exception:
                 pass
+        lk, lname, grp = detect_league_for_unmatched(bm["home"], bm["away"], bm.get("league_hint"), all_profiles)
+        lpool = all_profiles.get(lk) or flat_profiles
+        hk = match_team_key(bm["home"], lpool.keys()) if lpool else None
+        ak = match_team_key(bm["away"], lpool.keys()) if lpool else None
+        hp = lpool[hk] if hk else (flat_profiles.get(match_team_key(bm["home"], flat_profiles.keys())) if flat_profiles else None)
+        ap = lpool[ak] if ak else (flat_profiles.get(match_team_key(bm["away"], flat_profiles.keys())) if flat_profiles else None)
+        tactical_bm = build_tactical_block(bm["home"], bm["away"], hp, ap, all_injuries.get(lk) or flat_injuries, injuries_map)
+        h2h_bm = compute_h2h_for_match(bm["home"], bm["away"], all_faz3.get(lk, {})) or compute_h2h_any_league(bm["home"], bm["away"], all_faz3)
+
+        # Hava durumu (lig koordinatından)
+        w_key = lk if lk in LEAGUE_COORDS else ("soccer_germany_bundesliga" if "Pokal" in lname else ("soccer_italy_serie_a" if "Coppa" in lname else "soccer_turkey_super_league"))
+        if w_key not in w_cache:
+            w_cache[w_key] = fetch_weather(*LEAGUE_COORDS.get(w_key, (41.01, 28.97)))
+        w_raw = w_cache.get(w_key, {}).get(ct_utc_bm.strftime("%Y-%m-%dT%H:00"), {"temp_c": None, "rain_prob": 0, "wind_kmh": 0}) if ct_utc_bm else {"temp_c": None, "rain_prob": 0, "wind_kmh": 0}
+        w_flags = []
+        if w_raw.get("rain_prob", 0) >= 55: w_flags.append("Yağmur")
+        if w_raw.get("wind_kmh", 0) >= 25: w_flags.append("Rüzgar")
+        w_obj_bm = {**w_raw, "flag": " + ".join(w_flags) if w_flags else "Normal"}
+
         has_p = all(bm.get(k) is not None for k in ("1", "X", "2"))
-        p_est = {k: bm[k] for k in ("1", "X", "2")} if has_p else {"1": 40.0, "X": 28.0, "2": 32.0}
+        p_est = estimate_probs_from_tactical(hp, ap) if (hp and ap) else ({k: bm[k] for k in ("1", "X", "2")} if has_p else {"1": 40.0, "X": 28.0, "2": 32.0})
+        edge_bm = {k: round(p_est[k] / max(float(bm[k]), 0.5), 2) for k in ("1", "X", "2")} if (has_p and hp and ap) else None
         matches_out.append({
             "id": f"st_official_{no}",
-            "league_key": "sportoto_cup",
-            "league_name": bm.get("league_hint") or "Spor Toto (Kupa)",
-            "group": "euro",
+            "league_key": lk,
+            "league_name": lname,
+            "group": grp,
             "in_sportoto": True,
             "toto_no": no,
             "commence_time": ct_iso or (datetime.now(tsi) + timedelta(days=2)).isoformat(),
             "home": bm["home"],
             "away": bm["away"],
-            "sharp_book": "Resmî Bülten (Oran Bekleniyor)",
+            "sharp_book": "xG Model Tahmini (Oran Bekleniyor)" if (hp and ap) else "Resmî Bülten (Oran Bekleniyor)",
             "odds": {"1": 0.0, "X": 0.0, "2": 0.0},
             "overround_pct": 0.0,
             "prob_sharp": p_est,
             "opening_prob": p_est,
             "delta_pp": {"1": 0.0, "X": 0.0, "2": 0.0},
             "public_pct": {k: bm[k] for k in ("1", "X", "2")} if has_p else None,
-            "edge": None,
-            "weather": {"temp_c": None, "rain_prob": 0, "wind_kmh": 0, "flag": "Normal"},
-            "tactical": None,
-            "h2h": None,
-            "notes": "Resmî Spor Toto bülteninden (kupa/ek program) otomatik eklendi."
+            "edge": edge_bm,
+            "weather": w_obj_bm,
+            "tactical": tactical_bm,
+            "h2h": h2h_bm,
+            "notes": ""
         })
 
     matches_out.sort(key=lambda m: (0 if m["in_sportoto"] else 1, m["toto_no"] or 99, m["commence_time"]))
@@ -332,20 +401,21 @@ def main():
 
     payload = {
         "meta": {
-            "version": "3.4",
+            "version": "3.5",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
             "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
             "odds_credits_used": int(credits_used) if credits_used is not None else None,
             "week_label": f"{len(matches_out)} Aktif Maç",
             "sportoto_status": st_status,
+            "engine_status": engine_status,
             "rps_backtest": rps_by_league
         },
         "matches": matches_out
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v3.4: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v3.5: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":

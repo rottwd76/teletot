@@ -20,7 +20,14 @@ import math
 import re
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
+import ssl
 from urllib.request import urlopen, Request
+
+CHROME_HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7',
+}
 
 # Football-Data.co.uk güncel sezon kodu (2026-2027 -> "2627", fallback "2526")
 FD_LEAGUES = {
@@ -42,16 +49,49 @@ UNDERSTAT_LEAGUES = {
     "soccer_france_ligue_one": "Ligue_1",
 }
 
-def _get_text(url, timeout=14):
-    req = Request(url, headers={"User-Agent": "Mozilla/5.0 (TotoRadar/2.0)"})
-    with urlopen(req, timeout=timeout) as r:
+def _get_text(url, timeout=15):
+    req = Request(url, headers=CHROME_HEADERS)
+    ctx = ssl._create_unverified_context()
+    with urlopen(req, timeout=timeout, context=ctx) as r:
         return r.read().decode("utf-8", errors="ignore")
 
+TEAM_ALIASES = {
+    "man city": "manchestercity", "manchester city": "manchestercity", "manc city": "manchestercity",
+    "man united": "manchesterunited", "man utd": "manchesterunited", "manchester united": "manchesterunited", "manc utd": "manchesterunited",
+    "nottm forest": "nottinghamforest", "nott m forest": "nottinghamforest", "nottingham forest": "nottinghamforest",
+    "ath madrid": "atleticomadrid", "atletico madrid": "atleticomadrid", "atletico de madrid": "atleticomadrid", "a madrid": "atleticomadrid",
+    "ath bilbao": "athleticbilbao", "athletic club": "athleticbilbao", "athletic bilbao": "athleticbilbao",
+    "real sociedad": "realsociedad", "sociedad": "realsociedad", "r sociedad": "realsociedad",
+    "real madrid": "realmadrid", "r madrid": "realmadrid",
+    "ein frankfurt": "eintrachtfrankfurt", "eintracht frankfurt": "eintrachtfrankfurt",
+    "bayern munich": "bayernmunich", "bayern munih": "bayernmunich",
+    "hertha": "herthaberlin", "hertha bsc": "herthaberlin", "hertha bsc berlin": "herthaberlin", "hertha berlin": "herthaberlin",
+    "bayer leverkusen": "bayerleverkusen", "leverkusen": "bayerleverkusen", "b leverkusen": "bayerleverkusen",
+    "dortmund": "borussiadortmund", "borussia dortmund": "borussiadortmund", "b dortmund": "borussiadortmund",
+    "rb leipzig": "rbleipzig", "leipzig": "rbleipzig",
+    "brighton": "brighton", "brighton hove albion": "brighton", "brighton and hove albion": "brighton",
+    "bournemouth": "bournemouth", "afc bournemouth": "bournemouth",
+    "spurs": "tottenham", "tottenham hotspur": "tottenham", "tottenham": "tottenham",
+    "wolves": "wolverhampton", "wolverhampton wanderers": "wolverhampton",
+    "newcastle": "newcastleunited", "newcastle united": "newcastleunited",
+    "leeds": "leedsunited", "leeds united": "leedsunited",
+    "hull": "hullcity", "hull city": "hullcity",
+    "inter": "intermilan", "inter milan": "intermilan", "internazionale": "intermilan",
+    "paris sg": "parissaintgermain", "psg": "parissaintgermain", "paris saint germain": "parissaintgermain",
+    "mgladbach": "borussiamonchengladbach", "m gladbach": "borussiamonchengladbach",
+}
+
 def _norm(name):
-    s = name.lower()
-    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ç","c"),("ı","i"),("é","e"),("á","a"),("ñ","n")]:
+    s = name.lower().strip()
+    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ç","c"),("ı","i"),("İ","i"),("é","e"),("á","a"),("ñ","n"),("'"," "),("’"," "),("."," "),("&"," "),("-"," ")]:
         s = s.replace(a, b)
-    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|a\.s\.|sportif|faaliyetler|spor|united|city)\b", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    if s in TEAM_ALIASES:
+        return TEAM_ALIASES[s]
+    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|sportif|faaliyetler|spor|de|and)\b", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    if s in TEAM_ALIASES:
+        return TEAM_ALIASES[s]
     return re.sub(r"[^a-z0-9]", "", s)
 
 def match_team_key(target, pool_keys):
@@ -317,3 +357,25 @@ def build_league_profiles(sport_key, now_utc):
         del p["results_vs"]
 
     return profiles
+
+
+SECONDARY_FD_LEAGUES = {
+    "soccer_germany_bundesliga2": "D2",
+    "soccer_italy_serie_b": "I2",
+    "soccer_efl_champ": "E1",
+    "soccer_spain_segunda_division": "SP2",
+}
+
+def build_secondary_profiles(now_utc):
+    """Kupa ve yeni çıkan takımlar (Hertha, Cremonese, Hull vb.) için 2. lig profillerini çeker (0 kredi)."""
+    merged = {}
+    for sk, code in SECONDARY_FD_LEAGUES.items():
+        FD_LEAGUES[sk] = code
+        try:
+            profs = build_league_profiles(sk, now_utc)
+            merged.update(profs)
+        except Exception as e:
+            print(f"[FAZ2-ALT ATLA] {sk}: {e}")
+        finally:
+            FD_LEAGUES.pop(sk, None)
+    return merged

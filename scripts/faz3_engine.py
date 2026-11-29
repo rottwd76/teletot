@@ -10,17 +10,19 @@ import csv
 import io
 import math
 from datetime import datetime, timezone
+import ssl
 from urllib.request import urlopen, Request
 
-from tactical_engine import FD_LEAGUES, parse_fd_date, match_team_key
+from tactical_engine import FD_LEAGUES, CHROME_HEADERS, parse_fd_date, match_team_key
 
 SEASONS_6Y = ["2627", "2526", "2425", "2324", "2223", "2122"]
 
 def _get_csv_rows(season_code, fd_code):
     url = f"https://www.football-data.co.uk/mmz4281/{season_code}/{fd_code}.csv"
     try:
-        req = Request(url, headers={"User-Agent": "Mozilla/5.0 (TotoRadar/3.0)"})
-        with urlopen(req, timeout=12) as r:
+        req = Request(url, headers=CHROME_HEADERS)
+        ctx = ssl._create_unverified_context()
+        with urlopen(req, timeout=14, context=ctx) as r:
             txt = r.read().decode("utf-8", errors="ignore")
         if "HomeTeam" not in txt[:300]:
             return []
@@ -231,3 +233,14 @@ def compute_h2h_for_match(home_name, away_name, league_f3):
         "regime_shifted": regime_shifted,
         "ref_anomalies": ref_notes,
     }
+
+
+def compute_h2h_any_league(home_name, away_name, all_faz3):
+    """Kupa veya eşleşmemiş bülten maçları için tüm liglerin 6 yıllık H2H havuzunu tarar."""
+    for _, lf3 in all_faz3.items():
+        if not lf3:
+            continue
+        res = compute_h2h_for_match(home_name, away_name, lf3)
+        if res:
+            return res
+    return None

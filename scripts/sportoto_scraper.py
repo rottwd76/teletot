@@ -65,7 +65,7 @@ def _clean_team(name):
     s = re.sub(r"\s+", " ", s).strip()
     if s in TR_ALIASES:
         return TR_ALIASES[s]
-    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|sportif|faaliyetler|spor|olympique|and)\b", "", s)
+    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|sportif|faaliyetler|spor|olympique|and|de)\b", "", s)
     return re.sub(r"[^a-z0-9]", "", s)
 
 def _fetch_html(url, timeout=15):
@@ -143,10 +143,24 @@ def parse_masteranaliz_html(html, now_utc=None):
 
     # Format: [no] [HH:MM] [Pzt/Sal/Çar/Per/Cum/Cmt/Paz DD Ay] [Home] [Away]
     day_pat = re.compile(r"^(?:Pzt|Sal|Çar|Car|Per|Cum|Cmt|Paz)\s+(\d{1,2})\s+([A-Za-zçğıöşüÇĞİÖŞÜ]{3,})$", re.I)
+    LEAGUE_HEAD_MAP = [
+        ("premier league", "Premier Lig"), ("la liga", "La Liga"), ("serie a", "Serie A"),
+        ("bundesliga", "Bundesliga"), ("ligue 1", "Ligue 1"), ("super lig", "Süper Lig"),
+        ("süper lig", "Süper Lig"), ("eredivisie", "Eredivisie"), ("primeira", "Primeira Liga"),
+        ("coppa italia", "Coppa Italia"), ("dfb", "DFB-Pokal"), ("3. tur", "DFB-Pokal"),
+        ("tur 1/8", "Coppa Italia"), ("şampiyonlar", "UCL"), ("avrupa ligi", "UEL"),
+    ]
+    current_league = None
     matches = []
     seen = set()
     i = 0
     while i < len(lines) - 4:
+        low_ln = _norm_tr(lines[i])
+        if len(low_ln) <= 45:
+            for kw, lbl in LEAGUE_HEAD_MAP:
+                if kw in low_ln:
+                    current_league = lbl
+                    break
         if re.match(r"^\d{1,2}$", lines[i]) and re.match(r"^\d{2}:\d{2}$", lines[i + 1]):
             no = int(lines[i])
             dm = day_pat.match(lines[i + 2])
@@ -183,6 +197,7 @@ def parse_masteranaliz_html(html, now_utc=None):
                     matches.append({
                         "no": no, "home": teams[0], "away": teams[1],
                         "commence_time": commence_iso,
+                        "league_hint": current_league,
                         "1": None, "X": None, "2": None
                     })
                     i = j
@@ -344,7 +359,7 @@ def match_sportoto_entry(home_api, away_api, bulletin_list, commence_utc=None):
         if commence_utc is not None and item.get("commence_time"):
             try:
                 it_utc = datetime.fromisoformat(item["commence_time"]).astimezone(timezone.utc)
-                if abs((commence_utc - it_utc).total_seconds()) > 30 * 3600:
+                if abs((commence_utc - it_utc).total_seconds()) > 72 * 3600:
                     continue
             except Exception:
                 pass

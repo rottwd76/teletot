@@ -5,8 +5,9 @@ Kaynak: sportsgambler.com/injuries/football/ (8 lig ücretsiz açık tablolar)
 """
 
 import re
+import ssl
 from urllib.request import urlopen, Request
-from tactical_engine import match_team_key
+from tactical_engine import match_team_key, CHROME_HEADERS
 
 SG_SLUGS = {
     "soccer_epl": "england-premier-league",
@@ -29,8 +30,9 @@ def fetch_league_injuries(sport_key):
         return {}
     url = f"https://www.sportsgambler.com/injuries/football/{slug}/"
     try:
-        req = Request(url, headers={"User-Agent": "Mozilla/5.0 (TotoRadar/3.1)"})
-        with urlopen(req, timeout=12) as r:
+        req = Request(url, headers=CHROME_HEADERS)
+        ctx = ssl._create_unverified_context()
+        with urlopen(req, timeout=14, context=ctx) as r:
             html = r.read().decode("utf-8", errors="ignore")
     except Exception as e:
         print(f"[INJURY ATLA] {sport_key}: {e}")
