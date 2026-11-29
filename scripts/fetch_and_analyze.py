@@ -17,6 +17,8 @@ from urllib.error import HTTPError, URLError
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tactical_engine import build_league_profiles, match_team_key
 from faz3_engine import build_faz3_league_data, compute_h2h_for_match
+from sportoto_scraper import fetch_sportoto_bulletin, match_sportoto_entry
+from injuries_scraper import fetch_league_injuries, lookup_team_injuries
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "docs", "data")
@@ -119,7 +121,7 @@ def main():
     injuries_map = json.load(open(INJURIES_PATH, encoding="utf-8")) if os.path.exists(INJURIES_PATH) else {}
 
     now_utc = datetime.now(timezone.utc)
-    horizon = now_utc + timedelta(days=7)
+    horizon = now_utc + timedelta(days=10)
     tsi = timezone(timedelta(hours=3))
 
     matches_out = []
@@ -128,7 +130,10 @@ def main():
     w_cache = {}
     all_profiles = {}
     all_faz3 = {}
+    all_injuries = {}
     rps_by_league = []
+    st_bulletin = fetch_sportoto_bulletin()
+    print(f"Spor Toto bülteninden {len(st_bulletin)} maç çekildi.")
 
     # Yerel liglerin Faz 2 (taktik) + Faz 3 (6Y H2H, Hakem Z, RPS) verilerini hazırla
     for sk, lname, _ in LEAGUES[:8]:
@@ -145,10 +150,18 @@ def main():
         except Exception as e:
             print(f"[FAZ3 ATLA] {sk}: {e}")
             all_faz3[sk] = {}
+        try:
+            all_injuries[sk] = fetch_league_injuries(sk)
+        except Exception as e:
+            print(f"[INJ ATLA] {sk}: {e}")
+            all_injuries[sk] = {}
 
     flat_profiles = {}
     for profs in all_profiles.values():
         flat_profiles.update(profs)
+    flat_injuries = {}
+    for injs in all_injuries.values():
+        flat_injuries.update(injs)
 
     for sport_key, league_name, grp in LEAGUES:
         url = (
@@ -197,7 +210,7 @@ def main():
             if w_raw.get("wind_kmh", 0) >= 25: flags.append("Rüzgar")
             w_obj = {**w_raw, "flag": " + ".join(flags) if flags else "Normal"}
 
-            pub = public_map.get(eid) or public_map.get(f"{ev['home_team']} - {ev['away_team']}")
+            pub = public_map.get(eid) or public_map.get(f"{ev['home_team']} - {ev['away_team']}") or match_sportoto_entry(ev["home_team"], ev["away_team"], st_bulletin)
             edge = None
             in_toto, toto_no = False, None
             if pub and all(k in pub for k in ("1", "X", "2")):
@@ -222,7 +235,7 @@ def main():
                         "matches_14d": hp["matches_14d"],
                         "stakes_label": hp["stakes_label"], "stakes_score": hp["stakes_score"],
                         "residual_vs_opp_style": hp.get("arch_residuals", {}).get(ap["archetype"]),
-                        "injuries": injuries_map.get(ev["home_team"], [])
+                        "injuries": lookup_team_injuries(ev["home_team"], all_injuries.get(sport_key) or flat_injuries, injuries_map)
                     },
                     "away": {
                         "rank": ap["rank"], "pts": ap["pts"],
@@ -233,7 +246,7 @@ def main():
                         "matches_14d": ap["matches_14d"],
                         "stakes_label": ap["stakes_label"], "stakes_score": ap["stakes_score"],
                         "residual_vs_opp_style": ap.get("arch_residuals", {}).get(hp["archetype"]),
-                        "injuries": injuries_map.get(ev["away_team"], [])
+                        "injuries": lookup_team_injuries(ev["away_team"], all_injuries.get(sport_key) or flat_injuries, injuries_map)
                     }
                 }
 
@@ -273,9 +286,9 @@ def main():
 
     payload = {
         "meta": {
-            "version": "3.0",
+            "version": "3.1",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
-            "source": "The Odds API + Open-Meteo + Understat + 6Y Football-Data",
+            "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
             "odds_credits_used": int(credits_used) if credits_used is not None else None,
             "week_label": f"{len(matches_out)} Aktif Maç",
@@ -285,7 +298,7 @@ def main():
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v3.0: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v3.1: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":
