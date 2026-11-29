@@ -1,4 +1,4 @@
-const CACHE = "totoradar-v1";
+const CACHE = "totoradar-v2";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
@@ -17,7 +17,6 @@ self.addEventListener("activate", (e) => {
 
 self.addEventListener("fetch", (e) => {
   if (e.request.url.includes("data/latest.json")) {
-    // Network-first for live data, fallback to cache offline
     e.respondWith(
       fetch(e.request)
         .then((res) => {

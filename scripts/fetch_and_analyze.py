@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 """
-TotoRadar v1 — Sıfır Maliyetli Futbol & Spor Toto Veri Motoru
-- The Odds API (regions=eu, markets=h2h -> 1 kredi/lig) ile keskin marjsız (de-vigged) olasılıklar
-- Açılış -> Kapanış oran hareketi (delta_pp) takibi
-- Open-Meteo (ücretsiz, anahtarsız) maç saati hava durumu çekimi
-- İsteğe bağlı Spor Toto oynanma yüzdeleri eşleştirmesi ve Edge (p_sharp / p_public) hesabı
+TotoRadar v2 — Keskin Oran + Hava Durumu + Faz 2 Oyun Okuması Motoru
 """
 
 import json
@@ -14,15 +10,18 @@ from datetime import datetime, timezone, timedelta
 from urllib.request import urlopen, Request
 from urllib.error import HTTPError, URLError
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tactical_engine import build_league_profiles, match_team_key
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "docs", "data")
 LATEST_PATH = os.path.join(DATA_DIR, "latest.json")
 HISTORY_PATH = os.path.join(DATA_DIR, "history_odds.json")
 PUBLIC_PATH = os.path.join(DATA_DIR, "sportoto_public.json")
+INJURIES_PATH = os.path.join(DATA_DIR, "injuries.json")
 
 ODDS_API_KEY = os.environ.get("ODDS_API_KEY", "").strip()
 
-# Kapsam: 5 Büyük Lig + Türkiye + Hollanda + Portekiz + UCL / UEL / UECL
 LEAGUES = [
     ("soccer_turkey_super_league", "Süper Lig", "tr"),
     ("soccer_epl", "Premier Lig", "top5"),
@@ -37,7 +36,6 @@ LEAGUES = [
     ("soccer_uefa_europa_conference_league", "UECL", "euro"),
 ]
 
-# Şehir / lig bazlı varsayılan koordinatlar (Open-Meteo hava durumu için)
 LEAGUE_COORDS = {
     "soccer_turkey_super_league": (41.01, 28.97),
     "soccer_epl": (51.51, -0.13),
@@ -53,110 +51,89 @@ LEAGUE_COORDS = {
 }
 
 def http_get_json(url, timeout=15):
-    req = Request(url, headers={"User-Agent": "TotoRadar/1.0"})
+    req = Request(url, headers={"User-Agent": "TotoRadar/2.0"})
     with urlopen(req, timeout=timeout) as resp:
-        headers = dict(resp.info())
-        body = json.loads(resp.read().decode("utf-8"))
-        return body, headers
+        return json.loads(resp.read().decode("utf-8")), dict(resp.info())
 
 def devig_1x2(o1, ox, o2):
-    """Bahisçi marjını (overround) temizleyip saf %100 olasılık üretir."""
-    inv1, invx, inv2 = 1.0 / o1, 1.0 / ox, 1.0 / o2
-    total = inv1 + invx + inv2
-    overround = (total - 1.0) * 100.0
+    i1, ix, i2 = 1.0 / o1, 1.0 / ox, 1.0 / o2
+    tot = i1 + ix + i2
     return (
-        {
-            "1": round(inv1 / total * 100.0, 1),
-            "X": round(invx / total * 100.0, 1),
-            "2": round(inv2 / total * 100.0, 1),
-        },
-        round(overround, 2),
+        {"1": round(i1 / tot * 100, 1), "X": round(ix / tot * 100, 1), "2": round(i2 / tot * 100, 1)},
+        round((tot - 1.0) * 100, 2),
     )
 
 def extract_sharp_odds(event):
-    """Önce Pinnacle, yoksa EU keskin büroların medyanını çeker."""
     books = event.get("bookmakers", [])
     home, away = event["home_team"], event["away_team"]
-    candidates = []
-    pinnacle = None
+    cands, pin = [], None
     for b in books:
         for m in b.get("markets", []):
             if m.get("key") != "h2h":
                 continue
             omap = {o["name"]: float(o["price"]) for o in m.get("outcomes", [])}
             if home in omap and away in omap and "Draw" in omap:
-                triple = (omap[home], omap["Draw"], omap[away])
+                t = (omap[home], omap["Draw"], omap[away])
                 if b.get("key") == "pinnacle":
-                    pinnacle = (b.get("title", "Pinnacle"), triple)
-                candidates.append(triple)
-    if pinnacle:
-        return pinnacle[0], pinnacle[1]
-    if not candidates:
+                    pin = (b.get("title", "Pinnacle"), t)
+                cands.append(t)
+    if pin:
+        return pin
+    if not cands:
         return None, None
-    # Medyan oran
-    candidates_t = list(zip(*candidates))
-    med = tuple(sorted(col)[len(col) // 2] for col in candidates_t)
-    return f"EU Medyan ({len(candidates)} büro)", med
+    cols = list(zip(*cands))
+    return f"EU Medyan ({len(cands)} büro)", tuple(sorted(c)[len(c) // 2] for c in cols)
 
-def fetch_weather_for_coords(lat, lon):
-    """Open-Meteo'dan 7 günlük saatlik hava durumu çeker (0 TL, anahtarsız)."""
+def fetch_weather(lat, lon):
     url = (
         f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
         f"&hourly=temperature_2m,precipitation_probability,wind_speed_10m&timezone=UTC"
     )
     try:
-        data, _ = http_get_json(url, timeout=10)
-        h = data.get("hourly", {})
-        times = h.get("time", [])
+        d, _ = http_get_json(url, timeout=10)
+        h = d.get("hourly", {})
         return {
             t: {
                 "temp_c": round(h["temperature_2m"][i]),
                 "rain_prob": round(h["precipitation_probability"][i]),
                 "wind_kmh": round(h["wind_speed_10m"][i]),
             }
-            for i, t in enumerate(times)
+            for i, t in enumerate(h.get("time", []))
         }
     except Exception:
         return {}
 
-def weather_flag(w):
-    if not w:
-        return "Bilinmiyor"
-    flags = []
-    if w.get("rain_prob", 0) >= 55:
-        flags.append("Yağmur")
-    if w.get("wind_kmh", 0) >= 25:
-        flags.append("Rüzgar")
-    return " + ".join(flags) if flags else "Normal"
-
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     if not ODDS_API_KEY:
-        print("UYARI: ODDS_API_KEY tanımlı değil; mevcut latest.json korunuyor.")
+        print("UYARI: ODDS_API_KEY yok; mevcut latest.json korunuyor.")
         return 0
 
-    history = {}
-    if os.path.exists(HISTORY_PATH):
-        try:
-            history = json.load(open(HISTORY_PATH, encoding="utf-8"))
-        except Exception:
-            history = {}
-
-    public_map = {}
-    if os.path.exists(PUBLIC_PATH):
-        try:
-            public_map = json.load(open(PUBLIC_PATH, encoding="utf-8"))
-        except Exception:
-            public_map = {}
+    history = json.load(open(HISTORY_PATH, encoding="utf-8")) if os.path.exists(HISTORY_PATH) else {}
+    public_map = json.load(open(PUBLIC_PATH, encoding="utf-8")) if os.path.exists(PUBLIC_PATH) else {}
+    injuries_map = json.load(open(INJURIES_PATH, encoding="utf-8")) if os.path.exists(INJURIES_PATH) else {}
 
     now_utc = datetime.now(timezone.utc)
-    horizon_utc = now_utc + timedelta(days=7)
+    horizon = now_utc + timedelta(days=7)
     tsi = timezone(timedelta(hours=3))
 
     matches_out = []
-    credits_rem = None
-    credits_used = None
-    weather_cache = {}
+    credits_rem = credits_used = None
+    w_cache = {}
+    all_profiles = {}
+
+    # 1. Önce yerel liglerin taktik/xG/form profillerini topla (Avrupa kupaları da buradan beslenir)
+    for sk, _, _ in LEAGUES[:8]:
+        try:
+            profs = build_league_profiles(sk, now_utc)
+            all_profiles[sk] = profs
+        except Exception as e:
+            print(f"[TACTICAL ATLA] {sk}: {e}")
+            all_profiles[sk] = {}
+
+    flat_profiles = {}
+    for profs in all_profiles.values():
+        flat_profiles.update(profs)
 
     for sport_key, league_name, grp in LEAGUES:
         url = (
@@ -167,25 +144,22 @@ def main():
             events, headers = http_get_json(url)
             credits_rem = headers.get("x-requests-remaining", credits_rem)
             credits_used = headers.get("x-requests-used", credits_used)
-        except HTTPError as e:
-            print(f"[ATLA] {sport_key}: HTTP {e.code}")
-            continue
-        except URLError as e:
-            print(f"[ATLA] {sport_key}: Ağ hatası ({e.reason})")
+        except (HTTPError, URLError) as e:
+            print(f"[ATLA] {sport_key}: {e}")
             continue
 
-        lat, lon = LEAGUE_COORDS.get(sport_key, (41.01, 28.97))
-        if sport_key not in weather_cache and events:
-            weather_cache[sport_key] = fetch_weather_for_coords(lat, lon)
-        wmap = weather_cache.get(sport_key, {})
+        if sport_key not in w_cache and events:
+            w_cache[sport_key] = fetch_weather(*LEAGUE_COORDS.get(sport_key, (41.01, 28.97)))
+        wmap = w_cache.get(sport_key, {})
+
+        league_pool = all_profiles.get(sport_key) or flat_profiles
 
         for ev in events:
-            ct_str = ev.get("commence_time", "")
             try:
-                ct_utc = datetime.fromisoformat(ct_str.replace("Z", "+00:00"))
+                ct_utc = datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
             except Exception:
                 continue
-            if ct_utc < now_utc - timedelta(hours=2) or ct_utc > horizon_utc:
+            if ct_utc < now_utc - timedelta(hours=2) or ct_utc > horizon:
                 continue
 
             book_name, triple = extract_sharp_odds(ev)
@@ -197,25 +171,56 @@ def main():
             if eid not in history:
                 history[eid] = {"opening_prob": prob_sharp, "first_seen": now_utc.isoformat()}
             open_prob = history[eid]["opening_prob"]
-            delta_pp = {
-                k: round(prob_sharp[k] - open_prob[k], 1) for k in ("1", "X", "2")
-            }
+            delta_pp = {k: round(prob_sharp[k] - open_prob[k], 1) for k in ("1", "X", "2")}
 
-            hour_key = ct_utc.strftime("%Y-%m-%dT%H:00")
-            w_raw = wmap.get(hour_key, {"temp_c": None, "rain_prob": 0, "wind_kmh": 0})
-            w_obj = {**w_raw, "flag": weather_flag(w_raw)}
+            hkey = ct_utc.strftime("%Y-%m-%dT%H:00")
+            w_raw = wmap.get(hkey, {"temp_c": None, "rain_prob": 0, "wind_kmh": 0})
+            flags = []
+            if w_raw.get("rain_prob", 0) >= 55: flags.append("Yağmur")
+            if w_raw.get("wind_kmh", 0) >= 25: flags.append("Rüzgar")
+            w_obj = {**w_raw, "flag": " + ".join(flags) if flags else "Normal"}
 
-            # Spor Toto kamuoyu yüzdesi eşleştirmesi (varsa)
             pub = public_map.get(eid) or public_map.get(f"{ev['home_team']} - {ev['away_team']}")
             edge = None
-            in_toto = False
-            toto_no = None
+            in_toto, toto_no = False, None
             if pub and all(k in pub for k in ("1", "X", "2")):
-                in_toto = True
-                toto_no = pub.get("no")
-                edge = {
-                    k: round(prob_sharp[k] / max(float(pub[k]), 0.5), 2)
-                    for k in ("1", "X", "2")
+                in_toto, toto_no = True, pub.get("no")
+                edge = {k: round(prob_sharp[k] / max(float(pub[k]), 0.5), 2) for k in ("1", "X", "2")}
+
+            # Match Phase 2 Tactical Profiles
+            hk = match_team_key(ev["home_team"], league_pool.keys()) if league_pool else None
+            ak = match_team_key(ev["away_team"], league_pool.keys()) if league_pool else None
+            hp = league_pool[hk] if hk else None
+            ap = league_pool[ak] if ak else None
+
+            tactical = None
+            if hp and ap:
+                h_res = hp.get("arch_residuals", {}).get(ap["archetype"])
+                a_res = ap.get("arch_residuals", {}).get(hp["archetype"])
+                tactical = {
+                    "xg_source": hp["xg_source"],
+                    "home": {
+                        "rank": hp["rank"], "pts": hp["pts"],
+                        "form_all": hp["form_all"], "form_venue": hp["form_h"],
+                        "npxg_pg": hp["npxg_pg"], "npxga_pg": hp["npxga_pg"],
+                        "luck_goals": hp["luck_goals"], "archetype": hp["archetype"],
+                        "styles": hp["styles"], "rest_days": hp["rest_days"],
+                        "matches_14d": hp["matches_14d"],
+                        "stakes_label": hp["stakes_label"], "stakes_score": hp["stakes_score"],
+                        "residual_vs_opp_style": h_res,
+                        "injuries": injuries_map.get(ev["home_team"], [])
+                    },
+                    "away": {
+                        "rank": ap["rank"], "pts": ap["pts"],
+                        "form_all": ap["form_all"], "form_venue": ap["form_a"],
+                        "npxg_pg": ap["npxg_pg"], "npxga_pg": ap["npxga_pg"],
+                        "luck_goals": ap["luck_goals"], "archetype": ap["archetype"],
+                        "styles": ap["styles"], "rest_days": ap["rest_days"],
+                        "matches_14d": ap["matches_14d"],
+                        "stakes_label": ap["stakes_label"], "stakes_score": ap["stakes_score"],
+                        "residual_vs_opp_style": a_res,
+                        "injuries": injuries_map.get(ev["away_team"], [])
+                    }
                 }
 
             matches_out.append({
@@ -237,12 +242,11 @@ def main():
                 "public_pct": {k: pub[k] for k in ("1", "X", "2")} if pub else None,
                 "edge": edge,
                 "weather": w_obj,
+                "tactical": tactical,
                 "notes": ""
             })
 
     matches_out.sort(key=lambda m: (0 if m["in_sportoto"] else 1, m["commence_time"]))
-
-    # Eski geçmiş kayıtlarını temizle (14 günden eski)
     cutoff = (now_utc - timedelta(days=14)).isoformat()
     history = {k: v for k, v in history.items() if v.get("first_seen", "") >= cutoff}
     with open(HISTORY_PATH, "w", encoding="utf-8") as f:
@@ -250,19 +254,18 @@ def main():
 
     payload = {
         "meta": {
-            "version": "1.0.0",
+            "version": "2.0.0",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
-            "source": "The Odds API (eu/h2h) + Open-Meteo",
+            "source": "The Odds API + Open-Meteo + Understat/Football-Data (Faz 2)",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
             "odds_credits_used": int(credits_used) if credits_used is not None else None,
-            "week_label": f"Güncel Program ({len(matches_out)} maç)"
+            "week_label": f"v2.0 · {len(matches_out)} Maç"
         },
         "matches": matches_out
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-
-    print(f"OK: {len(matches_out)} maç güncellendi. Kalan kredi: {credits_rem}")
+    print(f"OK v2: {len(matches_out)} maç (taktik eşleşen: {sum(1 for m in matches_out if m['tactical'])}). Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":
