@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "3.1",
-    "updated_at": "2026-11-29T16:41:35+03:00",
+    "updated_at": "2026-11-29T19:45:21+03:00",
     "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
-    "odds_credits_remaining": 445,
-    "odds_credits_used": 55,
-    "week_label": "109 Aktif Maç",
+    "odds_credits_remaining": 434,
+    "odds_credits_used": 66,
+    "week_label": "98 Aktif Maç",
     "rps_backtest": [
       {
         "league": "Süper Lig",
@@ -83,2154 +83,6 @@
   },
   "matches": [
     {
-      "id": "a846e6934bbb0f1a707bae28d3c52e9b",
-      "league_key": "soccer_netherlands_eredivisie",
-      "league_name": "Eredivisie",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T16:40:00+03:00",
-      "home": "Feyenoord",
-      "away": "Ajax",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.1,
-        "X": 4.36,
-        "2": 3.08
-      },
-      "overround_pct": 3.02,
-      "prob_sharp": {
-        "1": 46.2,
-        "X": 22.3,
-        "2": 31.5
-      },
-      "opening_prob": {
-        "1": 43.7,
-        "X": 23.6,
-        "2": 32.7
-      },
-      "delta_pp": {
-        "1": 2.5,
-        "X": -1.3,
-        "2": -1.2
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 2,
-        "rain_prob": 96,
-        "wind_kmh": 15,
-        "flag": "Yağmur"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 5,
-          "pts": 25,
-          "form_all": "GBBMM",
-          "form_venue": "BGGBM",
-          "npxg_pg": 2.97,
-          "npxga_pg": 1.77,
-          "luck_goals": -0.55,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 41.8,
-            "kontrol": 63.9,
-            "direkt": 69.7,
-            "gecis": 58.6,
-            "blok": 60.4,
-            "durantop": 80.0
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": 0.45,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Luciano Valente",
-              "status": "Kesin Yok",
-              "detail": "Red card (direct)"
-            },
-            {
-              "name": "Jakub Moder",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Jerry St. Juste",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Jordan Bos",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Bart Nieuwkoop",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            }
-          ]
-        },
-        "away": {
-          "rank": 2,
-          "pts": 28,
-          "form_all": "GGGBG",
-          "form_venue": "GGGGB",
-          "npxg_pg": 2.92,
-          "npxga_pg": 1.67,
-          "luck_goals": -2.92,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 47.7,
-            "kontrol": 66.9,
-            "direkt": 64.7,
-            "gecis": 53.5,
-            "blok": 62.4,
-            "durantop": 80.0
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": -0.33,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Anton Gaaei",
-              "status": "Kesin Yok",
-              "detail": "Yellow cards"
-            },
-            {
-              "name": "Jorthy Mokio",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Caio Henrique",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Viktor Tsigankov",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Kasper Dolberg",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 10,
-        "raw_record": "3G - 2B - 5M",
-        "weighted_pct": {
-          "1": 15.0,
-          "X": 27.5,
-          "2": 57.5
-        },
-        "avg_goals": 2.71,
-        "regime_shifted": true,
-        "ref_anomalies": []
-      },
-      "notes": ""
-    },
-    {
-      "id": "dc63586a1b1d938a461d71bf5b36d982",
-      "league_key": "soccer_italy_serie_a",
-      "league_name": "Serie A",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T17:00:00+03:00",
-      "home": "Sassuolo",
-      "away": "Napoli",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 4.93,
-        "X": 4.08,
-        "2": 1.71
-      },
-      "overround_pct": 3.27,
-      "prob_sharp": {
-        "1": 19.6,
-        "X": 23.7,
-        "2": 56.6
-      },
-      "opening_prob": {
-        "1": 20.1,
-        "X": 23.6,
-        "2": 56.4
-      },
-      "delta_pp": {
-        "1": -0.5,
-        "X": 0.1,
-        "2": 0.2
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 9,
-        "rain_prob": 0,
-        "wind_kmh": 4,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 18,
-          "pts": 8,
-          "form_all": "MMMMM",
-          "form_venue": "GBMMM",
-          "npxg_pg": 1.99,
-          "npxga_pg": 2.62,
-          "luck_goals": -7.82,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 42.4,
-            "kontrol": 48.0,
-            "direkt": 74.5,
-            "gecis": 68.4,
-            "blok": 43.6,
-            "durantop": 52.2
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": -0.01,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Jay Idzes",
-              "status": "Kesin Yok",
-              "detail": "Yellow cards"
-            },
-            {
-              "name": "Laurs Skjellerup",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Darryl Bakola",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Vasilije Adzic",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Yeferson Paz",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
-            }
-          ]
-        },
-        "away": {
-          "rank": 8,
-          "pts": 18,
-          "form_all": "BGMBG",
-          "form_venue": "MBMGM",
-          "npxg_pg": 2.46,
-          "npxga_pg": 1.97,
-          "luck_goals": -10.46,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 41.2,
-            "kontrol": 52.9,
-            "direkt": 74.3,
-            "gecis": 66.4,
-            "blok": 50.2,
-            "durantop": 74.4
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": 0.49,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Cyril Ngonge",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Michael Folorunsho",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            },
-            {
-              "name": "Giovanni Di Lorenzo",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Antonio Vergara",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            },
-            {
-              "name": "Alisson Santos",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 8,
-        "raw_record": "0G - 1B - 7M",
-        "weighted_pct": {
-          "1": 0.0,
-          "X": 4.0,
-          "2": 96.0
-        },
-        "avg_goals": 2.52,
-        "regime_shifted": true,
-        "ref_anomalies": []
-      },
-      "notes": ""
-    },
-    {
-      "id": "a370db12aaff183a94f8e9a6acb6d4c9",
-      "league_key": "soccer_france_ligue_one",
-      "league_name": "Ligue 1",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T17:00:00+03:00",
-      "home": "Auxerre",
-      "away": "Marseille",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 4.17,
-        "X": 3.87,
-        "2": 1.89
-      },
-      "overround_pct": 2.73,
-      "prob_sharp": {
-        "1": 23.3,
-        "X": 25.2,
-        "2": 51.5
-      },
-      "opening_prob": {
-        "1": 24.1,
-        "X": 25.4,
-        "2": 50.5
-      },
-      "delta_pp": {
-        "1": -0.8,
-        "X": -0.2,
-        "2": 1.0
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 8,
-        "rain_prob": 8,
-        "wind_kmh": 6,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 15,
-          "pts": 11,
-          "form_all": "GBMMB",
-          "form_venue": "MGGBM",
-          "npxg_pg": 1.7,
-          "npxga_pg": 2.18,
-          "luck_goals": -4.65,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 64.9,
-            "kontrol": 44.5,
-            "direkt": 81.3,
-            "gecis": 75.1,
-            "blok": 41.9,
-            "durantop": 57.0
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": -0.8,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Lamine Sy",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Danny Namaso",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
-            },
-            {
-              "name": "Sekou Fofana",
-              "status": "Kesin Yok",
-              "detail": "Groin"
-            },
-            {
-              "name": "Assane Diousse",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Bryan Okoh",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
-            }
-          ]
-        },
-        "away": {
-          "rank": 5,
-          "pts": 18,
-          "form_all": "GGGGM",
-          "form_venue": "MMGGG",
-          "npxg_pg": 1.96,
-          "npxga_pg": 2.47,
-          "luck_goals": 2.48,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 47.3,
-            "kontrol": 46.6,
-            "direkt": 77.1,
-            "gecis": 70.9,
-            "blok": 46.9,
-            "durantop": 57.0
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
-          "residual_vs_opp_style": 0.04,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Emerson",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Derek Cornelius",
-              "status": "Kesin Yok",
-              "detail": "Hip"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 6,
-        "raw_record": "2G - 0B - 4M",
-        "weighted_pct": {
-          "1": 34.2,
-          "X": 0.0,
-          "2": 65.8
-        },
-        "avg_goals": 2.11,
-        "regime_shifted": false,
-        "ref_anomalies": []
-      },
-      "notes": ""
-    },
-    {
-      "id": "56ea91809ff11d3a67557a21b3371cb9",
-      "league_key": "soccer_epl",
-      "league_name": "Premier Lig",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T17:05:00+03:00",
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.91,
-        "X": 3.53,
-        "2": 2.51
-      },
-      "overround_pct": 2.53,
-      "prob_sharp": {
-        "1": 33.5,
-        "X": 27.6,
-        "2": 38.9
-      },
-      "opening_prob": {
-        "1": 33.5,
-        "X": 28.0,
-        "2": 38.4
-      },
-      "delta_pp": {
-        "1": 0.0,
-        "X": -0.4,
-        "2": 0.5
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 10,
-        "rain_prob": 0,
-        "wind_kmh": 12,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 15,
-          "pts": 11,
-          "form_all": "GGBBB",
-          "form_venue": "MMBGB",
-          "npxg_pg": 1.93,
-          "npxga_pg": 1.8,
-          "luck_goals": -10.18,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 45.7,
-            "kontrol": 51.3,
-            "direkt": 73.0,
-            "gecis": 65.9,
-            "blok": 51.5,
-            "durantop": 78.8
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Joachim Andersen",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Benjamin Lecomte",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            }
-          ]
-        },
-        "away": {
-          "rank": 5,
-          "pts": 18,
-          "form_all": "GGGGG",
-          "form_venue": "MBMGG",
-          "npxg_pg": 2.15,
-          "npxga_pg": 1.47,
-          "luck_goals": -5.62,
-          "archetype": "Yüksek Pres & Set",
-          "styles": {
-            "pres": 62.7,
-            "kontrol": 59.7,
-            "direkt": 68.6,
-            "gecis": 59.3,
-            "blok": 56.6,
-            "durantop": 65.5
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
-          "residual_vs_opp_style": -0.54,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Juanlu Sanchez",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
-            },
-            {
-              "name": "Alex Toth",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 8,
-        "raw_record": "1G - 2B - 5M",
-        "weighted_pct": {
-          "1": 9.8,
-          "X": 19.6,
-          "2": 70.6
-        },
-        "avg_goals": 2.74,
-        "regime_shifted": false,
-        "ref_anomalies": [
-          {
-            "team": "Fulham",
-            "referee": "C Kavanagh",
-            "n": 9,
-            "z": 2.23,
-            "bias": "aleyhine (sert kart)"
-          },
-          {
-            "team": "Bournemouth",
-            "referee": "J Gillett",
-            "n": 9,
-            "z": 2.06,
-            "bias": "aleyhine (sert kart)"
-          }
-        ]
-      },
-      "notes": ""
-    },
-    {
-      "id": "e9c2b74ecaafd494e3b2d8521b52216a",
-      "league_key": "soccer_epl",
-      "league_name": "Premier Lig",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T17:05:00+03:00",
-      "home": "Brighton and Hove Albion",
-      "away": "Newcastle United",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.61,
-        "X": 4.45,
-        "2": 5.45
-      },
-      "overround_pct": 2.93,
-      "prob_sharp": {
-        "1": 60.3,
-        "X": 21.8,
-        "2": 17.8
-      },
-      "opening_prob": {
-        "1": 62.1,
-        "X": 21.7,
-        "2": 16.2
-      },
-      "delta_pp": {
-        "1": -1.8,
-        "X": 0.1,
-        "2": 1.6
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 10,
-        "rain_prob": 0,
-        "wind_kmh": 12,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 2,
-          "pts": 22,
-          "form_all": "GMGGM",
-          "form_venue": "GBGGG",
-          "npxg_pg": 2.37,
-          "npxga_pg": 1.55,
-          "luck_goals": -0.06,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 59.2,
-            "kontrol": 62.5,
-            "direkt": 65.3,
-            "gecis": 55.6,
-            "blok": 56.1,
-            "durantop": 66.7
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": 0.31,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Costinha",
-              "status": "Kesin Yok",
-              "detail": "2nd yellow (Red)"
-            },
-            {
-              "name": "Stefanos Tzimas",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
-            },
-            {
-              "name": "M. Junior Yalcouye",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Zadok Yohanna",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Kaoru Mitoma",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            }
-          ]
-        },
-        "away": {
-          "rank": 13,
-          "pts": 13,
-          "form_all": "MGMBB",
-          "form_venue": "GMMGB",
-          "npxg_pg": 1.58,
-          "npxga_pg": 2.23,
-          "luck_goals": -2.41,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 52.0,
-            "kontrol": 45.0,
-            "direkt": 70.9,
-            "gecis": 66.6,
-            "blok": 44.5,
-            "durantop": 59.4
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": 0.1,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Joelinton",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Ewen Jaouen",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 10,
-        "raw_record": "3G - 4B - 3M",
-        "weighted_pct": {
-          "1": 35.6,
-          "X": 33.2,
-          "2": 31.3
-        },
-        "avg_goals": 2.74,
-        "regime_shifted": false,
-        "ref_anomalies": [
-          {
-            "team": "Brighton and Hove Albion",
-            "referee": "P Tierney",
-            "n": 5,
-            "z": -1.77,
-            "bias": "lehine (düşük kart)"
-          },
-          {
-            "team": "Newcastle United",
-            "referee": "T Robinson",
-            "n": 5,
-            "z": -2.74,
-            "bias": "lehine (düşük kart)"
-          }
-        ]
-      },
-      "notes": ""
-    },
-    {
-      "id": "e12585885a7f135127f276b7f1ecdf89",
-      "league_key": "soccer_epl",
-      "league_name": "Premier Lig",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T17:05:00+03:00",
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.93,
-        "X": 3.71,
-        "2": 4.19
-      },
-      "overround_pct": 2.63,
-      "prob_sharp": {
-        "1": 50.5,
-        "X": 26.3,
-        "2": 23.3
-      },
-      "opening_prob": {
-        "1": 48.2,
-        "X": 25.9,
-        "2": 25.9
-      },
-      "delta_pp": {
-        "1": 2.3,
-        "X": 0.4,
-        "2": -2.6
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 10,
-        "rain_prob": 0,
-        "wind_kmh": 12,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 20,
-          "pts": 7,
-          "form_all": "MMMMM",
-          "form_venue": "MMGMM",
-          "npxg_pg": 1.65,
-          "npxga_pg": 2.66,
-          "luck_goals": -6.1,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 40.8,
-            "kontrol": 40.0,
-            "direkt": 79.6,
-            "gecis": 75.4,
-            "blok": 36.7,
-            "durantop": 47.3
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": -0.69,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Yeremy Pino",
-              "status": "Kesin Yok",
-              "detail": "Yellow cards"
-            },
-            {
-              "name": "Jean-Philippe Mateta",
-              "status": "Kesin Yok",
-              "detail": "Red card (direct)"
-            },
-            {
-              "name": "Ismaila Sarr",
-              "status": "Kesin Yok",
-              "detail": "Groin"
-            },
-            {
-              "name": "Takehiro Tomiyasu",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            },
-            {
-              "name": "Chadi Riad",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            }
-          ]
-        },
-        "away": {
-          "rank": 11,
-          "pts": 14,
-          "form_all": "MBBMG",
-          "form_venue": "GBMMM",
-          "npxg_pg": 1.44,
-          "npxga_pg": 2.29,
-          "luck_goals": -2.87,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 43.8,
-            "kontrol": 42.6,
-            "direkt": 75.4,
-            "gecis": 71.0,
-            "blok": 40.3,
-            "durantop": 53.3
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": -0.19,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Hidemasa Morita",
-              "status": "Kesin Yok",
-              "detail": "Groin"
-            },
-            {
-              "name": "Ilyas Ansah",
-              "status": "Kesin Yok",
-              "detail": "Upper back"
-            },
-            {
-              "name": "Joe Gelhardt",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Tim Iroegbunam",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Matt Targett",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
-            }
-          ]
-        }
-      },
-      "h2h": null,
-      "notes": ""
-    },
-    {
-      "id": "09bb0ba9a9025d64fed410375c0c8f80",
-      "league_key": "soccer_epl",
-      "league_name": "Premier Lig",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T17:05:00+03:00",
-      "home": "Sunderland",
-      "away": "Tottenham Hotspur",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 4.08,
-        "X": 3.47,
-        "2": 2.03
-      },
-      "overround_pct": 2.59,
-      "prob_sharp": {
-        "1": 23.9,
-        "X": 28.1,
-        "2": 48.0
-      },
-      "opening_prob": {
-        "1": 22.9,
-        "X": 28.1,
-        "2": 49.0
-      },
-      "delta_pp": {
-        "1": 1.0,
-        "X": 0.0,
-        "2": -1.0
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 10,
-        "rain_prob": 0,
-        "wind_kmh": 12,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 18,
-          "pts": 9,
-          "form_all": "MBMGB",
-          "form_venue": "GMMBG",
-          "npxg_pg": 1.55,
-          "npxga_pg": 1.87,
-          "luck_goals": -9.08,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 51.5,
-            "kontrol": 47.9,
-            "direkt": 70.2,
-            "gecis": 64.9,
-            "blok": 46.2,
-            "durantop": 50.9
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Granit Xhaka",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            },
-            {
-              "name": "Brian Brobbey",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Habib Diarra",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Daniel Ballard",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Romaine Mundle",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            }
-          ]
-        },
-        "away": {
-          "rank": 10,
-          "pts": 15,
-          "form_all": "GGGMG",
-          "form_venue": "MBBGM",
-          "npxg_pg": 2.15,
-          "npxga_pg": 1.62,
-          "luck_goals": -11.7,
-          "archetype": "Yüksek Pres & Set",
-          "styles": {
-            "pres": 62.0,
-            "kontrol": 58.8,
-            "direkt": 65.8,
-            "gecis": 57.3,
-            "blok": 59.1,
-            "durantop": 95
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": -0.21,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Kevin Danso",
-              "status": "Kesin Yok",
-              "detail": "Not eligible to"
-            },
-            {
-              "name": "Savio",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Mathys Tel",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
-            },
-            {
-              "name": "Wilson Odobert",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Xavi Simons",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 2,
-        "raw_record": "1G - 1B - 0M",
-        "weighted_pct": {
-          "1": 52.3,
-          "X": 47.7,
-          "2": 0.0
-        },
-        "avg_goals": 1.48,
-        "regime_shifted": false,
-        "ref_anomalies": [
-          {
-            "team": "Tottenham Hotspur",
-            "referee": "D England",
-            "n": 7,
-            "z": -1.79,
-            "bias": "lehine (düşük kart)"
-          }
-        ]
-      },
-      "notes": ""
-    },
-    {
-      "id": "2aa9aa95157eb36fed45135c995cdd80",
-      "league_key": "soccer_germany_bundesliga",
-      "league_name": "Bundesliga",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T17:30:00+03:00",
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.71,
-        "X": 3.85,
-        "2": 2.53
-      },
-      "overround_pct": 2.4,
-      "prob_sharp": {
-        "1": 36.0,
-        "X": 25.4,
-        "2": 38.6
-      },
-      "opening_prob": {
-        "1": 37.1,
-        "X": 25.9,
-        "2": 37.0
-      },
-      "delta_pp": {
-        "1": -1.1,
-        "X": -0.5,
-        "2": 1.6
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 3,
-        "rain_prob": 0,
-        "wind_kmh": 13,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 3,
-          "pts": 22,
-          "form_all": "MMGGG",
-          "form_venue": "GGGMG",
-          "npxg_pg": 2.12,
-          "npxga_pg": 1.38,
-          "luck_goals": -0.16,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 47.7,
-            "kontrol": 63.1,
-            "direkt": 64.2,
-            "gecis": 54.5,
-            "blok": 59.0,
-            "durantop": 61.3
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": -0.68,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Karl Steinmann",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            },
-            {
-              "name": "Florent Muslija",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
-            }
-          ]
-        },
-        "away": {
-          "rank": 4,
-          "pts": 21,
-          "form_all": "MGGGG",
-          "form_venue": "MMMGG",
-          "npxg_pg": 2.91,
-          "npxga_pg": 2.44,
-          "luck_goals": 2.93,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 48.4,
-            "kontrol": 60.0,
-            "direkt": 71.4,
-            "gecis": 61.4,
-            "blok": 53.9,
-            "durantop": 72.0
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": -0.6,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Lukas Klostermann",
-              "status": "Kesin Yok",
-              "detail": "Yellow cards"
-            },
-            {
-              "name": "Castello Lukeba",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Viggo Gebel",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Benno Kaltefleiter",
-              "status": "Kesin Yok",
-              "detail": "Knock"
-            },
-            {
-              "name": "F. Assan Ouedraogo",
-              "status": "Kesin Yok",
-              "detail": "Shoulder"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 10,
-        "raw_record": "1G - 3B - 6M",
-        "weighted_pct": {
-          "1": 19.6,
-          "X": 21.4,
-          "2": 58.9
-        },
-        "avg_goals": 3.05,
-        "regime_shifted": false,
-        "ref_anomalies": []
-      },
-      "notes": ""
-    },
-    {
-      "id": "69fc06d019491be2aa1bf69b8f8041e3",
-      "league_key": "soccer_spain_la_liga",
-      "league_name": "La Liga",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T18:15:00+03:00",
-      "home": "Deportivo La Coruña",
-      "away": "Barcelona",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 10.79,
-        "X": 7.24,
-        "2": 1.24
-      },
-      "overround_pct": 3.73,
-      "prob_sharp": {
-        "1": 8.9,
-        "X": 13.3,
-        "2": 77.7
-      },
-      "opening_prob": {
-        "1": 9.4,
-        "X": 13.7,
-        "2": 76.9
-      },
-      "delta_pp": {
-        "1": -0.5,
-        "X": -0.4,
-        "2": 0.8
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 12,
-        "rain_prob": 0,
-        "wind_kmh": 1,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 12,
-          "pts": 15,
-          "form_all": "BMGBM",
-          "form_venue": "GMBBG",
-          "npxg_pg": 1.73,
-          "npxga_pg": 1.91,
-          "luck_goals": -6.44,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 49.3,
-            "kontrol": 48.3,
-            "direkt": 75.8,
-            "gecis": 69.3,
-            "blok": 46.9,
-            "durantop": 67.7
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": -0.43,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Bright Ede",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            },
-            {
-              "name": "Zakaria Eddahchouri",
-              "status": "Kesin Yok",
-              "detail": "Wrist"
-            }
-          ]
-        },
-        "away": {
-          "rank": 1,
-          "pts": 36,
-          "form_all": "GMGGG",
-          "form_venue": "GGGGG",
-          "npxg_pg": 3.2,
-          "npxga_pg": 1.21,
-          "luck_goals": 9.41,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 58.6,
-            "kontrol": 78.6,
-            "direkt": 60.5,
-            "gecis": 45.8,
-            "blok": 73.4,
-            "durantop": 89.2
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": 0.46,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Fermin Lopez",
-              "status": "Kesin Yok",
-              "detail": "Red card (direct)"
-            },
-            {
-              "name": "Andreas Christensen",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            },
-            {
-              "name": "Roony Bardghji",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
-            }
-          ]
-        }
-      },
-      "h2h": null,
-      "notes": ""
-    },
-    {
-      "id": "523fa336e1cf685100957e5e6359fc4c",
-      "league_key": "soccer_netherlands_eredivisie",
-      "league_name": "Eredivisie",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T18:45:00+03:00",
-      "home": "FC Zwolle",
-      "away": "AZ Alkmaar",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 5.94,
-        "X": 4.89,
-        "2": 1.51
-      },
-      "overround_pct": 3.51,
-      "prob_sharp": {
-        "1": 16.3,
-        "X": 19.8,
-        "2": 64.0
-      },
-      "opening_prob": {
-        "1": 16.4,
-        "X": 19.9,
-        "2": 63.7
-      },
-      "delta_pp": {
-        "1": -0.1,
-        "X": -0.1,
-        "2": 0.3
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 2,
-        "rain_prob": 86,
-        "wind_kmh": 15,
-        "flag": "Yağmur"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 11,
-          "pts": 15,
-          "form_all": "GBGBG",
-          "form_venue": "MMMGG",
-          "npxg_pg": 1.83,
-          "npxga_pg": 2.67,
-          "luck_goals": -7.78,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 45.4,
-            "kontrol": 42.9,
-            "direkt": 76.4,
-            "gecis": 71.7,
-            "blok": 41.3,
-            "durantop": 64.6
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": -0.33,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            }
-          ]
-        },
-        "away": {
-          "rank": 4,
-          "pts": 26,
-          "form_all": "BMMGG",
-          "form_venue": "GMBMG",
-          "npxg_pg": 2.58,
-          "npxga_pg": 1.36,
-          "luck_goals": -4.57,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 57.6,
-            "kontrol": 66.4,
-            "direkt": 66.9,
-            "gecis": 55.5,
-            "blok": 65.0,
-            "durantop": 95
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": 0.51,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Kees Smit",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Lewis Schouten",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Lequincio Zeefuik",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Sam De Grand",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            },
-            {
-              "name": "Jeroen Zoet",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 8,
-        "raw_record": "2G - 2B - 4M",
-        "weighted_pct": {
-          "1": 27.1,
-          "X": 29.8,
-          "2": 43.2
-        },
-        "avg_goals": 3.45,
-        "regime_shifted": false,
-        "ref_anomalies": []
-      },
-      "notes": ""
-    },
-    {
-      "id": "84823d7f9d7deb307b17327b31aefa51",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T19:00:00+03:00",
-      "home": "Fenerbahce",
-      "away": "Erzurum BB",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.23,
-        "X": 6.98,
-        "2": 12.13
-      },
-      "overround_pct": 3.87,
-      "prob_sharp": {
-        "1": 78.3,
-        "X": 13.8,
-        "2": 7.9
-      },
-      "opening_prob": {
-        "1": 77.4,
-        "X": 14.4,
-        "2": 8.2
-      },
-      "delta_pp": {
-        "1": 0.9,
-        "X": -0.6,
-        "2": -0.3
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 8,
-        "rain_prob": 68,
-        "wind_kmh": 31,
-        "flag": "Yağmur + Rüzgar"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 6,
-          "pts": 20,
-          "form_all": "GMMGB",
-          "form_venue": "GMGGM",
-          "npxg_pg": 2.59,
-          "npxga_pg": 2.14,
-          "luck_goals": -0.05,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 56.9,
-            "kontrol": 54.5,
-            "direkt": 76.5,
-            "gecis": 67.6,
-            "blok": 52.3,
-            "durantop": 72.2
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": 0.4,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Nathan Ake",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            }
-          ]
-        },
-        "away": {
-          "rank": 13,
-          "pts": 14,
-          "form_all": "GGMMM",
-          "form_venue": "BMBGM",
-          "npxg_pg": 1.41,
-          "npxga_pg": 1.94,
-          "luck_goals": -6.93,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 49.1,
-            "kontrol": 44.1,
-            "direkt": 74.1,
-            "gecis": 69.4,
-            "blok": 43.1,
-            "durantop": 46.7
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": -0.32,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Orhan Ovacikli",
-              "status": "Kesin Yok",
-              "detail": "Groin"
-            },
-            {
-              "name": "Festy Ebosele",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            }
-          ]
-        }
-      },
-      "h2h": null,
-      "notes": ""
-    },
-    {
-      "id": "71c08940a73e9f42d503449f052a1bdf",
-      "league_key": "soccer_france_ligue_one",
-      "league_name": "Ligue 1",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T19:15:00+03:00",
-      "home": "Toulouse",
-      "away": "Rennes",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.27,
-        "X": 3.81,
-        "2": 3.11
-      },
-      "overround_pct": 2.45,
-      "prob_sharp": {
-        "1": 43.0,
-        "X": 25.6,
-        "2": 31.4
-      },
-      "opening_prob": {
-        "1": 43.0,
-        "X": 25.6,
-        "2": 31.4
-      },
-      "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 8,
-        "rain_prob": 0,
-        "wind_kmh": 1,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 12,
-          "pts": 14,
-          "form_all": "GBMGB",
-          "form_venue": "MMGBG",
-          "npxg_pg": 1.91,
-          "npxga_pg": 1.89,
-          "luck_goals": -5.0,
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 65.4,
-            "kontrol": 49.0,
-            "direkt": 77.5,
-            "gecis": 70.3,
-            "blok": 48.2,
-            "durantop": 58.2
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": -0.04,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Aron Doennum",
-              "status": "Kesin Yok",
-              "detail": "2nd yellow (Red)"
-            },
-            {
-              "name": "Mark McKenzie",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            }
-          ]
-        },
-        "away": {
-          "rank": 9,
-          "pts": 17,
-          "form_all": "MGMMB",
-          "form_venue": "GMMMB",
-          "npxg_pg": 2.38,
-          "npxga_pg": 2.19,
-          "luck_goals": -4.18,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 56.1,
-            "kontrol": 55.2,
-            "direkt": 72.0,
-            "gecis": 63.7,
-            "blok": 51.7,
-            "durantop": 75.2
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": 0.47,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Adrien Thomasson",
-              "status": "Kesin Yok",
-              "detail": "Red card (direct)"
-            },
-            {
-              "name": "Brice Samba",
-              "status": "Kesin Yok",
-              "detail": "Yellow cards"
-            },
-            {
-              "name": "Valentin Rongier",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 8,
-        "raw_record": "4G - 2B - 2M",
-        "weighted_pct": {
-          "1": 45.7,
-          "X": 27.5,
-          "2": 26.8
-        },
-        "avg_goals": 2.43,
-        "regime_shifted": false,
-        "ref_anomalies": []
-      },
-      "notes": ""
-    },
-    {
-      "id": "d20ede55e54ed7b55fdc36ca373727c0",
-      "league_key": "soccer_epl",
-      "league_name": "Premier Lig",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T19:30:00+03:00",
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.01,
-        "X": 3.72,
-        "2": 3.85
-      },
-      "overround_pct": 2.61,
-      "prob_sharp": {
-        "1": 48.5,
-        "X": 26.2,
-        "2": 25.3
-      },
-      "opening_prob": {
-        "1": 48.8,
-        "X": 25.7,
-        "2": 25.5
-      },
-      "delta_pp": {
-        "1": -0.3,
-        "X": 0.5,
-        "2": -0.2
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 10,
-        "rain_prob": 0,
-        "wind_kmh": 11,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 1,
-          "pts": 28,
-          "form_all": "GGGGB",
-          "form_venue": "GGGGG",
-          "npxg_pg": 2.0,
-          "npxga_pg": 1.34,
-          "luck_goals": -5.04,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 44.6,
-            "kontrol": 58.1,
-            "direkt": 69.2,
-            "gecis": 60.4,
-            "blok": 55.2,
-            "durantop": 71.5
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "residual_vs_opp_style": -0.47,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "David Raya",
-              "status": "Kesin Yok",
-              "detail": "Shoulder"
-            },
-            {
-              "name": "Martin Zubimendi",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            },
-            {
-              "name": "Bukayo Saka",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
-            }
-          ]
-        },
-        "away": {
-          "rank": 19,
-          "pts": 8,
-          "form_all": "BMMBM",
-          "form_venue": "BBBMM",
-          "npxg_pg": 2.42,
-          "npxga_pg": 2.19,
-          "luck_goals": -12.59,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 53.1,
-            "kontrol": 61.1,
-            "direkt": 62.5,
-            "gecis": 53.8,
-            "blok": 57.4,
-            "durantop": 82.4
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": -0.45,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Mateo Kovacic",
-              "status": "Kesin Yok",
-              "detail": "Red card (direct)"
-            },
-            {
-              "name": "Antoine Semenyo",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 10,
-        "raw_record": "6G - 1B - 3M",
-        "weighted_pct": {
-          "1": 53.7,
-          "X": 17.0,
-          "2": 29.3
-        },
-        "avg_goals": 2.87,
-        "regime_shifted": true,
-        "ref_anomalies": [
-          {
-            "team": "Arsenal",
-            "referee": "J Gillett",
-            "n": 11,
-            "z": -2.03,
-            "bias": "lehine (düşük kart)"
-          },
-          {
-            "team": "Manchester City",
-            "referee": "A Taylor",
-            "n": 21,
-            "z": 3.19,
-            "bias": "aleyhine (sert kart)"
-          }
-        ]
-      },
-      "notes": ""
-    },
-    {
-      "id": "98dc79e39433bb4c59bf9753e35a5cdf",
-      "league_key": "soccer_germany_bundesliga",
-      "league_name": "Bundesliga",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-11-29T19:30:00+03:00",
-      "home": "TSG Hoffenheim",
-      "away": "Augsburg",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.87,
-        "X": 4.57,
-        "2": 3.66
-      },
-      "overround_pct": 2.68,
-      "prob_sharp": {
-        "1": 52.1,
-        "X": 21.3,
-        "2": 26.6
-      },
-      "opening_prob": {
-        "1": 52.1,
-        "X": 21.2,
-        "2": 26.6
-      },
-      "delta_pp": {
-        "1": 0.0,
-        "X": 0.1,
-        "2": 0.0
-      },
-      "public_pct": null,
-      "edge": null,
-      "weather": {
-        "temp_c": 3,
-        "rain_prob": 29,
-        "wind_kmh": 12,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": {
-          "rank": 11,
-          "pts": 12,
-          "form_all": "GGMGM",
-          "form_venue": "MGMGG",
-          "npxg_pg": 2.33,
-          "npxga_pg": 2.02,
-          "luck_goals": -7.29,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 56.3,
-            "kontrol": 56.0,
-            "direkt": 66.2,
-            "gecis": 58.7,
-            "blok": 53.5,
-            "durantop": 80.0
-          },
-          "rest_days": 8,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": 0.86,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Ozan Kabak",
-              "status": "Kesin Yok",
-              "detail": "Red card (direct)"
-            },
-            {
-              "name": "Nathan De Cat",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Robin Hranac",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            },
-            {
-              "name": "Valentin Gendrey",
-              "status": "Kesin Yok",
-              "detail": "Lower leg"
-            },
-            {
-              "name": "Albian Hajdari",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            }
-          ]
-        },
-        "away": {
-          "rank": 10,
-          "pts": 12,
-          "form_all": "MBMMG",
-          "form_venue": "GMMM",
-          "npxg_pg": 2.75,
-          "npxga_pg": 2.55,
-          "luck_goals": -4.52,
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 41.3,
-            "kontrol": 52.8,
-            "direkt": 76.3,
-            "gecis": 68.0,
-            "blok": 51.0,
-            "durantop": 66.7
-          },
-          "rest_days": 7,
-          "matches_14d": 1,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "residual_vs_opp_style": 0.16,
-          "injuries": [
-            {
-              "name": "Name",
-              "status": "Kesin Yok",
-              "detail": "Info"
-            },
-            {
-              "name": "Manuel Baum",
-              "status": "Kesin Yok",
-              "detail": "Red card (direct)"
-            },
-            {
-              "name": "Kristijan Jakic",
-              "status": "Kesin Yok",
-              "detail": "Yellow cards"
-            },
-            {
-              "name": "Jeffrey Gouweleeuw",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Han-Noah Massengo",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            },
-            {
-              "name": "Kristijan Jakic",
-              "status": "Kesin Yok",
-              "detail": "Knee"
-            }
-          ]
-        }
-      },
-      "h2h": {
-        "n_matches": 10,
-        "raw_record": "5G - 4B - 1M",
-        "weighted_pct": {
-          "1": 40.4,
-          "X": 53.1,
-          "2": 6.5
-        },
-        "avg_goals": 2.56,
-        "regime_shifted": false,
-        "ref_anomalies": []
-      },
-      "notes": ""
-    },
-    {
       "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
       "league_key": "soccer_italy_serie_a",
       "league_name": "Serie A",
@@ -2242,15 +94,15 @@
       "away": "Monza",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.23,
-        "X": 7.46,
-        "2": 11.83
+        "1": 1.24,
+        "X": 7.15,
+        "2": 12.25
       },
-      "overround_pct": 3.16,
+      "overround_pct": 2.79,
       "prob_sharp": {
-        "1": 78.8,
-        "X": 13.0,
-        "2": 8.2
+        "1": 78.5,
+        "X": 13.6,
+        "2": 7.9
       },
       "opening_prob": {
         "1": 78.2,
@@ -2258,16 +110,16 @@
         "2": 8.5
       },
       "delta_pp": {
-        "1": 0.6,
-        "X": -0.3,
-        "2": -0.3
+        "1": 0.3,
+        "X": 0.3,
+        "2": -0.6
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 6,
         "rain_prob": 0,
-        "wind_kmh": 2,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -2384,15 +236,15 @@
       "away": "Villarreal",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.59,
-        "X": 3.49,
-        "2": 2.84
+        "1": 2.6,
+        "X": 3.41,
+        "2": 2.89
       },
-      "overround_pct": 2.47,
+      "overround_pct": 2.39,
       "prob_sharp": {
-        "1": 37.7,
-        "X": 28.0,
-        "2": 34.4
+        "1": 37.6,
+        "X": 28.6,
+        "2": 33.8
       },
       "opening_prob": {
         "1": 35.5,
@@ -2400,14 +252,14 @@
         "2": 36.8
       },
       "delta_pp": {
-        "1": 2.2,
-        "X": 0.3,
-        "2": -2.4
+        "1": 2.1,
+        "X": 0.9,
+        "2": -3.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 11,
+        "temp_c": 10,
         "rain_prob": 0,
         "wind_kmh": 1,
         "flag": "Normal"
@@ -2551,15 +403,15 @@
       "away": "Estoril",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.77,
-        "X": 3.93,
-        "2": 4.7
+        "1": 1.81,
+        "X": 3.86,
+        "2": 4.53
       },
-      "overround_pct": 3.22,
+      "overround_pct": 3.23,
       "prob_sharp": {
-        "1": 54.7,
-        "X": 24.7,
-        "2": 20.6
+        "1": 53.5,
+        "X": 25.1,
+        "2": 21.4
       },
       "opening_prob": {
         "1": 54.7,
@@ -2567,9 +419,9 @@
         "2": 20.7
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": -0.1
+        "1": -1.2,
+        "X": 0.4,
+        "2": 0.7
       },
       "public_pct": null,
       "edge": null,
@@ -2703,15 +555,15 @@
       "away": "Bayer Leverkusen",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.15,
-        "X": 4.05,
-        "2": 3.2
+        "1": 2.1,
+        "X": 4.11,
+        "2": 3.26
       },
-      "overround_pct": 2.45,
+      "overround_pct": 2.62,
       "prob_sharp": {
-        "1": 45.4,
-        "X": 24.1,
-        "2": 30.5
+        "1": 46.4,
+        "X": 23.7,
+        "2": 29.9
       },
       "opening_prob": {
         "1": 45.6,
@@ -2719,16 +571,16 @@
         "2": 30.6
       },
       "delta_pp": {
-        "1": -0.2,
-        "X": 0.3,
-        "2": -0.1
+        "1": 0.8,
+        "X": -0.1,
+        "2": -0.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 3,
-        "rain_prob": 78,
-        "wind_kmh": 11,
+        "rain_prob": 88,
+        "wind_kmh": 10,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -2855,15 +707,15 @@
       "away": "FC Twente Enschede",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.84,
-        "X": 4.22,
-        "2": 1.87
+        "1": 3.86,
+        "X": 4.26,
+        "2": 1.85
       },
-      "overround_pct": 3.21,
+      "overround_pct": 3.43,
       "prob_sharp": {
-        "1": 25.2,
-        "X": 23.0,
-        "2": 51.8
+        "1": 25.0,
+        "X": 22.7,
+        "2": 52.3
       },
       "opening_prob": {
         "1": 24.8,
@@ -2871,16 +723,16 @@
         "2": 52.6
       },
       "delta_pp": {
-        "1": 0.4,
-        "X": 0.4,
-        "2": -0.8
+        "1": 0.2,
+        "X": 0.1,
+        "2": -0.3
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 3,
         "rain_prob": 0,
-        "wind_kmh": 10,
+        "wind_kmh": 11,
         "flag": "Normal"
       },
       "tactical": {
@@ -3018,14 +870,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.96,
-        "X": 3.55,
-        "2": 4.25
+        "X": 3.56,
+        "2": 4.23
       },
-      "overround_pct": 2.72,
+      "overround_pct": 2.75,
       "prob_sharp": {
         "1": 49.7,
-        "X": 27.4,
-        "2": 22.9
+        "X": 27.3,
+        "2": 23.0
       },
       "opening_prob": {
         "1": 49.5,
@@ -3034,8 +886,8 @@
       },
       "delta_pp": {
         "1": 0.2,
-        "X": -0.1,
-        "2": 0.0
+        "X": -0.2,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
@@ -3174,15 +1026,15 @@
       "away": "AS Monaco",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.31,
+        "1": 2.33,
         "X": 3.53,
-        "2": 3.23
+        "2": 3.2
       },
-      "overround_pct": 2.58,
+      "overround_pct": 2.5,
       "prob_sharp": {
-        "1": 42.2,
+        "1": 41.9,
         "X": 27.6,
-        "2": 30.2
+        "2": 30.5
       },
       "opening_prob": {
         "1": 42.6,
@@ -3190,14 +1042,14 @@
         "2": 30.3
       },
       "delta_pp": {
-        "1": -0.4,
+        "1": -0.7,
         "X": 0.4,
-        "2": -0.1
+        "2": 0.2
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
+        "temp_c": 7,
         "rain_prob": 0,
         "wind_kmh": 3,
         "flag": "Normal"
@@ -3341,15 +1193,15 @@
       "away": "Sevilla",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.16,
-        "X": 3.65,
-        "2": 3.46
+        "1": 2.17,
+        "X": 3.64,
+        "2": 3.44
       },
-      "overround_pct": 2.6,
+      "overround_pct": 2.63,
       "prob_sharp": {
-        "1": 45.1,
-        "X": 26.7,
-        "2": 28.2
+        "1": 44.9,
+        "X": 26.8,
+        "2": 28.3
       },
       "opening_prob": {
         "1": 45.0,
@@ -3357,16 +1209,16 @@
         "2": 28.2
       },
       "delta_pp": {
-        "1": 0.1,
-        "X": -0.1,
-        "2": 0.0
+        "1": -0.1,
+        "X": 0.0,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 10,
         "rain_prob": 0,
-        "wind_kmh": 2,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -3498,15 +1350,15 @@
       "away": "Sporting Lisbon",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.93,
+        "1": 1.96,
         "X": 3.38,
-        "2": 4.56
+        "2": 4.42
       },
-      "overround_pct": 3.33,
+      "overround_pct": 3.23,
       "prob_sharp": {
-        "1": 50.1,
-        "X": 28.6,
-        "2": 21.2
+        "1": 49.4,
+        "X": 28.7,
+        "2": 21.9
       },
       "opening_prob": {
         "1": 49.9,
@@ -3514,9 +1366,9 @@
         "2": 21.4
       },
       "delta_pp": {
-        "1": 0.2,
-        "X": -0.1,
-        "2": -0.2
+        "1": -0.5,
+        "X": 0.0,
+        "2": 0.5
       },
       "public_pct": null,
       "edge": null,
@@ -3640,15 +1492,15 @@
       "away": "Trabzonspor",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.34,
-        "X": 3.93,
-        "2": 2.02
+        "1": 3.38,
+        "X": 3.98,
+        "2": 2.04
       },
-      "overround_pct": 4.89,
+      "overround_pct": 3.73,
       "prob_sharp": {
         "1": 28.5,
-        "X": 24.3,
-        "2": 47.2
+        "X": 24.2,
+        "2": 47.3
       },
       "opening_prob": {
         "1": 28.5,
@@ -3657,15 +1509,15 @@
       },
       "delta_pp": {
         "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "X": -0.1,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 7,
+        "temp_c": 6,
         "rain_prob": 45,
-        "wind_kmh": 29,
+        "wind_kmh": 28,
         "flag": "Rüzgar"
       },
       "tactical": {
@@ -3792,13 +1644,13 @@
       "away": "Atalanta BC",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.2,
-        "X": 3.94,
+        "1": 4.22,
+        "X": 3.95,
         "2": 1.85
       },
-      "overround_pct": 3.24,
+      "overround_pct": 3.07,
       "prob_sharp": {
-        "1": 23.1,
+        "1": 23.0,
         "X": 24.6,
         "2": 52.4
       },
@@ -3808,16 +1660,16 @@
         "2": 52.4
       },
       "delta_pp": {
-        "1": 0.0,
+        "1": -0.1,
         "X": 0.0,
         "2": 0.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
+        "temp_c": 6,
         "rain_prob": 0,
-        "wind_kmh": 2,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -3962,9 +1814,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 7,
+        "temp_c": 6,
         "rain_prob": 45,
-        "wind_kmh": 28,
+        "wind_kmh": 26,
         "flag": "Rüzgar"
       },
       "tactical": {
@@ -4092,13 +1944,13 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 5.08,
-        "X": 3.92,
+        "X": 3.93,
         "2": 1.72
       },
-      "overround_pct": 3.33,
+      "overround_pct": 3.27,
       "prob_sharp": {
-        "1": 19.0,
-        "X": 24.7,
+        "1": 19.1,
+        "X": 24.6,
         "2": 56.3
       },
       "opening_prob": {
@@ -4107,8 +1959,8 @@
         "2": 56.3
       },
       "delta_pp": {
-        "1": -0.1,
-        "X": 0.1,
+        "1": 0.0,
+        "X": 0.0,
         "2": 0.0
       },
       "public_pct": null,
@@ -4421,14 +2273,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.17,
-        "X": 7.88,
-        "2": 13.33
+        "X": 8.0,
+        "2": 13.61
       },
-      "overround_pct": 5.66,
+      "overround_pct": 5.32,
       "prob_sharp": {
-        "1": 80.9,
-        "X": 12.0,
-        "2": 7.1
+        "1": 81.2,
+        "X": 11.9,
+        "2": 7.0
       },
       "opening_prob": {
         "1": 80.9,
@@ -4436,16 +2288,16 @@
         "2": 7.1
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.3,
+        "X": -0.1,
+        "2": -0.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 12,
+        "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -4580,9 +2432,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 12,
+        "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -4718,9 +2570,9 @@
       "edge": null,
       "weather": {
         "temp_c": 12,
-        "rain_prob": 56,
+        "rain_prob": 33,
         "wind_kmh": 21,
-        "flag": "Yağmur"
+        "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
@@ -4848,9 +2700,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 10,
+        "temp_c": 9,
         "rain_prob": 0,
-        "wind_kmh": 1,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -4972,15 +2824,15 @@
       "away": "Crystal Palace",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.65,
-        "X": 4.29,
-        "2": 4.69
+        "1": 1.58,
+        "X": 4.45,
+        "2": 5.14
       },
-      "overround_pct": 5.24,
+      "overround_pct": 5.22,
       "prob_sharp": {
-        "1": 57.6,
-        "X": 22.1,
-        "2": 20.3
+        "1": 60.2,
+        "X": 21.4,
+        "2": 18.5
       },
       "opening_prob": {
         "1": 57.6,
@@ -4988,15 +2840,15 @@
         "2": 20.3
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.6,
+        "X": -0.7,
+        "2": -1.8
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 45,
+        "rain_prob": 29,
         "wind_kmh": 13,
         "flag": "Normal"
       },
@@ -5154,15 +3006,15 @@
       "away": "Nottingham Forest",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.15,
-        "X": 3.63,
-        "2": 1.88
+        "1": 4.0,
+        "X": 3.58,
+        "2": 1.93
       },
-      "overround_pct": 4.84,
+      "overround_pct": 4.75,
       "prob_sharp": {
-        "1": 23.0,
-        "X": 26.3,
-        "2": 50.7
+        "1": 23.9,
+        "X": 26.7,
+        "2": 49.5
       },
       "opening_prob": {
         "1": 23.0,
@@ -5170,15 +3022,15 @@
         "2": 50.7
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.9,
+        "X": 0.4,
+        "2": -1.2
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 45,
+        "rain_prob": 29,
         "wind_kmh": 13,
         "flag": "Normal"
       },
@@ -5319,7 +3171,7 @@
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 45,
+        "rain_prob": 29,
         "wind_kmh": 13,
         "flag": "Normal"
       },
@@ -5402,22 +3254,22 @@
         }
       },
       "h2h": {
-        "n_matches": 7,
-        "raw_record": "3G - 3B - 1M",
+        "n_matches": 6,
+        "raw_record": "6G - 0B - 0M",
         "weighted_pct": {
-          "1": 10.4,
-          "X": 62.2,
-          "2": 27.4
+          "1": 100.0,
+          "X": 0.0,
+          "2": 0.0
         },
-        "avg_goals": 2.6,
+        "avg_goals": 3.23,
         "regime_shifted": true,
         "ref_anomalies": [
           {
             "team": "Manchester City",
-            "referee": "A Taylor",
-            "n": 21,
-            "z": 3.19,
-            "bias": "aleyhine (sert kart)"
+            "referee": "S Hooper",
+            "n": 13,
+            "z": -3.37,
+            "bias": "lehine (düşük kart)"
           },
           {
             "team": "Leeds United",
@@ -5442,15 +3294,15 @@
       "away": "Sunderland",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.37,
-        "X": 5.16,
-        "2": 7.51
+        "1": 1.34,
+        "X": 5.33,
+        "2": 8.38
       },
-      "overround_pct": 5.69,
+      "overround_pct": 5.32,
       "prob_sharp": {
-        "1": 69.1,
-        "X": 18.3,
-        "2": 12.6
+        "1": 70.9,
+        "X": 17.8,
+        "2": 11.3
       },
       "opening_prob": {
         "1": 69.1,
@@ -5458,15 +3310,15 @@
         "2": 12.6
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.8,
+        "X": -0.5,
+        "2": -1.3
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 45,
+        "rain_prob": 29,
         "wind_kmh": 13,
         "flag": "Normal"
       },
@@ -5617,15 +3469,15 @@
       "away": "Arsenal",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.04,
-        "X": 3.7,
+        "1": 3.99,
+        "X": 3.72,
         "2": 1.88
       },
-      "overround_pct": 4.97,
+      "overround_pct": 5.14,
       "prob_sharp": {
-        "1": 23.6,
-        "X": 25.7,
-        "2": 50.7
+        "1": 23.8,
+        "X": 25.6,
+        "2": 50.6
       },
       "opening_prob": {
         "1": 23.4,
@@ -5633,15 +3485,15 @@
         "2": 51.0
       },
       "delta_pp": {
-        "1": 0.2,
-        "X": 0.1,
-        "2": -0.3
+        "1": 0.4,
+        "X": 0.0,
+        "2": -0.4
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 43,
+        "rain_prob": 21,
         "wind_kmh": 14,
         "flag": "Normal"
       },
@@ -5790,14 +3642,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.96,
-        "X": 3.7,
-        "2": 3.72
+        "X": 3.71,
+        "2": 3.71
       },
       "overround_pct": 4.93,
       "prob_sharp": {
         "1": 48.6,
-        "X": 25.8,
-        "2": 25.6
+        "X": 25.7,
+        "2": 25.7
       },
       "opening_prob": {
         "1": 48.6,
@@ -5806,14 +3658,14 @@
       },
       "delta_pp": {
         "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "X": -0.1,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 43,
+        "rain_prob": 21,
         "wind_kmh": 14,
         "flag": "Normal"
       },
@@ -5936,15 +3788,15 @@
       "away": "Brighton and Hove Albion",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.46,
-        "X": 3.6,
-        "2": 2.75
+        "1": 2.22,
+        "X": 3.56,
+        "2": 3.16
       },
-      "overround_pct": 4.79,
+      "overround_pct": 4.78,
       "prob_sharp": {
-        "1": 38.8,
-        "X": 26.5,
-        "2": 34.7
+        "1": 43.0,
+        "X": 26.8,
+        "2": 30.2
       },
       "opening_prob": {
         "1": 38.8,
@@ -5952,15 +3804,15 @@
         "2": 34.7
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 4.2,
+        "X": 0.3,
+        "2": -4.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 43,
+        "rain_prob": 21,
         "wind_kmh": 14,
         "flag": "Normal"
       },
@@ -6127,7 +3979,7 @@
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 43,
+        "rain_prob": 21,
         "wind_kmh": 14,
         "flag": "Normal"
       },
@@ -6216,13 +4068,13 @@
       },
       "h2h": {
         "n_matches": 10,
-        "raw_record": "5G - 2B - 3M",
+        "raw_record": "1G - 2B - 7M",
         "weighted_pct": {
-          "1": 59.2,
-          "X": 9.9,
-          "2": 30.9
+          "1": 17.4,
+          "X": 17.2,
+          "2": 65.4
         },
-        "avg_goals": 2.63,
+        "avg_goals": 3.29,
         "regime_shifted": false,
         "ref_anomalies": [
           {
@@ -6234,10 +4086,10 @@
           },
           {
             "team": "Manchester United",
-            "referee": "A Taylor",
-            "n": 21,
-            "z": 3.19,
-            "bias": "aleyhine (sert kart)"
+            "referee": "S Hooper",
+            "n": 13,
+            "z": -3.37,
+            "bias": "lehine (düşük kart)"
           }
         ]
       },
@@ -6278,7 +4130,7 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 9,
+        "temp_c": 7,
         "rain_prob": 0,
         "wind_kmh": 2,
         "flag": "Normal"
@@ -6412,15 +4264,15 @@
       "away": "Fulham",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.85,
-        "X": 3.76,
-        "2": 4.11
+        "1": 1.81,
+        "X": 3.82,
+        "2": 4.27
       },
-      "overround_pct": 4.98,
+      "overround_pct": 4.85,
       "prob_sharp": {
-        "1": 51.5,
-        "X": 25.3,
-        "2": 23.2
+        "1": 52.7,
+        "X": 25.0,
+        "2": 22.3
       },
       "opening_prob": {
         "1": 51.5,
@@ -6428,9 +4280,9 @@
         "2": 23.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.2,
+        "X": -0.3,
+        "2": -0.9
       },
       "public_pct": null,
       "edge": null,
@@ -6892,7 +4744,7 @@
       "edge": null,
       "weather": {
         "temp_c": 0,
-        "rain_prob": 0,
+        "rain_prob": 1,
         "wind_kmh": 8,
         "flag": "Normal"
       },
@@ -7171,11 +5023,11 @@
       "away": "Paris Saint Germain",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 5.53,
+        "1": 5.54,
         "X": 4.83,
         "2": 1.5
       },
-      "overround_pct": 5.45,
+      "overround_pct": 5.42,
       "prob_sharp": {
         "1": 17.1,
         "X": 19.6,
@@ -7463,7 +5315,7 @@
       "commence_time": "2026-12-04T23:15:00+03:00",
       "home": "Sporting Lisbon",
       "away": "CS Maritimo",
-      "sharp_book": "EU Medyan (8 büro)",
+      "sharp_book": "EU Medyan (9 büro)",
       "odds": {
         "1": 1.11,
         "X": 7.0,
@@ -8481,15 +6333,15 @@
       "away": "Hamburger SV",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.52,
+        "1": 2.55,
         "X": 3.51,
-        "2": 2.74
+        "2": 2.7
       },
-      "overround_pct": 4.67,
+      "overround_pct": 4.74,
       "prob_sharp": {
-        "1": 37.9,
+        "1": 37.4,
         "X": 27.2,
-        "2": 34.9
+        "2": 35.4
       },
       "opening_prob": {
         "1": 37.9,
@@ -8497,9 +6349,9 @@
         "2": 34.9
       },
       "delta_pp": {
-        "1": 0.0,
+        "1": -0.5,
         "X": 0.0,
-        "2": 0.0
+        "2": 0.5
       },
       "public_pct": null,
       "edge": null,
@@ -8648,15 +6500,15 @@
       "away": "TSG Hoffenheim",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.15,
-        "X": 3.79,
-        "2": 3.13
+        "1": 2.03,
+        "X": 3.92,
+        "2": 3.31
       },
-      "overround_pct": 4.85,
+      "overround_pct": 4.98,
       "prob_sharp": {
-        "1": 44.4,
-        "X": 25.2,
-        "2": 30.5
+        "1": 46.9,
+        "X": 24.3,
+        "2": 28.8
       },
       "opening_prob": {
         "1": 44.4,
@@ -8664,9 +6516,9 @@
         "2": 30.5
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.5,
+        "X": -0.9,
+        "2": -1.7
       },
       "public_pct": null,
       "edge": null,
@@ -8940,17 +6792,17 @@
       "commence_time": "2026-12-05T18:30:00+03:00",
       "home": "Willem II",
       "away": "Feyenoord",
-      "sharp_book": "EU Medyan (16 büro)",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 13.0,
-        "X": 7.5,
-        "2": 1.15
+        "1": 11.03,
+        "X": 7.63,
+        "2": 1.2
       },
-      "overround_pct": 7.98,
+      "overround_pct": 5.51,
       "prob_sharp": {
-        "1": 7.1,
-        "X": 12.3,
-        "2": 80.5
+        "1": 8.6,
+        "X": 12.4,
+        "2": 79.0
       },
       "opening_prob": {
         "1": 7.1,
@@ -8958,9 +6810,9 @@
         "2": 80.5
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.5,
+        "X": 0.1,
+        "2": -1.5
       },
       "public_pct": null,
       "edge": null,
@@ -9244,17 +7096,17 @@
       "commence_time": "2026-12-05T19:00:00+03:00",
       "home": "Basaksehir",
       "away": "Fenerbahce",
-      "sharp_book": "EU Medyan (15 büro)",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.6,
-        "X": 3.78,
-        "2": 1.85
+        "1": 3.38,
+        "X": 4.06,
+        "2": 1.93
       },
-      "overround_pct": 8.29,
+      "overround_pct": 6.03,
       "prob_sharp": {
-        "1": 25.7,
-        "X": 24.4,
-        "2": 49.9
+        "1": 27.9,
+        "X": 23.2,
+        "2": 48.9
       },
       "opening_prob": {
         "1": 25.7,
@@ -9262,9 +7114,9 @@
         "2": 49.9
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.2,
+        "X": -1.2,
+        "2": -1.0
       },
       "public_pct": null,
       "edge": null,
@@ -9290,15 +7142,15 @@
       "away": "Auxerre",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.59,
-        "X": 4.11,
-        "2": 5.56
+        "1": 1.58,
+        "X": 4.12,
+        "2": 5.62
       },
-      "overround_pct": 5.21,
+      "overround_pct": 5.36,
       "prob_sharp": {
-        "1": 59.8,
-        "X": 23.1,
-        "2": 17.1
+        "1": 60.1,
+        "X": 23.0,
+        "2": 16.9
       },
       "opening_prob": {
         "1": 61.4,
@@ -9306,9 +7158,9 @@
         "2": 16.0
       },
       "delta_pp": {
-        "1": -1.6,
-        "X": 0.5,
-        "2": 1.1
+        "1": -1.3,
+        "X": 0.4,
+        "2": 0.9
       },
       "public_pct": null,
       "edge": null,
@@ -10048,17 +7900,17 @@
       "commence_time": "2026-12-05T21:00:00+03:00",
       "home": "Santa Clara",
       "away": "FC Porto",
-      "sharp_book": "EU Medyan (9 büro)",
+      "sharp_book": "EU Medyan (10 büro)",
       "odds": {
-        "1": 6.94,
-        "X": 3.85,
+        "1": 7.0,
+        "X": 3.9,
         "2": 1.41
       },
-      "overround_pct": 11.31,
+      "overround_pct": 10.85,
       "prob_sharp": {
         "1": 12.9,
-        "X": 23.3,
-        "2": 63.7
+        "X": 23.1,
+        "2": 64.0
       },
       "opening_prob": {
         "1": 12.9,
@@ -10067,8 +7919,8 @@
       },
       "delta_pp": {
         "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "X": -0.2,
+        "2": 0.3
       },
       "public_pct": null,
       "edge": null,
@@ -10210,17 +8062,17 @@
       "commence_time": "2026-12-05T22:00:00+03:00",
       "home": "AZ Alkmaar",
       "away": "PSV Eindhoven",
-      "sharp_book": "EU Medyan (16 büro)",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.0,
-        "X": 3.99,
-        "2": 2.03
+        "1": 2.8,
+        "X": 3.92,
+        "2": 2.24
       },
-      "overround_pct": 7.66,
+      "overround_pct": 5.87,
       "prob_sharp": {
-        "1": 31.0,
-        "X": 23.3,
-        "2": 45.8
+        "1": 33.7,
+        "X": 24.1,
+        "2": 42.2
       },
       "opening_prob": {
         "1": 31.0,
@@ -10228,9 +8080,9 @@
         "2": 45.8
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.7,
+        "X": 0.8,
+        "2": -3.6
       },
       "public_pct": null,
       "edge": null,
@@ -10936,7 +8788,18 @@
           ]
         }
       },
-      "h2h": null,
+      "h2h": {
+        "n_matches": 1,
+        "raw_record": "1G - 0B - 0M",
+        "weighted_pct": {
+          "1": 100.0,
+          "X": 0.0,
+          "2": 0.0
+        },
+        "avg_goals": 4.0,
+        "regime_shifted": false,
+        "ref_anomalies": []
+      },
       "notes": ""
     },
     {
@@ -11253,17 +9116,17 @@
       "commence_time": "2026-12-05T23:00:00+03:00",
       "home": "Fortuna Sittard",
       "away": "FC Zwolle",
-      "sharp_book": "EU Medyan (16 büro)",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.01,
-        "X": 3.58,
-        "2": 3.3
+        "1": 2.15,
+        "X": 3.54,
+        "2": 3.21
       },
-      "overround_pct": 7.99,
+      "overround_pct": 5.91,
       "prob_sharp": {
-        "1": 46.1,
-        "X": 25.9,
-        "2": 28.1
+        "1": 43.9,
+        "X": 26.7,
+        "2": 29.4
       },
       "opening_prob": {
         "1": 46.1,
@@ -11271,9 +9134,9 @@
         "2": 28.1
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -2.2,
+        "X": 0.8,
+        "2": 1.3
       },
       "public_pct": null,
       "edge": null,
@@ -11380,17 +9243,17 @@
       "commence_time": "2026-12-05T23:30:00+03:00",
       "home": "Braga",
       "away": "Arouca",
-      "sharp_book": "EU Medyan (9 büro)",
+      "sharp_book": "EU Medyan (10 büro)",
       "odds": {
-        "1": 1.43,
-        "X": 4.0,
-        "2": 5.92
+        "1": 1.44,
+        "X": 4.05,
+        "2": 6.0
       },
-      "overround_pct": 11.82,
+      "overround_pct": 10.8,
       "prob_sharp": {
-        "1": 62.5,
-        "X": 22.4,
-        "2": 15.1
+        "1": 62.7,
+        "X": 22.3,
+        "2": 15.0
       },
       "opening_prob": {
         "1": 62.5,
@@ -11398,9 +9261,9 @@
         "2": 15.1
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.2,
+        "X": -0.1,
+        "2": -0.1
       },
       "public_pct": null,
       "edge": null,
@@ -11517,17 +9380,17 @@
       "commence_time": "2026-12-06T13:30:00+03:00",
       "home": "Erzurum BB",
       "away": "Kocaelispor",
-      "sharp_book": "EU Medyan (13 büro)",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.3,
-        "X": 3.15,
+        "1": 2.61,
+        "X": 3.1,
         "2": 2.85
       },
-      "overround_pct": 10.31,
+      "overround_pct": 5.66,
       "prob_sharp": {
-        "1": 39.4,
-        "X": 28.8,
-        "2": 31.8
+        "1": 36.3,
+        "X": 30.5,
+        "2": 33.2
       },
       "opening_prob": {
         "1": 39.4,
@@ -11535,9 +9398,9 @@
         "2": 31.8
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -3.1,
+        "X": 1.7,
+        "2": 1.4
       },
       "public_pct": null,
       "edge": null,
@@ -11643,17 +9506,17 @@
       "commence_time": "2026-12-06T14:15:00+03:00",
       "home": "Heerenveen",
       "away": "SC Cambuur",
-      "sharp_book": "EU Medyan (16 büro)",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.5,
-        "X": 4.5,
-        "2": 5.2
+        "1": 1.62,
+        "X": 4.59,
+        "2": 4.63
       },
-      "overround_pct": 8.12,
+      "overround_pct": 5.11,
       "prob_sharp": {
-        "1": 61.7,
-        "X": 20.6,
-        "2": 17.8
+        "1": 58.7,
+        "X": 20.7,
+        "2": 20.5
       },
       "opening_prob": {
         "1": 61.7,
@@ -11661,9 +9524,9 @@
         "2": 17.8
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -3.0,
+        "X": 0.1,
+        "2": 2.7
       },
       "public_pct": null,
       "edge": null,
@@ -11922,17 +9785,17 @@
       "commence_time": "2026-12-06T16:00:00+03:00",
       "home": "Besiktas JK",
       "away": "Samsunspor",
-      "sharp_book": "EU Medyan (11 büro)",
+      "sharp_book": "EU Medyan (12 büro)",
       "odds": {
         "1": 1.22,
         "X": 5.8,
-        "2": 8.17
+        "2": 9.5
       },
-      "overround_pct": 11.45,
+      "overround_pct": 9.73,
       "prob_sharp": {
-        "1": 73.5,
-        "X": 15.5,
-        "2": 11.0
+        "1": 74.7,
+        "X": 15.7,
+        "2": 9.6
       },
       "opening_prob": {
         "1": 73.5,
@@ -11940,9 +9803,9 @@
         "2": 11.0
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.2,
+        "X": 0.2,
+        "2": -1.4
       },
       "public_pct": null,
       "edge": null,
@@ -12061,15 +9924,15 @@
       "away": "Eyüpspor",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.6,
-        "X": 3.96,
-        "2": 5.32
+        "1": 1.45,
+        "X": 4.48,
+        "2": 6.98
       },
-      "overround_pct": 6.55,
+      "overround_pct": 5.61,
       "prob_sharp": {
-        "1": 58.7,
-        "X": 23.7,
-        "2": 17.6
+        "1": 65.3,
+        "X": 21.1,
+        "2": 13.6
       },
       "opening_prob": {
         "1": 58.7,
@@ -12077,9 +9940,9 @@
         "2": 17.6
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 6.6,
+        "X": -2.6,
+        "2": -4.0
       },
       "public_pct": null,
       "edge": null,
@@ -12363,17 +10226,17 @@
       "commence_time": "2026-12-06T16:30:00+03:00",
       "home": "Ajax",
       "away": "FC Utrecht",
-      "sharp_book": "EU Medyan (15 büro)",
+      "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.25,
-        "X": 5.7,
-        "2": 9.0
+        "1": 1.32,
+        "X": 6.19,
+        "2": 7.53
       },
-      "overround_pct": 8.65,
+      "overround_pct": 5.19,
       "prob_sharp": {
-        "1": 73.6,
-        "X": 16.1,
-        "2": 10.2
+        "1": 72.0,
+        "X": 15.4,
+        "2": 12.6
       },
       "opening_prob": {
         "1": 73.6,
@@ -12381,9 +10244,9 @@
         "2": 10.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -1.6,
+        "X": -0.7,
+        "2": 2.4
       },
       "public_pct": null,
       "edge": null,
@@ -12525,17 +10388,17 @@
       "commence_time": "2026-12-06T16:30:00+03:00",
       "home": "Go Ahead Eagles",
       "away": "FC Twente Enschede",
-      "sharp_book": "EU Medyan (15 büro)",
+      "sharp_book": "EU Medyan (16 büro)",
       "odds": {
-        "1": 4.5,
+        "1": 4.6,
         "X": 4.25,
         "2": 1.57
       },
-      "overround_pct": 9.45,
+      "overround_pct": 8.96,
       "prob_sharp": {
-        "1": 20.3,
-        "X": 21.5,
-        "2": 58.2
+        "1": 20.0,
+        "X": 21.6,
+        "2": 58.5
       },
       "opening_prob": {
         "1": 20.3,
@@ -12543,9 +10406,9 @@
         "2": 58.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.3,
+        "X": 0.1,
+        "2": 0.3
       },
       "public_pct": null,
       "edge": null,
@@ -13291,6 +11154,295 @@
       "notes": ""
     },
     {
+      "id": "f97add4216333b3819fff33a78c8f938",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-06T18:30:00+03:00",
+      "home": "CF Estrela",
+      "away": "Gil Vicente",
+      "sharp_book": "EU Medyan (6 büro)",
+      "odds": {
+        "1": 2.23,
+        "X": 3.05,
+        "2": 2.98
+      },
+      "overround_pct": 11.19,
+      "prob_sharp": {
+        "1": 40.3,
+        "X": 29.5,
+        "2": 30.2
+      },
+      "opening_prob": {
+        "1": 40.3,
+        "X": 29.5,
+        "2": 30.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": {
+        "xg_source": "Şut-Kalite xG Vekili",
+        "home": {
+          "rank": 12,
+          "pts": 10,
+          "form_all": "MMMMM",
+          "form_venue": "BGMMM",
+          "npxg_pg": 1.74,
+          "npxga_pg": 1.82,
+          "luck_goals": -2.14,
+          "archetype": "Direkt & Fiziksel",
+          "styles": {
+            "pres": 52.2,
+            "kontrol": 55.5,
+            "direkt": 67.8,
+            "gecis": 60.2,
+            "blok": 50.1,
+            "durantop": 54.5
+          },
+          "rest_days": 21,
+          "matches_14d": 0,
+          "stakes_label": "Küme Düşme Hattı",
+          "stakes_score": 88,
+          "residual_vs_opp_style": -0.02,
+          "injuries": [
+            {
+              "name": "Name",
+              "status": "Kesin Yok",
+              "detail": "Info"
+            },
+            {
+              "name": "Beni Souza",
+              "status": "Kesin Yok",
+              "detail": "2nd yellow (Red)"
+            },
+            {
+              "name": "Max Scholze",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            }
+          ]
+        },
+        "away": {
+          "rank": 7,
+          "pts": 18,
+          "form_all": "GGMBG",
+          "form_venue": "BMGGG",
+          "npxg_pg": 1.66,
+          "npxga_pg": 1.31,
+          "luck_goals": -8.25,
+          "archetype": "Direkt & Fiziksel",
+          "styles": {
+            "pres": 61.8,
+            "kontrol": 57.6,
+            "direkt": 62.1,
+            "gecis": 54.7,
+            "blok": 50.7,
+            "durantop": 48.5
+          },
+          "rest_days": 21,
+          "matches_14d": 0,
+          "stakes_label": "Orta Sıra",
+          "stakes_score": 52,
+          "residual_vs_opp_style": 0.16,
+          "injuries": [
+            {
+              "name": "Name",
+              "status": "Kesin Yok",
+              "detail": "Info"
+            },
+            {
+              "name": "Ricardo Esgaio",
+              "status": "Kesin Yok",
+              "detail": "Red card (direct)"
+            },
+            {
+              "name": "Arthur Tchaptchet",
+              "status": "Kesin Yok",
+              "detail": "Thigh"
+            }
+          ]
+        }
+      },
+      "h2h": {
+        "n_matches": 6,
+        "raw_record": "1G - 3B - 2M",
+        "weighted_pct": {
+          "1": 12.7,
+          "X": 52.1,
+          "2": 35.2
+        },
+        "avg_goals": 2.5,
+        "regime_shifted": false,
+        "ref_anomalies": []
+      },
+      "notes": ""
+    },
+    {
+      "id": "d851a9687549369d36d5e3faa9dc2961",
+      "league_key": "soccer_portugal_primeira_liga",
+      "league_name": "Primeira Liga",
+      "group": "other",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-06T18:30:00+03:00",
+      "home": "Rio Ave FC",
+      "away": "Casa Pia",
+      "sharp_book": "EU Medyan (6 büro)",
+      "odds": {
+        "1": 2.06,
+        "X": 3.15,
+        "2": 3.2
+      },
+      "overround_pct": 11.54,
+      "prob_sharp": {
+        "1": 43.5,
+        "X": 28.5,
+        "2": 28.0
+      },
+      "opening_prob": {
+        "1": 43.5,
+        "X": 28.5,
+        "2": 28.0
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": {
+        "xg_source": "Şut-Kalite xG Vekili",
+        "home": {
+          "rank": 17,
+          "pts": 7,
+          "form_all": "MGMMM",
+          "form_venue": "MBGMM",
+          "npxg_pg": 1.24,
+          "npxga_pg": 2.25,
+          "luck_goals": -4.69,
+          "archetype": "Alçak Blok & Geçiş",
+          "styles": {
+            "pres": 38.7,
+            "kontrol": 35.0,
+            "direkt": 87.7,
+            "gecis": 83.8,
+            "blok": 35.4,
+            "durantop": 48.5
+          },
+          "rest_days": 21,
+          "matches_14d": 0,
+          "stakes_label": "Küme Düşme Hattı",
+          "stakes_score": 88,
+          "residual_vs_opp_style": 0.9,
+          "injuries": [
+            {
+              "name": "Name",
+              "status": "Kesin Yok",
+              "detail": "Info"
+            },
+            {
+              "name": "A. Ntoi",
+              "status": "Kesin Yok",
+              "detail": "Red card (direct)"
+            },
+            {
+              "name": "Francisco Petrasso",
+              "status": "Kesin Yok",
+              "detail": "2nd yellow (Red)"
+            },
+            {
+              "name": "Ryan Guilherme",
+              "status": "Kesin Yok",
+              "detail": "2nd yellow (Red)"
+            },
+            {
+              "name": "Ze Carlos",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Cezary Miszta",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            }
+          ]
+        },
+        "away": {
+          "rank": 16,
+          "pts": 8,
+          "form_all": "GMGMB",
+          "form_venue": "MBGGB",
+          "npxg_pg": 1.31,
+          "npxga_pg": 2.41,
+          "luck_goals": -8.43,
+          "archetype": "Alçak Blok & Geçiş",
+          "styles": {
+            "pres": 47.3,
+            "kontrol": 39.8,
+            "direkt": 74.3,
+            "gecis": 71.1,
+            "blok": 37.8,
+            "durantop": 50.9
+          },
+          "rest_days": 22,
+          "matches_14d": 0,
+          "stakes_label": "Küme Düşme Hattı",
+          "stakes_score": 88,
+          "residual_vs_opp_style": -0.33,
+          "injuries": [
+            {
+              "name": "Name",
+              "status": "Kesin Yok",
+              "detail": "Info"
+            },
+            {
+              "name": "Ricardo Batista",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Andre Gomes",
+              "status": "Kesin Yok",
+              "detail": "Thigh"
+            }
+          ]
+        }
+      },
+      "h2h": {
+        "n_matches": 8,
+        "raw_record": "2G - 4B - 2M",
+        "weighted_pct": {
+          "1": 28.6,
+          "X": 50.3,
+          "2": 21.1
+        },
+        "avg_goals": 2.83,
+        "regime_shifted": true,
+        "ref_anomalies": []
+      },
+      "notes": ""
+    },
+    {
       "id": "545246609841359c1d1f16568aa9b32a",
       "league_key": "soccer_netherlands_eredivisie",
       "league_name": "Eredivisie",
@@ -13302,15 +11454,15 @@
       "away": "Excelsior",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.33,
-        "X": 3.65,
-        "2": 2.91
+        "1": 2.35,
+        "X": 3.58,
+        "2": 2.93
       },
-      "overround_pct": 4.68,
+      "overround_pct": 4.62,
       "prob_sharp": {
-        "1": 41.0,
-        "X": 26.2,
-        "2": 32.8
+        "1": 40.7,
+        "X": 26.7,
+        "2": 32.6
       },
       "opening_prob": {
         "1": 41.0,
@@ -13318,9 +11470,9 @@
         "2": 32.8
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.3,
+        "X": 0.5,
+        "2": -0.2
       },
       "public_pct": null,
       "edge": null,
@@ -13407,6 +11559,152 @@
       "notes": ""
     },
     {
+      "id": "0dc487aae976fbb79c150de91847dfad",
+      "league_key": "soccer_turkey_super_league",
+      "league_name": "Süper Lig",
+      "group": "tr",
+      "in_sportoto": false,
+      "toto_no": null,
+      "commence_time": "2026-12-06T19:00:00+03:00",
+      "home": "Trabzonspor",
+      "away": "Çorum FK",
+      "sharp_book": "EU Medyan (9 büro)",
+      "odds": {
+        "1": 1.42,
+        "X": 4.5,
+        "2": 6.0
+      },
+      "overround_pct": 9.31,
+      "prob_sharp": {
+        "1": 64.4,
+        "X": 20.3,
+        "2": 15.2
+      },
+      "opening_prob": {
+        "1": 64.4,
+        "X": 20.3,
+        "2": 15.2
+      },
+      "delta_pp": {
+        "1": 0.0,
+        "X": 0.0,
+        "2": 0.0
+      },
+      "public_pct": null,
+      "edge": null,
+      "weather": {
+        "temp_c": null,
+        "rain_prob": 0,
+        "wind_kmh": 0,
+        "flag": "Normal"
+      },
+      "tactical": {
+        "xg_source": "Şut-Kalite xG Vekili",
+        "home": {
+          "rank": 2,
+          "pts": 28,
+          "form_all": "GGGGG",
+          "form_venue": "GGGGG",
+          "npxg_pg": 2.62,
+          "npxga_pg": 1.99,
+          "luck_goals": -4.49,
+          "archetype": "Direkt & Fiziksel",
+          "styles": {
+            "pres": 48.1,
+            "kontrol": 56.6,
+            "direkt": 77.4,
+            "gecis": 67.6,
+            "blok": 55.7,
+            "durantop": 73.3
+          },
+          "rest_days": 7,
+          "matches_14d": 1,
+          "stakes_label": "Şampiyonluk Yarışı",
+          "stakes_score": 90,
+          "residual_vs_opp_style": -0.2,
+          "injuries": [
+            {
+              "name": "Name",
+              "status": "Kesin Yok",
+              "detail": "Info"
+            },
+            {
+              "name": "Chibuike Nwaiwu",
+              "status": "Kesin Yok",
+              "detail": "Yellow cards"
+            },
+            {
+              "name": "Muhammed Cham",
+              "status": "Kesin Yok",
+              "detail": "Yellow cards"
+            },
+            {
+              "name": "Batista Mendy",
+              "status": "Kesin Yok",
+              "detail": "Yellow cards"
+            },
+            {
+              "name": "Ruslan Malinovsky",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Arseniy Batagov",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            }
+          ]
+        },
+        "away": {
+          "rank": 11,
+          "pts": 16,
+          "form_all": "GMGMM",
+          "form_venue": "GGMGM",
+          "npxg_pg": 2.01,
+          "npxga_pg": 2.21,
+          "luck_goals": -1.11,
+          "archetype": "Alçak Blok & Geçiş",
+          "styles": {
+            "pres": 53.1,
+            "kontrol": 47.3,
+            "direkt": 78.8,
+            "gecis": 72.0,
+            "blok": 44.0,
+            "durantop": 50.0
+          },
+          "rest_days": 6,
+          "matches_14d": 1,
+          "stakes_label": "Orta Sıra",
+          "stakes_score": 52,
+          "residual_vs_opp_style": 0.01,
+          "injuries": [
+            {
+              "name": "Name",
+              "status": "Kesin Yok",
+              "detail": "Info"
+            },
+            {
+              "name": "Gokhan Sazdagi",
+              "status": "Kesin Yok",
+              "detail": "Calf"
+            },
+            {
+              "name": "Arda Sengul",
+              "status": "Kesin Yok",
+              "detail": "Calf"
+            },
+            {
+              "name": "Berat Ozdemir",
+              "status": "Kesin Yok",
+              "detail": "Calf"
+            }
+          ]
+        }
+      },
+      "h2h": null,
+      "notes": ""
+    },
+    {
       "id": "3160c4ebce077755037d4ff63025fca5",
       "league_key": "soccer_france_ligue_one",
       "league_name": "Ligue 1",
@@ -13418,15 +11716,15 @@
       "away": "Brest",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.86,
-        "X": 3.81,
-        "2": 3.99
+        "1": 1.92,
+        "X": 3.75,
+        "2": 3.82
       },
-      "overround_pct": 5.07,
+      "overround_pct": 4.93,
       "prob_sharp": {
-        "1": 51.2,
-        "X": 25.0,
-        "2": 23.9
+        "1": 49.6,
+        "X": 25.4,
+        "2": 24.9
       },
       "opening_prob": {
         "1": 51.2,
@@ -13434,9 +11732,9 @@
         "2": 23.9
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -1.6,
+        "X": 0.4,
+        "2": 1.0
       },
       "public_pct": null,
       "edge": null,
@@ -14001,13 +12299,13 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.22,
-        "X": 6.38,
-        "2": 11.74
+        "X": 6.56,
+        "2": 11.91
       },
-      "overround_pct": 6.16,
+      "overround_pct": 5.61,
       "prob_sharp": {
-        "1": 77.2,
-        "X": 14.8,
+        "1": 77.6,
+        "X": 14.4,
         "2": 8.0
       },
       "opening_prob": {
@@ -14016,8 +12314,8 @@
         "2": 8.0
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
+        "1": 0.4,
+        "X": -0.4,
         "2": 0.0
       },
       "public_pct": null,
@@ -14970,15 +13268,15 @@
       "away": "Sabah FK",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.21,
-        "X": 7.53,
-        "2": 10.36
+        "1": 1.19,
+        "X": 7.91,
+        "2": 11.35
       },
-      "overround_pct": 5.58,
+      "overround_pct": 5.49,
       "prob_sharp": {
-        "1": 78.3,
-        "X": 12.6,
-        "2": 9.1
+        "1": 79.7,
+        "X": 12.0,
+        "2": 8.4
       },
       "opening_prob": {
         "1": 78.3,
@@ -14986,9 +13284,9 @@
         "2": 9.1
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.4,
+        "X": -0.6,
+        "2": -0.7
       },
       "public_pct": null,
       "edge": null,
