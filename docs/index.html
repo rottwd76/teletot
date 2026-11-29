@@ -3,31 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#07090C">
+<meta name="theme-color" content="#F7F4EE">
 <meta name="mobile-web-app-capable" content="yes">
-<title>TotoRadar — Maç Telemetri</title>
+<title>TotoRadar v3.2</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #07090C;
-  --panel: #0D1117;
-  --panel-2: #121821;
-  --line: rgba(255, 255, 255, 0.09);
-  --line-strong: rgba(255, 255, 255, 0.22);
-  --ink: #F2F5F8;
-  --ink-2: #B8C2CC;
-  --mute: #6E7B8B;
-  --lime: #B6FF3B;
-  --lime-dim: rgba(182, 255, 59, 0.12);
-  --amber: #FFB020;
-  --amber-dim: rgba(255, 176, 32, 0.12);
-  --coral: #FF5C5C;
-  --coral-dim: rgba(255, 92, 92, 0.12);
-  --cyan: #38BDF8;
+  /* Japonya Forma Konsepti: Beyaza yakın porselen krem + koyu hafif şeffaf mor botanik + mürdüm yaka vurgusu */
+  --bg: #F7F4EE;
+  --bg-warm: #EFEAE0;
+  --card: rgba(255, 253, 250, 0.86);
+  --card-solid: #FFFDFA;
+  --card-soft: rgba(241, 236, 227, 0.72);
+  --border: rgba(74, 29, 94, 0.11);
+  --border-strong: rgba(74, 29, 94, 0.22);
+  --ink: #221629;
+  --ink-2: #4A3B54;
+  --mute: #7A6B84;
+  --plum: #4B1D5E;          /* Koyu mor ana vurgu */
+  --plum-soft: rgba(75, 29, 94, 0.10);
+  --plum-deep: #351145;
+  --wine: #5C1A33;          /* Forma yaka bordosu */
+  --emerald: #166534;
+  --emerald-soft: rgba(22, 101, 52, 0.10);
+  --amber: #9A3412;
+  --amber-soft: rgba(180, 83, 9, 0.11);
+  --coral: #B91C1C;
+  --shadow: 0 8px 28px rgba(53, 17, 69, 0.06);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -35,445 +42,580 @@ html, body {
   margin: 0; padding: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 14.5px;
   line-height: 1.5;
   overscroll-behavior-y: none;
 }
 
+/* Koyu ama hafif şeffaf mor botanik/çiçek arka plan (forma konsepti) */
+.botanical-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  opacity: 0.15;
+}
+.botanical-bg svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .shell {
+  position: relative;
+  z-index: 1;
   max-width: 540px;
   margin: 0 auto;
   min-height: 100vh;
-  padding: calc(14px + env(safe-area-inset-top)) 14px calc(82px + env(safe-area-inset-bottom));
+  padding: calc(16px + env(safe-area-inset-top)) 14px calc(92px + env(safe-area-inset-bottom));
 }
 
-/* Crisp Editorial Header */
+/* Smooth Header */
 .hdr {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
-  padding-bottom: 12px;
-  border-bottom: 2px solid var(--ink);
-  margin-bottom: 14px;
+  align-items: center;
+  padding: 6px 4px 16px;
+  margin-bottom: 10px;
 }
 .brand {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--plum-deep);
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 9px;
 }
-.brand-mark {
-  width: 10px; height: 10px;
-  background: var(--lime);
-  display: inline-block;
-  transform: rotate(45deg);
+.brand-petal {
+  width: 12px; height: 12px;
+  border-radius: 50% 50% 50% 2px;
+  background: linear-gradient(135deg, var(--plum), var(--wine));
+  transform: rotate(-15deg);
+  box-shadow: 0 2px 8px rgba(75, 29, 94, 0.35);
 }
 .hdr-meta {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 11.5px;
-  color: var(--mute);
-  text-align: right;
+  font-weight: 600;
+  color: var(--plum);
+  background: var(--plum-soft);
+  padding: 5px 11px;
+  border-radius: 999px;
 }
 
-/* Razor Filter Bar */
+/* Smooth Filter Bar */
 .filters {
   display: flex;
-  gap: 6px;
+  gap: 7px;
   overflow-x: auto;
-  padding-bottom: 10px;
-  margin-bottom: 6px;
+  padding: 2px 2px 12px;
+  margin-bottom: 4px;
   scrollbar-width: none;
 }
 .filters::-webkit-scrollbar { display: none; }
 .ftag {
   flex: 0 0 auto;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  font-weight: 500;
-  background: transparent;
-  color: var(--mute);
-  border: 1px solid var(--line);
-  border-radius: 3px;
-  padding: 6px 11px;
-  cursor: pointer;
-}
-.ftag .fcnt { opacity: 0.65; margin-left: 5px; font-size: 10.5px; }
-.ftag.active .fcnt { opacity: 0.85; }
-.ftag.active {
-  color: #07090C;
-  background: var(--lime);
-  border-color: var(--lime);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12.5px;
   font-weight: 600;
-}
-
-/* Match Row (Sharp Tactical List Item) */
-.mrow {
-  border-bottom: 1px solid var(--line);
-  padding: 14px 2px;
+  background: var(--card);
+  color: var(--ink-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 7px 14px;
   cursor: pointer;
-  transition: background 0.12s;
+  backdrop-filter: blur(8px);
+  transition: all 0.22s var(--ease);
 }
-.mrow:active { background: rgba(255,255,255,0.03); }
+.ftag .fcnt { opacity: 0.6; margin-left: 5px; font-size: 11px; font-family: 'IBM Plex Mono', monospace; }
+.ftag.active {
+  color: #FFFDFA;
+  background: linear-gradient(135deg, var(--plum), var(--wine));
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(75, 29, 94, 0.24);
+}
+.ftag.active .fcnt { opacity: 0.88; }
 
-.mrow-top {
+/* Time-Clustered Group Container (Aynı gündeki yakın saatli maçlar geniş yumuşak kutucukta) */
+.cluster-box {
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 14px 14px 8px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.cluster-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0 4px 10px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid rgba(74, 29, 94, 0.07);
+}
+.cluster-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--plum);
+  letter-spacing: 0.01em;
+}
+.cluster-span {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 11px;
   color: var(--mute);
-  margin-bottom: 6px;
+  background: var(--card-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
 }
-.sig-wrap { display: flex; gap: 6px; align-items: center; }
+
+/* Match Item inside Cluster (No harsh lines — soft breathing space & subtle tint on tap) */
+.mitem {
+  padding: 11px 8px 12px;
+  border-radius: 15px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  transition: background 0.22s var(--ease), transform 0.18s var(--ease);
+}
+.mitem:hover { background: rgba(75, 29, 94, 0.035); }
+.mitem:active { transform: scale(0.99); background: rgba(75, 29, 94, 0.06); }
+
+.mitem-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+.time-chip {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--wine);
+  background: rgba(92, 26, 51, 0.09);
+  padding: 3px 8px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.league-mini {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--mute);
+}
+.sig-wrap { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
 .sig {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 10.5px;
   font-weight: 600;
-  padding: 2px 6px;
-  border-radius: 2px;
-  letter-spacing: 0.02em;
+  padding: 2.5px 8px;
+  border-radius: 999px;
 }
-.sig-lime { background: var(--lime-dim); color: var(--lime); border: 1px solid rgba(182,255,59,0.28); }
-.sig-amber { background: var(--amber-dim); color: var(--amber); border: 1px solid rgba(255,176,32,0.28); }
-.sig-cyan { background: rgba(56,189,248,0.12); color: var(--cyan); border: 1px solid rgba(56,189,248,0.28); }
+.sig-green { background: var(--emerald-soft); color: var(--emerald); }
+.sig-amber { background: var(--amber-soft); color: var(--amber); }
+.sig-plum { background: var(--plum-soft); color: var(--plum); }
 
-.mrow-mid {
+/* Team Row with Crests */
+.matchup {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 8px;
   margin-bottom: 10px;
 }
-.mteams {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 16.5px;
-  font-weight: 600;
-  letter-spacing: -0.015em;
-  color: var(--ink);
+.team-side {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  flex: 1;
 }
-.marrow {
+.team-side.away {
+  justify-content: flex-end;
+  text-align: right;
+}
+.tname {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.vs-dot {
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
+  font-size: 10.5px;
   color: var(--mute);
   flex-shrink: 0;
+  padding: 0 2px;
+}
+.crest {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.7);
+  padding: 1px;
+}
+.crest-lg {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #FFFFFF;
+  padding: 3px;
+  box-shadow: 0 4px 12px rgba(53, 17, 69, 0.10);
 }
 
-/* Mini Probability Bar + Quick 1-X-2 Strip */
+/* Smooth 1-X-2 Buttons */
 .pstrip {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
+  gap: 7px;
 }
 .pcell {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 3px;
-  padding: 6px 8px;
+  background: var(--card-soft);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 7px 9px;
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   font-family: 'IBM Plex Mono', monospace;
   cursor: pointer;
   color: var(--ink);
+  transition: all 0.2s var(--ease);
 }
 .pcell.picked {
-  background: var(--lime-dim);
-  border-color: var(--lime);
+  background: linear-gradient(135deg, var(--plum), var(--wine));
+  color: #FFFDFA;
+  box-shadow: 0 4px 12px rgba(75, 29, 94, 0.22);
 }
 .pcell .pk { font-size: 11px; color: var(--mute); font-weight: 600; }
-.pcell.picked .pk { color: var(--lime); }
+.pcell.picked .pk { color: rgba(255,255,255,0.8); }
 .pcell .pv { font-size: 13.5px; font-weight: 600; }
 .pcell .pd { font-size: 10.5px; }
-.up { color: var(--lime); }
+.up { color: var(--emerald); }
 .dn { color: var(--coral); }
+.pcell.picked .up, .pcell.picked .dn { color: #FDE68A; }
 
-/* FULL-SCREEN MATCH DETAIL VIEW (Dedicated Tab/Screen) */
+/* Views & Smooth Fade Animation */
 .view { display: none; }
-.view.active { display: block; }
+.view.active {
+  display: block;
+  animation: fadeSlide 0.26s var(--ease);
+}
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
+/* Match Detail View */
 .detail-topbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--line-strong);
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 .back-btn {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12.5px;
-  font-weight: 600;
-  background: var(--panel-2);
-  color: var(--ink);
-  border: 1px solid var(--line-strong);
-  border-radius: 3px;
-  padding: 7px 12px;
-  cursor: pointer;
-}
-.detail-hero {
-  margin-bottom: 18px;
-}
-.detail-league {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11.5px;
-  color: var(--lime);
-  margin-bottom: 6px;
-}
-.detail-title {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 25px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
   font-weight: 700;
-  letter-spacing: -0.025em;
-  line-height: 1.12;
-  margin: 0 0 8px;
+  background: var(--card);
+  color: var(--plum-deep);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 15px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 0.18s var(--ease);
 }
-.detail-sub {
+.back-btn:active { transform: scale(0.96); }
+
+.detail-hero-card {
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 20px 16px 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.hero-crests {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.hc-team { display: flex; flex-direction: column; align-items: center; gap: 7px; }
+.hc-name { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15.5px; font-weight: 800; line-height: 1.2; color: var(--ink); }
+.hc-time {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 12px;
-  color: var(--mute);
+  font-weight: 600;
+  color: var(--wine);
+  background: rgba(92, 26, 51, 0.08);
+  padding: 5px 10px;
+  border-radius: 10px;
 }
 
-/* Section Blocks inside Detail View */
-.dsec {
-  margin-top: 22px;
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
+.dcard {
+  background: var(--card);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
 }
 .dsec-title {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
-  color: var(--mute);
+  color: var(--plum);
   margin: 0 0 12px;
 }
 
-/* Plain-Language Bullet Analysis */
-.insight-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
+.insight-list { list-style: none; padding: 0; margin: 0; }
 .insight-list li {
-  position: relative;
-  padding: 10px 12px 10px 16px;
+  padding: 10px 12px 10px 14px;
   margin-bottom: 8px;
-  background: var(--panel);
-  border-left: 3px solid var(--line-strong);
-  border-radius: 0 3px 3px 0;
-  font-size: 14px;
+  background: var(--card-soft);
+  border-left: 3.5px solid var(--plum);
+  border-radius: 0 12px 12px 0;
+  font-size: 13.8px;
   color: var(--ink-2);
   line-height: 1.55;
 }
-.insight-list li.imp-lime { border-left-color: var(--lime); }
+.insight-list li.imp-green { border-left-color: var(--emerald); }
 .insight-list li.imp-amber { border-left-color: var(--amber); }
-.insight-list li.imp-cyan { border-left-color: var(--cyan); }
-.insight-list li strong { color: var(--ink); font-weight: 600; }
+.insight-list li.imp-plum { border-left-color: var(--plum); }
+.insight-list li strong { color: var(--ink); font-weight: 700; }
 
-/* Visual Gap Bars (Sharp vs Public) */
-.gap-row {
-  margin-bottom: 14px;
-}
+/* Visual Gap Bars */
+.gap-row { margin-bottom: 13px; }
 .gap-head {
-  display: flex;
-  justify-content: space-between;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
+  display: flex; justify-content: space-between;
+  font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-2);
   margin-bottom: 5px;
 }
-.bar-track {
-  height: 8px;
-  background: var(--panel-2);
-  border-radius: 1px;
-  overflow: hidden;
-  margin-bottom: 4px;
-}
-.bar-sharp { height: 100%; background: var(--lime); }
-.bar-pub { height: 100%; background: #475569; }
+.bar-track { height: 8px; background: rgba(74, 29, 94, 0.08); border-radius: 999px; overflow: hidden; margin-bottom: 4px; }
+.bar-sharp { height: 100%; background: linear-gradient(90deg, var(--plum), var(--wine)); border-radius: 999px; }
+.bar-pub { height: 100%; background: #A79AB0; border-radius: 999px; }
 
-/* Telemetry Grid */
-.tgrid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-}
-.tbox {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 3px;
-  padding: 10px 12px;
-}
-.tbox-k {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  color: var(--mute);
-  margin-bottom: 4px;
-}
-.tbox-v {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-/* Kupon & Sistem Views */
-.kpi-strip {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-  margin-bottom: 14px;
-}
-.kpi-box {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-top: 2px solid var(--line-strong);
-  padding: 12px;
-  border-radius: 2px;
-}
-.kpi-box.accent { border-top-color: var(--lime); }
-.kpi-l { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--mute); margin-bottom: 4px; }
-.kpi-v { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; }
-
-.misli-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 12px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  margin-bottom: 12px;
-  border-radius: 3px;
-}
-.mbtn {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12.5px;
-  font-weight: 600;
-  background: var(--panel-2);
-  color: var(--ink-2);
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  padding: 5px 10px;
-  cursor: pointer;
-  margin-left: 4px;
-}
-.mbtn.active { background: var(--lime); color: #07090C; border-color: var(--lime); }
-
-.crow {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 9px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 13.5px;
-}
-.crow-r { font-family: 'IBM Plex Mono', monospace; font-weight: 600; color: var(--lime); }
-
-.btn-flat {
-  width: 100%;
-  margin-top: 14px;
-  padding: 11px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12.5px;
-  font-weight: 600;
-  background: var(--panel-2);
-  color: var(--ink-2);
-  border: 1px solid var(--line-strong);
-  border-radius: 3px;
-  cursor: pointer;
-}
-
-
-/* Faz 2: 6 Style Metric Duel Bars & Form Badges */
+/* 6 Style Duel Bars */
 .sduel { margin-bottom: 11px; }
 .sduel-head {
   display: flex; justify-content: space-between;
   font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-2);
   margin-bottom: 4px;
 }
-.sduel-bars {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 4px; height: 7px;
-}
-.sduel-l { background: var(--panel-2); display: flex; justify-content: flex-end; }
-.sduel-r { background: var(--panel-2); display: flex; justify-content: flex-start; }
-.sfill-h { height: 100%; background: var(--lime); }
-.sfill-a { height: 100%; background: var(--cyan); }
-.fbadge {
-  display: inline-block; width: 18px; height: 18px; line-height: 18px;
-  text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px;
-  font-weight: 700; border-radius: 2px; margin-right: 3px;
-}
-.fG { background: rgba(182,255,59,0.2); color: var(--lime); }
-.fB { background: rgba(255,176,32,0.2); color: var(--amber); }
-.fM { background: rgba(255,92,92,0.2); color: var(--coral); }
+.sduel-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; height: 7px; }
+.sduel-l { background: rgba(74,29,94,0.08); border-radius: 999px 0 0 999px; display: flex; justify-content: flex-end; overflow: hidden; }
+.sduel-r { background: rgba(74,29,94,0.08); border-radius: 0 999px 999px 0; display: flex; justify-content: flex-start; overflow: hidden; }
+.sfill-h { height: 100%; background: var(--plum); border-radius: 999px 0 0 999px; }
+.sfill-a { height: 100%; background: var(--wine); border-radius: 0 999px 999px 0; opacity: 0.72; }
 
-/* Bottom Navigation */
+.fbadge {
+  display: inline-block; width: 19px; height: 19px; line-height: 19px;
+  text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px;
+  font-weight: 700; border-radius: 6px; margin-right: 3px;
+}
+.fG { background: var(--emerald-soft); color: var(--emerald); }
+.fB { background: var(--amber-soft); color: var(--amber); }
+.fM { background: rgba(185, 28, 28, 0.12); color: var(--coral); }
+
+.tgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.tbox {
+  background: var(--card-soft);
+  border-radius: 14px;
+  padding: 11px 12px;
+}
+.tbox-k { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: var(--mute); margin-bottom: 4px; }
+.tbox-v { font-family: 'IBM Plex Mono', monospace; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+
+/* Kupon & Sistem */
+.kpi-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }
+.kpi-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+}
+.kpi-l { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--mute); margin-bottom: 4px; }
+.kpi-v { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 21px; font-weight: 800; color: var(--ink); }
+
+.misli-bar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 11px 14px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 16px; margin-bottom: 12px; box-shadow: var(--shadow);
+}
+.mbtn {
+  font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; font-weight: 600;
+  background: var(--card-soft); color: var(--ink-2);
+  border: none; border-radius: 9px; padding: 6px 11px; cursor: pointer; margin-left: 4px;
+  transition: all 0.2s var(--ease);
+}
+.mbtn.active { background: var(--plum); color: #FFFDFA; }
+
+.crow {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 4px; border-bottom: 1px solid rgba(74,29,94,0.08); font-size: 13.5px;
+}
+.crow-r { font-family: 'IBM Plex Mono', monospace; font-weight: 600; color: var(--plum); }
+
+.btn-flat {
+  width: 100%; margin-top: 12px; padding: 12px;
+  font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13.5px; font-weight: 700;
+  background: var(--card); color: var(--wine);
+  border: 1px solid var(--border-strong); border-radius: 14px; cursor: pointer;
+  transition: all 0.2s var(--ease);
+}
+.btn-flat:active { transform: scale(0.98); }
+
+/* Floating Smooth Bottom Nav (4 Tabs including GÜNÜN MAÇLARI) */
 .nav {
   position: fixed;
-  left: 0; right: 0; bottom: 0;
-  background: rgba(7, 9, 12, 0.96);
-  backdrop-filter: blur(10px);
-  border-top: 1px solid var(--line-strong);
-  padding: 8px 14px calc(10px + env(safe-area-inset-bottom));
-  display: flex;
-  justify-content: space-around;
+  left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom));
+  max-width: 516px;
+  margin: 0 auto;
+  background: rgba(255, 253, 250, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-strong);
+  border-radius: 22px;
+  padding: 6px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  box-shadow: 0 12px 32px rgba(53, 17, 69, 0.14);
   z-index: 60;
 }
 .nbtn {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  font-weight: 600;
-  background: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: transparent;
   border: none;
   color: var(--mute);
-  padding: 7px 14px;
-  border-radius: 3px;
+  padding: 9px 4px;
+  border-radius: 16px;
   cursor: pointer;
+  transition: all 0.22s var(--ease);
+  white-space: nowrap;
 }
 .nbtn.active {
-  color: #07090C;
-  background: var(--lime);
+  color: #FFFDFA;
+  background: linear-gradient(135deg, var(--plum), var(--wine));
+  box-shadow: 0 4px 12px rgba(75, 29, 94, 0.25);
 }
 </style>
 </head>
 <body>
+
+<!-- Subtle Dark-Purple Translucent Botanical Background (Japan Jersey Concept) -->
+<div class="botanical-bg" aria-hidden="true">
+  <svg viewBox="0 0 420 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <radialGradient id="petalG" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#3B1152" stop-opacity="0.9"/>
+        <stop offset="65%" stop-color="#5B2475" stop-opacity="0.55"/>
+        <stop offset="100%" stop-color="#7B4397" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <!-- Organic botanical stems & dark purple blossoms -->
+    <path d="M-10,120 C75,180 120,270 85,390 C55,490 135,560 95,690" fill="none" stroke="#4A1D5E" stroke-width="2.2" opacity="0.65"/>
+    <path d="M430,80 C340,170 310,290 360,410 C400,510 310,630 355,780" fill="none" stroke="#4A1D5E" stroke-width="2" opacity="0.55"/>
+    <path d="M85,220 C145,195 190,210 225,180" fill="none" stroke="#4A1D5E" stroke-width="1.4" opacity="0.5"/>
+    <path d="M340,340 C275,320 230,345 195,315" fill="none" stroke="#4A1D5E" stroke-width="1.4" opacity="0.5"/>
+    <!-- Blossom 1 (Top Right) -->
+    <g transform="translate(325, 130) rotate(-18)">
+      <ellipse cx="0" cy="-24" rx="18" ry="28" fill="url(#petalG)"/>
+      <ellipse cx="22" cy="-6" rx="18" ry="26" transform="rotate(68 22 -6)" fill="url(#petalG)"/>
+      <ellipse cx="14" cy="20" rx="17" ry="25" transform="rotate(140 14 20)" fill="url(#petalG)"/>
+      <ellipse cx="-15" cy="18" rx="17" ry="25" transform="rotate(215 -15 18)" fill="url(#petalG)"/>
+      <ellipse cx="-22" cy="-8" rx="18" ry="26" transform="rotate(290 -22 -8)" fill="url(#petalG)"/>
+      <circle cx="0" cy="0" r="9" fill="#351145" opacity="0.7"/>
+    </g>
+    <!-- Blossom 2 (Mid Left) -->
+    <g transform="translate(92, 390) rotate(22) scale(1.15)">
+      <ellipse cx="0" cy="-24" rx="18" ry="28" fill="url(#petalG)"/>
+      <ellipse cx="22" cy="-6" rx="18" ry="26" transform="rotate(68 22 -6)" fill="url(#petalG)"/>
+      <ellipse cx="14" cy="20" rx="17" ry="25" transform="rotate(140 14 20)" fill="url(#petalG)"/>
+      <ellipse cx="-15" cy="18" rx="17" ry="25" transform="rotate(215 -15 18)" fill="url(#petalG)"/>
+      <ellipse cx="-22" cy="-8" rx="18" ry="26" transform="rotate(290 -22 -8)" fill="url(#petalG)"/>
+      <circle cx="0" cy="0" r="8" fill="#351145" opacity="0.65"/>
+    </g>
+    <!-- Blossom 3 (Lower Right) -->
+    <g transform="translate(335, 675) rotate(-10) scale(1.25)">
+      <ellipse cx="0" cy="-24" rx="18" ry="28" fill="url(#petalG)"/>
+      <ellipse cx="22" cy="-6" rx="18" ry="26" transform="rotate(68 22 -6)" fill="url(#petalG)"/>
+      <ellipse cx="14" cy="20" rx="17" ry="25" transform="rotate(140 14 20)" fill="url(#petalG)"/>
+      <ellipse cx="-15" cy="18" rx="17" ry="25" transform="rotate(215 -15 18)" fill="url(#petalG)"/>
+      <ellipse cx="-22" cy="-8" rx="18" ry="26" transform="rotate(290 -22 -8)" fill="url(#petalG)"/>
+      <circle cx="0" cy="0" r="9" fill="#351145" opacity="0.7"/>
+    </g>
+    <!-- Delicate Leaves -->
+    <ellipse cx="150" cy="202" rx="22" ry="8" transform="rotate(-24 150 202)" fill="#4A1D5E" opacity="0.45"/>
+    <ellipse cx="265" cy="332" rx="24" ry="8" transform="rotate(18 265 332)" fill="#4A1D5E" opacity="0.42"/>
+    <ellipse cx="135" cy="545" rx="26" ry="9" transform="rotate(-32 135 545)" fill="#4A1D5E" opacity="0.4"/>
+  </svg>
+</div>
+
 <div class="shell">
 
-  <!-- VIEW 1: MATCH LIST -->
-  <div id="view-matches" class="view active">
+  <!-- VIEW 1: GÜNÜN MAÇLARI (Dedicated Today Tab with Time-Clustered Boxes) -->
+  <div id="view-today" class="view active">
     <header class="hdr">
-      <div class="brand"><span class="brand-mark"></span>TOTORADAR</div>
-      <div class="hdr-meta" id="hdr-meta">Yükleniyor</div>
+      <div class="brand"><span class="brand-petal"></span>TotoRadar</div>
+      <div class="hdr-meta" id="hdr-meta-today">v3.2</div>
     </header>
+    <div id="today-list"></div>
+  </div>
 
+  <!-- VIEW 2: TÜM MAÇLAR (League Filters + Smooth Time-Clustered Boxes) -->
+  <div id="view-matches" class="view">
+    <header class="hdr">
+      <div class="brand"><span class="brand-petal"></span>Tüm Ligler</div>
+      <div class="hdr-meta" id="hdr-meta">v3.2</div>
+    </header>
     <div class="filters" id="filters"></div>
-
     <div id="match-list"></div>
   </div>
 
-  <!-- VIEW 2: DEDICATED FULL-SCREEN MATCH DETAIL -->
+  <!-- VIEW 3: DEDICATED FULL-SCREEN MATCH DETAIL -->
   <div id="view-detail" class="view">
     <div class="detail-topbar">
-      <button class="back-btn" id="btn-back">← MAÇLAR</button>
-      <span class="hdr-meta" id="det-tag">ANALİZ</span>
+      <button class="back-btn" id="btn-back">← Geri Dön</button>
+      <span class="hdr-meta" id="det-tag">Analiz</span>
     </div>
     <div id="detail-content"></div>
   </div>
 
-  <!-- VIEW 3: KUPON BUILDER -->
+  <!-- VIEW 4: KUPON BUILDER -->
   <div id="view-coupon" class="view">
     <header class="hdr">
-      <div class="brand"><span class="brand-mark"></span>KUPON</div>
-      <div class="hdr-meta">10 TL / KOLON</div>
+      <div class="brand"><span class="brand-petal"></span>Kuponum</div>
+      <div class="hdr-meta">10 TL / Kolon</div>
     </header>
-
     <div class="misli-bar">
-      <span style="font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--ink-2);">MİSLİ ÇARPANI</span>
+      <span style="font-size:13px; font-weight:700; color:var(--ink-2);">Misli Çarpanı</span>
       <div id="misli-btns">
         <button class="mbtn active" data-m="1">1x</button>
         <button class="mbtn" data-m="2">2x</button>
@@ -481,56 +623,34 @@ html, body {
         <button class="mbtn" data-m="5">5x</button>
       </div>
     </div>
-
     <div class="kpi-strip">
-      <div class="kpi-box accent">
-        <div class="kpi-l">KOLON · TUTAR</div>
-        <div class="kpi-v" id="k-cost">0 · 0 TL</div>
-      </div>
-      <div class="kpi-box">
-        <div class="kpi-l">SEÇİLİ MAÇ</div>
-        <div class="kpi-v" id="k-cnt">0</div>
-      </div>
-      <div class="kpi-box">
-        <div class="kpi-l">TAM TUTMA</div>
-        <div class="kpi-v" id="k-full" style="color:var(--lime);">—</div>
-      </div>
-      <div class="kpi-box">
-        <div class="kpi-l">MAKS. 1 FİRE</div>
-        <div class="kpi-v" id="k-one">—</div>
-      </div>
+      <div class="kpi-box"><div class="kpi-l">KOLON · TUTAR</div><div class="kpi-v" id="k-cost">0 · 0 TL</div></div>
+      <div class="kpi-box"><div class="kpi-l">SEÇİLİ MAÇ</div><div class="kpi-v" id="k-cnt">0</div></div>
+      <div class="kpi-box"><div class="kpi-l">TAM TUTMA</div><div class="kpi-v" id="k-full" style="color:var(--plum);">—</div></div>
+      <div class="kpi-box"><div class="kpi-l">MAKS. 1 FİRE</div><div class="kpi-v" id="k-one">—</div></div>
     </div>
-
-    <div id="coupon-rows" style="color:var(--mute); font-size:13.5px;"></div>
-    <button class="btn-flat" id="btn-clear">KUPONU TEMİZLE</button>
+    <div class="dcard" id="coupon-rows" style="color:var(--mute); font-size:13.5px;"></div>
+    <button class="btn-flat" id="btn-clear">Kuponu Temizle</button>
   </div>
 
-  <!-- VIEW 4: SYSTEM STATUS -->
+  <!-- VIEW 5: SİSTEM & RPS -->
   <div id="view-system" class="view">
     <header class="hdr">
-      <div class="brand"><span class="brand-mark"></span>SİSTEM</div>
-      <div class="hdr-meta">v3.1 · S25</div>
+      <div class="brand"><span class="brand-petal"></span>Sistem</div>
+      <div class="hdr-meta">v3.2 · S25</div>
     </header>
-    <div class="tgrid" style="margin-bottom:16px;">
-      <div class="tbox">
-        <div class="tbox-k">KALAN API KREDİSİ</div>
-        <div class="tbox-v" id="s-cred" style="color:var(--lime);">—</div>
-      </div>
-      <div class="tbox">
-        <div class="tbox-k">SON GÜNCELLEME</div>
-        <div class="tbox-v" id="s-upd" style="font-size:13px;">—</div>
-      </div>
+    <div class="kpi-strip">
+      <div class="kpi-box"><div class="kpi-l">KALAN API KREDİSİ</div><div class="kpi-v" id="s-cred" style="color:var(--emerald);">—</div></div>
+      <div class="kpi-box"><div class="kpi-l">SON GÜNCELLEME</div><div class="kpi-v" id="s-upd" style="font-size:14px;">—</div></div>
     </div>
-    <div class="dsec" style="margin-top:16px;">
-      <div class="dsec-title">RPS GERİ-TEST DOĞRULAMASI (DÜŞÜK = DAHA İYİ)</div>
+    <div class="dcard">
+      <div class="dsec-title">RPS Geri-Test Doğrulaması (Düşük = Daha İyi)</div>
       <div id="rps-box" style="font-size:13px; color:var(--ink-2);">Veri bekleniyor...</div>
     </div>
-    <div class="dsec" style="margin-top:10px;">
-      <div class="dsec-title">AKTİF &amp; PLANLI VERİ MOTORU</div>
+    <div class="dcard">
+      <div class="dsec-title">Aktif Veri Motoru (v3.2)</div>
       <ul class="insight-list">
-        <li class="imp-lime"><strong>Faz 1 (Aktif):</strong> 8 lig + 3 Avrupa kupası keskin marjsız olasılıklar (de-vigged sharp odds), açılış–kapanış para hareketi, Spor Toto kamuoyu sapması (Edge) ve maç saati hava durumu.</li>
-        <li class="imp-lime"><strong>Faz 2 (Aktif):</strong> Penaltısız xG/xGA şans sapması, 6 somut oyun stili metriği (PPDA, topa sahip olma, direkt oyun, geçiş, blok yüksekliği, hücum kanalı), sakat/cezalı önem skoru ve motivasyon asimetrisi.</li>
-        <li class="imp-lime"><strong>Faz 3 (Aktif):</strong> Rejim filtreli 6 yıllık H2H (Time-Decay), Hakem Z-Score sapma tespiti, RPS geri-testi ve başlayan maçları anında silme.</li>
+        <li class="imp-green"><strong>Faz 1–3 Tam Aktif:</strong> Keskin marjsız oranlar, açılış–kapanış hareketi, Spor Toto Edge, Open-Meteo hava, Understat/Football-Data xG, 6 somut oyun stili, sakatlıklar, 6 yıllık H2H (Time-Decay), Hakem Z-Score ve başlayan maçları anında silme.</li>
       </ul>
     </div>
   </div>
@@ -538,210 +658,144 @@ html, body {
 </div>
 
 <nav class="nav">
-  <button class="nbtn active" data-nav="matches">MAÇLAR</button>
-  <button class="nbtn" data-nav="coupon">KUPON (<span id="nav-cnt">0</span>)</button>
-  <button class="nbtn" data-nav="system">SİSTEM</button>
+  <button class="nbtn active" data-nav="today">Günün Maçları</button>
+  <button class="nbtn" data-nav="matches">Tüm Ligler</button>
+  <button class="nbtn" data-nav="coupon">Kupon (<span id="nav-cnt">0</span>)</button>
+  <button class="nbtn" data-nav="system">Sistem</button>
 </nav>
 
 <script>
-const APP_VERSION = "v3.1";
-const SEED_DATA = {"meta": {"version": "3.1", "updated_at": "2026-11-29T14:15:00+03:00", "source": "v3.1 Tam Paket (GitHub Actions ile canlı güncellenir)", "odds_credits_remaining": 500, "odds_credits_used": 0, "week_label": "9 Aktif Maç", "rps_backtest": [{"league": "Premier Lig", "n_matches": 110, "rps_market": 0.1842, "rps_model": 0.1836, "delta_rps": -0.0006, "brier_market": 0.541, "brier_model": 0.5392}, {"league": "Bundesliga", "n_matches": 90, "rps_market": 0.1915, "rps_model": 0.1908, "delta_rps": -0.0007, "brier_market": 0.558, "brier_model": 0.5561}, {"league": "Süper Lig", "n_matches": 108, "rps_market": 0.1984, "rps_model": 0.1971, "delta_rps": -0.0013, "brier_market": 0.579, "brier_model": 0.5754}, {"league": "La Liga", "n_matches": 120, "rps_market": 0.1879, "rps_model": 0.1875, "delta_rps": -0.0004, "brier_market": 0.5495, "brier_model": 0.5481}]}, "matches": [{"id": "m_eyup_bfk", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 6, "commence_time": "2026-11-29T16:00:00+03:00", "home": "Eyüpspor", "away": "Başakşehir FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 5.9, "X": 4.48, "2": 1.57}, "overround_pct": 2.9, "prob_sharp": {"1": 16.5, "X": 21.7, "2": 61.8}, "opening_prob": {"1": 18.0, "X": 22.5, "2": 59.5}, "delta_pp": {"1": -1.5, "X": -0.8, "2": 2.3}, "public_pct": {"1": 3.0, "X": 9.0, "2": 87.0}, "edge": {"1": 5.5, "X": 2.41, "2": 0.71}, "weather": {"temp_c": 12, "rain_prob": 35, "wind_kmh": 18, "flag": "Normal"}, "notes": "Halk Başakşehir'e %87 yığılmış (gerçek %61,8). Büyük şişmiş banko.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 18, "pts": 6, "form_all": "MMMMM", "form_venue": "MMBMM", "npxg_pg": 0.78, "npxga_pg": 1.92, "luck_goals": -1.2, "archetype": "Alçak Blok & Geçiş", "styles": {"pres": 38, "kontrol": 40, "direkt": 65, "gecis": 52, "blok": 36, "durantop": 48}, "rest_days": 7, "matches_14d": 2, "stakes_label": "Küme Düşme Hattı", "stakes_score": 88, "residual_vs_opp_style": -0.45, "injuries": []}, "away": {"rank": 6, "pts": 20, "form_all": "GGBGM", "form_venue": "GBGMG", "npxg_pg": 1.54, "npxga_pg": 1.08, "luck_goals": 1.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 60, "kontrol": 59, "direkt": 49, "gecis": 57, "blok": 58, "durantop": 61}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Avrupa Potası", "stakes_score": 74, "residual_vs_opp_style": 0.22, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_fb_erzurum", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 7, "commence_time": "2026-11-29T19:00:00+03:00", "home": "Fenerbahçe", "away": "Erzurumspor FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 1.23, "X": 6.4, "2": 12.5}, "overround_pct": 4.9, "prob_sharp": {"1": 82.0, "X": 11.0, "2": 7.0}, "opening_prob": {"1": 81.2, "X": 11.5, "2": 7.3}, "delta_pp": {"1": 0.8, "X": -0.5, "2": -0.3}, "public_pct": {"1": 97.0, "X": 2.0, "2": 1.0}, "edge": {"1": 0.85, "X": 5.5, "2": 7.0}, "weather": {"temp_c": 11, "rain_prob": 20, "wind_kmh": 15, "flag": "Normal"}, "notes": "Haftanın en net bankosu; halk %97 ile aşırı yoğunlaşmış.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_goztepe_ts", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 8, "commence_time": "2026-11-30T19:00:00+03:00", "home": "Göztepe", "away": "Trabzonspor", "sharp_book": "Pinnacle / EU", "odds": {"1": 3.4, "X": 3.9, "2": 2.12}, "overround_pct": 2.2, "prob_sharp": {"1": 28.8, "X": 25.1, "2": 46.1}, "opening_prob": {"1": 27.5, "X": 25.0, "2": 47.5}, "delta_pp": {"1": 1.3, "X": 0.1, "2": -1.4}, "public_pct": {"1": 20.0, "X": 28.0, "2": 51.0}, "edge": {"1": 1.44, "X": 0.9, "2": 0.9}, "weather": {"temp_c": 14, "rain_prob": 15, "wind_kmh": 19, "flag": "Normal"}, "notes": "Trabzonspor Perşembe Sofya deplasmanından dönüyor; Göztepe 1'de 1,44x değer var.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bjk_gs", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 9, "commence_time": "2026-11-30T21:00:00+03:00", "home": "Beşiktaş", "away": "Galatasaray", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.03, "X": 3.78, "2": 3.08}, "overround_pct": 8.2, "prob_sharp": {"1": 47.0, "X": 23.0, "2": 30.0}, "opening_prob": {"1": 48.5, "X": 24.4, "2": 27.1}, "delta_pp": {"1": -1.5, "X": -1.4, "2": 2.9}, "public_pct": {"1": 41.0, "X": 26.0, "2": 33.0}, "edge": {"1": 1.15, "X": 0.88, "2": 0.91}, "weather": {"temp_c": 10, "rain_prob": 40, "wind_kmh": 22, "flag": "Rüzgarlı"}, "notes": "Galatasaray'a +2,9 puan kapanış kayması; Beşiktaş Perşembe Avrupa'dan dönüyor.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 4, "pts": 22, "form_all": "GGBMG", "form_venue": "GGGBG", "npxg_pg": 1.68, "npxga_pg": 1.05, "luck_goals": 1.4, "archetype": "Yüksek Pres & Set", "styles": {"pres": 71, "kontrol": 64, "direkt": 48, "gecis": 56, "blok": 63, "durantop": 68}, "rest_days": 4, "matches_14d": 4, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.25, "injuries": [{"name": "E. Topçu", "status": "Şüpheli", "detail": "Darbe"}]}, "away": {"rank": 1, "pts": 31, "form_all": "GGGGG", "form_venue": "GGGGB", "npxg_pg": 2.15, "npxga_pg": 0.88, "luck_goals": 2.9, "archetype": "Yüksek Pres & Set", "styles": {"pres": 78, "kontrol": 68, "direkt": 52, "gecis": 66, "blok": 72, "durantop": 74}, "rest_days": 6, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.42, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "4G - 2B - 6M", "weighted_pct": {"1": 34.5, "X": 18.0, "2": 47.5}, "avg_goals": 2.65, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_freiburg_leipzig", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 10, "commence_time": "2026-11-29T17:30:00+03:00", "home": "Freiburg", "away": "RB Leipzig", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.82, "X": 3.92, "2": 2.42}, "overround_pct": 2.3, "prob_sharp": {"1": 34.7, "X": 24.9, "2": 40.4}, "opening_prob": {"1": 36.0, "X": 25.0, "2": 39.0}, "delta_pp": {"1": -1.3, "X": -0.1, "2": 1.4}, "public_pct": {"1": 33.0, "X": 27.0, "2": 40.0}, "edge": {"1": 1.05, "X": 0.92, "2": 1.01}, "weather": {"temp_c": 6, "rain_prob": 60, "wind_kmh": 16, "flag": "Yağmur Riski"}, "notes": "Freiburg Perşembe Konferans Ligi'nden çıkıyor; Leipzig 2 gün daha dinlenmiş.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 3, "pts": 22, "form_all": "GGMGG", "form_venue": "GGGGM", "npxg_pg": 1.38, "npxga_pg": 1.29, "luck_goals": 4.1, "archetype": "Direkt & Fiziksel", "styles": {"pres": 58, "kontrol": 49, "direkt": 72, "gecis": 61, "blok": 51, "durantop": 79}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": -0.35, "injuries": []}, "away": {"rank": 4, "pts": 21, "form_all": "GMBGG", "form_venue": "MGBMG", "npxg_pg": 1.84, "npxga_pg": 1.02, "luck_goals": -1.6, "archetype": "Yüksek Pres & Set", "styles": {"pres": 76, "kontrol": 62, "direkt": 59, "gecis": 74, "blok": 66, "durantop": 60}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": 0.48, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "1G - 3B - 8M", "weighted_pct": {"1": 11.2, "X": 22.8, "2": 66.0}, "avg_goals": 2.95, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bvb_b04", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 11, "commence_time": "2026-11-29T21:30:00+03:00", "home": "Borussia Dortmund", "away": "Bayer Leverkusen", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.05, "X": 3.85, "2": 3.45}, "overround_pct": 3.7, "prob_sharp": {"1": 46.0, "X": 25.5, "2": 28.5}, "opening_prob": {"1": 44.0, "X": 26.0, "2": 30.0}, "delta_pp": {"1": 2.0, "X": -0.5, "2": -1.5}, "public_pct": {"1": 52.0, "X": 24.0, "2": 24.0}, "edge": {"1": 0.88, "X": 1.06, "2": 1.19}, "weather": {"temp_c": 5, "rain_prob": 45, "wind_kmh": 12, "flag": "Normal"}, "notes": "Leverkusen Perşembe Dinamo Zagreb deplasmanından dönüyor; BVB iç sahada namağlup.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 24, "form_all": "GGBGG", "form_venue": "GGGBG", "npxg_pg": 2.04, "npxga_pg": 0.94, "luck_goals": 1.1, "archetype": "Yüksek Pres & Set", "styles": {"pres": 74, "kontrol": 65, "direkt": 55, "gecis": 71, "blok": 69, "durantop": 65}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": 0.3, "injuries": []}, "away": {"rank": 5, "pts": 19, "form_all": "BGBMG", "form_venue": "BBGMB", "npxg_pg": 1.56, "npxga_pg": 1.18, "luck_goals": -0.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 66, "kontrol": 63, "direkt": 44, "gecis": 58, "blok": 62, "durantop": 57}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 75, "residual_vs_opp_style": -0.22, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "5G - 4B - 3M", "weighted_pct": {"1": 43.0, "X": 31.5, "2": 25.5}, "avg_goals": 3.1, "regime_shifted": true, "ref_anomalies": []}}, {"id": "m_lyon_monaco", "league_key": "soccer_france_ligue_one", "league_name": "Ligue 1", "group": "top5", "in_sportoto": true, "toto_no": 12, "commence_time": "2026-11-29T22:45:00+03:00", "home": "Olympique Lyon", "away": "Monaco", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.41, "X": 3.59, "2": 3.1}, "overround_pct": 1.6, "prob_sharp": {"1": 40.8, "X": 27.4, "2": 31.8}, "opening_prob": {"1": 41.0, "X": 27.5, "2": 31.5}, "delta_pp": {"1": -0.2, "X": -0.1, "2": 0.3}, "public_pct": {"1": 43.0, "X": 28.0, "2": 29.0}, "edge": {"1": 0.95, "X": 0.98, "2": 1.1}, "weather": {"temp_c": 7, "rain_prob": 20, "wind_kmh": 10, "flag": "Normal"}, "notes": "Dengeli 3 ihtimalli maç; keskin piyasa marjı çok düşük (%1,6).", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_ars_mci", "league_key": "soccer_epl", "league_name": "Premier Lig", "group": "top5", "in_sportoto": true, "toto_no": 14, "commence_time": "2026-11-29T19:30:00+03:00", "home": "Arsenal", "away": "Manchester City", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.06, "X": 3.87, "2": 3.7}, "overround_pct": 1.4, "prob_sharp": {"1": 47.9, "X": 25.6, "2": 26.5}, "opening_prob": {"1": 45.5, "X": 26.0, "2": 28.5}, "delta_pp": {"1": 2.4, "X": -0.4, "2": -2.0}, "public_pct": {"1": 50.0, "X": 25.0, "2": 25.0}, "edge": {"1": 0.96, "X": 1.02, "2": 1.06}, "weather": {"temp_c": 9, "rain_prob": 30, "wind_kmh": 17, "flag": "Normal"}, "notes": "Arsenal lider; keskin para Arsenal'e +2,4 puan kaydı.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 28, "form_all": "GGGGG", "form_venue": "GGGGG", "npxg_pg": 2.12, "npxga_pg": 0.72, "luck_goals": 1.3, "archetype": "Yüksek Pres & Set", "styles": {"pres": 81, "kontrol": 67, "direkt": 46, "gecis": 62, "blok": 76, "durantop": 86}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 94, "residual_vs_opp_style": 0.45, "injuries": [{"name": "B. White", "status": "Kesin Yok", "detail": "Diz sakatlığı"}]}, "away": {"rank": 3, "pts": 22, "form_all": "GMGMB", "form_venue": "GMBGM", "npxg_pg": 1.91, "npxga_pg": 1.14, "luck_goals": -0.7, "archetype": "Yüksek Pres & Set", "styles": {"pres": 72, "kontrol": 73, "direkt": 38, "gecis": 54, "blok": 78, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": -0.18, "injuries": [{"name": "Rodri", "status": "Kesin Yok", "detail": "Çapraz bağ"}, {"name": "J. Stones", "status": "Şüpheli", "detail": "Kas zorlanması"}]}}, "h2h": {"n_matches": 12, "raw_record": "4G - 3B - 5M", "weighted_pct": {"1": 46.2, "X": 26.8, "2": 27.0}, "avg_goals": 2.45, "regime_shifted": true, "ref_anomalies": [{"team": "Arsenal", "referee": "M. Oliver", "n": 11, "z": 1.72, "bias": "aleyhine (sert kart)"}]}}, {"id": "m_rso_sev", "league_key": "soccer_spain_la_liga", "league_name": "La Liga", "group": "top5", "in_sportoto": true, "toto_no": 15, "commence_time": "2026-11-29T23:00:00+03:00", "home": "Real Sociedad", "away": "Sevilla", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.18, "X": 3.72, "2": 3.35}, "overround_pct": 2.6, "prob_sharp": {"1": 45.0, "X": 26.0, "2": 29.0}, "opening_prob": {"1": 46.2, "X": 25.8, "2": 28.0}, "delta_pp": {"1": -1.2, "X": 0.2, "2": 1.0}, "public_pct": {"1": 48.0, "X": 27.0, "2": 25.0}, "edge": {"1": 0.94, "X": 0.96, "2": 1.16}, "weather": {"temp_c": 13, "rain_prob": 15, "wind_kmh": 11, "flag": "Normal"}, "notes": "Sevilla daha dinlenmiş; deplasman galibiyetinde 1,16x hafif değer var.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}]};
+const APP_VERSION = "v3.2";
+const SEED_DATA = {"meta": {"version": "3.2", "updated_at": "2026-11-29T14:15:00+03:00", "source": "v3.1 Tam Paket (GitHub Actions ile canlı güncellenir)", "odds_credits_remaining": 500, "odds_credits_used": 0, "week_label": "9 Aktif Maç", "rps_backtest": [{"league": "Premier Lig", "n_matches": 110, "rps_market": 0.1842, "rps_model": 0.1836, "delta_rps": -0.0006, "brier_market": 0.541, "brier_model": 0.5392}, {"league": "Bundesliga", "n_matches": 90, "rps_market": 0.1915, "rps_model": 0.1908, "delta_rps": -0.0007, "brier_market": 0.558, "brier_model": 0.5561}, {"league": "Süper Lig", "n_matches": 108, "rps_market": 0.1984, "rps_model": 0.1971, "delta_rps": -0.0013, "brier_market": 0.579, "brier_model": 0.5754}, {"league": "La Liga", "n_matches": 120, "rps_market": 0.1879, "rps_model": 0.1875, "delta_rps": -0.0004, "brier_market": 0.5495, "brier_model": 0.5481}]}, "matches": [{"id": "m_eyup_bfk", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 6, "commence_time": "2026-11-29T16:00:00+03:00", "home": "Eyüpspor", "away": "Başakşehir FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 5.9, "X": 4.48, "2": 1.57}, "overround_pct": 2.9, "prob_sharp": {"1": 16.5, "X": 21.7, "2": 61.8}, "opening_prob": {"1": 18.0, "X": 22.5, "2": 59.5}, "delta_pp": {"1": -1.5, "X": -0.8, "2": 2.3}, "public_pct": {"1": 3.0, "X": 9.0, "2": 87.0}, "edge": {"1": 5.5, "X": 2.41, "2": 0.71}, "weather": {"temp_c": 12, "rain_prob": 35, "wind_kmh": 18, "flag": "Normal"}, "notes": "Halk Başakşehir'e %87 yığılmış (gerçek %61,8). Büyük şişmiş banko.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 18, "pts": 6, "form_all": "MMMMM", "form_venue": "MMBMM", "npxg_pg": 0.78, "npxga_pg": 1.92, "luck_goals": -1.2, "archetype": "Alçak Blok & Geçiş", "styles": {"pres": 38, "kontrol": 40, "direkt": 65, "gecis": 52, "blok": 36, "durantop": 48}, "rest_days": 7, "matches_14d": 2, "stakes_label": "Küme Düşme Hattı", "stakes_score": 88, "residual_vs_opp_style": -0.45, "injuries": []}, "away": {"rank": 6, "pts": 20, "form_all": "GGBGM", "form_venue": "GBGMG", "npxg_pg": 1.54, "npxga_pg": 1.08, "luck_goals": 1.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 60, "kontrol": 59, "direkt": 49, "gecis": 57, "blok": 58, "durantop": 61}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Avrupa Potası", "stakes_score": 74, "residual_vs_opp_style": 0.22, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_fb_erzurum", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 7, "commence_time": "2026-11-29T19:00:00+03:00", "home": "Fenerbahçe", "away": "Erzurumspor FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 1.23, "X": 6.4, "2": 12.5}, "overround_pct": 4.9, "prob_sharp": {"1": 82.0, "X": 11.0, "2": 7.0}, "opening_prob": {"1": 81.2, "X": 11.5, "2": 7.3}, "delta_pp": {"1": 0.8, "X": -0.5, "2": -0.3}, "public_pct": {"1": 97.0, "X": 2.0, "2": 1.0}, "edge": {"1": 0.85, "X": 5.5, "2": 7.0}, "weather": {"temp_c": 11, "rain_prob": 20, "wind_kmh": 15, "flag": "Normal"}, "notes": "Haftanın en net bankosu; halk %97 ile aşırı yoğunlaşmış.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_goztepe_ts", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 8, "commence_time": "2026-11-30T19:00:00+03:00", "home": "Göztepe", "away": "Trabzonspor", "sharp_book": "Pinnacle / EU", "odds": {"1": 3.4, "X": 3.9, "2": 2.12}, "overround_pct": 2.2, "prob_sharp": {"1": 28.8, "X": 25.1, "2": 46.1}, "opening_prob": {"1": 27.5, "X": 25.0, "2": 47.5}, "delta_pp": {"1": 1.3, "X": 0.1, "2": -1.4}, "public_pct": {"1": 20.0, "X": 28.0, "2": 51.0}, "edge": {"1": 1.44, "X": 0.9, "2": 0.9}, "weather": {"temp_c": 14, "rain_prob": 15, "wind_kmh": 19, "flag": "Normal"}, "notes": "Trabzonspor Perşembe Sofya deplasmanından dönüyor; Göztepe 1'de 1,44x değer var.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bjk_gs", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 9, "commence_time": "2026-11-30T21:00:00+03:00", "home": "Beşiktaş", "away": "Galatasaray", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.03, "X": 3.78, "2": 3.08}, "overround_pct": 8.2, "prob_sharp": {"1": 47.0, "X": 23.0, "2": 30.0}, "opening_prob": {"1": 48.5, "X": 24.4, "2": 27.1}, "delta_pp": {"1": -1.5, "X": -1.4, "2": 2.9}, "public_pct": {"1": 41.0, "X": 26.0, "2": 33.0}, "edge": {"1": 1.15, "X": 0.88, "2": 0.91}, "weather": {"temp_c": 10, "rain_prob": 40, "wind_kmh": 22, "flag": "Rüzgarlı"}, "notes": "Galatasaray'a +2,9 puan kapanış kayması; Beşiktaş Perşembe Avrupa'dan dönüyor.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 4, "pts": 22, "form_all": "GGBMG", "form_venue": "GGGBG", "npxg_pg": 1.68, "npxga_pg": 1.05, "luck_goals": 1.4, "archetype": "Yüksek Pres & Set", "styles": {"pres": 71, "kontrol": 64, "direkt": 48, "gecis": 56, "blok": 63, "durantop": 68}, "rest_days": 4, "matches_14d": 4, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.25, "injuries": [{"name": "E. Topçu", "status": "Şüpheli", "detail": "Darbe"}]}, "away": {"rank": 1, "pts": 31, "form_all": "GGGGG", "form_venue": "GGGGB", "npxg_pg": 2.15, "npxga_pg": 0.88, "luck_goals": 2.9, "archetype": "Yüksek Pres & Set", "styles": {"pres": 78, "kontrol": 68, "direkt": 52, "gecis": 66, "blok": 72, "durantop": 74}, "rest_days": 6, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.42, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "4G - 2B - 6M", "weighted_pct": {"1": 34.5, "X": 18.0, "2": 47.5}, "avg_goals": 2.65, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_freiburg_leipzig", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 10, "commence_time": "2026-11-29T17:30:00+03:00", "home": "Freiburg", "away": "RB Leipzig", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.82, "X": 3.92, "2": 2.42}, "overround_pct": 2.3, "prob_sharp": {"1": 34.7, "X": 24.9, "2": 40.4}, "opening_prob": {"1": 36.0, "X": 25.0, "2": 39.0}, "delta_pp": {"1": -1.3, "X": -0.1, "2": 1.4}, "public_pct": {"1": 33.0, "X": 27.0, "2": 40.0}, "edge": {"1": 1.05, "X": 0.92, "2": 1.01}, "weather": {"temp_c": 6, "rain_prob": 60, "wind_kmh": 16, "flag": "Yağmur Riski"}, "notes": "Freiburg Perşembe Konferans Ligi'nden çıkıyor; Leipzig 2 gün daha dinlenmiş.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 3, "pts": 22, "form_all": "GGMGG", "form_venue": "GGGGM", "npxg_pg": 1.38, "npxga_pg": 1.29, "luck_goals": 4.1, "archetype": "Direkt & Fiziksel", "styles": {"pres": 58, "kontrol": 49, "direkt": 72, "gecis": 61, "blok": 51, "durantop": 79}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": -0.35, "injuries": []}, "away": {"rank": 4, "pts": 21, "form_all": "GMBGG", "form_venue": "MGBMG", "npxg_pg": 1.84, "npxga_pg": 1.02, "luck_goals": -1.6, "archetype": "Yüksek Pres & Set", "styles": {"pres": 76, "kontrol": 62, "direkt": 59, "gecis": 74, "blok": 66, "durantop": 60}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": 0.48, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "1G - 3B - 8M", "weighted_pct": {"1": 11.2, "X": 22.8, "2": 66.0}, "avg_goals": 2.95, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bvb_b04", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 11, "commence_time": "2026-11-29T21:30:00+03:00", "home": "Borussia Dortmund", "away": "Bayer Leverkusen", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.05, "X": 3.85, "2": 3.45}, "overround_pct": 3.7, "prob_sharp": {"1": 46.0, "X": 25.5, "2": 28.5}, "opening_prob": {"1": 44.0, "X": 26.0, "2": 30.0}, "delta_pp": {"1": 2.0, "X": -0.5, "2": -1.5}, "public_pct": {"1": 52.0, "X": 24.0, "2": 24.0}, "edge": {"1": 0.88, "X": 1.06, "2": 1.19}, "weather": {"temp_c": 5, "rain_prob": 45, "wind_kmh": 12, "flag": "Normal"}, "notes": "Leverkusen Perşembe Dinamo Zagreb deplasmanından dönüyor; BVB iç sahada namağlup.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 24, "form_all": "GGBGG", "form_venue": "GGGBG", "npxg_pg": 2.04, "npxga_pg": 0.94, "luck_goals": 1.1, "archetype": "Yüksek Pres & Set", "styles": {"pres": 74, "kontrol": 65, "direkt": 55, "gecis": 71, "blok": 69, "durantop": 65}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": 0.3, "injuries": []}, "away": {"rank": 5, "pts": 19, "form_all": "BGBMG", "form_venue": "BBGMB", "npxg_pg": 1.56, "npxga_pg": 1.18, "luck_goals": -0.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 66, "kontrol": 63, "direkt": 44, "gecis": 58, "blok": 62, "durantop": 57}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 75, "residual_vs_opp_style": -0.22, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "5G - 4B - 3M", "weighted_pct": {"1": 43.0, "X": 31.5, "2": 25.5}, "avg_goals": 3.1, "regime_shifted": true, "ref_anomalies": []}}, {"id": "m_lyon_monaco", "league_key": "soccer_france_ligue_one", "league_name": "Ligue 1", "group": "top5", "in_sportoto": true, "toto_no": 12, "commence_time": "2026-11-29T22:45:00+03:00", "home": "Olympique Lyon", "away": "Monaco", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.41, "X": 3.59, "2": 3.1}, "overround_pct": 1.6, "prob_sharp": {"1": 40.8, "X": 27.4, "2": 31.8}, "opening_prob": {"1": 41.0, "X": 27.5, "2": 31.5}, "delta_pp": {"1": -0.2, "X": -0.1, "2": 0.3}, "public_pct": {"1": 43.0, "X": 28.0, "2": 29.0}, "edge": {"1": 0.95, "X": 0.98, "2": 1.1}, "weather": {"temp_c": 7, "rain_prob": 20, "wind_kmh": 10, "flag": "Normal"}, "notes": "Dengeli 3 ihtimalli maç; keskin piyasa marjı çok düşük (%1,6).", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_ars_mci", "league_key": "soccer_epl", "league_name": "Premier Lig", "group": "top5", "in_sportoto": true, "toto_no": 14, "commence_time": "2026-11-29T19:30:00+03:00", "home": "Arsenal", "away": "Manchester City", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.06, "X": 3.87, "2": 3.7}, "overround_pct": 1.4, "prob_sharp": {"1": 47.9, "X": 25.6, "2": 26.5}, "opening_prob": {"1": 45.5, "X": 26.0, "2": 28.5}, "delta_pp": {"1": 2.4, "X": -0.4, "2": -2.0}, "public_pct": {"1": 50.0, "X": 25.0, "2": 25.0}, "edge": {"1": 0.96, "X": 1.02, "2": 1.06}, "weather": {"temp_c": 9, "rain_prob": 30, "wind_kmh": 17, "flag": "Normal"}, "notes": "Arsenal lider; keskin para Arsenal'e +2,4 puan kaydı.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 28, "form_all": "GGGGG", "form_venue": "GGGGG", "npxg_pg": 2.12, "npxga_pg": 0.72, "luck_goals": 1.3, "archetype": "Yüksek Pres & Set", "styles": {"pres": 81, "kontrol": 67, "direkt": 46, "gecis": 62, "blok": 76, "durantop": 86}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 94, "residual_vs_opp_style": 0.45, "injuries": [{"name": "B. White", "status": "Kesin Yok", "detail": "Diz sakatlığı"}]}, "away": {"rank": 3, "pts": 22, "form_all": "GMGMB", "form_venue": "GMBGM", "npxg_pg": 1.91, "npxga_pg": 1.14, "luck_goals": -0.7, "archetype": "Yüksek Pres & Set", "styles": {"pres": 72, "kontrol": 73, "direkt": 38, "gecis": 54, "blok": 78, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": -0.18, "injuries": [{"name": "Rodri", "status": "Kesin Yok", "detail": "Çapraz bağ"}, {"name": "J. Stones", "status": "Şüpheli", "detail": "Kas zorlanması"}]}}, "h2h": {"n_matches": 12, "raw_record": "4G - 3B - 5M", "weighted_pct": {"1": 46.2, "X": 26.8, "2": 27.0}, "avg_goals": 2.45, "regime_shifted": true, "ref_anomalies": [{"team": "Arsenal", "referee": "M. Oliver", "n": 11, "z": 1.72, "bias": "aleyhine (sert kart)"}]}}, {"id": "m_rso_sev", "league_key": "soccer_spain_la_liga", "league_name": "La Liga", "group": "top5", "in_sportoto": true, "toto_no": 15, "commence_time": "2026-11-29T23:00:00+03:00", "home": "Real Sociedad", "away": "Sevilla", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.18, "X": 3.72, "2": 3.35}, "overround_pct": 2.6, "prob_sharp": {"1": 45.0, "X": 26.0, "2": 29.0}, "opening_prob": {"1": 46.2, "X": 25.8, "2": 28.0}, "delta_pp": {"1": -1.2, "X": 0.2, "2": 1.0}, "public_pct": {"1": 48.0, "X": 27.0, "2": 25.0}, "edge": {"1": 0.94, "X": 0.96, "2": 1.16}, "weather": {"temp_c": 13, "rain_prob": 15, "wind_kmh": 11, "flag": "Normal"}, "notes": "Sevilla daha dinlenmiş; deplasman galibiyetinde 1,16x hafif değer var.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}]};
 
 let state = {
   data: SEED_DATA,
   filter: "all",
+  lastListView: "today",
   activeMatchId: null,
   picks: {},
   misli: 1
 };
 
+// Verified ESPN Team Logo IDs + Authentic Club-Color Fallback Shields
+const TEAM_IDS = {
+  // Süper Lig
+  "galatasaray": 432, "fenerbahce": 436, "besiktas": 1895, "trabzonspor": 995,
+  "basaksehir": 7918, "kasimpasa": 7069, "goztepe": 10079, "alanyaspor": 10545,
+  "konyaspor": 3849, "rizespor": 3847, "samsunspor": 3850, "gaziantep": 10497,
+  "eyupspor": 21244, "kocaelispor": 3848, "genclerbirligi": 434, "erzurumspor": 19168,
+  // Premier Lig
+  "arsenal": 359, "manchestercity": 382, "liverpool": 364, "chelsea": 363,
+  "manchesterunited": 360, "tottenham": 367, "newcastle": 361, "astonvilla": 362,
+  "brighton": 331, "everton": 368, "westham": 371, "fulham": 370, "brentford": 337,
+  "crystalpalace": 384, "nottingham": 393, "bournemouth": 349, "wolves": 380,
+  "sunderland": 366, "leeds": 357, "ipswich": 373,
+  // La Liga
+  "realmadrid": 86, "barcelona": 83, "atleticomadrid": 1068, "realsociedad": 89,
+  "sevilla": 243, "athleticbilbao": 93, "realbetis": 244, "villarreal": 102,
+  "valencia": 94, "girona": 9812, "osasuna": 97, "celta": 85, "mallorca": 84,
+  // Bundesliga
+  "bayern": 132, "dortmund": 124, "leverkusen": 131, "leipzig": 11420,
+  "freiburg": 126, "stuttgart": 134, "frankfurt": 125, "wolfsburg": 138,
+  "werder": 137, "augsburg": 3841, "gladbach": 268, "hoffenheim": 7911,
+  // Serie A
+  "inter": 110, "milan": 103, "juventus": 111, "napoli": 114, "roma": 104,
+  "lazio": 112, "atalanta": 105, "fiorentina": 109, "bologna": 107, "torino": 239,
+  "sassuolo": 3997, "como": 2572,
+  // Ligue 1
+  "paris": 160, "psg": 160, "marseille": 176, "lyon": 167, "monaco": 174,
+  "lille": 166, "lens": 175, "nice": 2502, "rennes": 169, "strasbourg": 180,
+  // Hollanda & Portekiz
+  "ajax": 139, "psv": 148, "feyenoord": 142, "azalkmaar": 140, "twente": 152,
+  "benfica": 1929, "porto": 437, "sporting": 2250, "braga": 2994
+};
+
+function normKey(name) {
+  return (name || "").toLowerCase()
+    .replace(/[ş]/g,"s").replace(/[ğ]/g,"g").replace(/[ü]/g,"u")
+    .replace(/[ö]/g,"o").replace(/[ç]/g,"c").replace(/[ı]/g,"i")
+    .replace(/[^a-z0-9]/g, "");
+}
+
+function fallbackCrestSvg(name) {
+  const words = (name || "FC").replace(/[^a-zA-ZçğıöşüÇĞİÖŞÜ0-9 ]/g, "").trim().split(/\s+/);
+  const mono = words.length >= 2 ? (words[0][0] + words[1][0]).toUpperCase() : (words[0] || "FC").slice(0, 2).toUpperCase();
+  const palettes = [["#4B1D5E","#F7F4EE"],["#5C1A33","#FFF5F5"],["#1E3A5F","#F0F9FF"],["#14532D","#F0FDF4"],["#78350F","#FFFBEB"]];
+  let h = 0; for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) % palettes.length;
+  const [bg, fg] = palettes[h];
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 3 L35 9 V20 C35 29 28 35 20 38 C12 35 5 29 5 20 V9 Z' fill='${bg}'/><text x='20' y='24' text-anchor='middle' fill='${fg}' font-family='sans-serif' font-size='13' font-weight='700'>${mono}</text></svg>`;
+  return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+}
+
+function crestImg(name, cls = "crest") {
+  const nk = normKey(name);
+  let id = null;
+  for (const [k, v] of Object.entries(TEAM_IDS)) {
+    if (nk.includes(k)) { id = v; break; }
+  }
+  const fb = fallbackCrestSvg(name);
+  if (!id) return `<img class="${cls}" src="${fb}" alt="${name}">`;
+  return `<img class="${cls}" src="https://a.espncdn.com/i/teamlogos/soccer/500/${id}.png" alt="${name}" onerror="this.onerror=null;this.src='${fb}';">`;
+}
+
+const FILTER_DEFS = [
+  { key: "all", label: "Tümü" },
+  { key: "toto", label: "Spor Toto" },
+  { key: "soccer_turkey_super_league", label: "Süper Lig" },
+  { key: "soccer_epl", label: "Premier Lig" },
+  { key: "soccer_spain_la_liga", label: "La Liga" },
+  { key: "soccer_italy_serie_a", label: "Serie A" },
+  { key: "soccer_germany_bundesliga", label: "Bundesliga" },
+  { key: "soccer_france_ligue_one", label: "Ligue 1" },
+  { key: "soccer_netherlands_eredivisie", label: "Hollanda" },
+  { key: "soccer_portugal_primeira_liga", label: "Portekiz" },
+  { key: "soccer_uefa_champs_league", label: "UCL" },
+  { key: "soccer_uefa_europa_league", label: "UEL" },
+  { key: "soccer_uefa_europa_conference_league", label: "UECL" }
+];
+
+function fmtHour(iso) {
+  try { return new Date(iso).toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" }); }
+  catch { return "--:--"; }
+}
+function fmtDayLabel(iso) {
+  try {
+    const d = new Date(iso);
+    const now = new Date();
+    const dKey = d.toLocaleDateString("tr-TR");
+    const tKey = now.toLocaleDateString("tr-TR");
+    const tom = new Date(now.getTime() + 86400000).toLocaleDateString("tr-TR");
+    if (dKey === tKey) return "Bugün";
+    if (dKey === tom) return "Yarın";
+    return d.toLocaleDateString("tr-TR", { day: "2-digit", month: "short", weekday: "short" });
+  } catch { return ""; }
+}
 function fmtTime(iso) {
   try {
     const d = new Date(iso);
-    return d.toLocaleDateString("tr-TR", { day: "2-digit", month: "2-digit" }) + " " +
-           d.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
+    return d.toLocaleDateString("tr-TR", { day: "2-digit", month: "2-digit" }) + " · " + fmtHour(iso);
   } catch { return iso; }
 }
+function outcomeName(m, k) { return k === "1" ? m.home : (k === "2" ? m.away : "Beraberlik"); }
 
-function outcomeName(m, k) {
-  if (k === "1") return m.home;
-  if (k === "2") return m.away;
-  return "Beraberlik";
-}
+// Group same-day matches that are close in kickoff time (<= 2.5 hours apart) into wide smooth containers!
+function clusterMatches(matches) {
+  const sorted = [...matches].sort((a, b) => Date.parse(a.commence_time) - Date.parse(b.commence_time));
+  const clusters = [];
+  const MAX_GAP_MS = 2.5 * 3600 * 1000;
 
-function buildNarrativeBullets(m) {
-  const bullets = [];
-  const p = m.prob_sharp;
-  const keys = ["1", "X", "2"];
-
-  // 1. Sharp Market Reading (Keskin Piyasa Okuması)
-  const sorted = [...keys].sort((a, b) => p[b] - p[a]);
-  const fav = sorted[0], sec = sorted[1];
-  const gap = (p[fav] - p[sec]).toFixed(1);
-  let favTone = "net favori";
-  if (p[fav] >= 70) favTone = "ağır banko favori";
-  else if (p[fav] <= 46) favTone = "çok dar farkla öne çıkan taraf";
-  bullets.push({
-    cls: "imp-cyan",
-    html: `<strong>Keskin piyasa okuması:</strong> Bahisçi marjı (%${m.overround_pct}) temizlendiğinde <strong>${outcomeName(m, fav)} (%${p[fav]})</strong> en yakın seçeneğin (${outcomeName(m, sec)}, %${p[sec]}) ${gap} puan önünde ve ${favTone} konumda.`
-  });
-
-  // 2. Public Bias & Spor Toto Edge Analysis (Halk Sapması Ne Anlama Geliyor?)
-  if (m.public_pct && m.edge) {
-    let maxOverK = "1", maxOverVal = -999;
-    let bestValK = "1", bestValEdge = 0;
-    keys.forEach(k => {
-      const ov = m.public_pct[k] - p[k];
-      if (ov > maxOverVal) { maxOverVal = ov; maxOverK = k; }
-      if (m.edge[k] > bestValEdge && p[k] >= 18) { bestValEdge = m.edge[k]; bestValK = k; }
-    });
-
-    if (maxOverVal >= 10) {
-      bullets.push({
-        cls: "imp-amber",
-        html: `<strong>Şişmiş banko uyarısı:</strong> Halk <strong>${outcomeName(m, maxOverK)}</strong> seçeneğine %${m.public_pct[maxOverK]} yığılarak gerçek olasılığın (%${p[maxOverK]}) tam <strong>+${maxOverVal.toFixed(1)} puan</strong> üstüne çıkmış. Bu sonuç gelirse ikramiye çok kalabalık bir grupla bölüşülür; puan kaybı ise kuponların büyük kısmını tek hamlede eler.`
-      });
-    }
-
-    if (bestValEdge >= 1.15) {
-      bullets.push({
-        cls: "imp-lime",
-        html: `<strong>Spor Toto değer (Edge) fırsatı:</strong> <strong>${outcomeName(m, bestValK)} (${bestValK})</strong> gerçekte %${p[bestValK]} ihtimal taşırken halkın yalnızca %${m.public_pct[bestValK]}'i bunu işaretlemiş (<strong>${bestValEdge.toFixed(2)}x değer</strong>). Çifte şans veya sürpriz arıyorsan en verimli koruma bu tarafa koyulur.`
-      });
+  sorted.forEach(m => {
+    const t = Date.parse(m.commence_time);
+    const dayStr = new Date(t).toLocaleDateString("tr-TR");
+    const last = clusters[clusters.length - 1];
+    if (last && last.dayStr === dayStr && (t - last.lastT) <= MAX_GAP_MS) {
+      last.matches.push(m);
+      last.lastT = t;
     } else {
-      bullets.push({
-        cls: "",
-        html: `<strong>Dengeli kamuoyu dağılımı:</strong> Halkın oynanma yüzdeleri keskin piyasa olasılıklarına oldukça yakın seyrediyor; bu maçta bariz bir kalabalık yanlılığı yok.`
-      });
+      clusters.push({ dayStr, dayLabel: fmtDayLabel(m.commence_time), firstT: t, lastT: t, matches: [m] });
     }
-  }
-
-  // 3. Opening -> Closing Line Movement (Para Hareketi)
-  if (m.delta_pp) {
-    let maxMoveK = "1", maxMove = 0;
-    keys.forEach(k => {
-      if (Math.abs(m.delta_pp[k]) > Math.abs(maxMove)) {
-        maxMove = m.delta_pp[k];
-        maxMoveK = k;
-      }
-    });
-    if (Math.abs(maxMove) >= 1.2) {
-      const dir = maxMove > 0 ? "yukarı" : "aşağı";
-      const sign = maxMove > 0 ? "+" : "";
-      bullets.push({
-        cls: maxMove > 0 ? "imp-lime" : "imp-amber",
-        html: `<strong>Oran hareketi (Açılış → Güncel):</strong> <strong>${outcomeName(m, maxMoveK)}</strong> olasılığı açılıştan bu yana <strong>${sign}${maxMove.toFixed(1)} puan</strong> ${dir} kaydı (%${m.opening_prob[maxMoveK]} → %${p[maxMoveK]}). Bu hareket keskin paranın maç öncesinde bu yöne pozisyon aldığını gösterir.`
-      });
-    }
-  }
-
-  // 4. Weather & Tactical Context
-  if (m.weather && m.weather.temp_c !== null) {
-    const isRough = m.weather.rain_prob >= 50 || m.weather.wind_kmh >= 22;
-    bullets.push({
-      cls: isRough ? "imp-amber" : "",
-      html: isRough
-        ? `<strong>Hava ve zemin etkisi:</strong> Maç saatinde <strong>${m.weather.temp_c}°C, %${m.weather.rain_prob} yağış ve ${m.weather.wind_kmh} km/s rüzgar</strong> bekleniyor. Sert hava kısa pas temposunu düşürüp duran top ve beraberlik (X) ihtimalini yukarı çeker.`
-        : `<strong>Hava koşulları:</strong> Maç saatinde ${m.weather.temp_c}°C ve ${m.weather.wind_kmh} km/s rüzgarla normal futbol şartları bekleniyor; oyunu bozacak hava riski görünmüyor.`
-    });
-  }
-
-  // 4B. Faz 2 Oyun Okuması: xG / Şans Sapması, Stil Eşleşmesi Residual, Takvim & Motivasyon
-  if (m.tactical && m.tactical.home && m.tactical.away) {
-    const h = m.tactical.home, a = m.tactical.away;
-
-    // xG & Luck Regression
-    const luckNotes = [];
-    if (h.luck_goals >= 2.2) luckNotes.push(`${m.home} beklenen golünün (+${h.luck_goals}) oldukça üstünde skor üretmiş (şans/bitiricilik geriye dönüş riski)`);
-    else if (h.luck_goals <= -1.5) luckNotes.push(`${m.home} ürettiği xG'ye göre (${h.luck_goals}) şanssız kalmış (patlama potansiyeli)`);
-    if (a.luck_goals >= 2.2) luckNotes.push(`${m.away} xG'sinin (+${a.luck_goals}) üzerinde gol bulmuş (aşırı form riski)`);
-    else if (a.luck_goals <= -1.5) luckNotes.push(`${m.away} ürettiği xG'nin (${a.luck_goals}) altında kalmış (gerçek gücü skordan yüksek)`);
-
-    bullets.push({
-      cls: luckNotes.length ? "imp-amber" : "imp-cyan",
-      html: `<strong>xG &amp; Şans sapması (${m.tactical.xg_source}):</strong> ${m.home} maç başı <strong>${h.npxg_pg} npxG</strong> üretip ${h.npxga_pg} yiyor; ${m.away} <strong>${a.npxg_pg} npxG</strong> / ${a.npxga_pg} npxGA bandında.` +
-            (luckNotes.length ? ` <strong>Dikkat:</strong> ${luckNotes.join("; ")}.` : " İki takımın da skorları ürettikleri oyunla uyumlu.")
-    });
-
-    // Style Matchup & Residual
-    let resTxt = "";
-    if (h.residual_vs_opp_style !== null && Math.abs(h.residual_vs_opp_style) >= 0.25) {
-      resTxt += ` ${m.home}, "${a.archetype}" tipindeki rakiplere karşı temel güç dengesinin <strong>${h.residual_vs_opp_style > 0 ? "+" : ""}${h.residual_vs_opp_style} puan/maç</strong> ${h.residual_vs_opp_style > 0 ? "üstünde" : "altında"} sonuç alıyor.`;
-    }
-    if (a.residual_vs_opp_style !== null && Math.abs(a.residual_vs_opp_style) >= 0.25) {
-      resTxt += ` ${m.away} ise "${h.archetype}" rakiplere karşı <strong>${a.residual_vs_opp_style > 0 ? "+" : ""}${a.residual_vs_opp_style} puan/maç</strong> sapma üretiyor.`;
-    }
-    bullets.push({
-      cls: resTxt ? "imp-lime" : "",
-      html: `<strong>Oyun stili eşleşmesi:</strong> ${m.home} (<em>${h.archetype}</em>) ile ${m.away} (<em>${a.archetype}</em>) karşılaşıyor.` +
-            (resTxt || " İki stil arasında güç dengesinden sapan belirgin bir artık (residual) avantaj görünmüyor.")
-    });
-
-    // Rest Days & Fatigue
-    if (h.rest_days !== null && a.rest_days !== null) {
-      const rdiff = h.rest_days - a.rest_days;
-      if (Math.abs(rdiff) >= 2) {
-        const fresher = rdiff > 0 ? m.home : m.away;
-        const tired = rdiff > 0 ? m.away : m.home;
-        bullets.push({
-          cls: "imp-amber",
-          html: `<strong>Takvim yorgunluğu:</strong> <strong>${fresher}</strong> maça <strong>${Math.abs(rdiff)} gün daha dinlenmiş</strong> çıkıyor (${m.home}: ${h.rest_days}g / son 14g'de ${h.matches_14d} maç vs ${m.away}: ${a.rest_days}g / ${a.matches_14d} maç). ${tired} tarafında rotasyon veya 60. dakika sonrası tempo düşüşü riski var.`
-        });
-      }
-    }
-
-    // Motivation / Stakes Asymmetry
-    const sdiff = h.stakes_score - a.stakes_score;
-    if (Math.abs(sdiff) >= 18) {
-      const hungrier = sdiff > 0 ? m.home : m.away;
-      bullets.push({
-        cls: "imp-cyan",
-        html: `<strong>Motivasyon asimetrisi:</strong> ${m.home} (${h.rank}. sıra · ${h.stakes_label}) ile ${m.away} (${a.rank}. sıra · ${a.stakes_label}) arasında belirgin hedef baskısı farkı var; <strong>${hungrier}</strong> puan zorunluluğu daha yüksek taraf.`
-      });
-    }
-    // Injuries / Suspensions Impact
-    const hInj = (h.injuries || []).filter(x => x.status === "Kesin Yok");
-    const aInj = (a.injuries || []).filter(x => x.status === "Kesin Yok");
-    if (hInj.length || aInj.length) {
-      const hTxt = hInj.length ? `${m.home}: ${hInj.map(x => x.name).join(", ")} (${hInj.length} kesin yok)` : `${m.home}: kritik kesin eksik yok`;
-      const aTxt = aInj.length ? `${m.away}: ${aInj.map(x => x.name).join(", ")} (${aInj.length} kesin yok)` : `${m.away}: kritik kesin eksik yok`;
-      bullets.push({
-        cls: Math.abs(hInj.length - aInj.length) >= 2 ? "imp-amber" : "imp-cyan",
-        html: `<strong>Sakat &amp; cezalı durumu:</strong> ${hTxt} · ${aTxt}.`
-      });
-    }
-
-  }
-
-  // 4C. Faz 3: 6 Yıllık H2H (Time-Decay & Rejim) + Hakem Sapma (Z-Score)
-  if (m.h2h) {
-    const h2 = m.h2h;
-    const regNote = h2.regime_shifted
-      ? " <strong>Rejim uyarısı:</strong> Son 2 yılda maç temposu/oyun yapısı değiştiği için eski sezon ağırlıkları yarıya kırpıldı."
-      : "";
-    bullets.push({
-      cls: h2.regime_shifted ? "imp-amber" : "imp-cyan",
-      html: `<strong>6 yıllık H2H (Zaman ağırlıklı · ${h2.n_matches} maç):</strong> Ham karne <strong>${h2.raw_record}</strong>; yakın tarihe daha çok ağırlık verildiğinde ${m.home} %${h2.weighted_pct["1"]}, beraberlik %${h2.weighted_pct["X"]}, ${m.away} %${h2.weighted_pct["2"]} (ort. ${h2.avg_goals} gol).${regNote}`
-    });
-    if (h2.ref_anomalies && h2.ref_anomalies.length) {
-      h2.ref_anomalies.forEach(ra => {
-        bullets.push({
-          cls: "imp-amber",
-          html: `<strong>Hakem sapması (Z = ${ra.z >= 0 ? "+" : ""}${ra.z}):</strong> Hakem <strong>${ra.referee}</strong> yönetimindeki ${ra.n} maçta <strong>${ra.team}</strong> ${ra.bias} yönünde standart sapmanın üzerinde bir eğilim gösteriyor.`
-        });
-      });
-    }
-  }
-
-  // 5. Specific Note (if present)
-  if (m.notes) {
-    bullets.push({
-      cls: "imp-cyan",
-      html: `<strong>Maç özel notu:</strong> ${m.notes}`
-    });
-  }
-
-  return bullets;
+  });
+  return clusters;
 }
 
 function matchSignals(m) {
@@ -754,31 +808,70 @@ function matchSignals(m) {
       if (ov > maxOv) maxOv = ov;
       if (m.edge[k] > bestE && m.prob_sharp[k] >= 18) { bestE = m.edge[k]; bestK = k; }
     });
-    if (maxOv >= 12) out += '<span class="sig sig-amber">ŞİŞMİŞ</span>';
-    if (bestE >= 1.25) out += `<span class="sig sig-lime">${bestK} · ${bestE.toFixed(2)}x</span>`;
+    if (maxOv >= 12) out += '<span class="sig sig-amber">Şişmiş</span>';
+    if (bestE >= 1.25) out += `<span class="sig sig-green">${bestK} · ${bestE.toFixed(2)}x</span>`;
   }
   if (m.delta_pp) {
     const big = ["1","X","2"].find(k => m.delta_pp[k] >= 2.0);
-    if (big) out += `<span class="sig sig-cyan">${big} +${m.delta_pp[big]}↑</span>`;
+    if (big) out += `<span class="sig sig-plum">${big} +${m.delta_pp[big]}↑</span>`;
   }
   return out;
 }
 
-const FILTER_DEFS = [
-  { key: "all", label: "TÜMÜ" },
-  { key: "toto", label: "SPOR TOTO" },
-  { key: "soccer_turkey_super_league", label: "SÜPER LİG" },
-  { key: "soccer_epl", label: "PREMİER LİG" },
-  { key: "soccer_spain_la_liga", label: "LA LİGA" },
-  { key: "soccer_italy_serie_a", label: "SERİE A" },
-  { key: "soccer_germany_bundesliga", label: "BUNDESLİGA" },
-  { key: "soccer_france_ligue_one", label: "LİGUE 1" },
-  { key: "soccer_netherlands_eredivisie", label: "HOLLANDA" },
-  { key: "soccer_portugal_primeira_liga", label: "PORTEKİZ" },
-  { key: "soccer_uefa_champs_league", label: "UCL" },
-  { key: "soccer_uefa_europa_league", label: "UEL" },
-  { key: "soccer_uefa_europa_conference_league", label: "UECL" }
-];
+function renderClusterList(targetId, matches, emptyMsg) {
+  const el = document.getElementById(targetId);
+  if (!matches.length) {
+    el.innerHTML = `<div class="dcard" style="color:var(--mute); text-align:center; padding:28px 16px;">${emptyMsg}</div>`;
+    return;
+  }
+  const clusters = clusterMatches(matches);
+  el.innerHTML = clusters.map(cl => {
+    const hStart = fmtHour(cl.matches[0].commence_time);
+    const hEnd = fmtHour(cl.matches[cl.matches.length - 1].commence_time);
+    const spanTxt = hStart === hEnd ? hStart : `${hStart} – ${hEnd}`;
+
+    const itemsHtml = cl.matches.map(m => {
+      const sel = state.picks[m.id] || new Set();
+      const num = m.toto_no ? `#${m.toto_no} · ` : "";
+      const cells = ["1", "X", "2"].map(k => {
+        const d = m.delta_pp ? m.delta_pp[k] : 0;
+        const dTxt = Math.abs(d) >= 1.2 ? `<span class="pd ${d > 0 ? 'up' : 'dn'}">${d > 0 ? '+' : ''}${d.toFixed(1)}</span>` : "";
+        return `
+          <button class="pcell ${sel.has(k) ? 'picked' : ''}" data-pick-mid="${m.id}" data-pick-k="${k}">
+            <span class="pk">${k}</span>
+            <span class="pv">%${m.prob_sharp[k].toFixed(0)}</span>
+            ${dTxt}
+          </button>`;
+      }).join("");
+
+      return `
+        <div class="mitem" data-open-mid="${m.id}">
+          <div class="mitem-top">
+            <div style="display:flex; align-items:center; gap:7px;">
+              <span class="time-chip">${fmtHour(m.commence_time)}</span>
+              <span class="league-mini">${num}${m.league_name}</span>
+            </div>
+            <div class="sig-wrap">${matchSignals(m)}</div>
+          </div>
+          <div class="matchup">
+            <div class="team-side">${crestImg(m.home)}<span class="tname">${m.home}</span></div>
+            <span class="vs-dot">vs</span>
+            <div class="team-side away"><span class="tname">${m.away}</span>${crestImg(m.away)}</div>
+          </div>
+          <div class="pstrip">${cells}</div>
+        </div>`;
+    }).join("");
+
+    return `
+      <div class="cluster-box">
+        <div class="cluster-head">
+          <span class="cluster-title">${cl.dayLabel} · ${cl.matches.length} Maç</span>
+          <span class="cluster-span">${spanTxt}</span>
+        </div>
+        ${itemsHtml}
+      </div>`;
+  }).join("");
+}
 
 function matchFilter(m, fkey) {
   if (fkey === "all") return true;
@@ -786,9 +879,21 @@ function matchFilter(m, fkey) {
   return m.league_key === fkey;
 }
 
+function renderToday() {
+  const now = new Date();
+  const todayStr = now.toLocaleDateString("tr-TR");
+  let todayMatches = state.data.matches.filter(m => new Date(m.commence_time).toLocaleDateString("tr-TR") === todayStr);
+  let msg = "Bugün için kalan maç yok; yarının programına Tüm Ligler sekmesinden bakabilirsin.";
+  // Eğer günün tüm maçları bittiyse kullanıcıya en yakın sonraki günün maçlarını otomatik göster!
+  if (!todayMatches.length && state.data.matches.length) {
+    const nextDay = new Date(state.data.matches[0].commence_time).toLocaleDateString("tr-TR");
+    todayMatches = state.data.matches.filter(m => new Date(m.commence_time).toLocaleDateString("tr-TR") === nextDay);
+  }
+  renderClusterList("today-list", todayMatches, msg);
+}
+
 function renderFilters() {
-  const el = document.getElementById("filters");
-  el.innerHTML = FILTER_DEFS.map(fd => {
+  document.getElementById("filters").innerHTML = FILTER_DEFS.map(fd => {
     const cnt = state.data.matches.filter(m => matchFilter(m, fd.key)).length;
     const cntHtml = cnt > 0 ? `<span class="fcnt">${cnt}</span>` : "";
     return `<button class="ftag ${state.filter === fd.key ? 'active' : ''}" data-f="${fd.key}">${fd.label}${cntHtml}</button>`;
@@ -796,41 +901,117 @@ function renderFilters() {
 }
 
 function renderMatches() {
-  const list = document.getElementById("match-list");
   const filtered = state.data.matches.filter(m => matchFilter(m, state.filter));
+  renderClusterList("match-list", filtered, "Bu filtrede yaklaşan maç bulunamadı.");
+}
 
-  if (!filtered.length) {
-    list.innerHTML = '<div style="padding:20px 0; color:var(--mute);">Bu filtrede aktif maç yok.</div>';
-    return;
+function buildNarrativeBullets(m) {
+  const bullets = [];
+  const p = m.prob_sharp;
+  const keys = ["1", "X", "2"];
+  const sorted = [...keys].sort((a, b) => p[b] - p[a]);
+  const fav = sorted[0], sec = sorted[1];
+  const gap = (p[fav] - p[sec]).toFixed(1);
+  let favTone = p[fav] >= 70 ? "ağır banko favori" : (p[fav] <= 46 ? "çok dar farkla öne çıkan taraf" : "net favori");
+  bullets.push({
+    cls: "imp-plum",
+    html: `<strong>Keskin piyasa okuması:</strong> Bahisçi marjı (%${m.overround_pct}) temizlendiğinde <strong>${outcomeName(m, fav)} (%${p[fav]})</strong> en yakın seçeneğin (${outcomeName(m, sec)}, %${p[sec]}) ${gap} puan önünde ve ${favTone} konumda.`
+  });
+
+  if (m.public_pct && m.edge) {
+    let maxOverK = "1", maxOverVal = -999, bestValK = "1", bestValEdge = 0;
+    keys.forEach(k => {
+      const ov = m.public_pct[k] - p[k];
+      if (ov > maxOverVal) { maxOverVal = ov; maxOverK = k; }
+      if (m.edge[k] > bestValEdge && p[k] >= 18) { bestValEdge = m.edge[k]; bestValK = k; }
+    });
+    if (maxOverVal >= 10) {
+      bullets.push({
+        cls: "imp-amber",
+        html: `<strong>Şişmiş banko uyarısı:</strong> Halk <strong>${outcomeName(m, maxOverK)}</strong> seçeneğine %${m.public_pct[maxOverK]} yığılarak gerçek olasılığın (%${p[maxOverK]}) tam <strong>+${maxOverVal.toFixed(1)} puan</strong> üstüne çıkmış.`
+      });
+    }
+    if (bestValEdge >= 1.15) {
+      bullets.push({
+        cls: "imp-green",
+        html: `<strong>Spor Toto değer (Edge) fırsatı:</strong> <strong>${outcomeName(m, bestValK)} (${bestValK})</strong> gerçekte %${p[bestValK]} ihtimal taşırken halkın yalnızca %${m.public_pct[bestValK]}'i bunu işaretlemiş (<strong>${bestValEdge.toFixed(2)}x değer</strong>).`
+      });
+    }
   }
 
-  list.innerHTML = filtered.map(m => {
-    const sel = state.picks[m.id] || new Set();
-    const num = m.toto_no ? `#${String(m.toto_no).padStart(2, "0")} · ` : "";
-    const cells = ["1", "X", "2"].map(k => {
-      const d = m.delta_pp ? m.delta_pp[k] : 0;
-      const dTxt = Math.abs(d) >= 1.2 ? `<span class="pd ${d > 0 ? 'up' : 'dn'}">${d > 0 ? '+' : ''}${d.toFixed(1)}</span>` : "";
-      return `
-        <button class="pcell ${sel.has(k) ? 'picked' : ''}" data-pick-mid="${m.id}" data-pick-k="${k}">
-          <span class="pk">${k}</span>
-          <span class="pv">%${m.prob_sharp[k].toFixed(0)}</span>
-          ${dTxt}
-        </button>`;
-    }).join("");
+  if (m.delta_pp) {
+    let maxMoveK = "1", maxMove = 0;
+    keys.forEach(k => { if (Math.abs(m.delta_pp[k]) > Math.abs(maxMove)) { maxMove = m.delta_pp[k]; maxMoveK = k; } });
+    if (Math.abs(maxMove) >= 1.2) {
+      bullets.push({
+        cls: maxMove > 0 ? "imp-green" : "imp-amber",
+        html: `<strong>Oran hareketi:</strong> <strong>${outcomeName(m, maxMoveK)}</strong> olasılığı açılıştan bu yana <strong>${maxMove > 0 ? "+" : ""}${maxMove.toFixed(1)} puan</strong> ${maxMove > 0 ? "yukarı" : "aşağı"} kaydı (%${m.opening_prob[maxMoveK]} → %${p[maxMoveK]}).`
+      });
+    }
+  }
 
-    return `
-      <div class="mrow" data-open-mid="${m.id}">
-        <div class="mrow-top">
-          <span>${num}${m.league_name.toUpperCase()} · ${fmtTime(m.commence_time)}</span>
-          <div class="sig-wrap">${matchSignals(m)}</div>
-        </div>
-        <div class="mrow-mid">
-          <div class="mteams">${m.home} — ${m.away}</div>
-          <div class="marrow">ANALİZ →</div>
-        </div>
-        <div class="pstrip">${cells}</div>
-      </div>`;
-  }).join("");
+  if (m.tactical && m.tactical.home && m.tactical.away) {
+    const h = m.tactical.home, a = m.tactical.away;
+    const luckNotes = [];
+    if (h.luck_goals >= 2.2) luckNotes.push(`${m.home} xG'sinin (+${h.luck_goals}) üstünde skor üretmiş (geriye dönüş riski)`);
+    else if (h.luck_goals <= -1.5) luckNotes.push(`${m.home} xG'sine göre (${h.luck_goals}) şanssız kalmış`);
+    if (a.luck_goals >= 2.2) luckNotes.push(`${m.away} xG'sinin (+${a.luck_goals}) üstünde gol bulmuş`);
+    else if (a.luck_goals <= -1.5) luckNotes.push(`${m.away} xG'sinin (${a.luck_goals}) altında kalmış (gerçek gücü skordan yüksek)`);
+    bullets.push({
+      cls: luckNotes.length ? "imp-amber" : "imp-plum",
+      html: `<strong>xG &amp; Şans sapması (${m.tactical.xg_source}):</strong> ${m.home} maç başı <strong>${h.npxg_pg} npxG</strong> / ${h.npxga_pg} npxGA; ${m.away} <strong>${a.npxg_pg} npxG</strong> / ${a.npxga_pg} npxGA.` + (luckNotes.length ? ` <strong>Dikkat:</strong> ${luckNotes.join("; ")}.` : "")
+    });
+
+    let resTxt = "";
+    if (h.residual_vs_opp_style !== null && Math.abs(h.residual_vs_opp_style) >= 0.25)
+      resTxt += ` ${m.home}, "${a.archetype}" rakiplere karşı temel güç dengesinin <strong>${h.residual_vs_opp_style > 0 ? "+" : ""}${h.residual_vs_opp_style} puan/maç</strong> ${h.residual_vs_opp_style > 0 ? "üstünde" : "altında"}.`;
+    if (a.residual_vs_opp_style !== null && Math.abs(a.residual_vs_opp_style) >= 0.25)
+      resTxt += ` ${m.away} ise "${h.archetype}" rakiplere karşı <strong>${a.residual_vs_opp_style > 0 ? "+" : ""}${a.residual_vs_opp_style} puan/maç</strong> sapma üretiyor.`;
+    bullets.push({
+      cls: resTxt ? "imp-green" : "",
+      html: `<strong>Oyun stili eşleşmesi:</strong> ${m.home} (<em>${h.archetype}</em>) vs ${m.away} (<em>${a.archetype}</em>).${resTxt}`
+    });
+
+    if (h.rest_days !== null && a.rest_days !== null && Math.abs(h.rest_days - a.rest_days) >= 2) {
+      const rd = h.rest_days - a.rest_days;
+      bullets.push({
+        cls: "imp-amber",
+        html: `<strong>Takvim yorgunluğu:</strong> <strong>${rd > 0 ? m.home : m.away}</strong> maça <strong>${Math.abs(rd)} gün daha dinlenmiş</strong> çıkıyor (${m.home}: ${h.rest_days}g · ${m.away}: ${a.rest_days}g).`
+      });
+    }
+
+    const hInj = (h.injuries || []).filter(x => x.status === "Kesin Yok");
+    const aInj = (a.injuries || []).filter(x => x.status === "Kesin Yok");
+    if (hInj.length || aInj.length) {
+      bullets.push({
+        cls: "imp-amber",
+        html: `<strong>Sakat &amp; cezalı:</strong> ${m.home} (${hInj.length ? hInj.map(x=>x.name).join(", ") : "kritik yok"}) · ${m.away} (${aInj.length ? aInj.map(x=>x.name).join(", ") : "kritik yok"}).`
+      });
+    }
+  }
+
+  if (m.h2h) {
+    const h2 = m.h2h;
+    bullets.push({
+      cls: h2.regime_shifted ? "imp-amber" : "imp-plum",
+      html: `<strong>6 yıllık H2H (Zaman ağırlıklı · ${h2.n_matches} maç):</strong> Ham karne <strong>${h2.raw_record}</strong>; yakın tarih ağırlıklı oranlar ${m.home} %${h2.weighted_pct["1"]}, X %${h2.weighted_pct["X"]}, ${m.away} %${h2.weighted_pct["2"]}.${h2.regime_shifted ? " <strong>Rejim değiştiği için eski sezon ağırlığı kırpıldı.</strong>" : ""}`
+    });
+    if (h2.ref_anomalies && h2.ref_anomalies.length) {
+      h2.ref_anomalies.forEach(ra => bullets.push({
+        cls: "imp-amber",
+        html: `<strong>Hakem sapması (Z = ${ra.z >= 0 ? "+" : ""}${ra.z}):</strong> ${ra.referee} yönetimindeki ${ra.n} maçta ${ra.team} ${ra.bias} eğilimi gösteriyor.`
+      }));
+    }
+  }
+
+  if (m.weather && m.weather.temp_c !== null && (m.weather.rain_prob >= 50 || m.weather.wind_kmh >= 22)) {
+    bullets.push({
+      cls: "imp-amber",
+      html: `<strong>Hava etkisi:</strong> ${m.weather.temp_c}°C, %${m.weather.rain_prob} yağış ve ${m.weather.wind_kmh} km/s rüzgar pas temposunu bozup beraberlik riskini artırabilir.`
+    });
+  }
+  if (m.notes) bullets.push({ cls: "imp-plum", html: `<strong>Maç notu:</strong> ${m.notes}` });
+  return bullets;
 }
 
 function openMatchDetail(mid) {
@@ -838,20 +1019,16 @@ function openMatchDetail(mid) {
   if (!m) return;
   state.activeMatchId = mid;
   const sel = state.picks[m.id] || new Set();
-
-  document.getElementById("det-tag").textContent = m.toto_no
-    ? `SPOR TOTO #${m.toto_no}` : m.league_name.toUpperCase();
-
-  const bullets = buildNarrativeBullets(m);
-  const bulletHtml = bullets.map(b => `<li class="${b.cls}">${b.html}</li>`).join("");
+  document.getElementById("det-tag").textContent = m.toto_no ? `Spor Toto #${m.toto_no}` : m.league_name;
 
   const pickCells = ["1", "X", "2"].map(k => `
-    <button class="pcell ${sel.has(k) ? 'picked' : ''}" data-pick-mid="${m.id}" data-pick-k="${k}" style="padding:10px 10px;">
+    <button class="pcell ${sel.has(k) ? 'picked' : ''}" data-pick-mid="${m.id}" data-pick-k="${k}" style="padding:10px;">
       <span class="pk">${k}</span>
       <span class="pv">%${m.prob_sharp[k].toFixed(1)}</span>
-      <span class="pd" style="color:var(--mute);">${m.odds[k].toFixed(2)}</span>
-    </button>
-  `).join("");
+      <span class="pd">${m.odds[k].toFixed(2)}</span>
+    </button>`).join("");
+
+  const bulletsHtml = buildNarrativeBullets(m).map(b => `<li class="${b.cls}">${b.html}</li>`).join("");
 
   const gapBars = ["1", "X", "2"].map(k => {
     const sVal = m.prob_sharp[k];
@@ -861,180 +1038,76 @@ function openMatchDetail(mid) {
       <div class="gap-row">
         <div class="gap-head">
           <span><strong>${k} · ${outcomeName(m, k)}</strong></span>
-          <span style="color:var(--lime);">Gerçek %${sVal.toFixed(1)} ${pVal !== null ? `· Halk %${pVal.toFixed(0)}` : ""} · ${edgeStr}</span>
+          <span style="color:var(--plum);">Gerçek %${sVal.toFixed(1)} ${pVal !== null ? `· Halk %${pVal.toFixed(0)}` : ""} · ${edgeStr}</span>
         </div>
         <div class="bar-track"><div class="bar-sharp" style="width:${Math.min(100, sVal)}%;"></div></div>
         ${pVal !== null ? `<div class="bar-track" style="height:5px;"><div class="bar-pub" style="width:${Math.min(100, pVal)}%;"></div></div>` : ""}
       </div>`;
   }).join("");
 
-  document.getElementById("detail-content").innerHTML = `
-    <div class="detail-hero">
-      <div class="detail-league">${m.league_name.toUpperCase()} · ${fmtTime(m.commence_time)}</div>
-      <h1 class="detail-title">${m.home}<br>${m.away}</h1>
-      <div class="detail-sub">${m.sharp_book} · Marj %${m.overround_pct} · Kupona eklemek için aşağıdan seç</div>
-    </div>
-
-    <div class="pstrip" style="margin-bottom:6px;">${pickCells}</div>
-
-    <div class="dsec">
-      <div class="dsec-title">BU MAÇ NE ANLATIYOR? (ÖZET ANALİZ)</div>
-      <ul class="insight-list">${bulletHtml}</ul>
-    </div>
-
-    <div class="dsec">
-      <div class="dsec-title">GERÇEK OLASILIK (YEŞİL) VS. HALK YÜZDESİ (GRİ)</div>
-      ${gapBars}
-    </div>
-
-    ${m.tactical ? (() => {
-      const h = m.tactical.home, a = m.tactical.away;
-      const fmtF = (str) => (str || "").split("").map(c => `<span class="fbadge f${c}">${c}</span>`).join("");
-      const smap = [
-        ["pres", "Pres Şiddeti (PPDA)"],
-        ["kontrol", "Topa Sahip Olma / Kontrol"],
-        ["direkt", "Direkt Oyun / Dikinelik"],
-        ["gecis", "Geçiş Oyunu (Kontra)"],
-        ["blok", "Savunma Bloğu Yüksekliği"],
-        ["durantop", "Duran Top / Kanat"]
-      ];
-      const duels = smap.map(([k, lbl]) => `
-        <div class="sduel">
-          <div class="sduel-head">
-            <span style="color:var(--lime);">${h.styles[k]}</span>
-            <span>${lbl}</span>
-            <span style="color:var(--cyan);">${a.styles[k]}</span>
-          </div>
-          <div class="sduel-bars">
-            <div class="sduel-l"><div class="sfill-h" style="width:${h.styles[k]}%;"></div></div>
-            <div class="sduel-r"><div class="sfill-a" style="width:${a.styles[k]}%;"></div></div>
-          </div>
-        </div>`).join("");
-      return `
-      <div class="dsec">
-        <div class="dsec-title">6 SOMUT OYUN STİLİ KARŞILAŞTIRMASI</div>
-        <div style="display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11px; margin-bottom:10px;">
-          <span style="color:var(--lime);">■ ${m.home} (${h.archetype})</span>
-          <span style="color:var(--cyan);">${a.archetype} · ${m.away} ■</span>
+  let tactHtml = "";
+  if (m.tactical && m.tactical.home && m.tactical.away) {
+    const h = m.tactical.home, a = m.tactical.away;
+    const fmtF = s => (s || "").split("").map(c => `<span class="fbadge f${c}">${c}</span>`).join("");
+    const smap = [["pres","Pres Şiddeti (PPDA)"],["kontrol","Topa Sahip Olma"],["direkt","Direkt Oyun"],["gecis","Geçiş (Kontra)"],["blok","Savunma Bloğu"],["durantop","Duran Top / Kanat"]];
+    const duels = smap.map(([k, lbl]) => `
+      <div class="sduel">
+        <div class="sduel-head"><span style="color:var(--plum); font-weight:700;">${h.styles[k]}</span><span>${lbl}</span><span style="color:var(--wine); font-weight:700;">${a.styles[k]}</span></div>
+        <div class="sduel-bars"><div class="sduel-l"><div class="sfill-h" style="width:${h.styles[k]}%;"></div></div><div class="sduel-r"><div class="sfill-a" style="width:${a.styles[k]}%;"></div></div></div>
+      </div>`).join("");
+    tactHtml = `
+      <div class="dcard">
+        <div class="dsec-title">6 Somut Oyun Stili Karşılaştırması</div>
+        <div style="display:flex; justify-content:space-between; font-size:11.5px; font-weight:600; margin-bottom:10px;">
+          <span style="color:var(--plum);">● ${m.home} (${h.archetype})</span>
+          <span style="color:var(--wine);">${a.archetype} · ${m.away} ●</span>
         </div>
         ${duels}
       </div>
-      <div class="dsec">
-        <div class="dsec-title">FORM, xG &amp; TAKVİM KARNESİ</div>
+      <div class="dcard">
+        <div class="dsec-title">Form, xG &amp; Takvim Karnesi</div>
         <div class="tgrid">
-          <div class="tbox">
-            <div class="tbox-k">${m.home.toUpperCase()} · EV FORMU</div>
-            <div style="margin-top:4px;">${fmtF(h.form_venue)} <span style="font-size:11px; color:var(--mute);">(${h.rank}. · ${h.pts}p)</span></div>
-          </div>
-          <div class="tbox">
-            <div class="tbox-k">${m.away.toUpperCase()} · DEP FORMU</div>
-            <div style="margin-top:4px;">${fmtF(a.form_venue)} <span style="font-size:11px; color:var(--mute);">(${a.rank}. · ${a.pts}p)</span></div>
-          </div>
-          <div class="tbox">
-            <div class="tbox-k">npxG / ŞANS SAPMASI</div>
-            <div class="tbox-v" style="font-size:13px;">${h.npxg_pg} (${h.luck_goals>=0?"+":""}${h.luck_goals}) · ${a.npxg_pg} (${a.luck_goals>=0?"+":""}${a.luck_goals})</div>
-          </div>
-          <div class="tbox">
-            <div class="tbox-k">DİNLENME / 14G YÜK</div>
-            <div class="tbox-v" style="font-size:13px;">${h.rest_days ?? "—"}g (${h.matches_14d}m) · ${a.rest_days ?? "—"}g (${a.matches_14d}m)</div>
-          </div>
+          <div class="tbox"><div class="tbox-k">${m.home.toUpperCase()} · EV</div><div style="margin-top:4px;">${fmtF(h.form_venue)} <span style="font-size:11px; color:var(--mute);">(${h.rank}. · ${h.pts}p)</span></div></div>
+          <div class="tbox"><div class="tbox-k">${m.away.toUpperCase()} · DEP</div><div style="margin-top:4px;">${fmtF(a.form_venue)} <span style="font-size:11px; color:var(--mute);">(${a.rank}. · ${a.pts}p)</span></div></div>
+          <div class="tbox"><div class="tbox-k">npxG / ŞANS SAPMASI</div><div class="tbox-v">${h.npxg_pg} (${h.luck_goals>=0?"+":""}${h.luck_goals}) · ${a.npxg_pg} (${a.luck_goals>=0?"+":""}${a.luck_goals})</div></div>
+          <div class="tbox"><div class="tbox-k">DİNLENME / 14G YÜK</div><div class="tbox-v">${h.rest_days ?? "—"}g (${h.matches_14d}m) · ${a.rest_days ?? "—"}g (${a.matches_14d}m)</div></div>
         </div>
-      </div>      ${((h.injuries && h.injuries.length) || (a.injuries && a.injuries.length)) ? `
-      <div class="dsec">
-        <div class="dsec-title">SAKAT &amp; CEZALI OYUNCULAR</div>
-        <div class="tgrid">
-          <div class="tbox">
-            <div class="tbox-k">${m.home.toUpperCase()}</div>
-            <div style="font-size:12.5px; color:var(--ink-2);">${(h.injuries && h.injuries.length) ? h.injuries.map(x => `<div><strong>${x.name}</strong> · <span style="color:${x.status==='Kesin Yok'?'var(--coral)':'var(--amber)'};">${x.status}</span></div>`).join("") : '<span style="color:var(--mute);">Kayıtlı eksik yok</span>'}</div>
-          </div>
-          <div class="tbox">
-            <div class="tbox-k">${m.away.toUpperCase()}</div>
-            <div style="font-size:12.5px; color:var(--ink-2);">${(a.injuries && a.injuries.length) ? a.injuries.map(x => `<div><strong>${x.name}</strong> · <span style="color:${x.status==='Kesin Yok'?'var(--coral)':'var(--amber)'};">${x.status}</span></div>`).join("") : '<span style="color:var(--mute);">Kayıtlı eksik yok</span>'}</div>
-          </div>
-        </div>
-      </div>` : ""}
-      `;
-    })() : ""}
+      </div>`;
+  }
 
-    <div class="dsec">
-      <div class="dsec-title">SAYISAL TELEMETRİ</div>
-      <div class="tgrid">
-        <div class="tbox">
-          <div class="tbox-k">KESKİN ORAN (1/X/2)</div>
-          <div class="tbox-v" style="font-size:13.5px;">${m.odds["1"]} · ${m.odds["X"]} · ${m.odds["2"]}</div>
-        </div>
-        <div class="tbox">
-          <div class="tbox-k">AÇILIŞ → FARK (PUAN)</div>
-          <div class="tbox-v" style="font-size:13.5px;">${m.delta_pp ? `${m.delta_pp["1"]>=0?"+":""}${m.delta_pp["1"]} / ${m.delta_pp["X"]>=0?"+":""}${m.delta_pp["X"]} / ${m.delta_pp["2"]>=0?"+":""}${m.delta_pp["2"]}` : "—"}</div>
-        </div>
-        <div class="tbox">
-          <div class="tbox-k">HAVA DURUMU</div>
-          <div class="tbox-v" style="font-size:13.5px;">${m.weather && m.weather.temp_c !== null && m.weather.temp_c !== undefined ? `${m.weather.temp_c}°C · %${m.weather.rain_prob} · ${m.weather.wind_kmh}km/s` : "Veri yok"}</div>
-        </div>
-        <div class="tbox">
-          <div class="tbox-k">6Y H2H (ZAMAN AĞIRLIKLI)</div>
-          <div class="tbox-v" style="font-size:12.5px;">${m.h2h ? `${m.h2h.raw_record} (${m.h2h.avg_goals}g)` : "Veri yok"}</div>
-        </div>
+  document.getElementById("detail-content").innerHTML = `
+    <div class="detail-hero-card">
+      <div class="hero-crests">
+        <div class="hc-team">${crestImg(m.home, "crest-lg")}<div class="hc-name">${m.home}</div></div>
+        <div class="hc-time">${fmtHour(m.commence_time)}<br><span style="font-size:10px; opacity:0.75;">${fmtDayLabel(m.commence_time)}</span></div>
+        <div class="hc-team">${crestImg(m.away, "crest-lg")}<div class="hc-name">${m.away}</div></div>
       </div>
+      <div class="pstrip">${pickCells}</div>
     </div>
-  `;
+    <div class="dcard"><div class="dsec-title">Bu Maç Ne Anlatıyor?</div><ul class="insight-list">${bulletsHtml}</ul></div>
+    <div class="dcard"><div class="dsec-title">Gerçek Olasılık (Mor) vs. Halk Yüzdesi (Gri)</div>${gapBars}</div>
+    ${tactHtml}
+    <div class="dcard">
+      <div class="dsec-title">Sayısal Telemetri</div>
+      <div class="tgrid">
+        <div class="tbox"><div class="tbox-k">KESKİN ORAN (1/X/2)</div><div class="tbox-v">${m.odds["1"]} · ${m.odds["X"]} · ${m.odds["2"]}</div></div>
+        <div class="tbox"><div class="tbox-k">AÇILIŞ → FARK (PUAN)</div><div class="tbox-v">${m.delta_pp ? `${m.delta_pp["1"]>=0?"+":""}${m.delta_pp["1"]} / ${m.delta_pp["X"]>=0?"+":""}${m.delta_pp["X"]} / ${m.delta_pp["2"]>=0?"+":""}${m.delta_pp["2"]}` : "—"}</div></div>
+        <div class="tbox"><div class="tbox-k">HAVA DURUMU</div><div class="tbox-v">${m.weather && m.weather.temp_c !== null && m.weather.temp_c !== undefined ? `${m.weather.temp_c}°C · %${m.weather.rain_prob} · ${m.weather.wind_kmh}km/s` : "Veri yok"}</div></div>
+        <div class="tbox"><div class="tbox-k">6Y H2H (ZAMAN AĞIRLIKLI)</div><div class="tbox-v">${m.h2h ? `${m.h2h.raw_record} (${m.h2h.avg_goals}g)` : "Veri yok"}</div></div>
+      </div>
+    </div>`;
 
   showView("detail");
-  window.scrollTo(0, 0);
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function showView(name) {
+  if (name === "today" || name === "matches") state.lastListView = name;
   document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
   document.getElementById("view-" + name).classList.add("active");
   document.querySelectorAll(".nbtn").forEach(b => {
-    b.classList.toggle("active", b.dataset.nav === (name === "detail" ? "matches" : name));
+    b.classList.toggle("active", b.dataset.nav === (name === "detail" ? state.lastListView : name));
   });
-}
-
-function renderCoupon() {
-  const entries = Object.entries(state.picks).filter(([_, s]) => s.size > 0);
-  document.getElementById("nav-cnt").textContent = entries.length;
-  document.getElementById("k-cnt").textContent = entries.length;
-
-  const box = document.getElementById("coupon-rows");
-  if (!entries.length) {
-    document.getElementById("k-cost").textContent = "0 · 0 TL";
-    document.getElementById("k-full").textContent = "—";
-    document.getElementById("k-one").textContent = "—";
-    box.innerHTML = "Maçlar sekmesinden 1 / X / 2 kutularına dokunarak kupon oluşturabilirsin.";
-    return;
-  }
-
-  let cols = 1, ps = [], rows = [];
-  entries.forEach(([mid, set]) => {
-    const m = state.data.matches.find(x => x.id === mid);
-    if (!m) return;
-    cols *= set.size;
-    const arr = ["1", "X", "2"].filter(k => set.has(k));
-    const pHit = Math.min(1.0, arr.reduce((acc, k) => acc + m.prob_sharp[k] / 100.0, 0));
-    ps.push(pHit);
-    rows.push(`<div class="crow"><span>${m.home} — ${m.away}</span><span class="crow-r">${arr.join("")} · %${(pHit*100).toFixed(0)}</span></div>`);
-  });
-
-  const cost = cols * 10 * state.misli;
-  document.getElementById("k-cost").textContent = `${cols} · ${cost.toLocaleString("tr-TR")} TL`;
-
-  let dp = [1.0];
-  ps.forEach(p => {
-    const ndp = new Array(dp.length + 1).fill(0);
-    for (let i = 0; i < dp.length; i++) {
-      ndp[i] += dp[i] * (1 - p);
-      ndp[i + 1] += dp[i] * p;
-    }
-    dp = ndp;
-  });
-  const n = ps.length;
-  const pFull = dp[n];
-  const pOne = dp[n] + (n >= 1 ? dp[n - 1] : 0);
-  document.getElementById("k-full").textContent = pFull > 0.0001
-    ? `%${(pFull * 100).toFixed(2)}` : `1/${Math.round(1 / pFull).toLocaleString("tr-TR")}`;
-  document.getElementById("k-one").textContent = `%${(pOne * 100).toFixed(2)}`;
-  box.innerHTML = rows.join("");
 }
 
 function purgeStartedMatches() {
@@ -1045,43 +1118,72 @@ function purgeStartedMatches() {
     return isNaN(t) ? true : t > nowMs;
   });
   const activeIds = new Set(state.data.matches.map(m => m.id));
-  Object.keys(state.picks).forEach(mid => {
-    if (!activeIds.has(mid)) delete state.picks[mid];
-  });
+  Object.keys(state.picks).forEach(mid => { if (!activeIds.has(mid)) delete state.picks[mid]; });
   if (state.activeMatchId && !activeIds.has(state.activeMatchId)) {
     state.activeMatchId = null;
-    if (document.getElementById("view-detail").classList.contains("active")) {
-      showView("matches");
-    }
+    if (document.getElementById("view-detail").classList.contains("active")) showView(state.lastListView);
   }
   return state.data.matches.length !== before;
 }
 
 function renderMeta() {
   const m = state.data.meta || {};
-  document.getElementById("hdr-meta").textContent = `${APP_VERSION} · ${state.data.matches.length} MAÇ`;
+  const lbl = `${APP_VERSION} · ${state.data.matches.length} Maç`;
+  document.getElementById("hdr-meta").textContent = lbl;
+  document.getElementById("hdr-meta-today").textContent = lbl;
   document.getElementById("s-upd").textContent = fmtTime(m.updated_at);
   document.getElementById("s-cred").textContent = m.odds_credits_remaining !== null && m.odds_credits_remaining !== undefined
     ? `${m.odds_credits_remaining} / 500` : "—";
-
   const rpsBox = document.getElementById("rps-box");
-  if (rpsBox) {
-    const list = m.rps_backtest || [];
-    if (!list.length) {
-      rpsBox.innerHTML = '<div style="color:var(--mute);">Geri-test verisi bir sonraki veri güncellemesinde dolacak.</div>';
-    } else {
-      rpsBox.innerHTML = list.map(r => {
-        const good = r.delta_rps <= 0;
-        const dCol = good ? "var(--lime)" : "var(--coral)";
-        return `<div class="crow">
-          <span><strong>${r.league}</strong> <span style="color:var(--mute); font-size:11.5px;">(${r.n_matches} maç)</span></span>
-          <span style="font-family:'IBM Plex Mono',monospace; font-size:12px;">
-            Piyasa ${r.rps_market} · Model <strong style="color:${dCol};">${r.rps_model} (${r.delta_rps>=0?"+":""}${r.delta_rps})</strong>
-          </span>
-        </div>`;
-      }).join("");
-    }
+  const list = m.rps_backtest || [];
+  rpsBox.innerHTML = !list.length
+    ? '<div style="color:var(--mute);">Geri-test verisi bir sonraki veri güncellemesinde dolacak.</div>'
+    : list.map(r => `<div class="crow"><span><strong>${r.league}</strong> <span style="color:var(--mute); font-size:11.5px;">(${r.n_matches}m)</span></span><span style="font-family:'IBM Plex Mono',monospace; font-size:12px;">Piyasa ${r.rps_market} · <strong style="color:${r.delta_rps<=0?'var(--emerald)':'var(--coral)'};">${r.rps_model}</strong></span></div>`).join("");
+}
+
+function renderCoupon() {
+  const entries = Object.entries(state.picks).filter(([_, s]) => s.size > 0);
+  document.getElementById("nav-cnt").textContent = entries.length;
+  document.getElementById("k-cnt").textContent = entries.length;
+  const box = document.getElementById("coupon-rows");
+  if (!entries.length) {
+    document.getElementById("k-cost").textContent = "0 · 0 TL";
+    document.getElementById("k-full").textContent = "—";
+    document.getElementById("k-one").textContent = "—";
+    box.innerHTML = "Günün Maçları veya Tüm Ligler sekmesinden 1 / X / 2 kutularına dokunarak kuponunu oluştur.";
+    return;
   }
+  let cols = 1, ps = [], rows = [];
+  entries.forEach(([mid, set]) => {
+    const m = state.data.matches.find(x => x.id === mid);
+    if (!m) return;
+    cols *= set.size;
+    const arr = ["1", "X", "2"].filter(k => set.has(k));
+    const pHit = Math.min(1.0, arr.reduce((acc, k) => acc + m.prob_sharp[k] / 100.0, 0));
+    ps.push(pHit);
+    rows.push(`<div class="crow"><span>${m.home} — ${m.away}</span><span class="crow-r">${arr.join("")} · %${(pHit*100).toFixed(0)}</span></div>`);
+  });
+  const cost = cols * 10 * state.misli;
+  document.getElementById("k-cost").textContent = `${cols} · ${cost.toLocaleString("tr-TR")} TL`;
+  let dp = [1.0];
+  ps.forEach(p => {
+    const ndp = new Array(dp.length + 1).fill(0);
+    for (let i = 0; i < dp.length; i++) { ndp[i] += dp[i] * (1 - p); ndp[i + 1] += dp[i] * p; }
+    dp = ndp;
+  });
+  const n = ps.length, pFull = dp[n], pOne = dp[n] + (n >= 1 ? dp[n - 1] : 0);
+  document.getElementById("k-full").textContent = pFull > 0.0001 ? `%${(pFull * 100).toFixed(2)}` : `1/${Math.round(1 / pFull).toLocaleString("tr-TR")}`;
+  document.getElementById("k-one").textContent = `%${(pOne * 100).toFixed(2)}`;
+  box.innerHTML = rows.join("");
+}
+
+function renderAll() {
+  purgeStartedMatches();
+  renderMeta();
+  renderToday();
+  renderFilters();
+  renderMatches();
+  renderCoupon();
 }
 
 document.addEventListener("click", (e) => {
@@ -1090,43 +1192,18 @@ document.addEventListener("click", (e) => {
     e.stopPropagation();
     const mid = pcell.dataset.pickMid, k = pcell.dataset.pickK;
     if (!state.picks[mid]) state.picks[mid] = new Set();
-    if (state.picks[mid].has(k)) state.picks[mid].delete(k);
-    else state.picks[mid].add(k);
-    renderMatches();
-    renderCoupon();
-    if (state.activeMatchId === mid && document.getElementById("view-detail").classList.contains("active")) {
-      openMatchDetail(mid);
-    }
+    if (state.picks[mid].has(k)) state.picks[mid].delete(k); else state.picks[mid].add(k);
+    renderToday(); renderMatches(); renderCoupon();
+    if (state.activeMatchId === mid && document.getElementById("view-detail").classList.contains("active")) openMatchDetail(mid);
     return;
   }
-
-  const mrow = e.target.closest("[data-open-mid]");
-  if (mrow) {
-    openMatchDetail(mrow.dataset.openMid);
-    return;
-  }
-
-  if (e.target.id === "btn-back") {
-    showView("matches");
-    return;
-  }
-
+  const mitem = e.target.closest("[data-open-mid]");
+  if (mitem) { openMatchDetail(mitem.dataset.openMid); return; }
+  if (e.target.id === "btn-back") { showView(state.lastListView); return; }
   const ftag = e.target.closest(".ftag");
-  if (ftag) {
-    document.querySelectorAll(".ftag").forEach(b => b.classList.remove("active"));
-    ftag.classList.add("active");
-    state.filter = ftag.dataset.f;
-    renderFilters();
-    renderMatches();
-    return;
-  }
-
+  if (ftag) { state.filter = ftag.dataset.f; renderFilters(); renderMatches(); return; }
   const nbtn = e.target.closest(".nbtn");
-  if (nbtn) {
-    showView(nbtn.dataset.nav);
-    return;
-  }
-
+  if (nbtn) { showView(nbtn.dataset.nav); return; }
   const mbtn = e.target.closest(".mbtn");
   if (mbtn) {
     document.querySelectorAll(".mbtn").forEach(b => b.classList.remove("active"));
@@ -1135,47 +1212,20 @@ document.addEventListener("click", (e) => {
     renderCoupon();
     return;
   }
-
-  if (e.target.id === "btn-clear") {
-    state.picks = {};
-    renderMatches();
-    renderCoupon();
-  }
+  if (e.target.id === "btn-clear") { state.picks = {}; renderToday(); renderMatches(); renderCoupon(); }
 });
 
 fetch("data/latest.json?t=" + Date.now(), { cache: "no-store" })
   .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    if (d && Array.isArray(d.matches)) {
-      state.data = d;
-      purgeStartedMatches();
-      renderMeta();
-      renderFilters();
-      renderMatches();
-      renderCoupon();
-    }
-  })
+  .then(d => { if (d && Array.isArray(d.matches)) { state.data = d; renderAll(); } })
   .catch(() => {});
 
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
   navigator.serviceWorker.register("./sw.js").catch(() => {});
 }
 
-purgeStartedMatches();
-renderMeta();
-renderFilters();
-renderMatches();
-renderCoupon();
-
-// Maç başlar başlamaz ekrandan anında sil (her 30 saniyede bir kontrol)
-setInterval(() => {
-  if (purgeStartedMatches()) {
-    renderMeta();
-    renderFilters();
-    renderMatches();
-    renderCoupon();
-  }
-}, 30000);
+renderAll();
+setInterval(() => { if (purgeStartedMatches()) renderAll(); }, 30000);
 </script>
 </body>
 </html>
