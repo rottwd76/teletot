@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "3.4",
-    "updated_at": "2026-11-30T01:31:08+03:00",
+    "updated_at": "2026-11-30T01:52:46+03:00",
     "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
-    "odds_credits_remaining": 412,
-    "odds_credits_used": 88,
+    "odds_credits_remaining": 401,
+    "odds_credits_used": 99,
     "week_label": "125 Aktif Maç",
     "sportoto_status": "masteranaliz.com (15 maç)",
     "rps_backtest": [
@@ -755,15 +755,15 @@
       "away": "Trabzonspor",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.35,
-        "X": 3.91,
-        "2": 2.07
+        "1": 3.38,
+        "X": 3.92,
+        "2": 2.05
       },
-      "overround_pct": 3.74,
+      "overround_pct": 3.88,
       "prob_sharp": {
-        "1": 28.8,
-        "X": 24.7,
-        "2": 46.6
+        "1": 28.5,
+        "X": 24.6,
+        "2": 47.0
       },
       "opening_prob": {
         "1": 28.5,
@@ -771,9 +771,9 @@
         "2": 47.2
       },
       "delta_pp": {
-        "1": 0.3,
-        "X": 0.4,
-        "2": -0.6
+        "1": 0.0,
+        "X": 0.3,
+        "2": -0.2
       },
       "public_pct": null,
       "edge": null,
@@ -907,15 +907,15 @@
       "away": "Atalanta BC",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.22,
-        "X": 3.95,
-        "2": 1.85
+        "1": 4.29,
+        "X": 3.96,
+        "2": 1.83
       },
-      "overround_pct": 3.07,
+      "overround_pct": 3.21,
       "prob_sharp": {
-        "1": 23.0,
-        "X": 24.6,
-        "2": 52.4
+        "1": 22.6,
+        "X": 24.5,
+        "2": 52.9
       },
       "opening_prob": {
         "1": 23.1,
@@ -923,9 +923,9 @@
         "2": 52.4
       },
       "delta_pp": {
-        "1": -0.1,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.5,
+        "X": -0.1,
+        "2": 0.5
       },
       "public_pct": null,
       "edge": null,
@@ -1054,14 +1054,14 @@
       "away": "Galatasaray",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.22,
-        "X": 3.71,
+        "1": 2.23,
+        "X": 3.68,
         "2": 3.17
       },
-      "overround_pct": 3.54,
+      "overround_pct": 3.56,
       "prob_sharp": {
-        "1": 43.5,
-        "X": 26.0,
+        "1": 43.3,
+        "X": 26.2,
         "2": 30.5
       },
       "opening_prob": {
@@ -1070,8 +1070,8 @@
         "2": 30.6
       },
       "delta_pp": {
-        "1": 0.1,
-        "X": 0.0,
+        "1": -0.1,
+        "X": 0.2,
         "2": -0.1
       },
       "public_pct": null,
@@ -1809,15 +1809,15 @@
       "away": "Ipswich Town",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.31,
-        "X": 3.64,
-        "2": 3.1
+        "1": 2.36,
+        "X": 3.43,
+        "2": 3.17
       },
-      "overround_pct": 3.02,
+      "overround_pct": 3.07,
       "prob_sharp": {
-        "1": 42.0,
-        "X": 26.7,
-        "2": 31.3
+        "1": 41.1,
+        "X": 28.3,
+        "2": 30.6
       },
       "opening_prob": {
         "1": 42.0,
@@ -1825,16 +1825,16 @@
         "2": 31.3
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.9,
+        "X": 1.6,
+        "2": -0.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 12,
         "rain_prob": 33,
-        "wind_kmh": 21,
+        "wind_kmh": 19,
         "flag": "Normal"
       },
       "tactical": {
@@ -5132,15 +5132,15 @@
       "away": "Deportivo La Coruña",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.36,
-        "X": 3.79,
-        "2": 2.91
+        "1": 2.29,
+        "X": 3.8,
+        "2": 3.01
       },
-      "overround_pct": 3.12,
+      "overround_pct": 3.21,
       "prob_sharp": {
-        "1": 41.1,
-        "X": 25.6,
-        "2": 33.3
+        "1": 42.3,
+        "X": 25.5,
+        "2": 32.2
       },
       "opening_prob": {
         "1": 41.2,
@@ -5148,9 +5148,9 @@
         "2": 33.2
       },
       "delta_pp": {
-        "1": -0.1,
-        "X": -0.1,
-        "2": 0.1
+        "1": 1.1,
+        "X": -0.2,
+        "2": -1.0
       },
       "public_pct": null,
       "edge": null,
@@ -5395,15 +5395,15 @@
       "away": "1. FC Köln",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.16,
-        "X": 3.95,
-        "2": 3.18
+        "1": 2.13,
+        "X": 3.98,
+        "2": 3.22
       },
-      "overround_pct": 3.06,
+      "overround_pct": 3.13,
       "prob_sharp": {
-        "1": 44.9,
-        "X": 24.6,
-        "2": 30.5
+        "1": 45.5,
+        "X": 24.4,
+        "2": 30.1
       },
       "opening_prob": {
         "1": 44.0,
@@ -5411,9 +5411,9 @@
         "2": 31.2
       },
       "delta_pp": {
-        "1": 0.9,
-        "X": -0.2,
-        "2": -0.7
+        "1": 1.5,
+        "X": -0.4,
+        "2": -1.1
       },
       "public_pct": null,
       "edge": null,
@@ -5606,14 +5606,14 @@
       "away": "FSV Mainz 05",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.6,
-        "X": 4.85,
-        "2": 4.97
+        "1": 1.59,
+        "X": 4.92,
+        "2": 4.95
       },
-      "overround_pct": 3.24,
+      "overround_pct": 3.42,
       "prob_sharp": {
-        "1": 60.5,
-        "X": 20.0,
+        "1": 60.8,
+        "X": 19.7,
         "2": 19.5
       },
       "opening_prob": {
@@ -5622,8 +5622,8 @@
         "2": 19.2
       },
       "delta_pp": {
-        "1": -0.4,
-        "X": 0.1,
+        "1": -0.1,
+        "X": -0.2,
         "2": 0.3
       },
       "public_pct": null,
@@ -7396,15 +7396,15 @@
         }
       },
       "h2h": {
-        "n_matches": 3,
-        "raw_record": "0G - 0B - 3M",
+        "n_matches": 2,
+        "raw_record": "0G - 0B - 2M",
         "weighted_pct": {
           "1": 0.0,
           "X": 0.0,
           "2": 100.0
         },
-        "avg_goals": 5.6,
-        "regime_shifted": true,
+        "avg_goals": 3.63,
+        "regime_shifted": false,
         "ref_anomalies": []
       },
       "notes": ""
@@ -11436,15 +11436,15 @@
       "away": "Borussia Dortmund",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.73,
-        "X": 4.19,
-        "2": 1.69
+        "1": 4.74,
+        "X": 4.26,
+        "2": 1.68
       },
-      "overround_pct": 4.18,
+      "overround_pct": 4.1,
       "prob_sharp": {
         "1": 20.3,
-        "X": 22.9,
-        "2": 56.8
+        "X": 22.6,
+        "2": 57.2
       },
       "opening_prob": {
         "1": 20.4,
@@ -11453,8 +11453,8 @@
       },
       "delta_pp": {
         "1": -0.1,
-        "X": 0.0,
-        "2": 0.2
+        "X": -0.3,
+        "2": 0.6
       },
       "public_pct": null,
       "edge": null,
