@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """
-TotoRadar v2 — Keskin Oran + Hava Durumu + Faz 2 Oyun Okuması Motoru
+TotoRadar v3.0 — Tam Sürüm Veri & Analiz Motoru
+- Maç başlar başlamaz (commence_time <= now_utc) veritabanından anında silinir!
+- Faz 1: Keskin marjsız oranlar (de-vigged), açılış->kapanış hareketi, Spor Toto Edge, Open-Meteo hava
+- Faz 2: Understat/Football-Data xG & şans sapması, 6 stil metriği + residual, yorgunluk, motivasyon
+- Faz 3: Time-decay & rejim filtreli 6 yıllık H2H, Hakem Z-Score ve otomatik RPS geri-testi
 """
 
 import json
@@ -12,6 +16,7 @@ from urllib.error import HTTPError, URLError
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tactical_engine import build_league_profiles, match_team_key
+from faz3_engine import build_faz3_league_data, compute_h2h_for_match
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "docs", "data")
@@ -51,7 +56,7 @@ LEAGUE_COORDS = {
 }
 
 def http_get_json(url, timeout=15):
-    req = Request(url, headers={"User-Agent": "TotoRadar/2.0"})
+    req = Request(url, headers={"User-Agent": "TotoRadar/3.0"})
     with urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8")), dict(resp.info())
 
@@ -118,18 +123,28 @@ def main():
     tsi = timezone(timedelta(hours=3))
 
     matches_out = []
+    active_ids = set()
     credits_rem = credits_used = None
     w_cache = {}
     all_profiles = {}
+    all_faz3 = {}
+    rps_by_league = []
 
-    # 1. Önce yerel liglerin taktik/xG/form profillerini topla (Avrupa kupaları da buradan beslenir)
-    for sk, _, _ in LEAGUES[:8]:
+    # Yerel liglerin Faz 2 (taktik) + Faz 3 (6Y H2H, Hakem Z, RPS) verilerini hazırla
+    for sk, lname, _ in LEAGUES[:8]:
         try:
-            profs = build_league_profiles(sk, now_utc)
-            all_profiles[sk] = profs
+            all_profiles[sk] = build_league_profiles(sk, now_utc)
         except Exception as e:
-            print(f"[TACTICAL ATLA] {sk}: {e}")
+            print(f"[FAZ2 ATLA] {sk}: {e}")
             all_profiles[sk] = {}
+        try:
+            f3 = build_faz3_league_data(sk, now_utc)
+            all_faz3[sk] = f3
+            if f3.get("rps"):
+                rps_by_league.append({"league": lname, **f3["rps"]})
+        except Exception as e:
+            print(f"[FAZ3 ATLA] {sk}: {e}")
+            all_faz3[sk] = {}
 
     flat_profiles = {}
     for profs in all_profiles.values():
@@ -151,15 +166,16 @@ def main():
         if sport_key not in w_cache and events:
             w_cache[sport_key] = fetch_weather(*LEAGUE_COORDS.get(sport_key, (41.01, 28.97)))
         wmap = w_cache.get(sport_key, {})
-
         league_pool = all_profiles.get(sport_key) or flat_profiles
+        f3_league = all_faz3.get(sport_key, {})
 
         for ev in events:
             try:
                 ct_utc = datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
             except Exception:
                 continue
-            if ct_utc < now_utc - timedelta(hours=2) or ct_utc > horizon:
+            # KESİN KURAL: Maç başlar başlamaz (ct_utc <= now_utc) veritabanından sil!
+            if ct_utc <= now_utc or ct_utc > horizon:
                 continue
 
             book_name, triple = extract_sharp_odds(ev)
@@ -168,8 +184,9 @@ def main():
 
             prob_sharp, overround = devig_1x2(*triple)
             eid = ev["id"]
+            active_ids.add(eid)
             if eid not in history:
-                history[eid] = {"opening_prob": prob_sharp, "first_seen": now_utc.isoformat()}
+                history[eid] = {"opening_prob": prob_sharp, "commence_time": ct_utc.isoformat()}
             open_prob = history[eid]["opening_prob"]
             delta_pp = {k: round(prob_sharp[k] - open_prob[k], 1) for k in ("1", "X", "2")}
 
@@ -187,16 +204,13 @@ def main():
                 in_toto, toto_no = True, pub.get("no")
                 edge = {k: round(prob_sharp[k] / max(float(pub[k]), 0.5), 2) for k in ("1", "X", "2")}
 
-            # Match Phase 2 Tactical Profiles
+            # Faz 2 Tactical
             hk = match_team_key(ev["home_team"], league_pool.keys()) if league_pool else None
             ak = match_team_key(ev["away_team"], league_pool.keys()) if league_pool else None
             hp = league_pool[hk] if hk else None
             ap = league_pool[ak] if ak else None
-
             tactical = None
             if hp and ap:
-                h_res = hp.get("arch_residuals", {}).get(ap["archetype"])
-                a_res = ap.get("arch_residuals", {}).get(hp["archetype"])
                 tactical = {
                     "xg_source": hp["xg_source"],
                     "home": {
@@ -207,7 +221,7 @@ def main():
                         "styles": hp["styles"], "rest_days": hp["rest_days"],
                         "matches_14d": hp["matches_14d"],
                         "stakes_label": hp["stakes_label"], "stakes_score": hp["stakes_score"],
-                        "residual_vs_opp_style": h_res,
+                        "residual_vs_opp_style": hp.get("arch_residuals", {}).get(ap["archetype"]),
                         "injuries": injuries_map.get(ev["home_team"], [])
                     },
                     "away": {
@@ -218,10 +232,13 @@ def main():
                         "styles": ap["styles"], "rest_days": ap["rest_days"],
                         "matches_14d": ap["matches_14d"],
                         "stakes_label": ap["stakes_label"], "stakes_score": ap["stakes_score"],
-                        "residual_vs_opp_style": a_res,
+                        "residual_vs_opp_style": ap.get("arch_residuals", {}).get(hp["archetype"]),
                         "injuries": injuries_map.get(ev["away_team"], [])
                     }
                 }
+
+            # Faz 3 H2H (6Y + Time-Decay + Regime) & Referee Z-Score
+            h2h_data = compute_h2h_for_match(ev["home_team"], ev["away_team"], f3_league) if f3_league else None
 
             matches_out.append({
                 "id": eid,
@@ -243,29 +260,32 @@ def main():
                 "edge": edge,
                 "weather": w_obj,
                 "tactical": tactical,
+                "h2h": h2h_data,
                 "notes": ""
             })
 
     matches_out.sort(key=lambda m: (0 if m["in_sportoto"] else 1, m["commence_time"]))
-    cutoff = (now_utc - timedelta(days=14)).isoformat()
-    history = {k: v for k, v in history.items() if v.get("first_seen", "") >= cutoff}
+
+    # Başlayan/geçmiş maçları history_odds.json'dan da anında temizle!
+    history = {k: v for k, v in history.items() if k in active_ids}
     with open(HISTORY_PATH, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=2)
 
     payload = {
         "meta": {
-            "version": "2.0.0",
+            "version": "3.0",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
-            "source": "The Odds API + Open-Meteo + Understat/Football-Data (Faz 2)",
+            "source": "The Odds API + Open-Meteo + Understat + 6Y Football-Data",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
             "odds_credits_used": int(credits_used) if credits_used is not None else None,
-            "week_label": f"v2.0 · {len(matches_out)} Maç"
+            "week_label": f"{len(matches_out)} Aktif Maç",
+            "rps_backtest": rps_by_league
         },
         "matches": matches_out
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v2: {len(matches_out)} maç (taktik eşleşen: {sum(1 for m in matches_out if m['tactical'])}). Kalan kredi: {credits_rem}")
+    print(f"OK v3.0: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":
