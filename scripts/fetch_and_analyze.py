@@ -20,6 +20,7 @@ from tactical_engine import build_league_profiles, build_secondary_profiles, mat
 from faz3_engine import build_faz3_league_data, compute_h2h_for_match, compute_h2h_any_league
 from sportoto_scraper import fetch_sportoto_bulletin, match_sportoto_entry
 from injuries_scraper import fetch_league_injuries, lookup_team_injuries
+from espn_engine import build_espn_data, lookup_espn_logo, compute_espn_rest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "docs", "data")
@@ -137,21 +138,27 @@ def detect_league_for_unmatched(home, away, league_hint, all_profiles):
             return sk, lname, grp
     return "sportoto_cup", (league_hint or "Spor Toto (Kupa)"), "euro"
 
-def build_tactical_block(home_name, away_name, hp, ap, opp_inj_pool, injuries_map):
+def build_tactical_block(home_name, away_name, hp, ap, opp_inj_pool, injuries_map, espn_data=None, match_commence_utc=None):
     if not hp and not ap:
         return None
     def pack_side(p, opp_p, team_name, venue_key):
         if not p:
             return None
+        rd, m14 = compute_espn_rest(team_name, match_commence_utc, espn_data)
         return {
             "rank": p["rank"], "pts": p["pts"],
             "form_all": p["form_all"], "form_venue": p[venue_key],
             "npxg_pg": p["npxg_pg"], "npxga_pg": p["npxga_pg"],
             "luck_goals": p["luck_goals"], "archetype": p["archetype"],
-            "styles": p["styles"], "rest_days": p["rest_days"],
-            "matches_14d": p["matches_14d"],
+            "styles": p["styles"], "rest_days": rd,
+            "matches_14d": m14,
             "stakes_label": p["stakes_label"], "stakes_score": p["stakes_score"],
             "residual_vs_opp_style": p.get("arch_residuals", {}).get(opp_p["archetype"]) if opp_p else None,
+            "goals_ou": {
+                **p["goals_ou"],
+                "o25_venue_pct": p["goals_ou"]["o25_h_pct"] if venue_key == "form_h" else p["goals_ou"]["o25_a_pct"],
+            } if p.get("goals_ou") else None,
+            "goal_rel_vs_opp_style": p.get("arch_goal_rel", {}).get(opp_p["archetype"]) if opp_p else None,
             "injuries": lookup_team_injuries(team_name, opp_inj_pool, injuries_map)
         }
     xg_src = (hp or ap)["xg_source"]
@@ -232,10 +239,11 @@ def main():
     flat_injuries = {}
     for injs in all_injuries.values():
         flat_injuries.update(injs)
+    espn_data = build_espn_data(now_utc)
     n_profs = sum(len(v) for v in all_profiles.values()) + len(secondary_profiles)
     n_f3 = sum(1 for v in all_faz3.values() if v.get("h2h_rows"))
     n_inj = len(flat_injuries)
-    engine_status = f"xG/Form: {n_profs} takım · H2H: {n_f3} lig · Sakatlık: {n_inj} takım"
+    engine_status = f"ESPN: {espn_data['n_teams']} logo / {espn_data['n_events']} maç · xG/Form: {n_profs} takım · H2H: {n_f3} lig · Sakatlık: {n_inj} takım"
     print(f"Motor durumu: {engine_status}")
 
     for sport_key, league_name, grp in LEAGUES:
@@ -303,7 +311,7 @@ def main():
             ak = match_team_key(ev["away_team"], league_pool.keys()) if league_pool else None
             hp = league_pool[hk] if hk else (flat_profiles.get(match_team_key(ev["home_team"], flat_profiles.keys())) if flat_profiles else None)
             ap = league_pool[ak] if ak else (flat_profiles.get(match_team_key(ev["away_team"], flat_profiles.keys())) if flat_profiles else None)
-            tactical = build_tactical_block(ev["home_team"], ev["away_team"], hp, ap, all_injuries.get(sport_key) or flat_injuries, injuries_map)
+            tactical = build_tactical_block(ev["home_team"], ev["away_team"], hp, ap, all_injuries.get(sport_key) or flat_injuries, injuries_map, espn_data=espn_data, match_commence_utc=ct_utc)
 
             # Faz 3 H2H (6Y + Time-Decay + Regime) & Referee Z-Score
             h2h_data = compute_h2h_for_match(ev["home_team"], ev["away_team"], f3_league) if f3_league else None
@@ -318,6 +326,8 @@ def main():
                 "commence_time": ct_utc.astimezone(tsi).isoformat(),
                 "home": ev["home_team"],
                 "away": ev["away_team"],
+                "home_logo": lookup_espn_logo(ev["home_team"], espn_data),
+                "away_logo": lookup_espn_logo(ev["away_team"], espn_data),
                 "sharp_book": book_name,
                 "odds": {"1": round(triple[0], 2), "X": round(triple[1], 2), "2": round(triple[2], 2)},
                 "overround_pct": overround,
@@ -352,7 +362,7 @@ def main():
         ak = match_team_key(bm["away"], lpool.keys()) if lpool else None
         hp = lpool[hk] if hk else (flat_profiles.get(match_team_key(bm["home"], flat_profiles.keys())) if flat_profiles else None)
         ap = lpool[ak] if ak else (flat_profiles.get(match_team_key(bm["away"], flat_profiles.keys())) if flat_profiles else None)
-        tactical_bm = build_tactical_block(bm["home"], bm["away"], hp, ap, all_injuries.get(lk) or flat_injuries, injuries_map)
+        tactical_bm = build_tactical_block(bm["home"], bm["away"], hp, ap, all_injuries.get(lk) or flat_injuries, injuries_map, espn_data=espn_data, match_commence_utc=ct_utc_bm)
         h2h_bm = compute_h2h_for_match(bm["home"], bm["away"], all_faz3.get(lk, {})) or compute_h2h_any_league(bm["home"], bm["away"], all_faz3)
 
         # Hava durumu (lig koordinatından)
@@ -378,6 +388,8 @@ def main():
             "commence_time": ct_iso or (datetime.now(tsi) + timedelta(days=2)).isoformat(),
             "home": bm["home"],
             "away": bm["away"],
+            "home_logo": lookup_espn_logo(bm["home"], espn_data),
+            "away_logo": lookup_espn_logo(bm["away"], espn_data),
             "sharp_book": "xG Model Tahmini (Oran Bekleniyor)" if (hp and ap) else "Resmî Bülten (Oran Bekleniyor)",
             "odds": {"1": 0.0, "X": 0.0, "2": 0.0},
             "overround_pct": 0.0,
@@ -401,7 +413,7 @@ def main():
 
     payload = {
         "meta": {
-            "version": "3.5",
+            "version": "3.6",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
             "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
@@ -415,7 +427,7 @@ def main():
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v3.5: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v3.6: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":

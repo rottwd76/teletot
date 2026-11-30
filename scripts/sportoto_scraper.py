@@ -50,7 +50,7 @@ TR_ALIASES = {
     "eintracht frankfurt": "eintrachtfrankfurt", "borussia dortmund": "borussiadortmund",
     "bayer leverkusen": "bayerleverkusen", "rb leipzig": "rbleipzig",
     "real sociedad": "realsociedad", "real madrid": "realmadrid",
-    "atletico madrid": "atleticomadrid", "inter": "intermilan", "inter milan": "intermilan",
+    "atletico madrid": "atleticomadrid", "inter": "inter", "inter milan": "inter", "ac milan": "acmilan", "milan": "acmilan",
 }
 
 def _norm_tr(s):
@@ -364,8 +364,8 @@ def match_sportoto_entry(home_api, away_api, bulletin_list, commence_utc=None):
             except Exception:
                 pass
         ih, ia = _clean_team(item["home"]), _clean_team(item["away"])
-        sh = 1.0 if (nh == ih or nh in ih or ih in nh) else SequenceMatcher(None, nh, ih).ratio()
-        sa = 1.0 if (na == ia or na in ia or ia in na) else SequenceMatcher(None, na, ia).ratio()
+        sh = 1.0 if nh == ih else (0.9 if (nh in ih or ih in nh) and min(len(nh), len(ih))/max(len(nh), len(ih), 1) >= 0.72 else SequenceMatcher(None, nh, ih).ratio())
+        sa = 1.0 if na == ia else (0.9 if (na in ia or ia in na) and min(len(na), len(ia))/max(len(na), len(ia), 1) >= 0.72 else SequenceMatcher(None, na, ia).ratio())
         sc = (sh + sa) / 2.0
         if sc > best_sc and sh >= 0.55 and sa >= 0.55:
             best_sc, best = sc, item

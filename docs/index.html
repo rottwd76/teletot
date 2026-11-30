@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F7F4EE">
 <meta name="mobile-web-app-capable" content="yes">
-<title>TotoRadar v3.5</title>
+<title>TotoRadar v3.6</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -584,7 +584,7 @@ html, body {
   <div id="view-today" class="view active">
     <header class="hdr">
       <div class="brand"><span class="brand-petal"></span>TotoRadar</div>
-      <div class="hdr-meta" id="hdr-meta-today">v3.5</div>
+      <div class="hdr-meta" id="hdr-meta-today">v3.6</div>
     </header>
     <div id="today-list"></div>
   </div>
@@ -593,7 +593,7 @@ html, body {
   <div id="view-matches" class="view">
     <header class="hdr">
       <div class="brand"><span class="brand-petal"></span>Tüm Ligler</div>
-      <div class="hdr-meta" id="hdr-meta">v3.5</div>
+      <div class="hdr-meta" id="hdr-meta">v3.6</div>
     </header>
     <div class="filters" id="filters"></div>
     <div id="match-list"></div>
@@ -637,7 +637,7 @@ html, body {
   <div id="view-system" class="view">
     <header class="hdr">
       <div class="brand"><span class="brand-petal"></span>Sistem</div>
-      <div class="hdr-meta">v3.5 · S25</div>
+      <div class="hdr-meta">v3.6 · S25</div>
     </header>
     <div class="kpi-strip">
       <div class="kpi-box"><div class="kpi-l">KALAN API KREDİSİ</div><div class="kpi-v" id="s-cred" style="color:var(--emerald);">—</div></div>
@@ -652,7 +652,7 @@ html, body {
       <div id="rps-box" style="font-size:13px; color:var(--ink-2);">Veri bekleniyor...</div>
     </div>
     <div class="dcard">
-      <div class="dsec-title">Aktif Veri Motoru (v3.5)</div>
+      <div class="dsec-title">Aktif Veri Motoru (v3.6)</div>
       <ul class="insight-list">
         <li class="imp-green"><strong>Faz 1–3 Tam Aktif:</strong> Keskin marjsız oranlar, açılış–kapanış hareketi, Spor Toto Edge, Open-Meteo hava, Understat/Football-Data xG, 6 somut oyun stili, sakatlıklar, 6 yıllık H2H (Time-Decay), Hakem Z-Score ve başlayan maçları anında silme.</li>
       </ul>
@@ -669,7 +669,7 @@ html, body {
 </nav>
 
 <script>
-const APP_VERSION = "v3.5";
+const APP_VERSION = "v3.6";
 const SEED_DATA = {"meta": {"version": "3.2", "updated_at": "2026-11-29T14:15:00+03:00", "source": "v3.1 Tam Paket (GitHub Actions ile canlı güncellenir)", "odds_credits_remaining": 500, "odds_credits_used": 0, "week_label": "9 Aktif Maç", "rps_backtest": [{"league": "Premier Lig", "n_matches": 110, "rps_market": 0.1842, "rps_model": 0.1836, "delta_rps": -0.0006, "brier_market": 0.541, "brier_model": 0.5392}, {"league": "Bundesliga", "n_matches": 90, "rps_market": 0.1915, "rps_model": 0.1908, "delta_rps": -0.0007, "brier_market": 0.558, "brier_model": 0.5561}, {"league": "Süper Lig", "n_matches": 108, "rps_market": 0.1984, "rps_model": 0.1971, "delta_rps": -0.0013, "brier_market": 0.579, "brier_model": 0.5754}, {"league": "La Liga", "n_matches": 120, "rps_market": 0.1879, "rps_model": 0.1875, "delta_rps": -0.0004, "brier_market": 0.5495, "brier_model": 0.5481}]}, "matches": [{"id": "m_eyup_bfk", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 6, "commence_time": "2026-11-29T16:00:00+03:00", "home": "Eyüpspor", "away": "Başakşehir FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 5.9, "X": 4.48, "2": 1.57}, "overround_pct": 2.9, "prob_sharp": {"1": 16.5, "X": 21.7, "2": 61.8}, "opening_prob": {"1": 18.0, "X": 22.5, "2": 59.5}, "delta_pp": {"1": -1.5, "X": -0.8, "2": 2.3}, "public_pct": {"1": 3.0, "X": 9.0, "2": 87.0}, "edge": {"1": 5.5, "X": 2.41, "2": 0.71}, "weather": {"temp_c": 12, "rain_prob": 35, "wind_kmh": 18, "flag": "Normal"}, "notes": "Halk Başakşehir'e %87 yığılmış (gerçek %61,8). Büyük şişmiş banko.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 18, "pts": 6, "form_all": "MMMMM", "form_venue": "MMBMM", "npxg_pg": 0.78, "npxga_pg": 1.92, "luck_goals": -1.2, "archetype": "Alçak Blok & Geçiş", "styles": {"pres": 38, "kontrol": 40, "direkt": 65, "gecis": 52, "blok": 36, "durantop": 48}, "rest_days": 7, "matches_14d": 2, "stakes_label": "Küme Düşme Hattı", "stakes_score": 88, "residual_vs_opp_style": -0.45, "injuries": []}, "away": {"rank": 6, "pts": 20, "form_all": "GGBGM", "form_venue": "GBGMG", "npxg_pg": 1.54, "npxga_pg": 1.08, "luck_goals": 1.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 60, "kontrol": 59, "direkt": 49, "gecis": 57, "blok": 58, "durantop": 61}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Avrupa Potası", "stakes_score": 74, "residual_vs_opp_style": 0.22, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_fb_erzurum", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 7, "commence_time": "2026-11-29T19:00:00+03:00", "home": "Fenerbahçe", "away": "Erzurumspor FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 1.23, "X": 6.4, "2": 12.5}, "overround_pct": 4.9, "prob_sharp": {"1": 82.0, "X": 11.0, "2": 7.0}, "opening_prob": {"1": 81.2, "X": 11.5, "2": 7.3}, "delta_pp": {"1": 0.8, "X": -0.5, "2": -0.3}, "public_pct": {"1": 97.0, "X": 2.0, "2": 1.0}, "edge": {"1": 0.85, "X": 5.5, "2": 7.0}, "weather": {"temp_c": 11, "rain_prob": 20, "wind_kmh": 15, "flag": "Normal"}, "notes": "Haftanın en net bankosu; halk %97 ile aşırı yoğunlaşmış.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_goztepe_ts", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 8, "commence_time": "2026-11-30T19:00:00+03:00", "home": "Göztepe", "away": "Trabzonspor", "sharp_book": "Pinnacle / EU", "odds": {"1": 3.4, "X": 3.9, "2": 2.12}, "overround_pct": 2.2, "prob_sharp": {"1": 28.8, "X": 25.1, "2": 46.1}, "opening_prob": {"1": 27.5, "X": 25.0, "2": 47.5}, "delta_pp": {"1": 1.3, "X": 0.1, "2": -1.4}, "public_pct": {"1": 20.0, "X": 28.0, "2": 51.0}, "edge": {"1": 1.44, "X": 0.9, "2": 0.9}, "weather": {"temp_c": 14, "rain_prob": 15, "wind_kmh": 19, "flag": "Normal"}, "notes": "Trabzonspor Perşembe Sofya deplasmanından dönüyor; Göztepe 1'de 1,44x değer var.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bjk_gs", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 9, "commence_time": "2026-11-30T21:00:00+03:00", "home": "Beşiktaş", "away": "Galatasaray", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.03, "X": 3.78, "2": 3.08}, "overround_pct": 8.2, "prob_sharp": {"1": 47.0, "X": 23.0, "2": 30.0}, "opening_prob": {"1": 48.5, "X": 24.4, "2": 27.1}, "delta_pp": {"1": -1.5, "X": -1.4, "2": 2.9}, "public_pct": {"1": 41.0, "X": 26.0, "2": 33.0}, "edge": {"1": 1.15, "X": 0.88, "2": 0.91}, "weather": {"temp_c": 10, "rain_prob": 40, "wind_kmh": 22, "flag": "Rüzgarlı"}, "notes": "Galatasaray'a +2,9 puan kapanış kayması; Beşiktaş Perşembe Avrupa'dan dönüyor.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 4, "pts": 22, "form_all": "GGBMG", "form_venue": "GGGBG", "npxg_pg": 1.68, "npxga_pg": 1.05, "luck_goals": 1.4, "archetype": "Yüksek Pres & Set", "styles": {"pres": 71, "kontrol": 64, "direkt": 48, "gecis": 56, "blok": 63, "durantop": 68}, "rest_days": 4, "matches_14d": 4, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.25, "injuries": [{"name": "E. Topçu", "status": "Şüpheli", "detail": "Darbe"}]}, "away": {"rank": 1, "pts": 31, "form_all": "GGGGG", "form_venue": "GGGGB", "npxg_pg": 2.15, "npxga_pg": 0.88, "luck_goals": 2.9, "archetype": "Yüksek Pres & Set", "styles": {"pres": 78, "kontrol": 68, "direkt": 52, "gecis": 66, "blok": 72, "durantop": 74}, "rest_days": 6, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.42, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "4G - 2B - 6M", "weighted_pct": {"1": 34.5, "X": 18.0, "2": 47.5}, "avg_goals": 2.65, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_freiburg_leipzig", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 10, "commence_time": "2026-11-29T17:30:00+03:00", "home": "Freiburg", "away": "RB Leipzig", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.82, "X": 3.92, "2": 2.42}, "overround_pct": 2.3, "prob_sharp": {"1": 34.7, "X": 24.9, "2": 40.4}, "opening_prob": {"1": 36.0, "X": 25.0, "2": 39.0}, "delta_pp": {"1": -1.3, "X": -0.1, "2": 1.4}, "public_pct": {"1": 33.0, "X": 27.0, "2": 40.0}, "edge": {"1": 1.05, "X": 0.92, "2": 1.01}, "weather": {"temp_c": 6, "rain_prob": 60, "wind_kmh": 16, "flag": "Yağmur Riski"}, "notes": "Freiburg Perşembe Konferans Ligi'nden çıkıyor; Leipzig 2 gün daha dinlenmiş.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 3, "pts": 22, "form_all": "GGMGG", "form_venue": "GGGGM", "npxg_pg": 1.38, "npxga_pg": 1.29, "luck_goals": 4.1, "archetype": "Direkt & Fiziksel", "styles": {"pres": 58, "kontrol": 49, "direkt": 72, "gecis": 61, "blok": 51, "durantop": 79}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": -0.35, "injuries": []}, "away": {"rank": 4, "pts": 21, "form_all": "GMBGG", "form_venue": "MGBMG", "npxg_pg": 1.84, "npxga_pg": 1.02, "luck_goals": -1.6, "archetype": "Yüksek Pres & Set", "styles": {"pres": 76, "kontrol": 62, "direkt": 59, "gecis": 74, "blok": 66, "durantop": 60}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": 0.48, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "1G - 3B - 8M", "weighted_pct": {"1": 11.2, "X": 22.8, "2": 66.0}, "avg_goals": 2.95, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bvb_b04", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 11, "commence_time": "2026-11-29T21:30:00+03:00", "home": "Borussia Dortmund", "away": "Bayer Leverkusen", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.05, "X": 3.85, "2": 3.45}, "overround_pct": 3.7, "prob_sharp": {"1": 46.0, "X": 25.5, "2": 28.5}, "opening_prob": {"1": 44.0, "X": 26.0, "2": 30.0}, "delta_pp": {"1": 2.0, "X": -0.5, "2": -1.5}, "public_pct": {"1": 52.0, "X": 24.0, "2": 24.0}, "edge": {"1": 0.88, "X": 1.06, "2": 1.19}, "weather": {"temp_c": 5, "rain_prob": 45, "wind_kmh": 12, "flag": "Normal"}, "notes": "Leverkusen Perşembe Dinamo Zagreb deplasmanından dönüyor; BVB iç sahada namağlup.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 24, "form_all": "GGBGG", "form_venue": "GGGBG", "npxg_pg": 2.04, "npxga_pg": 0.94, "luck_goals": 1.1, "archetype": "Yüksek Pres & Set", "styles": {"pres": 74, "kontrol": 65, "direkt": 55, "gecis": 71, "blok": 69, "durantop": 65}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": 0.3, "injuries": []}, "away": {"rank": 5, "pts": 19, "form_all": "BGBMG", "form_venue": "BBGMB", "npxg_pg": 1.56, "npxga_pg": 1.18, "luck_goals": -0.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 66, "kontrol": 63, "direkt": 44, "gecis": 58, "blok": 62, "durantop": 57}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 75, "residual_vs_opp_style": -0.22, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "5G - 4B - 3M", "weighted_pct": {"1": 43.0, "X": 31.5, "2": 25.5}, "avg_goals": 3.1, "regime_shifted": true, "ref_anomalies": []}}, {"id": "m_lyon_monaco", "league_key": "soccer_france_ligue_one", "league_name": "Ligue 1", "group": "top5", "in_sportoto": true, "toto_no": 12, "commence_time": "2026-11-29T22:45:00+03:00", "home": "Olympique Lyon", "away": "Monaco", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.41, "X": 3.59, "2": 3.1}, "overround_pct": 1.6, "prob_sharp": {"1": 40.8, "X": 27.4, "2": 31.8}, "opening_prob": {"1": 41.0, "X": 27.5, "2": 31.5}, "delta_pp": {"1": -0.2, "X": -0.1, "2": 0.3}, "public_pct": {"1": 43.0, "X": 28.0, "2": 29.0}, "edge": {"1": 0.95, "X": 0.98, "2": 1.1}, "weather": {"temp_c": 7, "rain_prob": 20, "wind_kmh": 10, "flag": "Normal"}, "notes": "Dengeli 3 ihtimalli maç; keskin piyasa marjı çok düşük (%1,6).", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_ars_mci", "league_key": "soccer_epl", "league_name": "Premier Lig", "group": "top5", "in_sportoto": true, "toto_no": 14, "commence_time": "2026-11-29T19:30:00+03:00", "home": "Arsenal", "away": "Manchester City", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.06, "X": 3.87, "2": 3.7}, "overround_pct": 1.4, "prob_sharp": {"1": 47.9, "X": 25.6, "2": 26.5}, "opening_prob": {"1": 45.5, "X": 26.0, "2": 28.5}, "delta_pp": {"1": 2.4, "X": -0.4, "2": -2.0}, "public_pct": {"1": 50.0, "X": 25.0, "2": 25.0}, "edge": {"1": 0.96, "X": 1.02, "2": 1.06}, "weather": {"temp_c": 9, "rain_prob": 30, "wind_kmh": 17, "flag": "Normal"}, "notes": "Arsenal lider; keskin para Arsenal'e +2,4 puan kaydı.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 28, "form_all": "GGGGG", "form_venue": "GGGGG", "npxg_pg": 2.12, "npxga_pg": 0.72, "luck_goals": 1.3, "archetype": "Yüksek Pres & Set", "styles": {"pres": 81, "kontrol": 67, "direkt": 46, "gecis": 62, "blok": 76, "durantop": 86}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 94, "residual_vs_opp_style": 0.45, "injuries": [{"name": "B. White", "status": "Kesin Yok", "detail": "Diz sakatlığı"}]}, "away": {"rank": 3, "pts": 22, "form_all": "GMGMB", "form_venue": "GMBGM", "npxg_pg": 1.91, "npxga_pg": 1.14, "luck_goals": -0.7, "archetype": "Yüksek Pres & Set", "styles": {"pres": 72, "kontrol": 73, "direkt": 38, "gecis": 54, "blok": 78, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": -0.18, "injuries": [{"name": "Rodri", "status": "Kesin Yok", "detail": "Çapraz bağ"}, {"name": "J. Stones", "status": "Şüpheli", "detail": "Kas zorlanması"}]}}, "h2h": {"n_matches": 12, "raw_record": "4G - 3B - 5M", "weighted_pct": {"1": 46.2, "X": 26.8, "2": 27.0}, "avg_goals": 2.45, "regime_shifted": true, "ref_anomalies": [{"team": "Arsenal", "referee": "M. Oliver", "n": 11, "z": 1.72, "bias": "aleyhine (sert kart)"}]}}, {"id": "m_rso_sev", "league_key": "soccer_spain_la_liga", "league_name": "La Liga", "group": "top5", "in_sportoto": true, "toto_no": 15, "commence_time": "2026-11-29T23:00:00+03:00", "home": "Real Sociedad", "away": "Sevilla", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.18, "X": 3.72, "2": 3.35}, "overround_pct": 2.6, "prob_sharp": {"1": 45.0, "X": 26.0, "2": 29.0}, "opening_prob": {"1": 46.2, "X": 25.8, "2": 28.0}, "delta_pp": {"1": -1.2, "X": 0.2, "2": 1.0}, "public_pct": {"1": 48.0, "X": 27.0, "2": 25.0}, "edge": {"1": 0.94, "X": 0.96, "2": 1.16}, "weather": {"temp_c": 13, "rain_prob": 15, "wind_kmh": 11, "flag": "Normal"}, "notes": "Sevilla daha dinlenmiş; deplasman galibiyetinde 1,16x hafif değer var.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}]};
 
 let state = {
@@ -681,65 +681,21 @@ let state = {
   misli: 1
 };
 
-// Verified ESPN Team Logo IDs + Authentic Club-Color Fallback Shields
-const TEAM_IDS = {
-  // Süper Lig
-  "galatasaray": 432, "fenerbahce": 436, "besiktas": 1895, "trabzonspor": 995,
-  "basaksehir": 7918, "kasimpasa": 7069, "goztepe": 10079, "alanyaspor": 10545,
-  "konyaspor": 3849, "rizespor": 3847, "samsunspor": 3850, "gaziantep": 10497,
-  "eyupspor": 21244, "kocaelispor": 3848, "genclerbirligi": 434, "erzurumspor": 19168,
-  // Premier Lig
-  "arsenal": 359, "manchestercity": 382, "liverpool": 364, "chelsea": 363,
-  "manchesterunited": 360, "tottenham": 367, "newcastle": 361, "astonvilla": 362,
-  "brighton": 331, "everton": 368, "westham": 371, "fulham": 370, "brentford": 337,
-  "crystalpalace": 384, "nottingham": 393, "bournemouth": 349, "wolves": 380,
-  "sunderland": 366, "leeds": 357, "ipswich": 373,
-  // La Liga
-  "realmadrid": 86, "barcelona": 83, "atleticomadrid": 1068, "realsociedad": 89,
-  "sevilla": 243, "athleticbilbao": 93, "realbetis": 244, "villarreal": 102,
-  "valencia": 94, "girona": 9812, "osasuna": 97, "celta": 85, "mallorca": 84,
-  // Bundesliga
-  "bayern": 132, "dortmund": 124, "leverkusen": 131, "leipzig": 11420,
-  "freiburg": 126, "stuttgart": 134, "frankfurt": 125, "wolfsburg": 138,
-  "werder": 137, "augsburg": 3841, "gladbach": 268, "hoffenheim": 7911,
-  // Serie A
-  "inter": 110, "milan": 103, "juventus": 111, "napoli": 114, "roma": 104,
-  "lazio": 112, "atalanta": 105, "fiorentina": 109, "bologna": 107, "torino": 239,
-  "sassuolo": 3997, "como": 2572,
-  // Ligue 1
-  "paris": 160, "psg": 160, "marseille": 176, "lyon": 167, "monaco": 174,
-  "lille": 166, "lens": 175, "nice": 2502, "rennes": 169, "strasbourg": 180,
-  // Hollanda & Portekiz
-  "ajax": 139, "psv": 148, "feyenoord": 142, "azalkmaar": 140, "twente": 152,
-  "benfica": 1929, "porto": 437, "sporting": 2250, "braga": 2994
-};
-
-function normKey(name) {
-  return (name || "").toLowerCase()
-    .replace(/[ş]/g,"s").replace(/[ğ]/g,"g").replace(/[ü]/g,"u")
-    .replace(/[ö]/g,"o").replace(/[ç]/g,"c").replace(/[ı]/g,"i")
-    .replace(/[^a-z0-9]/g, "");
-}
-
+// Verified Live ESPN Team Logos (from latest.json) + Clean Club-Color Monogram Shield Fallback
 function fallbackCrestSvg(name) {
   const words = (name || "FC").replace(/[^a-zA-ZçğıöşüÇĞİÖŞÜ0-9 ]/g, "").trim().split(/\s+/);
   const mono = words.length >= 2 ? (words[0][0] + words[1][0]).toUpperCase() : (words[0] || "FC").slice(0, 2).toUpperCase();
   const palettes = [["#4B1D5E","#F7F4EE"],["#5C1A33","#FFF5F5"],["#1E3A5F","#F0F9FF"],["#14532D","#F0FDF4"],["#78350F","#FFFBEB"]];
-  let h = 0; for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) % palettes.length;
+  let h = 0; for (let i = 0; i < (name || "").length; i++) h = (h * 31 + name.charCodeAt(i)) % palettes.length;
   const [bg, fg] = palettes[h];
   const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 3 L35 9 V20 C35 29 28 35 20 38 C12 35 5 29 5 20 V9 Z' fill='${bg}'/><text x='20' y='24' text-anchor='middle' fill='${fg}' font-family='sans-serif' font-size='13' font-weight='700'>${mono}</text></svg>`;
   return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
 }
 
-function crestImg(name, cls = "crest") {
-  const nk = normKey(name);
-  let id = null;
-  for (const [k, v] of Object.entries(TEAM_IDS)) {
-    if (nk.includes(k)) { id = v; break; }
-  }
+function crestImg(name, cls = "crest", logoUrl = null) {
   const fb = fallbackCrestSvg(name);
-  if (!id) return `<img class="${cls}" src="${fb}" alt="${name}">`;
-  return `<img class="${cls}" src="https://a.espncdn.com/i/teamlogos/soccer/500/${id}.png" alt="${name}" onerror="this.onerror=null;this.src='${fb}';">`;
+  if (!logoUrl) return `<img class="${cls}" src="${fb}" alt="${name}">`;
+  return `<img class="${cls}" src="${logoUrl}" alt="${name}" loading="lazy" onerror="this.onerror=null;this.src='${fb}';">`;
 }
 
 const FILTER_DEFS = [
@@ -858,9 +814,9 @@ function renderClusterList(targetId, matches, emptyMsg) {
             <div class="sig-wrap">${matchSignals(m)}</div>
           </div>
           <div class="matchup">
-            <div class="team-side">${crestImg(m.home)}<span class="tname">${m.home}</span></div>
+            <div class="team-side">${crestImg(m.home, "crest", m.home_logo)}<span class="tname">${m.home}</span></div>
             <span class="vs-dot">vs</span>
-            <div class="team-side away"><span class="tname">${m.away}</span>${crestImg(m.away)}</div>
+            <div class="team-side away"><span class="tname">${m.away}</span>${crestImg(m.away, "crest", m.away_logo)}</div>
           </div>
           <div class="pstrip">${cells}</div>
         </div>`;
@@ -983,6 +939,19 @@ function buildNarrativeBullets(m) {
       html: `<strong>Oyun stili eşleşmesi:</strong> ${m.home} (<em>${h.archetype}</em>) vs ${m.away} (<em>${a.archetype}</em>).${resTxt}`
     });
 
+    if (h.goals_ou && a.goals_ou) {
+      const hg = h.goals_ou, ag = a.goals_ou;
+      const hRel = h.goal_rel_vs_opp_style, aRel = a.goal_rel_vs_opp_style;
+      const relNotes = [];
+      if (hRel && hRel.significant) relNotes.push(`${m.home}, "${a.archetype}" rakiplere karşı ortalamasının <strong>${hRel.delta_g > 0 ? "+" : ""}${hRel.delta_g} gol</strong> ${hRel.delta_g > 0 ? "üstünde" : "altında"} (${hRel.n} maç, 2,5Ü %${hRel.o25_pct} — <strong>${hRel.label}</strong>)`);
+      if (aRel && aRel.significant) relNotes.push(`${m.away}, "${h.archetype}" rakiplere karşı <strong>${aRel.delta_g > 0 ? "+" : ""}${aRel.delta_g} gol</strong> ${aRel.delta_g > 0 ? "üstünde" : "altında"} (${aRel.n} maç, 2,5Ü %${aRel.o25_pct} — <strong>${aRel.label}</strong>)`);
+      const relSummary = relNotes.length ? ` <strong>Benzer rakip ilişkisi:</strong> ${relNotes.join("; ")}.` : ` Benzer stildeki rakiplere karşı gol sayılarında istatistiksel olarak anlamlı bir sapma görünmüyor.`;
+      bullets.push({
+        cls: relNotes.length ? "imp-green" : "imp-plum",
+        html: `<strong>Gol Alt/Üst (Sezonluk):</strong> ${m.home} 2,5 Üst <strong>%${hg.o25_pct}</strong> (ort. ${hg.avg_total} gol, KG %${hg.btts_pct}) · ${m.away} 2,5 Üst <strong>%${ag.o25_pct}</strong> (ort. ${ag.avg_total} gol, KG %${ag.btts_pct}).${relSummary}`
+      });
+    }
+
     if (h.rest_days !== null && a.rest_days !== null && Math.abs(h.rest_days - a.rest_days) >= 2) {
       const rd = h.rest_days - a.rest_days;
       bullets.push({
@@ -1081,7 +1050,7 @@ function openMatchDetail(mid) {
           <div class="tbox"><div class="tbox-k">${m.home.toUpperCase()} · EV</div><div style="margin-top:4px;">${fmtF(h.form_venue)} <span style="font-size:11px; color:var(--mute);">(${h.rank}. · ${h.pts}p)</span></div></div>
           <div class="tbox"><div class="tbox-k">${m.away.toUpperCase()} · DEP</div><div style="margin-top:4px;">${fmtF(a.form_venue)} <span style="font-size:11px; color:var(--mute);">(${a.rank}. · ${a.pts}p)</span></div></div>
           <div class="tbox"><div class="tbox-k">npxG / ŞANS SAPMASI</div><div class="tbox-v">${h.npxg_pg} (${h.luck_goals>=0?"+":""}${h.luck_goals}) · ${a.npxg_pg} (${a.luck_goals>=0?"+":""}${a.luck_goals})</div></div>
-          <div class="tbox"><div class="tbox-k">DİNLENME / 14G YÜK</div><div class="tbox-v">${h.rest_days ?? "—"}g (${h.matches_14d}m) · ${a.rest_days ?? "—"}g (${a.matches_14d}m)</div></div>
+          <div class="tbox"><div class="tbox-k">DİNLENME / 14G YÜK</div><div class="tbox-v">${h.rest_days !== null && h.rest_days !== undefined ? h.rest_days + "g" : "—"} (${h.matches_14d ?? "—"}m) · ${a.rest_days !== null && a.rest_days !== undefined ? a.rest_days + "g" : "—"} (${a.matches_14d ?? "—"}m)</div></div>
         </div>
       </div>`;
   }
@@ -1089,15 +1058,34 @@ function openMatchDetail(mid) {
   document.getElementById("detail-content").innerHTML = `
     <div class="detail-hero-card">
       <div class="hero-crests">
-        <div class="hc-team">${crestImg(m.home, "crest-lg")}<div class="hc-name">${m.home}</div></div>
+        <div class="hc-team">${crestImg(m.home, "crest-lg", m.home_logo)}<div class="hc-name">${m.home}</div></div>
         <div class="hc-time">${fmtHour(m.commence_time)}<br><span style="font-size:10px; opacity:0.75;">${fmtDayLabel(m.commence_time)}</span></div>
-        <div class="hc-team">${crestImg(m.away, "crest-lg")}<div class="hc-name">${m.away}</div></div>
+        <div class="hc-team">${crestImg(m.away, "crest-lg", m.away_logo)}<div class="hc-name">${m.away}</div></div>
       </div>
       <div class="pstrip">${pickCells}</div>
     </div>
     <div class="dcard"><div class="dsec-title">Bu Maç Ne Anlatıyor?</div><ul class="insight-list">${bulletsHtml}</ul></div>
     <div class="dcard"><div class="dsec-title">Gerçek Olasılık (Mor) vs. Halk Yüzdesi (Gri)</div>${gapBars}</div>
     ${tactHtml}
+    ${(m.tactical && m.tactical.home && m.tactical.away && m.tactical.home.goals_ou && m.tactical.away.goals_ou) ? (() => {
+      const hg = m.tactical.home.goals_ou, ag = m.tactical.away.goals_ou;
+      const hRel = m.tactical.home.goal_rel_vs_opp_style, aRel = m.tactical.away.goal_rel_vs_opp_style;
+      const fmtRel = (team, oppArch, r) => {
+        if (!r) return `<div class="crow"><span><strong>${team}</strong> vs ${oppArch}</span><span style="color:var(--mute); font-size:12px;">Örneklem yok</span></div>`;
+        const col = r.significant ? (r.delta_g > 0 ? "var(--emerald)" : "var(--amber)") : "var(--mute)";
+        const sgn = r.delta_g > 0 ? "+" : "";
+        return `<div class="crow"><span><strong>${team}</strong> <span style="color:var(--mute); font-size:11.5px;">vs ${oppArch} (${r.n}m)</span></span><span style="font-size:12px; text-align:right;"><strong style="color:${col};">${r.label}</strong><br><span style="color:var(--mute); font-family:'IBM Plex Mono',monospace;">${r.avg_g}g (${sgn}${r.delta_g}) · 2,5Ü %${r.o25_pct} · z=${r.z}</span></span></div>`;
+      };
+      return `<div class="dcard">
+        <div class="dsec-title">Gol Alt / Üst &amp; Benzer Rakip İlişkisi</div>
+        <div class="tgrid" style="margin-bottom:10px;">
+          <div class="tbox"><div class="tbox-k">${m.home.toUpperCase()} · 2,5 ÜST</div><div class="tbox-v">%${hg.o25_pct} <span style="font-size:11px; color:var(--mute);">(Ev: %${hg.o25_venue_pct ?? "—"})</span></div><div style="font-size:11px; color:var(--mute); margin-top:2px;">Ort ${hg.avg_total}g · 1,5Ü %${hg.o15_pct} · 3,5Ü %${hg.o35_pct} · KG %${hg.btts_pct}</div></div>
+          <div class="tbox"><div class="tbox-k">${m.away.toUpperCase()} · 2,5 ÜST</div><div class="tbox-v">%${ag.o25_pct} <span style="font-size:11px; color:var(--mute);">(Dep: %${ag.o25_venue_pct ?? "—"})</span></div><div style="font-size:11px; color:var(--mute); margin-top:2px;">Ort ${ag.avg_total}g · 1,5Ü %${ag.o15_pct} · 3,5Ü %${ag.o35_pct} · KG %${ag.btts_pct}</div></div>
+        </div>
+        ${fmtRel(m.home, m.tactical.away.archetype, hRel)}
+        ${fmtRel(m.away, m.tactical.home.archetype, aRel)}
+      </div>`;
+    })() : ""}
     <div class="dcard">
       <div class="dsec-title">Sayısal Telemetri</div>
       <div class="tgrid">

@@ -56,6 +56,8 @@ def _get_text(url, timeout=15):
         return r.read().decode("utf-8", errors="ignore")
 
 TEAM_ALIASES = {
+    "inter": "inter", "inter milan": "inter", "internazionale": "inter", "fc inter": "inter", "fc internazionale": "inter",
+    "ac milan": "acmilan", "milan": "acmilan",
     "man city": "manchestercity", "manchester city": "manchestercity", "manc city": "manchestercity",
     "man united": "manchesterunited", "man utd": "manchesterunited", "manchester united": "manchesterunited", "manc utd": "manchesterunited",
     "nottm forest": "nottinghamforest", "nott m forest": "nottinghamforest", "nottingham forest": "nottinghamforest",
@@ -63,22 +65,52 @@ TEAM_ALIASES = {
     "ath bilbao": "athleticbilbao", "athletic club": "athleticbilbao", "athletic bilbao": "athleticbilbao",
     "real sociedad": "realsociedad", "sociedad": "realsociedad", "r sociedad": "realsociedad",
     "real madrid": "realmadrid", "r madrid": "realmadrid",
-    "ein frankfurt": "eintrachtfrankfurt", "eintracht frankfurt": "eintrachtfrankfurt",
-    "bayern munich": "bayernmunich", "bayern munih": "bayernmunich",
+    "real betis": "realbetis", "betis": "realbetis",
+    "as roma": "asroma", "roma": "asroma",
+    "ss lazio": "lazio", "lazio": "lazio",
+    "ein frankfurt": "eintrachtfrankfurt", "eintracht frankfurt": "eintrachtfrankfurt", "frankfurt": "eintrachtfrankfurt",
+    "bayern munich": "bayernmunich", "bayern munih": "bayernmunich", "fc bayern": "bayernmunich", "fc bayern munich": "bayernmunich",
     "hertha": "herthaberlin", "hertha bsc": "herthaberlin", "hertha bsc berlin": "herthaberlin", "hertha berlin": "herthaberlin",
     "bayer leverkusen": "bayerleverkusen", "leverkusen": "bayerleverkusen", "b leverkusen": "bayerleverkusen",
     "dortmund": "borussiadortmund", "borussia dortmund": "borussiadortmund", "b dortmund": "borussiadortmund",
+    "mgladbach": "borussiamonchengladbach", "m gladbach": "borussiamonchengladbach", "gladbach": "borussiamonchengladbach", "borussia monchengladbach": "borussiamonchengladbach",
     "rb leipzig": "rbleipzig", "leipzig": "rbleipzig",
     "brighton": "brighton", "brighton hove albion": "brighton", "brighton and hove albion": "brighton",
     "bournemouth": "bournemouth", "afc bournemouth": "bournemouth",
     "spurs": "tottenham", "tottenham hotspur": "tottenham", "tottenham": "tottenham",
-    "wolves": "wolverhampton", "wolverhampton wanderers": "wolverhampton",
+    "wolves": "wolverhampton", "wolverhampton wanderers": "wolverhampton", "wolverhampton": "wolverhampton",
     "newcastle": "newcastleunited", "newcastle united": "newcastleunited",
     "leeds": "leedsunited", "leeds united": "leedsunited",
     "hull": "hullcity", "hull city": "hullcity",
-    "inter": "intermilan", "inter milan": "intermilan", "internazionale": "intermilan",
     "paris sg": "parissaintgermain", "psg": "parissaintgermain", "paris saint germain": "parissaintgermain",
-    "mgladbach": "borussiamonchengladbach", "m gladbach": "borussiamonchengladbach",
+    "paris fc": "parisfc",
+    "olympique lyon": "lyon", "olympique lyonnais": "lyon", "lyon": "lyon",
+    "olympique marseille": "marseille", "marseille": "marseille", "marsilya": "marseille",
+    "stade rennais": "rennes", "rennes": "rennes",
+    "stade brestois": "brest", "brest": "brest",
+    "stade de reims": "reims", "reims": "reims",
+    "sporting": "sportingcp", "sporting cp": "sportingcp", "sporting lisbon": "sportingcp", "s lizbon": "sportingcp",
+    "sporting gijon": "sportinggijon",
+    "sheffield united": "sheffieldunited", "sheffield utd": "sheffieldunited",
+    "sheffield wednesday": "sheffieldwednesday", "sheffield wed": "sheffieldwednesday",
+    "bristol city": "bristolcity", "bristol rovers": "bristolrovers",
+    "hellas verona": "verona", "verona": "verona",
+    "como 1907": "como", "como": "como",
+    "us cremonese": "cremonese", "cremonese": "cremonese",
+    "genoa cfc": "genoa", "genoa": "genoa",
+}
+
+FORBIDDEN_PAIRS = {
+    frozenset({"inter", "acmilan"}),
+    frozenset({"manchestercity", "manchesterunited"}),
+    frozenset({"realmadrid", "atleticomadrid"}),
+    frozenset({"atleticomadrid", "athleticbilbao"}),
+    frozenset({"borussiadortmund", "borussiamonchengladbach"}),
+    frozenset({"lyon", "marseille"}),
+    frozenset({"parissaintgermain", "parisfc"}),
+    frozenset({"sheffieldunited", "sheffieldwednesday"}),
+    frozenset({"bristolcity", "bristolrovers"}),
+    frozenset({"sportingcp", "sportinggijon"}),
 }
 
 def _norm(name):
@@ -88,7 +120,7 @@ def _norm(name):
     s = re.sub(r"\s+", " ", s).strip()
     if s in TEAM_ALIASES:
         return TEAM_ALIASES[s]
-    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|sportif|faaliyetler|spor|de|and)\b", "", s)
+    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|us|ss|cfc|rcd|a s|sportif|faaliyetler|spor|de|and)\b", "", s)
     s = re.sub(r"\s+", " ", s).strip()
     if s in TEAM_ALIASES:
         return TEAM_ALIASES[s]
@@ -96,15 +128,25 @@ def _norm(name):
 
 def match_team_key(target, pool_keys):
     nt = _norm(target)
-    best_k, best_s = None, 0.0
-    for k in pool_keys:
-        nk = _norm(k)
-        if nt == nk or nt in nk or nk in nt:
+    if not nt:
+        return None
+    norm_pool = [(k, _norm(k)) for k in pool_keys]
+    # 1. Önce kesin eşleşme ara (asla alt-metin yüzünden başka takıma kayma!)
+    for k, nk in norm_pool:
+        if nt == nk:
             return k
+    # 2. Kesin eşleşme yoksa yüksek benzerlik (>= 0.80), yasaklı derbi/şehir çiftlerini dışla
+    best_k, best_s = None, 0.0
+    for k, nk in norm_pool:
+        if not nk or frozenset({nt, nk}) in FORBIDDEN_PAIRS:
+            continue
         sc = SequenceMatcher(None, nt, nk).ratio()
+        # Alt-metin bonusu sadece uzunluk oranı >= 0.72 ise (ör. "milan" -> "intermilan" engellenir)
+        if (nt in nk or nk in nt) and min(len(nt), len(nk)) / max(len(nt), len(nk)) >= 0.72:
+            sc = max(sc, 0.88)
         if sc > best_s:
             best_s, best_k = sc, k
-    return best_k if best_s >= 0.62 else None
+    return best_k if best_s >= 0.80 else None
 
 def fetch_understat_league(league_slug, season="2026"):
     """Understat'tan 5 büyük lig için gerçek npxG, npxGA, PPDA, deep completions çeker."""
@@ -194,7 +236,8 @@ def build_league_profiles(sport_key, now_utc):
                 "form_all": [], "form_h": [], "form_a": [],
                 "dates": [], "shots": 0, "sot": 0, "shots_a": 0, "sot_a": 0,
                 "corners": 0, "corners_a": 0, "fouls": 0, "fouls_a": 0,
-                "results_vs": []  # (opp, pts_earned, is_home)
+                "results_vs": [],  # (opp, pts_earned, is_home, tot_goals, btts)
+                "goals_all": [], "goals_h": [], "goals_a": [], "btts_cnt": 0
             }
         return teams[t]
 
@@ -220,8 +263,12 @@ def build_league_profiles(sport_key, now_utc):
         h["pts"] += hp; a["pts"] += ap
         h["form_all"].append(hr); h["form_h"].append(hr)
         a["form_all"].append(ar); a["form_a"].append(ar)
-        h["results_vs"].append((at, hp, True))
-        a["results_vs"].append((ht, ap, False))
+        tot_g = hg + ag
+        btts = 1 if (hg > 0 and ag > 0) else 0
+        h["goals_all"].append(tot_g); h["goals_h"].append(tot_g); h["btts_cnt"] += btts
+        a["goals_all"].append(tot_g); a["goals_a"].append(tot_g); a["btts_cnt"] += btts
+        h["results_vs"].append((at, hp, True, tot_g, btts))
+        a["results_vs"].append((ht, ap, False, tot_g, btts))
         if dt:
             h["dates"].append(dt); a["dates"].append(dt)
         # Shot / corner / foul stats (for style & xG proxy)
@@ -298,10 +345,9 @@ def build_league_profiles(sport_key, now_utc):
         else:
             archetype = "Dengeli Hibrit"
 
-        # Rest days & 14-day load
-        dates = sorted(st["dates"])
-        rest_days = int((now_utc - dates[-1]).days) if dates else None
-        matches_14d = sum(1 for d in dates if 0 <= (now_utc - d).days <= 14)
+        # Rest days & 14-day load: ESPN canlı takviminden (lig+Avrupa+kupa) doldurulur; gecikmeli CSV kullanılmaz
+        rest_days = None
+        matches_14d = None
 
         # Motivation / stakes
         rk = rank_map[t]
@@ -338,22 +384,63 @@ def build_league_profiles(sport_key, now_utc):
             "matches_14d": matches_14d,
             "stakes_label": stakes[0],
             "stakes_score": stakes[1],
+            "goals_ou": {
+                "mp": mp,
+                "avg_total": round(sum(st["goals_all"]) / mp, 2),
+                "avg_gf": round(st["gf"] / mp, 2),
+                "avg_ga": round(st["ga"] / mp, 2),
+                "o15_pct": round(sum(1 for g in st["goals_all"] if g >= 2) / mp * 100, 1),
+                "o25_pct": round(sum(1 for g in st["goals_all"] if g >= 3) / mp * 100, 1),
+                "o25_h_pct": round(sum(1 for g in st["goals_h"] if g >= 3) / max(len(st["goals_h"]), 1) * 100, 1) if st["goals_h"] else None,
+                "o25_a_pct": round(sum(1 for g in st["goals_a"] if g >= 3) / max(len(st["goals_a"]), 1) * 100, 1) if st["goals_a"] else None,
+                "o35_pct": round(sum(1 for g in st["goals_all"] if g >= 4) / mp * 100, 1),
+                "btts_pct": round(st["btts_cnt"] / mp * 100, 1),
+            },
+            "_goals_all": st["goals_all"],
             "results_vs": st["results_vs"],
         }
 
-    # Style Matchup Residual: How does team A perform against opp's archetype vs baseline PPG?
+    # Style Matchup Residual + Similar-Opponent Goal Correlation (Anlamlı Gol İlişkisi)
     for t, p in profiles.items():
         by_arch = {}
-        for opp, pts_e, _ in p["results_vs"]:
+        goals_by_arch = {}
+        for opp, pts_e, _, tot_g, btts in p["results_vs"]:
             if opp not in profiles:
                 continue
             oa = profiles[opp]["archetype"]
-            # Expected points from base strength difference
             exp_p = max(0.3, min(2.7, 1.35 + (p["ppg"] - profiles[opp]["ppg"]) * 0.75))
             by_arch.setdefault(oa, []).append(pts_e - exp_p)
+            goals_by_arch.setdefault(oa, []).append(tot_g)
         p["arch_residuals"] = {
             oa: round(sum(vals) / len(vals), 2) for oa, vals in by_arch.items() if len(vals) >= 2
         }
+        # Sezon içi toplam gol standart sapması (z-score testi için)
+        g_all = p["_goals_all"]
+        g_mean = p["goals_ou"]["avg_total"]
+        g_var = sum((x - g_mean) ** 2 for x in g_all) / max(len(g_all), 1)
+        g_std = max(math.sqrt(g_var), 0.85)
+        arch_goal_rel = {}
+        for oa, gvals in goals_by_arch.items():
+            n = len(gvals)
+            avg_g = round(sum(gvals) / n, 2)
+            delta_g = round(avg_g - g_mean, 2)
+            o25_a = round(sum(1 for g in gvals if g >= 3) / n * 100, 1)
+            z = round(delta_g / (g_std / math.sqrt(n)), 2) if n >= 2 else 0.0
+            sig = bool(n >= 3 and abs(delta_g) >= 0.45 and abs(z) >= 1.35)
+            if n < 3:
+                lbl = "Yetersiz örneklem"
+            elif sig and delta_g > 0:
+                lbl = "Anlamlı Üst eğilimi"
+            elif sig and delta_g < 0:
+                lbl = "Anlamlı Alt eğilimi"
+            else:
+                lbl = "Anlamlı sapma yok"
+            arch_goal_rel[oa] = {
+                "n": n, "avg_g": avg_g, "delta_g": delta_g,
+                "o25_pct": o25_a, "z": z, "significant": sig, "label": lbl
+            }
+        p["arch_goal_rel"] = arch_goal_rel
+        del p["_goals_all"]
         del p["results_vs"]
 
     return profiles

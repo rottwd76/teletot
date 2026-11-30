@@ -1,4 +1,4 @@
-const CACHE = "totoradar-v3-5";
+const CACHE = "totoradar-v3-6";
 const ASSETS = ["./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
