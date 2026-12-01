@@ -137,9 +137,8 @@ def parse_masteranaliz_html(html, now_utc=None):
     txt = html_lib.unescape(txt)
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in txt.splitlines() if ln.strip()]
 
-    # Yıl bilgisini başlıktan yakala (ör. 2026/2027 · 1–2 Aralık 2026)
-    yr_match = re.search(r"(20\d{2})\s*(?:$|\n|·)", " ".join(lines[:40]))
-    base_year = int(yr_match.group(1)) if yr_match else now_dt.year
+    # Yılı daima güncel tarihten (now_dt.year) al; "2026/2027" sezon başlığından yanlışlıkla 2027 çekme!
+    base_year = now_dt.year
 
     # Format: [no] [HH:MM] [Pzt/Sal/Çar/Per/Cum/Cmt/Paz DD Ay] [Home] [Away]
     day_pat = re.compile(r"^(?:Pzt|Sal|Çar|Car|Per|Cum|Cmt|Paz)\s+(\d{1,2})\s+([A-Za-zçğıöşüÇĞİÖŞÜ]{3,})$", re.I)
