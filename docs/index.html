@@ -1,706 +1,539 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F7F4EE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0A1222">
 <meta name="mobile-web-app-capable" content="yes">
-<title>TotoRadar v3.6</title>
-<link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon-192.png">
+<title>TotoRadar v3.7</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  /* Japonya Forma Konsepti: Beyaza yakın porselen krem + koyu hafif şeffaf mor botanik + mürdüm yaka vurgusu */
-  --bg: #F7F4EE;
-  --bg-warm: #EFEAE0;
-  --card: rgba(255, 253, 250, 0.86);
-  --card-solid: #FFFDFA;
-  --card-soft: rgba(241, 236, 227, 0.72);
-  --border: rgba(74, 29, 94, 0.11);
-  --border-strong: rgba(74, 29, 94, 0.22);
-  --ink: #221629;
-  --ink-2: #4A3B54;
-  --mute: #7A6B84;
-  --plum: #4B1D5E;          /* Koyu mor ana vurgu */
-  --plum-soft: rgba(75, 29, 94, 0.10);
-  --plum-deep: #351145;
-  --wine: #5C1A33;          /* Forma yaka bordosu */
-  --emerald: #166534;
-  --emerald-soft: rgba(22, 101, 52, 0.10);
-  --amber: #9A3412;
-  --amber-soft: rgba(180, 83, 9, 0.11);
-  --coral: #B91C1C;
-  --shadow: 0 8px 28px rgba(53, 17, 69, 0.06);
+  --bg: #0A1222;
+  --bg-2: #0F1A2E;
+  --card: #13203A;
+  --card-2: #182746;
+  --drawer: #0C1528;
+  --ink: #D8E2F0;        /* Parlamayan mat kırık beyaz */
+  --ink-2: #A6B6CE;
+  --mute: #6E809E;
+  --line: rgba(148, 168, 200, 0.14);
+  --line-strong: rgba(148, 168, 200, 0.26);
+  --accent: #6E9EEB;     /* Sakin buz mavisi vurgu */
+  --accent-bg: rgba(110, 158, 235, 0.14);
+  --emerald: #5CC49A;
+  --emerald-bg: rgba(92, 196, 154, 0.13);
+  --amber: #DFAA5B;
+  --amber-bg: rgba(223, 170, 91, 0.14);
+  --coral: #D97A7A;
+  --coral-bg: rgba(217, 122, 122, 0.14);
+  --nav-h: 64px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body {
   margin: 0; padding: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 14.5px;
-  line-height: 1.5;
-  overscroll-behavior-y: none;
-}
-
-/* Koyu ama hafif şeffaf mor botanik/çiçek arka plan (forma konsepti) */
-.botanical-bg {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-  opacity: 0.15;
-}
-.botanical-bg svg {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.shell {
-  position: relative;
-  z-index: 1;
-  max-width: 540px;
-  margin: 0 auto;
+  background: var(--bg); color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
   min-height: 100vh;
-  padding: calc(16px + env(safe-area-inset-top)) 14px calc(92px + env(safe-area-inset-bottom));
+  overflow-x: hidden;
 }
 
-/* Smooth Header */
+.app {
+  max-width: 560px; margin: 0 auto;
+  padding-bottom: calc(var(--nav-h) + 26px + env(safe-area-inset-bottom));
+}
+
+/* HEADER */
 .hdr {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 6px 4px 16px;
-  margin-bottom: 10px;
+  position: sticky; top: 0; z-index: 30;
+  background: rgba(10, 18, 34, 0.92);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  padding: calc(12px + env(safe-area-inset-top)) 14px 12px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
 }
+.hdr-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.menu-btn {
+  width: 38px; height: 38px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--card);
+  color: var(--ink); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: background 0.2s var(--ease), border-color 0.2s;
+}
+.menu-btn:active { background: var(--card-2); border-color: var(--accent); }
+.brand-wrap { min-width: 0; }
 .brand {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 21px;
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  color: var(--plum-deep);
-  display: flex;
-  align-items: center;
-  gap: 9px;
+  font-size: 17px; font-weight: 700; letter-spacing: -0.015em;
+  color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.brand-petal {
-  width: 12px; height: 12px;
-  border-radius: 50% 50% 50% 2px;
-  background: linear-gradient(135deg, var(--plum), var(--wine));
-  transform: rotate(-15deg);
-  box-shadow: 0 2px 8px rgba(75, 29, 94, 0.35);
+.brand-sub {
+  font-size: 11px; color: var(--mute); margin-top: 1px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .hdr-meta {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11.5px;
-  font-weight: 600;
-  color: var(--plum);
-  background: var(--plum-soft);
-  padding: 5px 11px;
-  border-radius: 999px;
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500;
+  color: var(--ink-2); background: var(--card);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 5px 10px; flex-shrink: 0;
 }
 
-/* Smooth Filter Bar */
-.filters {
-  display: flex;
-  gap: 7px;
-  overflow-x: auto;
-  padding: 2px 2px 12px;
-  margin-bottom: 4px;
-  scrollbar-width: none;
+/* LEFT SLIDE-OVER DRAWER */
+.drawer-backdrop {
+  position: fixed; inset: 0; z-index: 80;
+  background: rgba(4, 8, 16, 0.68);
+  backdrop-filter: blur(3px);
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.26s var(--ease);
 }
-.filters::-webkit-scrollbar { display: none; }
-.ftag {
-  flex: 0 0 auto;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 12.5px;
-  font-weight: 600;
-  background: var(--card);
-  color: var(--ink-2);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 7px 14px;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  transition: all 0.22s var(--ease);
-}
-.ftag .fcnt { opacity: 0.6; margin-left: 5px; font-size: 11px; font-family: 'IBM Plex Mono', monospace; }
-.ftag.active {
-  color: #FFFDFA;
-  background: linear-gradient(135deg, var(--plum), var(--wine));
-  border-color: transparent;
-  box-shadow: 0 4px 14px rgba(75, 29, 94, 0.24);
-}
-.ftag.active .fcnt { opacity: 0.88; }
+.drawer-backdrop.open { opacity: 1; pointer-events: auto; }
 
-/* Time-Clustered Group Container (Aynı gündeki yakın saatli maçlar geniş yumuşak kutucukta) */
+.drawer {
+  position: fixed; top: 0; bottom: 0; left: 0; z-index: 90;
+  width: min(300px, 84vw);
+  background: var(--drawer);
+  border-right: 1px solid var(--line-strong);
+  transform: translateX(-102%);
+  transition: transform 0.28s var(--ease);
+  display: flex; flex-direction: column;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.drawer.open { transform: translateX(0); }
+
+.drawer-head {
+  padding: 16px 16px 12px;
+  border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.drawer-title { font-size: 16px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+.drawer-ver { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--accent); }
+.drawer-close {
+  width: 32px; height: 32px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--card);
+  color: var(--ink-2); font-size: 16px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+.drawer-scroll {
+  flex: 1; overflow-y: auto; padding: 10px 12px 24px;
+}
+.d-sec {
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--mute);
+  padding: 12px 10px 6px;
+}
+.d-item {
+  width: 100%; border: 1px solid transparent; background: transparent;
+  color: var(--ink-2); font-family: inherit; font-size: 13.5px; font-weight: 500;
+  padding: 10px 12px; border-radius: 10px; margin-bottom: 3px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  cursor: pointer; text-align: left;
+  transition: background 0.18s var(--ease), color 0.18s, border-color 0.18s;
+}
+.d-item:hover, .d-item:active { background: var(--card); color: var(--ink); }
+.d-item.active {
+  background: var(--accent-bg); color: var(--ink); font-weight: 600;
+  border-color: rgba(110, 158, 235, 0.35);
+}
+.d-item.toto-hl {
+  background: rgba(92, 196, 154, 0.10); border-color: rgba(92, 196, 154, 0.25);
+  color: var(--ink); font-weight: 600;
+}
+.d-item.toto-hl.active {
+  background: rgba(92, 196, 154, 0.22); border-color: var(--emerald);
+}
+.d-cnt {
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+  color: var(--ink-2); background: rgba(255,255,255,0.06);
+  padding: 2px 7px; border-radius: 999px; flex-shrink: 0;
+}
+
+/* VIEWS */
+.view { display: none; }
+.view.active { display: block; animation: fadeIn 0.24s var(--ease); }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+.list-wrap { padding: 12px 12px 8px; }
+
+/* ACTIVE FILTER BANNER */
+.active-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-bottom: 10px; padding: 8px 12px;
+  background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px;
+}
+.active-bar-lbl { font-size: 12.5px; font-weight: 600; color: var(--ink); }
+.active-bar-btn {
+  font-size: 11.5px; font-weight: 600; color: var(--accent);
+  background: var(--accent-bg); border: none; border-radius: 8px;
+  padding: 5px 10px; cursor: pointer;
+}
+
+/* TIME-CLUSTERED WIDE BOX */
 .cluster-box {
   background: var(--card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--border);
-  border-radius: 22px;
-  padding: 14px 14px 8px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
   margin-bottom: 14px;
-  box-shadow: var(--shadow);
-  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  overflow: hidden;
 }
 .cluster-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0 4px 10px;
-  margin-bottom: 6px;
-  border-bottom: 1px solid rgba(74, 29, 94, 0.07);
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 14px 8px;
+  background: rgba(10, 18, 34, 0.45);
+  border-bottom: 1px solid var(--line);
 }
 .cluster-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--plum);
-  letter-spacing: 0.01em;
+  font-size: 11.5px; font-weight: 700; letter-spacing: 0.05em;
+  text-transform: uppercase; color: var(--accent);
 }
 .cluster-span {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  color: var(--mute);
-  background: var(--card-soft);
-  padding: 3px 9px;
-  border-radius: 999px;
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--mute);
 }
 
-/* Match Item inside Cluster (No harsh lines — soft breathing space & subtle tint on tap) */
+/* MATCH ROW */
 .mitem {
-  padding: 11px 8px 12px;
-  border-radius: 15px;
-  margin-bottom: 6px;
-  cursor: pointer;
-  transition: background 0.22s var(--ease), transform 0.18s var(--ease);
+  padding: 13px 14px;
+  position: relative;
+  transition: background 0.2s var(--ease);
 }
-.mitem:hover { background: rgba(75, 29, 94, 0.035); }
-.mitem:active { transform: scale(0.99); background: rgba(75, 29, 94, 0.06); }
+.mitem + .mitem::before {
+  content: ""; position: absolute; left: 16px; right: 16px; top: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(148,168,200,0.16) 15%, rgba(148,168,200,0.16) 85%, transparent);
+}
+.mitem:active { background: var(--card-2); }
 
-.mitem-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 8px;
-  gap: 8px;
+.m-top {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  margin-bottom: 9px;
 }
-.time-chip {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11.5px;
-  font-weight: 600;
-  color: var(--wine);
-  background: rgba(92, 26, 51, 0.09);
-  padding: 3px 8px;
-  border-radius: 8px;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
+.m-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+.time-badge {
+  font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; font-weight: 600;
+  color: var(--ink); background: var(--card-2);
+  border: 1px solid var(--line-strong); border-radius: 7px;
+  padding: 2px 7px;
 }
-.league-mini {
-  font-size: 11.5px;
-  font-weight: 500;
-  color: var(--mute);
+.lg-tag {
+  font-size: 11px; font-weight: 600; color: var(--ink-2);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.sig-wrap { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.toto-pill {
+  font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 600;
+  color: var(--emerald); background: var(--emerald-bg);
+  border-radius: 6px; padding: 2px 6px;
+}
+.sig-row { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; }
 .sig {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 10.5px;
-  font-weight: 600;
-  padding: 2.5px 8px;
-  border-radius: 999px;
+  font-size: 10px; font-weight: 600; padding: 2px 6px; border-radius: 6px;
 }
-.sig-green { background: var(--emerald-soft); color: var(--emerald); }
-.sig-amber { background: var(--amber-soft); color: var(--amber); }
-.sig-plum { background: var(--plum-soft); color: var(--plum); }
+.sig-green { background: var(--emerald-bg); color: var(--emerald); }
+.sig-amber { background: var(--amber-bg); color: var(--amber); }
+.sig-blue { background: var(--accent-bg); color: var(--accent); }
 
-/* Team Row with Crests */
-.matchup {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
+.teams-row {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px;
+  margin-bottom: 10px; cursor: pointer;
 }
-.team-side {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  min-width: 0;
-  flex: 1;
-}
-.team-side.away {
-  justify-content: flex-end;
-  text-align: right;
+.team-side { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.team-side.away { justify-content: flex-end; text-align: right; }
+.crest {
+  width: 26px; height: 26px; border-radius: 50%; object-fit: contain;
+  background: rgba(255,255,255,0.06); padding: 2px; flex-shrink: 0;
 }
 .tname {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--ink);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.25;
+  overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
 }
 .vs-dot {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 10.5px;
-  color: var(--mute);
-  flex-shrink: 0;
-  padding: 0 2px;
-}
-.crest {
-  width: 24px;
-  height: 24px;
-  object-fit: contain;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.7);
-  padding: 1px;
-}
-.crest-lg {
-  width: 44px;
-  height: 44px;
-  object-fit: contain;
-  border-radius: 50%;
-  background: #FFFFFF;
-  padding: 3px;
-  box-shadow: 0 4px 12px rgba(53, 17, 69, 0.10);
+  font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: var(--mute);
 }
 
-/* Smooth 1-X-2 Buttons */
-.pstrip {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 7px;
-}
+/* PROBABILITY / PICK STRIP */
+.pstrip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 .pcell {
-  background: var(--card-soft);
-  border: 1px solid transparent;
-  border-radius: 12px;
-  padding: 7px 9px;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  font-family: 'IBM Plex Mono', monospace;
-  cursor: pointer;
-  color: var(--ink);
-  transition: all 0.2s var(--ease);
+  background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px;
+  padding: 7px 6px; text-align: center; cursor: pointer;
+  transition: background 0.18s var(--ease), border-color 0.18s, transform 0.12s;
 }
+.pcell:active { transform: scale(0.97); }
+.pcell.fav { border-color: rgba(110, 158, 235, 0.34); background: rgba(110, 158, 235, 0.08); }
 .pcell.picked {
-  background: linear-gradient(135deg, var(--plum), var(--wine));
-  color: #FFFDFA;
-  box-shadow: 0 4px 12px rgba(75, 29, 94, 0.22);
+  background: var(--accent); border-color: var(--accent); color: #08101E;
 }
-.pcell .pk { font-size: 11px; color: var(--mute); font-weight: 600; }
-.pcell.picked .pk { color: rgba(255,255,255,0.8); }
-.pcell .pv { font-size: 13.5px; font-weight: 600; }
-.pcell .pd { font-size: 10.5px; }
-.up { color: var(--emerald); }
-.dn { color: var(--coral); }
-.pcell.picked .up, .pcell.picked .dn { color: #FDE68A; }
+.pcell.picked .pk, .pcell.picked .pv, .pcell.picked .po { color: #08101E; }
+.pk { font-size: 10.5px; font-weight: 700; color: var(--mute); }
+.pv { font-family: 'IBM Plex Mono', monospace; font-size: 13.5px; font-weight: 700; color: var(--ink); margin-top: 1px; }
+.po { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--mute); margin-top: 1px; }
 
-/* Views & Smooth Fade Animation */
-.view { display: none; }
-.view.active {
-  display: block;
-  animation: fadeSlide 0.26s var(--ease);
-}
-@keyframes fadeSlide {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-/* Match Detail View */
-.detail-topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 14px;
+/* DETAIL VIEW */
+.det-hdr {
+  position: sticky; top: 0; z-index: 30;
+  background: rgba(10, 18, 34, 0.94); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  padding: calc(12px + env(safe-area-inset-top)) 14px 12px;
+  display: flex; align-items: center; justify-content: space-between;
 }
 .back-btn {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-  background: var(--card);
-  color: var(--plum-deep);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 8px 15px;
-  cursor: pointer;
-  box-shadow: var(--shadow);
-  transition: transform 0.18s var(--ease);
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  font-family: inherit; font-size: 13px; font-weight: 600;
+  padding: 6px 12px; border-radius: 9px; cursor: pointer;
 }
-.back-btn:active { transform: scale(0.96); }
-
+.det-wrap { padding: 12px; }
 .detail-hero-card {
-  background: var(--card);
-  backdrop-filter: blur(12px);
-  border: 1px solid var(--border);
-  border-radius: 24px;
-  padding: 20px 16px 16px;
-  box-shadow: var(--shadow);
-  margin-bottom: 14px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 16px 14px; margin-bottom: 12px;
 }
 .hero-crests {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 10px;
-  text-align: center;
-  margin-bottom: 16px;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px;
+  margin-bottom: 14px;
 }
-.hc-team { display: flex; flex-direction: column; align-items: center; gap: 7px; }
-.hc-name { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15.5px; font-weight: 800; line-height: 1.2; color: var(--ink); }
+.hc-team { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; }
+.crest-lg {
+  width: 44px; height: 44px; border-radius: 50%; object-fit: contain;
+  background: rgba(255,255,255,0.06); padding: 4px;
+}
+.hc-name { font-size: 13.5px; font-weight: 700; color: var(--ink); }
 .hc-time {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--wine);
-  background: rgba(92, 26, 51, 0.08);
-  padding: 5px 10px;
-  border-radius: 10px;
+  font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 700;
+  color: var(--accent); text-align: center;
 }
 
 .dcard {
-  background: var(--card);
-  backdrop-filter: blur(10px);
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 16px;
-  margin-bottom: 14px;
-  box-shadow: var(--shadow);
+  background: var(--card); border: 1px solid var(--line); border-radius: 15px;
+  padding: 14px; margin-bottom: 12px;
 }
 .dsec-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 12.5px;
-  font-weight: 800;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: var(--plum);
-  margin: 0 0 12px;
+  font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 10px;
 }
-
-.insight-list { list-style: none; padding: 0; margin: 0; }
+.insight-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .insight-list li {
-  padding: 10px 12px 10px 14px;
-  margin-bottom: 8px;
-  background: var(--card-soft);
-  border-left: 3.5px solid var(--plum);
-  border-radius: 0 12px 12px 0;
-  font-size: 13.8px;
-  color: var(--ink-2);
-  line-height: 1.55;
+  font-size: 13px; line-height: 1.5; color: var(--ink-2);
+  padding: 9px 11px; border-radius: 10px;
+  background: var(--bg-2); border-left: 3px solid var(--line-strong);
 }
-.insight-list li.imp-green { border-left-color: var(--emerald); }
-.insight-list li.imp-amber { border-left-color: var(--amber); }
-.insight-list li.imp-plum { border-left-color: var(--plum); }
-.insight-list li strong { color: var(--ink); font-weight: 700; }
+.insight-list li strong { color: var(--ink); }
+.insight-list li.imp-blue { border-left-color: var(--accent); }
+.insight-list li.imp-green { border-left-color: var(--emerald); background: rgba(92,196,154,0.07); }
+.insight-list li.imp-amber { border-left-color: var(--amber); background: rgba(223,170,91,0.08); }
 
-/* Visual Gap Bars */
-.gap-row { margin-bottom: 13px; }
-.gap-head {
-  display: flex; justify-content: space-between;
-  font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-2);
-  margin-bottom: 5px;
-}
-.bar-track { height: 8px; background: rgba(74, 29, 94, 0.08); border-radius: 999px; overflow: hidden; margin-bottom: 4px; }
-.bar-sharp { height: 100%; background: linear-gradient(90deg, var(--plum), var(--wine)); border-radius: 999px; }
-.bar-pub { height: 100%; background: #A79AB0; border-radius: 999px; }
+.gbar { margin-bottom: 10px; }
+.gbar:last-child { margin-bottom: 0; }
+.gbar-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--ink-2); margin-bottom: 4px; }
+.gbar-track { height: 8px; background: var(--bg-2); border-radius: 999px; position: relative; overflow: hidden; }
+.gbar-fill { height: 100%; background: var(--accent); border-radius: 999px; }
+.gbar-pub { position: absolute; top: 0; bottom: 0; width: 3px; background: var(--amber); }
 
-/* 6 Style Duel Bars */
-.sduel { margin-bottom: 11px; }
-.sduel-head {
-  display: flex; justify-content: space-between;
-  font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-2);
-  margin-bottom: 4px;
-}
-.sduel-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; height: 7px; }
-.sduel-l { background: rgba(74,29,94,0.08); border-radius: 999px 0 0 999px; display: flex; justify-content: flex-end; overflow: hidden; }
-.sduel-r { background: rgba(74,29,94,0.08); border-radius: 0 999px 999px 0; display: flex; justify-content: flex-start; overflow: hidden; }
-.sfill-h { height: 100%; background: var(--plum); border-radius: 999px 0 0 999px; }
-.sfill-a { height: 100%; background: var(--wine); border-radius: 0 999px 999px 0; opacity: 0.72; }
+.sbar-row { display: grid; grid-template-columns: 78px 1fr 48px; align-items: center; gap: 8px; margin-bottom: 7px; font-size: 11.5px; color: var(--ink-2); }
+.sbar-dual { display: flex; flex-direction: column; gap: 3px; }
+.sbar-t { height: 5px; background: var(--bg-2); border-radius: 999px; overflow: hidden; }
+.sbar-h { height: 100%; background: var(--accent); border-radius: 999px; }
+.sbar-a { height: 100%; background: var(--emerald); border-radius: 999px; }
 
-.fbadge {
-  display: inline-block; width: 19px; height: 19px; line-height: 19px;
-  text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px;
-  font-weight: 700; border-radius: 6px; margin-right: 3px;
-}
-.fG { background: var(--emerald-soft); color: var(--emerald); }
-.fB { background: var(--amber-soft); color: var(--amber); }
-.fM { background: rgba(185, 28, 28, 0.12); color: var(--coral); }
-
-.tgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.tgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .tbox {
-  background: var(--card-soft);
-  border-radius: 14px;
-  padding: 11px 12px;
+  background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px;
+  padding: 9px 10px;
 }
-.tbox-k { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: var(--mute); margin-bottom: 4px; }
-.tbox-v { font-family: 'IBM Plex Mono', monospace; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+.tbox-k { font-size: 10px; font-weight: 700; letter-spacing: 0.05em; color: var(--mute); }
+.tbox-v { font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; font-weight: 600; color: var(--ink); margin-top: 3px; }
 
-/* Kupon & Sistem */
-.kpi-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }
-.kpi-box {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 14px;
-  box-shadow: var(--shadow);
+.fdot {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 19px; height: 19px; border-radius: 5px;
+  font-size: 10px; font-weight: 700; margin-right: 2px;
 }
-.kpi-l { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--mute); margin-bottom: 4px; }
-.kpi-v { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 21px; font-weight: 800; color: var(--ink); }
-
-.misli-bar {
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 11px 14px;
-  background: var(--card); border: 1px solid var(--border);
-  border-radius: 16px; margin-bottom: 12px; box-shadow: var(--shadow);
-}
-.mbtn {
-  font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; font-weight: 600;
-  background: var(--card-soft); color: var(--ink-2);
-  border: none; border-radius: 9px; padding: 6px 11px; cursor: pointer; margin-left: 4px;
-  transition: all 0.2s var(--ease);
-}
-.mbtn.active { background: var(--plum); color: #FFFDFA; }
+.fG { background: var(--emerald-bg); color: var(--emerald); }
+.fB { background: var(--amber-bg); color: var(--amber); }
+.fM { background: var(--coral-bg); color: var(--coral); }
 
 .crow {
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 10px 4px; border-bottom: 1px solid rgba(74,29,94,0.08); font-size: 13.5px;
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2);
 }
-.crow-r { font-family: 'IBM Plex Mono', monospace; font-weight: 600; color: var(--plum); }
+.crow:last-child { border-bottom: none; }
+.crow strong { color: var(--ink); }
+.crow-r { font-family: 'IBM Plex Mono', monospace; font-weight: 600; color: var(--accent); flex-shrink: 0; }
 
-.btn-flat {
-  width: 100%; margin-top: 12px; padding: 12px;
-  font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13.5px; font-weight: 700;
-  background: var(--card); color: var(--wine);
-  border: 1px solid var(--border-strong); border-radius: 14px; cursor: pointer;
-  transition: all 0.2s var(--ease);
+/* KPI & COUPON */
+.kpi-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 12px 0; }
+.kpi-box {
+  background: var(--card); border: 1px solid var(--line); border-radius: 13px;
+  padding: 12px;
 }
-.btn-flat:active { transform: scale(0.98); }
+.kpi-l { font-size: 10px; font-weight: 700; letter-spacing: 0.06em; color: var(--mute); }
+.kpi-v { font-family: 'IBM Plex Mono', monospace; font-size: 16px; font-weight: 700; color: var(--ink); margin-top: 4px; }
+.act-btn {
+  width: 100%; border: 1px solid var(--line-strong); background: var(--card-2);
+  color: var(--ink); font-family: inherit; font-size: 13px; font-weight: 600;
+  padding: 11px; border-radius: 11px; cursor: pointer; margin-top: 8px;
+}
 
-/* Floating Smooth Bottom Nav (4 Tabs including GÜNÜN MAÇLARI) */
+/* BOTTOM NAV */
 .nav {
-  position: fixed;
-  left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom));
-  max-width: 516px;
-  margin: 0 auto;
-  background: rgba(255, 253, 250, 0.92);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--border-strong);
-  border-radius: 22px;
-  padding: 6px;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 4px;
-  box-shadow: 0 12px 32px rgba(53, 17, 69, 0.14);
-  z-index: 60;
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+  height: calc(var(--nav-h) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  background: rgba(10, 18, 34, 0.96);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid var(--line);
+  display: grid; grid-template-columns: repeat(4, 1fr);
 }
 .nbtn {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 11.5px;
-  font-weight: 700;
-  background: transparent;
-  border: none;
-  color: var(--mute);
-  padding: 9px 4px;
-  border-radius: 16px;
-  cursor: pointer;
-  transition: all 0.22s var(--ease);
-  white-space: nowrap;
+  border: none; background: transparent; color: var(--mute);
+  font-family: inherit; font-size: 11.5px; font-weight: 600;
+  cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  transition: color 0.18s;
 }
-.nbtn.active {
-  color: #FFFDFA;
-  background: linear-gradient(135deg, var(--plum), var(--wine));
-  box-shadow: 0 4px 12px rgba(75, 29, 94, 0.25);
-}
+.nbtn.active { color: var(--accent); }
 </style>
 </head>
 <body>
 
-<!-- Subtle Dark-Purple Translucent Botanical Background (Japan Jersey Concept) -->
-<div class="botanical-bg" aria-hidden="true">
-  <svg viewBox="0 0 420 900" preserveAspectRatio="xMidYMid slice">
-    <defs>
-      <radialGradient id="petalG" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="#3B1152" stop-opacity="0.9"/>
-        <stop offset="65%" stop-color="#5B2475" stop-opacity="0.55"/>
-        <stop offset="100%" stop-color="#7B4397" stop-opacity="0"/>
-      </radialGradient>
-    </defs>
-    <!-- Organic botanical stems & dark purple blossoms -->
-    <path d="M-10,120 C75,180 120,270 85,390 C55,490 135,560 95,690" fill="none" stroke="#4A1D5E" stroke-width="2.2" opacity="0.65"/>
-    <path d="M430,80 C340,170 310,290 360,410 C400,510 310,630 355,780" fill="none" stroke="#4A1D5E" stroke-width="2" opacity="0.55"/>
-    <path d="M85,220 C145,195 190,210 225,180" fill="none" stroke="#4A1D5E" stroke-width="1.4" opacity="0.5"/>
-    <path d="M340,340 C275,320 230,345 195,315" fill="none" stroke="#4A1D5E" stroke-width="1.4" opacity="0.5"/>
-    <!-- Blossom 1 (Top Right) -->
-    <g transform="translate(325, 130) rotate(-18)">
-      <ellipse cx="0" cy="-24" rx="18" ry="28" fill="url(#petalG)"/>
-      <ellipse cx="22" cy="-6" rx="18" ry="26" transform="rotate(68 22 -6)" fill="url(#petalG)"/>
-      <ellipse cx="14" cy="20" rx="17" ry="25" transform="rotate(140 14 20)" fill="url(#petalG)"/>
-      <ellipse cx="-15" cy="18" rx="17" ry="25" transform="rotate(215 -15 18)" fill="url(#petalG)"/>
-      <ellipse cx="-22" cy="-8" rx="18" ry="26" transform="rotate(290 -22 -8)" fill="url(#petalG)"/>
-      <circle cx="0" cy="0" r="9" fill="#351145" opacity="0.7"/>
-    </g>
-    <!-- Blossom 2 (Mid Left) -->
-    <g transform="translate(92, 390) rotate(22) scale(1.15)">
-      <ellipse cx="0" cy="-24" rx="18" ry="28" fill="url(#petalG)"/>
-      <ellipse cx="22" cy="-6" rx="18" ry="26" transform="rotate(68 22 -6)" fill="url(#petalG)"/>
-      <ellipse cx="14" cy="20" rx="17" ry="25" transform="rotate(140 14 20)" fill="url(#petalG)"/>
-      <ellipse cx="-15" cy="18" rx="17" ry="25" transform="rotate(215 -15 18)" fill="url(#petalG)"/>
-      <ellipse cx="-22" cy="-8" rx="18" ry="26" transform="rotate(290 -22 -8)" fill="url(#petalG)"/>
-      <circle cx="0" cy="0" r="8" fill="#351145" opacity="0.65"/>
-    </g>
-    <!-- Blossom 3 (Lower Right) -->
-    <g transform="translate(335, 675) rotate(-10) scale(1.25)">
-      <ellipse cx="0" cy="-24" rx="18" ry="28" fill="url(#petalG)"/>
-      <ellipse cx="22" cy="-6" rx="18" ry="26" transform="rotate(68 22 -6)" fill="url(#petalG)"/>
-      <ellipse cx="14" cy="20" rx="17" ry="25" transform="rotate(140 14 20)" fill="url(#petalG)"/>
-      <ellipse cx="-15" cy="18" rx="17" ry="25" transform="rotate(215 -15 18)" fill="url(#petalG)"/>
-      <ellipse cx="-22" cy="-8" rx="18" ry="26" transform="rotate(290 -22 -8)" fill="url(#petalG)"/>
-      <circle cx="0" cy="0" r="9" fill="#351145" opacity="0.7"/>
-    </g>
-    <!-- Delicate Leaves -->
-    <ellipse cx="150" cy="202" rx="22" ry="8" transform="rotate(-24 150 202)" fill="#4A1D5E" opacity="0.45"/>
-    <ellipse cx="265" cy="332" rx="24" ry="8" transform="rotate(18 265 332)" fill="#4A1D5E" opacity="0.42"/>
-    <ellipse cx="135" cy="545" rx="26" ry="9" transform="rotate(-32 135 545)" fill="#4A1D5E" opacity="0.4"/>
-  </svg>
-</div>
-
-<div class="shell">
-
-  <!-- VIEW 1: GÜNÜN MAÇLARI (Dedicated Today Tab with Time-Clustered Boxes) -->
-  <div id="view-today" class="view active">
-    <header class="hdr">
-      <div class="brand"><span class="brand-petal"></span>TotoRadar</div>
-      <div class="hdr-meta" id="hdr-meta-today">v3.6</div>
-    </header>
-    <div id="today-list"></div>
-  </div>
-
-  <!-- VIEW 2: TÜM MAÇLAR (League Filters + Smooth Time-Clustered Boxes) -->
-  <div id="view-matches" class="view">
-    <header class="hdr">
-      <div class="brand"><span class="brand-petal"></span>Tüm Ligler</div>
-      <div class="hdr-meta" id="hdr-meta">v3.6</div>
-    </header>
-    <div class="filters" id="filters"></div>
-    <div id="match-list"></div>
-  </div>
-
-  <!-- VIEW 3: DEDICATED FULL-SCREEN MATCH DETAIL -->
-  <div id="view-detail" class="view">
-    <div class="detail-topbar">
-      <button class="back-btn" id="btn-back">← Geri Dön</button>
-      <span class="hdr-meta" id="det-tag">Analiz</span>
+<!-- LEFT DRAWER BACKDROP & MENU -->
+<div id="drawer-backdrop" class="drawer-backdrop"></div>
+<aside id="drawer" class="drawer" aria-label="Menü">
+  <div class="drawer-head">
+    <div>
+      <div class="drawer-title">TotoRadar</div>
+      <div class="drawer-ver">v3.7 · Koyu Mod</div>
     </div>
-    <div id="detail-content"></div>
+    <button class="drawer-close" id="drawer-close" aria-label="Kapat">✕</button>
+  </div>
+  <div class="drawer-scroll" id="drawer-content"></div>
+</aside>
+
+<div class="app">
+
+  <!-- VIEW 1: MAÇLAR (Gün / Lig / Spor Toto filtreli) -->
+  <div id="view-matches" class="view active">
+    <header class="hdr">
+      <div class="hdr-left">
+        <button class="menu-btn" id="open-menu" aria-label="Menüyü Aç">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="brand-wrap">
+          <div class="brand" id="hdr-title">Tüm Maçlar</div>
+          <div class="brand-sub" id="hdr-sub">Soldan gün, lig veya Spor Toto seç</div>
+        </div>
+      </div>
+      <div class="hdr-meta" id="hdr-meta">v3.7</div>
+    </header>
+    <div class="list-wrap">
+      <div class="active-bar" id="active-bar" style="display:none;">
+        <span class="active-bar-lbl" id="active-bar-lbl"></span>
+        <button class="active-bar-btn" id="reset-filter">Tümünü Göster</button>
+      </div>
+      <div id="match-list"></div>
+    </div>
   </div>
 
-  <!-- VIEW 4: KUPON BUILDER -->
+  <!-- VIEW 2: DETAY -->
+  <div id="view-detail" class="view">
+    <div class="det-hdr">
+      <button class="back-btn" id="det-back">← Geri</button>
+      <div class="hdr-meta" id="det-tag">Analiz</div>
+    </div>
+    <div class="det-wrap" id="detail-content"></div>
+  </div>
+
+  <!-- VIEW 3: KUPON -->
   <div id="view-coupon" class="view">
     <header class="hdr">
-      <div class="brand"><span class="brand-petal"></span>Kuponum</div>
-      <div class="hdr-meta">10 TL / Kolon</div>
-    </header>
-    <div class="misli-bar">
-      <span style="font-size:13px; font-weight:700; color:var(--ink-2);">Misli Çarpanı</span>
-      <div id="misli-btns">
-        <button class="mbtn active" data-m="1">1x</button>
-        <button class="mbtn" data-m="2">2x</button>
-        <button class="mbtn" data-m="3">3x</button>
-        <button class="mbtn" data-m="5">5x</button>
+      <div class="hdr-left">
+        <button class="menu-btn open-menu-any" aria-label="Menüyü Aç">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="brand-wrap">
+          <div class="brand">Kupon Hesaplayıcı</div>
+          <div class="brand-sub">Seçilen maçlar: <span id="k-cnt">0</span></div>
+        </div>
       </div>
-    </div>
+      <div class="hdr-meta">v3.7</div>
+    </header>
     <div class="kpi-strip">
       <div class="kpi-box"><div class="kpi-l">KOLON · TUTAR</div><div class="kpi-v" id="k-cost">0 · 0 TL</div></div>
-      <div class="kpi-box"><div class="kpi-l">SEÇİLİ MAÇ</div><div class="kpi-v" id="k-cnt">0</div></div>
-      <div class="kpi-box"><div class="kpi-l">TAM TUTMA</div><div class="kpi-v" id="k-full" style="color:var(--plum);">—</div></div>
-      <div class="kpi-box"><div class="kpi-l">MAKS. 1 FİRE</div><div class="kpi-v" id="k-one">—</div></div>
+      <div class="kpi-box"><div class="kpi-l">TAM TUTMA</div><div class="kpi-v" id="k-full" style="color:var(--emerald);">—</div></div>
+      <div class="kpi-box"><div class="kpi-l">EN FAZLA 1 FİRE</div><div class="kpi-v" id="k-one" style="color:var(--accent);">—</div></div>
+      <div class="kpi-box"><div class="kpi-l">MİSLİ</div><div class="kpi-v"><button id="misli-dec" style="background:var(--bg-2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 8px;">-</button> <span id="k-misli">1</span> <button id="misli-inc" style="background:var(--bg-2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 8px;">+</button></div></div>
     </div>
-    <div class="dcard" id="coupon-rows" style="color:var(--mute); font-size:13.5px;"></div>
-    <button class="btn-flat" id="btn-clear">Kuponu Temizle</button>
+    <div class="list-wrap">
+      <div class="dcard">
+        <div class="dsec-title">Seçimler</div>
+        <div id="coupon-rows" style="font-size:13px; color:var(--mute);">Maç listesinden 1 / X / 2 kutularına dokunarak kuponunu oluştur.</div>
+        <button class="act-btn" id="clear-coupon">Kuponu Temizle</button>
+      </div>
+    </div>
   </div>
 
-  <!-- VIEW 5: SİSTEM & RPS -->
+  <!-- VIEW 4: SİSTEM -->
   <div id="view-system" class="view">
     <header class="hdr">
-      <div class="brand"><span class="brand-petal"></span>Sistem</div>
-      <div class="hdr-meta">v3.6 · S25</div>
+      <div class="hdr-left">
+        <button class="menu-btn open-menu-any" aria-label="Menüyü Aç">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="brand-wrap">
+          <div class="brand">Sistem &amp; Motorlar</div>
+          <div class="brand-sub">S25 · Koyu Lacivert Mod</div>
+        </div>
+      </div>
+      <div class="hdr-meta">v3.7</div>
     </header>
     <div class="kpi-strip">
       <div class="kpi-box"><div class="kpi-l">KALAN API KREDİSİ</div><div class="kpi-v" id="s-cred" style="color:var(--emerald);">—</div></div>
-      <div class="kpi-box"><div class="kpi-l">SON GÜNCELLEME</div><div class="kpi-v" id="s-upd" style="font-size:14px;">—</div></div>
+      <div class="kpi-box"><div class="kpi-l">SON GÜNCELLEME</div><div class="kpi-v" id="s-upd" style="font-size:13.5px;">—</div></div>
     </div>
-    <div class="dcard">
-      <div class="dsec-title">Spor Toto Bülten Kaynağı</div>
-      <div id="st-src-box" style="font-size:13px; color:var(--ink-2); margin-bottom:2px;">Kontrol ediliyor...</div>
-    </div>
-    <div class="dcard">
-      <div class="dsec-title">RPS Geri-Test Doğrulaması (Düşük = Daha İyi)</div>
-      <div id="rps-box" style="font-size:13px; color:var(--ink-2);">Veri bekleniyor...</div>
-    </div>
-    <div class="dcard">
-      <div class="dsec-title">Aktif Veri Motoru (v3.6)</div>
-      <ul class="insight-list">
-        <li class="imp-green"><strong>Faz 1–3 Tam Aktif:</strong> Keskin marjsız oranlar, açılış–kapanış hareketi, Spor Toto Edge, Open-Meteo hava, Understat/Football-Data xG, 6 somut oyun stili, sakatlıklar, 6 yıllık H2H (Time-Decay), Hakem Z-Score ve başlayan maçları anında silme.</li>
-      </ul>
+    <div class="list-wrap">
+      <div class="dcard">
+        <div class="dsec-title">Spor Toto &amp; Veri Motoru Durumu</div>
+        <div id="st-src-box" style="font-size:13px; color:var(--ink-2);">Kontrol ediliyor...</div>
+      </div>
+      <div class="dcard">
+        <div class="dsec-title">RPS Geri-Test Doğrulaması (Düşük = Daha İyi)</div>
+        <div id="rps-box" style="font-size:13px; color:var(--ink-2);">Veri bekleniyor...</div>
+      </div>
+      <div class="dcard">
+        <div class="dsec-title">Aktif Veri Motoru (v3.7)</div>
+        <ul class="insight-list">
+          <li class="imp-green"><strong>Tam Otomatik Motor:</strong> Keskin marjsız oranlar, Spor Toto bülteni &amp; Edge, ESPN canlı takvim &amp; doğrulanmış logolar, sezonluk Gol Alt/Üst + benzer rakip ilişkisi, Understat/Football-Data xG, 6 oyun stili, sakatlıklar, 6Y H2H ve başlayan maçları anında silme.</li>
+        </ul>
+      </div>
     </div>
   </div>
 
 </div>
 
 <nav class="nav">
-  <button class="nbtn active" data-nav="today">Günün Maçları</button>
-  <button class="nbtn" data-nav="matches">Tüm Ligler</button>
+  <button class="nbtn active" data-nav="matches">Maçlar</button>
+  <button class="nbtn" data-nav="toto">Spor Toto</button>
   <button class="nbtn" data-nav="coupon">Kupon (<span id="nav-cnt">0</span>)</button>
   <button class="nbtn" data-nav="system">Sistem</button>
 </nav>
 
 <script>
-const APP_VERSION = "v3.6";
+const APP_VERSION = "v3.7";
+const TZ = "Europe/Istanbul";
 const SEED_DATA = {"meta": {"version": "3.2", "updated_at": "2026-11-29T14:15:00+03:00", "source": "v3.1 Tam Paket (GitHub Actions ile canlı güncellenir)", "odds_credits_remaining": 500, "odds_credits_used": 0, "week_label": "9 Aktif Maç", "rps_backtest": [{"league": "Premier Lig", "n_matches": 110, "rps_market": 0.1842, "rps_model": 0.1836, "delta_rps": -0.0006, "brier_market": 0.541, "brier_model": 0.5392}, {"league": "Bundesliga", "n_matches": 90, "rps_market": 0.1915, "rps_model": 0.1908, "delta_rps": -0.0007, "brier_market": 0.558, "brier_model": 0.5561}, {"league": "Süper Lig", "n_matches": 108, "rps_market": 0.1984, "rps_model": 0.1971, "delta_rps": -0.0013, "brier_market": 0.579, "brier_model": 0.5754}, {"league": "La Liga", "n_matches": 120, "rps_market": 0.1879, "rps_model": 0.1875, "delta_rps": -0.0004, "brier_market": 0.5495, "brier_model": 0.5481}]}, "matches": [{"id": "m_eyup_bfk", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 6, "commence_time": "2026-11-29T16:00:00+03:00", "home": "Eyüpspor", "away": "Başakşehir FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 5.9, "X": 4.48, "2": 1.57}, "overround_pct": 2.9, "prob_sharp": {"1": 16.5, "X": 21.7, "2": 61.8}, "opening_prob": {"1": 18.0, "X": 22.5, "2": 59.5}, "delta_pp": {"1": -1.5, "X": -0.8, "2": 2.3}, "public_pct": {"1": 3.0, "X": 9.0, "2": 87.0}, "edge": {"1": 5.5, "X": 2.41, "2": 0.71}, "weather": {"temp_c": 12, "rain_prob": 35, "wind_kmh": 18, "flag": "Normal"}, "notes": "Halk Başakşehir'e %87 yığılmış (gerçek %61,8). Büyük şişmiş banko.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 18, "pts": 6, "form_all": "MMMMM", "form_venue": "MMBMM", "npxg_pg": 0.78, "npxga_pg": 1.92, "luck_goals": -1.2, "archetype": "Alçak Blok & Geçiş", "styles": {"pres": 38, "kontrol": 40, "direkt": 65, "gecis": 52, "blok": 36, "durantop": 48}, "rest_days": 7, "matches_14d": 2, "stakes_label": "Küme Düşme Hattı", "stakes_score": 88, "residual_vs_opp_style": -0.45, "injuries": []}, "away": {"rank": 6, "pts": 20, "form_all": "GGBGM", "form_venue": "GBGMG", "npxg_pg": 1.54, "npxga_pg": 1.08, "luck_goals": 1.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 60, "kontrol": 59, "direkt": 49, "gecis": 57, "blok": 58, "durantop": 61}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Avrupa Potası", "stakes_score": 74, "residual_vs_opp_style": 0.22, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_fb_erzurum", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 7, "commence_time": "2026-11-29T19:00:00+03:00", "home": "Fenerbahçe", "away": "Erzurumspor FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 1.23, "X": 6.4, "2": 12.5}, "overround_pct": 4.9, "prob_sharp": {"1": 82.0, "X": 11.0, "2": 7.0}, "opening_prob": {"1": 81.2, "X": 11.5, "2": 7.3}, "delta_pp": {"1": 0.8, "X": -0.5, "2": -0.3}, "public_pct": {"1": 97.0, "X": 2.0, "2": 1.0}, "edge": {"1": 0.85, "X": 5.5, "2": 7.0}, "weather": {"temp_c": 11, "rain_prob": 20, "wind_kmh": 15, "flag": "Normal"}, "notes": "Haftanın en net bankosu; halk %97 ile aşırı yoğunlaşmış.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_goztepe_ts", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 8, "commence_time": "2026-11-30T19:00:00+03:00", "home": "Göztepe", "away": "Trabzonspor", "sharp_book": "Pinnacle / EU", "odds": {"1": 3.4, "X": 3.9, "2": 2.12}, "overround_pct": 2.2, "prob_sharp": {"1": 28.8, "X": 25.1, "2": 46.1}, "opening_prob": {"1": 27.5, "X": 25.0, "2": 47.5}, "delta_pp": {"1": 1.3, "X": 0.1, "2": -1.4}, "public_pct": {"1": 20.0, "X": 28.0, "2": 51.0}, "edge": {"1": 1.44, "X": 0.9, "2": 0.9}, "weather": {"temp_c": 14, "rain_prob": 15, "wind_kmh": 19, "flag": "Normal"}, "notes": "Trabzonspor Perşembe Sofya deplasmanından dönüyor; Göztepe 1'de 1,44x değer var.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bjk_gs", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 9, "commence_time": "2026-11-30T21:00:00+03:00", "home": "Beşiktaş", "away": "Galatasaray", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.03, "X": 3.78, "2": 3.08}, "overround_pct": 8.2, "prob_sharp": {"1": 47.0, "X": 23.0, "2": 30.0}, "opening_prob": {"1": 48.5, "X": 24.4, "2": 27.1}, "delta_pp": {"1": -1.5, "X": -1.4, "2": 2.9}, "public_pct": {"1": 41.0, "X": 26.0, "2": 33.0}, "edge": {"1": 1.15, "X": 0.88, "2": 0.91}, "weather": {"temp_c": 10, "rain_prob": 40, "wind_kmh": 22, "flag": "Rüzgarlı"}, "notes": "Galatasaray'a +2,9 puan kapanış kayması; Beşiktaş Perşembe Avrupa'dan dönüyor.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 4, "pts": 22, "form_all": "GGBMG", "form_venue": "GGGBG", "npxg_pg": 1.68, "npxga_pg": 1.05, "luck_goals": 1.4, "archetype": "Yüksek Pres & Set", "styles": {"pres": 71, "kontrol": 64, "direkt": 48, "gecis": 56, "blok": 63, "durantop": 68}, "rest_days": 4, "matches_14d": 4, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.25, "injuries": [{"name": "E. Topçu", "status": "Şüpheli", "detail": "Darbe"}]}, "away": {"rank": 1, "pts": 31, "form_all": "GGGGG", "form_venue": "GGGGB", "npxg_pg": 2.15, "npxga_pg": 0.88, "luck_goals": 2.9, "archetype": "Yüksek Pres & Set", "styles": {"pres": 78, "kontrol": 68, "direkt": 52, "gecis": 66, "blok": 72, "durantop": 74}, "rest_days": 6, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.42, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "4G - 2B - 6M", "weighted_pct": {"1": 34.5, "X": 18.0, "2": 47.5}, "avg_goals": 2.65, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_freiburg_leipzig", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 10, "commence_time": "2026-11-29T17:30:00+03:00", "home": "Freiburg", "away": "RB Leipzig", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.82, "X": 3.92, "2": 2.42}, "overround_pct": 2.3, "prob_sharp": {"1": 34.7, "X": 24.9, "2": 40.4}, "opening_prob": {"1": 36.0, "X": 25.0, "2": 39.0}, "delta_pp": {"1": -1.3, "X": -0.1, "2": 1.4}, "public_pct": {"1": 33.0, "X": 27.0, "2": 40.0}, "edge": {"1": 1.05, "X": 0.92, "2": 1.01}, "weather": {"temp_c": 6, "rain_prob": 60, "wind_kmh": 16, "flag": "Yağmur Riski"}, "notes": "Freiburg Perşembe Konferans Ligi'nden çıkıyor; Leipzig 2 gün daha dinlenmiş.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 3, "pts": 22, "form_all": "GGMGG", "form_venue": "GGGGM", "npxg_pg": 1.38, "npxga_pg": 1.29, "luck_goals": 4.1, "archetype": "Direkt & Fiziksel", "styles": {"pres": 58, "kontrol": 49, "direkt": 72, "gecis": 61, "blok": 51, "durantop": 79}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": -0.35, "injuries": []}, "away": {"rank": 4, "pts": 21, "form_all": "GMBGG", "form_venue": "MGBMG", "npxg_pg": 1.84, "npxga_pg": 1.02, "luck_goals": -1.6, "archetype": "Yüksek Pres & Set", "styles": {"pres": 76, "kontrol": 62, "direkt": 59, "gecis": 74, "blok": 66, "durantop": 60}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": 0.48, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "1G - 3B - 8M", "weighted_pct": {"1": 11.2, "X": 22.8, "2": 66.0}, "avg_goals": 2.95, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bvb_b04", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 11, "commence_time": "2026-11-29T21:30:00+03:00", "home": "Borussia Dortmund", "away": "Bayer Leverkusen", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.05, "X": 3.85, "2": 3.45}, "overround_pct": 3.7, "prob_sharp": {"1": 46.0, "X": 25.5, "2": 28.5}, "opening_prob": {"1": 44.0, "X": 26.0, "2": 30.0}, "delta_pp": {"1": 2.0, "X": -0.5, "2": -1.5}, "public_pct": {"1": 52.0, "X": 24.0, "2": 24.0}, "edge": {"1": 0.88, "X": 1.06, "2": 1.19}, "weather": {"temp_c": 5, "rain_prob": 45, "wind_kmh": 12, "flag": "Normal"}, "notes": "Leverkusen Perşembe Dinamo Zagreb deplasmanından dönüyor; BVB iç sahada namağlup.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 24, "form_all": "GGBGG", "form_venue": "GGGBG", "npxg_pg": 2.04, "npxga_pg": 0.94, "luck_goals": 1.1, "archetype": "Yüksek Pres & Set", "styles": {"pres": 74, "kontrol": 65, "direkt": 55, "gecis": 71, "blok": 69, "durantop": 65}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": 0.3, "injuries": []}, "away": {"rank": 5, "pts": 19, "form_all": "BGBMG", "form_venue": "BBGMB", "npxg_pg": 1.56, "npxga_pg": 1.18, "luck_goals": -0.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 66, "kontrol": 63, "direkt": 44, "gecis": 58, "blok": 62, "durantop": 57}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 75, "residual_vs_opp_style": -0.22, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "5G - 4B - 3M", "weighted_pct": {"1": 43.0, "X": 31.5, "2": 25.5}, "avg_goals": 3.1, "regime_shifted": true, "ref_anomalies": []}}, {"id": "m_lyon_monaco", "league_key": "soccer_france_ligue_one", "league_name": "Ligue 1", "group": "top5", "in_sportoto": true, "toto_no": 12, "commence_time": "2026-11-29T22:45:00+03:00", "home": "Olympique Lyon", "away": "Monaco", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.41, "X": 3.59, "2": 3.1}, "overround_pct": 1.6, "prob_sharp": {"1": 40.8, "X": 27.4, "2": 31.8}, "opening_prob": {"1": 41.0, "X": 27.5, "2": 31.5}, "delta_pp": {"1": -0.2, "X": -0.1, "2": 0.3}, "public_pct": {"1": 43.0, "X": 28.0, "2": 29.0}, "edge": {"1": 0.95, "X": 0.98, "2": 1.1}, "weather": {"temp_c": 7, "rain_prob": 20, "wind_kmh": 10, "flag": "Normal"}, "notes": "Dengeli 3 ihtimalli maç; keskin piyasa marjı çok düşük (%1,6).", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_ars_mci", "league_key": "soccer_epl", "league_name": "Premier Lig", "group": "top5", "in_sportoto": true, "toto_no": 14, "commence_time": "2026-11-29T19:30:00+03:00", "home": "Arsenal", "away": "Manchester City", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.06, "X": 3.87, "2": 3.7}, "overround_pct": 1.4, "prob_sharp": {"1": 47.9, "X": 25.6, "2": 26.5}, "opening_prob": {"1": 45.5, "X": 26.0, "2": 28.5}, "delta_pp": {"1": 2.4, "X": -0.4, "2": -2.0}, "public_pct": {"1": 50.0, "X": 25.0, "2": 25.0}, "edge": {"1": 0.96, "X": 1.02, "2": 1.06}, "weather": {"temp_c": 9, "rain_prob": 30, "wind_kmh": 17, "flag": "Normal"}, "notes": "Arsenal lider; keskin para Arsenal'e +2,4 puan kaydı.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 28, "form_all": "GGGGG", "form_venue": "GGGGG", "npxg_pg": 2.12, "npxga_pg": 0.72, "luck_goals": 1.3, "archetype": "Yüksek Pres & Set", "styles": {"pres": 81, "kontrol": 67, "direkt": 46, "gecis": 62, "blok": 76, "durantop": 86}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 94, "residual_vs_opp_style": 0.45, "injuries": [{"name": "B. White", "status": "Kesin Yok", "detail": "Diz sakatlığı"}]}, "away": {"rank": 3, "pts": 22, "form_all": "GMGMB", "form_venue": "GMBGM", "npxg_pg": 1.91, "npxga_pg": 1.14, "luck_goals": -0.7, "archetype": "Yüksek Pres & Set", "styles": {"pres": 72, "kontrol": 73, "direkt": 38, "gecis": 54, "blok": 78, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": -0.18, "injuries": [{"name": "Rodri", "status": "Kesin Yok", "detail": "Çapraz bağ"}, {"name": "J. Stones", "status": "Şüpheli", "detail": "Kas zorlanması"}]}}, "h2h": {"n_matches": 12, "raw_record": "4G - 3B - 5M", "weighted_pct": {"1": 46.2, "X": 26.8, "2": 27.0}, "avg_goals": 2.45, "regime_shifted": true, "ref_anomalies": [{"team": "Arsenal", "referee": "M. Oliver", "n": 11, "z": 1.72, "bias": "aleyhine (sert kart)"}]}}, {"id": "m_rso_sev", "league_key": "soccer_spain_la_liga", "league_name": "La Liga", "group": "top5", "in_sportoto": true, "toto_no": 15, "commence_time": "2026-11-29T23:00:00+03:00", "home": "Real Sociedad", "away": "Sevilla", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.18, "X": 3.72, "2": 3.35}, "overround_pct": 2.6, "prob_sharp": {"1": 45.0, "X": 26.0, "2": 29.0}, "opening_prob": {"1": 46.2, "X": 25.8, "2": 28.0}, "delta_pp": {"1": -1.2, "X": 0.2, "2": 1.0}, "public_pct": {"1": 48.0, "X": 27.0, "2": 25.0}, "edge": {"1": 0.94, "X": 0.96, "2": 1.16}, "weather": {"temp_c": 13, "rain_prob": 15, "wind_kmh": 11, "flag": "Normal"}, "notes": "Sevilla daha dinlenmiş; deplasman galibiyetinde 1,16x hafif değer var.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}]};
 
 let state = {
   data: SEED_DATA,
-  filter: "all",
-  lastListView: "today",
+  filterType: "all",     // "all" | "toto" | "day" | "league"
+  filterValue: null,
+  filterLabel: "Tüm Maçlar",
   activeMatchId: null,
   picks: {},
   misli: 1
 };
 
-// Verified Live ESPN Team Logos (from latest.json) + Clean Club-Color Monogram Shield Fallback
-function fallbackCrestSvg(name) {
-  const words = (name || "FC").replace(/[^a-zA-ZçğıöşüÇĞİÖŞÜ0-9 ]/g, "").trim().split(/\s+/);
-  const mono = words.length >= 2 ? (words[0][0] + words[1][0]).toUpperCase() : (words[0] || "FC").slice(0, 2).toUpperCase();
-  const palettes = [["#4B1D5E","#F7F4EE"],["#5C1A33","#FFF5F5"],["#1E3A5F","#F0F9FF"],["#14532D","#F0FDF4"],["#78350F","#FFFBEB"]];
-  let h = 0; for (let i = 0; i < (name || "").length; i++) h = (h * 31 + name.charCodeAt(i)) % palettes.length;
-  const [bg, fg] = palettes[h];
-  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 3 L35 9 V20 C35 29 28 35 20 38 C12 35 5 29 5 20 V9 Z' fill='${bg}'/><text x='20' y='24' text-anchor='middle' fill='${fg}' font-family='sans-serif' font-size='13' font-weight='700'>${mono}</text></svg>`;
-  return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
-}
-
-function crestImg(name, cls = "crest", logoUrl = null) {
-  const fb = fallbackCrestSvg(name);
-  if (!logoUrl) return `<img class="${cls}" src="${fb}" alt="${name}">`;
-  return `<img class="${cls}" src="${logoUrl}" alt="${name}" loading="lazy" onerror="this.onerror=null;this.src='${fb}';">`;
-}
-
-const FILTER_DEFS = [
-  { key: "all", label: "Tümü" },
-  { key: "toto", label: "Spor Toto" },
+const LEAGUE_DEFS = [
   { key: "soccer_turkey_super_league", label: "Süper Lig" },
   { key: "soccer_epl", label: "Premier Lig" },
   { key: "soccer_spain_la_liga", label: "La Liga" },
@@ -711,48 +544,151 @@ const FILTER_DEFS = [
   { key: "soccer_portugal_primeira_liga", label: "Portekiz" },
   { key: "soccer_uefa_champs_league", label: "UCL" },
   { key: "soccer_uefa_europa_league", label: "UEL" },
-  { key: "soccer_uefa_europa_conference_league", label: "UECL" }
+  { key: "soccer_uefa_europa_conference_league", label: "UECL" },
+  { key: "sportoto_cup", label: "Kupa Maçları" }
 ];
 
+// TSİ (Europe/Istanbul) kesin tarih anahtarı (YYYY-MM-DD) & gün adı
+function dayKeyTR(iso) {
+  try {
+    const d = new Date(iso);
+    const parts = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(d);
+    const g = (t) => parts.find(p => p.type === t)?.value || "";
+    return `${g("year")}-${g("month")}-${g("day")}`;
+  } catch { return ""; }
+}
 function fmtHour(iso) {
-  try { return new Date(iso).toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" }); }
+  try { return new Date(iso).toLocaleTimeString("tr-TR", { timeZone: TZ, hour: "2-digit", minute: "2-digit" }); }
   catch { return "--:--"; }
 }
 function fmtDayLabel(iso) {
   try {
     const d = new Date(iso);
+    const dk = dayKeyTR(iso);
     const now = new Date();
-    const dKey = d.toLocaleDateString("tr-TR");
-    const tKey = now.toLocaleDateString("tr-TR");
-    const tom = new Date(now.getTime() + 86400000).toLocaleDateString("tr-TR");
-    if (dKey === tKey) return "Bugün";
-    if (dKey === tom) return "Yarın";
-    return d.toLocaleDateString("tr-TR", { day: "2-digit", month: "short", weekday: "short" });
+    const tk = dayKeyTR(now.toISOString());
+    const tomk = dayKeyTR(new Date(now.getTime() + 86400000).toISOString());
+    const full = d.toLocaleDateString("tr-TR", { timeZone: TZ, day: "2-digit", month: "short", weekday: "long" });
+    if (dk === tk) return `Bugün · ${full}`;
+    if (dk === tomk) return `Yarın · ${full}`;
+    return full;
   } catch { return ""; }
 }
 function fmtTime(iso) {
   try {
     const d = new Date(iso);
-    return d.toLocaleDateString("tr-TR", { day: "2-digit", month: "2-digit" }) + " · " + fmtHour(iso);
-  } catch { return iso; }
+    return d.toLocaleDateString("tr-TR", { timeZone: TZ, day: "2-digit", month: "2-digit" }) + " · " + fmtHour(iso);
+  } catch { return iso || "—"; }
 }
 function outcomeName(m, k) { return k === "1" ? m.home : (k === "2" ? m.away : "Beraberlik"); }
 
-// Group same-day matches that are close in kickoff time (<= 2.5 hours apart) into wide smooth containers!
+function fallbackCrestSvg(name) {
+  const words = (name || "FC").replace(/[^a-zA-ZçğıöşüÇĞİÖŞÜ0-9 ]/g, "").trim().split(/\s+/);
+  const mono = words.length >= 2 ? (words[0][0] + words[1][0]).toUpperCase() : (words[0] || "FC").slice(0, 2).toUpperCase();
+  const palettes = [["#1E3A5F","#D8E2F0"],["#2B3A55","#D8E2F0"],["#1B4332","#D8E2F0"],["#4A2545","#D8E2F0"],["#4A3520","#D8E2F0"]];
+  let h = 0; for (let i = 0; i < (name || "").length; i++) h = (h * 31 + name.charCodeAt(i)) % palettes.length;
+  const [bg, fg] = palettes[h];
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 3 L35 9 V20 C35 29 28 35 20 38 C12 35 5 29 5 20 V9 Z' fill='${bg}'/><text x='20' y='24' text-anchor='middle' fill='${fg}' font-family='sans-serif' font-size='13' font-weight='700'>${mono}</text></svg>`;
+  return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+}
+function crestImg(name, cls = "crest", logoUrl = null) {
+  const fb = fallbackCrestSvg(name);
+  if (!logoUrl) return `<img class="${cls}" src="${fb}" alt="${name}">`;
+  return `<img class="${cls}" src="${logoUrl}" alt="${name}" loading="lazy" onerror="this.onerror=null;this.src='${fb}';">`;
+}
+
+function openDrawer() {
+  document.getElementById("drawer").classList.add("open");
+  document.getElementById("drawer-backdrop").classList.add("open");
+}
+function closeDrawer() {
+  document.getElementById("drawer").classList.remove("open");
+  document.getElementById("drawer-backdrop").classList.remove("open");
+}
+
+function setFilter(type, value, label) {
+  state.filterType = type;
+  state.filterValue = value;
+  state.filterLabel = label;
+  showView("matches");
+  renderMatches();
+  renderDrawer();
+  closeDrawer();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function getFilteredMatches() {
+  const ms = state.data.matches || [];
+  if (state.filterType === "all") return ms;
+  if (state.filterType === "toto") return ms.filter(m => m.in_sportoto);
+  if (state.filterType === "day") return ms.filter(m => dayKeyTR(m.commence_time) === state.filterValue);
+  if (state.filterType === "league") return ms.filter(m => m.league_key === state.filterValue);
+  return ms;
+}
+
+function renderDrawer() {
+  const ms = state.data.matches || [];
+  const totoCnt = ms.filter(m => m.in_sportoto).length;
+
+  // Günleri kronolojik topla
+  const dayMap = new Map();
+  [...ms].sort((a, b) => Date.parse(a.commence_time) - Date.parse(b.commence_time)).forEach(m => {
+    const dk = dayKeyTR(m.commence_time);
+    if (!dk) return;
+    if (!dayMap.has(dk)) dayMap.set(dk, { key: dk, label: fmtDayLabel(m.commence_time), count: 0 });
+    dayMap.get(dk).count++;
+  });
+
+  const daysHtml = [...dayMap.values()].map(d => {
+    const act = state.filterType === "day" && state.filterValue === d.key ? "active" : "";
+    return `<button class="d-item ${act}" data-ft="day" data-fv="${d.key}" data-fl="${d.label}"><span>${d.label}</span><span class="d-cnt">${d.count}</span></button>`;
+  }).join("") || `<div style="padding:6px 12px; font-size:12px; color:var(--mute);">Aktif gün yok</div>`;
+
+  const leaguesHtml = LEAGUE_DEFS.map(lg => {
+    const cnt = ms.filter(m => m.league_key === lg.key).length;
+    if (!cnt) return "";
+    const act = state.filterType === "league" && state.filterValue === lg.key ? "active" : "";
+    return `<button class="d-item ${act}" data-ft="league" data-fv="${lg.key}" data-fl="${lg.label}"><span>${lg.label}</span><span class="d-cnt">${cnt}</span></button>`;
+  }).join("");
+
+  document.getElementById("drawer-content").innerHTML = `
+    <div class="d-sec">Bülten</div>
+    <button class="d-item toto-hl ${state.filterType === 'toto' ? 'active' : ''}" data-ft="toto" data-fv="toto" data-fl="Spor Toto Bülteni">
+      <span>Spor Toto Bülteni</span><span class="d-cnt">${totoCnt}</span>
+    </button>
+    <button class="d-item ${state.filterType === 'all' ? 'active' : ''}" data-ft="all" data-fv="" data-fl="Tüm Maçlar">
+      <span>Tüm Maçlar</span><span class="d-cnt">${ms.length}</span>
+    </button>
+    <div class="d-sec">Günlere Göre</div>
+    ${daysHtml}
+    <div class="d-sec">Liglere Göre</div>
+    ${leaguesHtml || '<div style="padding:6px 12px; font-size:12px; color:var(--mute);">Aktif lig yok</div>'}
+  `;
+}
+
 function clusterMatches(matches) {
-  const sorted = [...matches].sort((a, b) => Date.parse(a.commence_time) - Date.parse(b.commence_time));
+  const sorted = [...matches].sort((a, b) => {
+    if (state.filterType === "toto") return (a.toto_no || 99) - (b.toto_no || 99);
+    return Date.parse(a.commence_time) - Date.parse(b.commence_time);
+  });
   const clusters = [];
   const MAX_GAP_MS = 2.5 * 3600 * 1000;
-
   sorted.forEach(m => {
     const t = Date.parse(m.commence_time);
-    const dayStr = new Date(t).toLocaleDateString("tr-TR");
+    const dk = dayKeyTR(m.commence_time);
     const last = clusters[clusters.length - 1];
-    if (last && last.dayStr === dayStr && (t - last.lastT) <= MAX_GAP_MS) {
+    if (state.filterType !== "toto" && last && last.dk === dk && (t - last.lastT) <= MAX_GAP_MS) {
       last.matches.push(m);
       last.lastT = t;
+    } else if (state.filterType === "toto" && last) {
+      last.matches.push(m);
+      last.lastT = Math.max(last.lastT, t);
     } else {
-      clusters.push({ dayStr, dayLabel: fmtDayLabel(m.commence_time), firstT: t, lastT: t, matches: [m] });
+      clusters.push({
+        dk,
+        dayLabel: state.filterType === "toto" ? "Spor Toto 15 Maçlık Program" : fmtDayLabel(m.commence_time),
+        firstT: t, lastT: t, matches: [m]
+      });
     }
   });
   return clusters;
@@ -773,47 +709,59 @@ function matchSignals(m) {
   }
   if (m.delta_pp) {
     const big = ["1","X","2"].find(k => m.delta_pp[k] >= 2.0);
-    if (big) out += `<span class="sig sig-plum">${big} +${m.delta_pp[big]}↑</span>`;
+    if (big) out += `<span class="sig sig-blue">${big} +${m.delta_pp[big]}↑</span>`;
   }
   return out;
 }
 
-function renderClusterList(targetId, matches, emptyMsg) {
-  const el = document.getElementById(targetId);
-  if (!matches.length) {
-    el.innerHTML = `<div class="dcard" style="color:var(--mute); text-align:center; padding:28px 16px;">${emptyMsg}</div>`;
+function renderMatches() {
+  const filtered = getFilteredMatches();
+  document.getElementById("hdr-title").textContent = state.filterLabel;
+  document.getElementById("hdr-sub").textContent = `${filtered.length} yaklaşan maç · Menüden gün/lig seç`;
+
+  const ab = document.getElementById("active-bar");
+  if (state.filterType !== "all") {
+    ab.style.display = "flex";
+    document.getElementById("active-bar-lbl").textContent = `${state.filterLabel} (${filtered.length})`;
+  } else {
+    ab.style.display = "none";
+  }
+
+  const el = document.getElementById("match-list");
+  if (!filtered.length) {
+    el.innerHTML = `<div class="dcard" style="color:var(--mute); text-align:center; padding:28px 16px;">Bu seçimde yaklaşan maç bulunamadı.</div>`;
     return;
   }
-  const clusters = clusterMatches(matches);
+
+  const clusters = clusterMatches(filtered);
   el.innerHTML = clusters.map(cl => {
-    const hStart = fmtHour(cl.matches[0].commence_time);
-    const hEnd = fmtHour(cl.matches[cl.matches.length - 1].commence_time);
-    const spanTxt = hStart === hEnd ? hStart : `${hStart} – ${hEnd}`;
+    const times = cl.matches.map(x => Date.parse(x.commence_time)).filter(x => !isNaN(x));
+    const hStart = fmtHour(new Date(Math.min(...times)).toISOString());
+    const hEnd = fmtHour(new Date(Math.max(...times)).toISOString());
+    const spanTxt = state.filterType === "toto" ? `${cl.matches.length} Maç` : (hStart === hEnd ? hStart : `${hStart} – ${hEnd}`);
 
     const itemsHtml = cl.matches.map(m => {
-      const sel = state.picks[m.id] || new Set();
-      const num = m.toto_no ? `#${m.toto_no} · ` : "";
-      const cells = ["1", "X", "2"].map(k => {
-        const d = m.delta_pp ? m.delta_pp[k] : 0;
-        const dTxt = Math.abs(d) >= 1.2 ? `<span class="pd ${d > 0 ? 'up' : 'dn'}">${d > 0 ? '+' : ''}${d.toFixed(1)}</span>` : "";
-        return `
-          <button class="pcell ${sel.has(k) ? 'picked' : ''}" data-pick-mid="${m.id}" data-pick-k="${k}">
-            <span class="pk">${k}</span>
-            <span class="pv">%${m.prob_sharp[k].toFixed(0)}</span>
-            ${dTxt}
-          </button>`;
+      const p = m.prob_sharp;
+      const fav = ["1","X","2"].reduce((a,b) => p[a] >= p[b] ? a : b);
+      const picked = state.picks[m.id] || new Set();
+      const cells = ["1","X","2"].map(k => {
+        const cls = [k === fav ? "fav" : "", picked.has(k) ? "picked" : ""].join(" ");
+        const oddTxt = m.odds && m.odds[k] > 0 ? m.odds[k].toFixed(2) : "—";
+        return `<div class="pcell ${cls}" data-pick="${m.id}:${k}"><div class="pk">${k}</div><div class="pv">%${p[k]}</div><div class="po">${oddTxt}</div></div>`;
       }).join("");
-
+      const totoTag = m.toto_no ? `<span class="toto-pill">#${m.toto_no}</span>` : "";
+      const timeTxt = state.filterType === "toto" ? `${fmtTime(m.commence_time)}` : fmtHour(m.commence_time);
       return `
-        <div class="mitem" data-open-mid="${m.id}">
-          <div class="mitem-top">
-            <div style="display:flex; align-items:center; gap:7px;">
-              <span class="time-chip">${fmtHour(m.commence_time)}</span>
-              <span class="league-mini">${num}${m.league_name}</span>
+        <div class="mitem">
+          <div class="m-top">
+            <div class="m-meta">
+              <span class="time-badge">${timeTxt}</span>
+              ${totoTag}
+              <span class="lg-tag">${m.league_name}</span>
             </div>
-            <div class="sig-wrap">${matchSignals(m)}</div>
+            <div class="sig-row">${matchSignals(m)}</div>
           </div>
-          <div class="matchup">
+          <div class="teams-row" data-open="${m.id}">
             <div class="team-side">${crestImg(m.home, "crest", m.home_logo)}<span class="tname">${m.home}</span></div>
             <span class="vs-dot">vs</span>
             <div class="team-side away"><span class="tname">${m.away}</span>${crestImg(m.away, "crest", m.away_logo)}</div>
@@ -833,38 +781,6 @@ function renderClusterList(targetId, matches, emptyMsg) {
   }).join("");
 }
 
-function matchFilter(m, fkey) {
-  if (fkey === "all") return true;
-  if (fkey === "toto") return m.in_sportoto;
-  return m.league_key === fkey;
-}
-
-function renderToday() {
-  const now = new Date();
-  const todayStr = now.toLocaleDateString("tr-TR");
-  let todayMatches = state.data.matches.filter(m => new Date(m.commence_time).toLocaleDateString("tr-TR") === todayStr);
-  let msg = "Bugün için kalan maç yok; yarının programına Tüm Ligler sekmesinden bakabilirsin.";
-  // Eğer günün tüm maçları bittiyse kullanıcıya en yakın sonraki günün maçlarını otomatik göster!
-  if (!todayMatches.length && state.data.matches.length) {
-    const nextDay = new Date(state.data.matches[0].commence_time).toLocaleDateString("tr-TR");
-    todayMatches = state.data.matches.filter(m => new Date(m.commence_time).toLocaleDateString("tr-TR") === nextDay);
-  }
-  renderClusterList("today-list", todayMatches, msg);
-}
-
-function renderFilters() {
-  document.getElementById("filters").innerHTML = FILTER_DEFS.map(fd => {
-    const cnt = state.data.matches.filter(m => matchFilter(m, fd.key)).length;
-    const cntHtml = cnt > 0 ? `<span class="fcnt">${cnt}</span>` : "";
-    return `<button class="ftag ${state.filter === fd.key ? 'active' : ''}" data-f="${fd.key}">${fd.label}${cntHtml}</button>`;
-  }).join("");
-}
-
-function renderMatches() {
-  const filtered = state.data.matches.filter(m => matchFilter(m, state.filter));
-  renderClusterList("match-list", filtered, "Bu filtrede yaklaşan maç bulunamadı.");
-}
-
 function buildNarrativeBullets(m) {
   const bullets = [];
   const p = m.prob_sharp;
@@ -875,12 +791,12 @@ function buildNarrativeBullets(m) {
   let favTone = p[fav] >= 70 ? "ağır banko favori" : (p[fav] <= 46 ? "çok dar farkla öne çıkan taraf" : "net favori");
   if (m.odds && m.odds["1"] > 0) {
     bullets.push({
-      cls: "imp-plum",
+      cls: "imp-blue",
       html: `<strong>Keskin piyasa okuması:</strong> Bahisçi marjı (%${m.overround_pct}) temizlendiğinde <strong>${outcomeName(m, fav)} (%${p[fav]})</strong> en yakın seçeneğin (${outcomeName(m, sec)}, %${p[sec]}) ${gap} puan önünde ve ${favTone} konumda.`
     });
   } else {
     bullets.push({
-      cls: "imp-plum",
+      cls: "imp-blue",
       html: `<strong>Model ön okuması (oran bekleniyor):</strong> Bahis oranları henüz açılmadı; takımların xG ve savunma gücü üzerinden <strong>${outcomeName(m, fav)} (%${p[fav]})</strong> öne çıkıyor.`
     });
   }
@@ -920,23 +836,13 @@ function buildNarrativeBullets(m) {
   if (m.tactical && m.tactical.home && m.tactical.away) {
     const h = m.tactical.home, a = m.tactical.away;
     const luckNotes = [];
-    if (h.luck_goals >= 2.2) luckNotes.push(`${m.home} xG'sinin (+${h.luck_goals}) üstünde skor üretmiş (geriye dönüş riski)`);
+    if (h.luck_goals >= 2.2) luckNotes.push(`${m.home} xG'sinin (+${h.luck_goals}) üstünde skor üretmiş`);
     else if (h.luck_goals <= -1.5) luckNotes.push(`${m.home} xG'sine göre (${h.luck_goals}) şanssız kalmış`);
     if (a.luck_goals >= 2.2) luckNotes.push(`${m.away} xG'sinin (+${a.luck_goals}) üstünde gol bulmuş`);
-    else if (a.luck_goals <= -1.5) luckNotes.push(`${m.away} xG'sinin (${a.luck_goals}) altında kalmış (gerçek gücü skordan yüksek)`);
+    else if (a.luck_goals <= -1.5) luckNotes.push(`${m.away} xG'sinin (${a.luck_goals}) altında kalmış`);
     bullets.push({
-      cls: luckNotes.length ? "imp-amber" : "imp-plum",
+      cls: luckNotes.length ? "imp-amber" : "imp-blue",
       html: `<strong>xG &amp; Şans sapması (${m.tactical.xg_source}):</strong> ${m.home} maç başı <strong>${h.npxg_pg} npxG</strong> / ${h.npxga_pg} npxGA; ${m.away} <strong>${a.npxg_pg} npxG</strong> / ${a.npxga_pg} npxGA.` + (luckNotes.length ? ` <strong>Dikkat:</strong> ${luckNotes.join("; ")}.` : "")
-    });
-
-    let resTxt = "";
-    if (h.residual_vs_opp_style !== null && Math.abs(h.residual_vs_opp_style) >= 0.25)
-      resTxt += ` ${m.home}, "${a.archetype}" rakiplere karşı temel güç dengesinin <strong>${h.residual_vs_opp_style > 0 ? "+" : ""}${h.residual_vs_opp_style} puan/maç</strong> ${h.residual_vs_opp_style > 0 ? "üstünde" : "altında"}.`;
-    if (a.residual_vs_opp_style !== null && Math.abs(a.residual_vs_opp_style) >= 0.25)
-      resTxt += ` ${m.away} ise "${h.archetype}" rakiplere karşı <strong>${a.residual_vs_opp_style > 0 ? "+" : ""}${a.residual_vs_opp_style} puan/maç</strong> sapma üretiyor.`;
-    bullets.push({
-      cls: resTxt ? "imp-green" : "",
-      html: `<strong>Oyun stili eşleşmesi:</strong> ${m.home} (<em>${h.archetype}</em>) vs ${m.away} (<em>${a.archetype}</em>).${resTxt}`
     });
 
     if (h.goals_ou && a.goals_ou) {
@@ -945,9 +851,9 @@ function buildNarrativeBullets(m) {
       const relNotes = [];
       if (hRel && hRel.significant) relNotes.push(`${m.home}, "${a.archetype}" rakiplere karşı ortalamasının <strong>${hRel.delta_g > 0 ? "+" : ""}${hRel.delta_g} gol</strong> ${hRel.delta_g > 0 ? "üstünde" : "altında"} (${hRel.n} maç, 2,5Ü %${hRel.o25_pct} — <strong>${hRel.label}</strong>)`);
       if (aRel && aRel.significant) relNotes.push(`${m.away}, "${h.archetype}" rakiplere karşı <strong>${aRel.delta_g > 0 ? "+" : ""}${aRel.delta_g} gol</strong> ${aRel.delta_g > 0 ? "üstünde" : "altında"} (${aRel.n} maç, 2,5Ü %${aRel.o25_pct} — <strong>${aRel.label}</strong>)`);
-      const relSummary = relNotes.length ? ` <strong>Benzer rakip ilişkisi:</strong> ${relNotes.join("; ")}.` : ` Benzer stildeki rakiplere karşı gol sayılarında istatistiksel olarak anlamlı bir sapma görünmüyor.`;
+      const relSummary = relNotes.length ? ` <strong>Benzer rakip ilişkisi:</strong> ${relNotes.join("; ")}.` : ` Benzer stildeki rakiplere karşı gol sayılarında anlamlı bir sapma yok.`;
       bullets.push({
-        cls: relNotes.length ? "imp-green" : "imp-plum",
+        cls: relNotes.length ? "imp-green" : "imp-blue",
         html: `<strong>Gol Alt/Üst (Sezonluk):</strong> ${m.home} 2,5 Üst <strong>%${hg.o25_pct}</strong> (ort. ${hg.avg_total} gol, KG %${hg.btts_pct}) · ${m.away} 2,5 Üst <strong>%${ag.o25_pct}</strong> (ort. ${ag.avg_total} gol, KG %${ag.btts_pct}).${relSummary}`
       });
     }
@@ -956,7 +862,7 @@ function buildNarrativeBullets(m) {
       const rd = h.rest_days - a.rest_days;
       bullets.push({
         cls: "imp-amber",
-        html: `<strong>Takvim yorgunluğu:</strong> <strong>${rd > 0 ? m.home : m.away}</strong> maça <strong>${Math.abs(rd)} gün daha dinlenmiş</strong> çıkıyor (${m.home}: ${h.rest_days}g · ${m.away}: ${a.rest_days}g).`
+        html: `<strong>Takvim yorgunluğu (ESPN):</strong> <strong>${rd > 0 ? m.home : m.away}</strong> maça <strong>${Math.abs(rd)} gün daha dinlenmiş</strong> çıkıyor (${m.home}: ${h.rest_days}g · ${m.away}: ${a.rest_days}g).`
       });
     }
 
@@ -973,123 +879,102 @@ function buildNarrativeBullets(m) {
   if (m.h2h) {
     const h2 = m.h2h;
     bullets.push({
-      cls: h2.regime_shifted ? "imp-amber" : "imp-plum",
-      html: `<strong>6 yıllık H2H (Zaman ağırlıklı · ${h2.n_matches} maç):</strong> Ham karne <strong>${h2.raw_record}</strong>; yakın tarih ağırlıklı oranlar ${m.home} %${h2.weighted_pct["1"]}, X %${h2.weighted_pct["X"]}, ${m.away} %${h2.weighted_pct["2"]}.${h2.regime_shifted ? " <strong>Rejim değiştiği için eski sezon ağırlığı kırpıldı.</strong>" : ""}`
-    });
-    if (h2.ref_anomalies && h2.ref_anomalies.length) {
-      h2.ref_anomalies.forEach(ra => bullets.push({
-        cls: "imp-amber",
-        html: `<strong>Hakem sapması (Z = ${ra.z >= 0 ? "+" : ""}${ra.z}):</strong> ${ra.referee} yönetimindeki ${ra.n} maçta ${ra.team} ${ra.bias} eğilimi gösteriyor.`
-      }));
-    }
-  }
-
-  if (m.weather && m.weather.temp_c !== null && (m.weather.rain_prob >= 50 || m.weather.wind_kmh >= 22)) {
-    bullets.push({
-      cls: "imp-amber",
-      html: `<strong>Hava etkisi:</strong> ${m.weather.temp_c}°C, %${m.weather.rain_prob} yağış ve ${m.weather.wind_kmh} km/s rüzgar pas temposunu bozup beraberlik riskini artırabilir.`
+      cls: h2.regime_shifted ? "imp-amber" : "imp-blue",
+      html: `<strong>6 yıllık H2H (Zaman ağırlıklı · ${h2.n_matches} maç):</strong> Ham karne <strong>${h2.raw_record}</strong>; yakın tarih ağırlıklı oranlar ${m.home} %${h2.weighted_pct["1"]}, X %${h2.weighted_pct["X"]}, ${m.away} %${h2.weighted_pct["2"]}.`
     });
   }
-  if (m.notes) bullets.push({ cls: "imp-plum", html: `<strong>Maç notu:</strong> ${m.notes}` });
   return bullets;
 }
 
-function openMatchDetail(mid) {
-  const m = state.data.matches.find(x => x.id === mid);
+function openDetail(id) {
+  const m = state.data.matches.find(x => x.id === id);
   if (!m) return;
-  state.activeMatchId = mid;
-  const sel = state.picks[m.id] || new Set();
-  document.getElementById("det-tag").textContent = m.toto_no ? `Spor Toto #${m.toto_no}` : m.league_name;
+  state.activeMatchId = id;
+  document.getElementById("det-tag").textContent = m.toto_no ? `Spor Toto #${m.toto_no} · ${m.league_name}` : m.league_name;
 
-  const pickCells = ["1", "X", "2"].map(k => `
-    <button class="pcell ${sel.has(k) ? 'picked' : ''}" data-pick-mid="${m.id}" data-pick-k="${k}" style="padding:10px;">
-      <span class="pk">${k}</span>
-      <span class="pv">%${m.prob_sharp[k].toFixed(1)}</span>
-      <span class="pd">${m.odds[k].toFixed(2)}</span>
-    </button>`).join("");
+  const picked = state.picks[m.id] || new Set();
+  const fav = ["1","X","2"].reduce((a,b) => m.prob_sharp[a] >= m.prob_sharp[b] ? a : b);
+  const pickCells = ["1","X","2"].map(k => {
+    const cls = [k === fav ? "fav" : "", picked.has(k) ? "picked" : ""].join(" ");
+    const oddTxt = m.odds && m.odds[k] > 0 ? m.odds[k].toFixed(2) : "—";
+    return `<div class="pcell ${cls}" data-pick="${m.id}:${k}"><div class="pk">${k}</div><div class="pv">%${m.prob_sharp[k]}</div><div class="po">${oddTxt}</div></div>`;
+  }).join("");
 
   const bulletsHtml = buildNarrativeBullets(m).map(b => `<li class="${b.cls}">${b.html}</li>`).join("");
 
-  const gapBars = ["1", "X", "2"].map(k => {
-    const sVal = m.prob_sharp[k];
-    const pVal = m.public_pct ? m.public_pct[k] : null;
-    const edgeStr = m.edge ? `Edge ${m.edge[k].toFixed(2)}x` : `Oran ${m.odds[k].toFixed(2)}`;
-    return `
-      <div class="gap-row">
-        <div class="gap-head">
-          <span><strong>${k} · ${outcomeName(m, k)}</strong></span>
-          <span style="color:var(--plum);">Gerçek %${sVal.toFixed(1)} ${pVal !== null ? `· Halk %${pVal.toFixed(0)}` : ""} · ${edgeStr}</span>
-        </div>
-        <div class="bar-track"><div class="bar-sharp" style="width:${Math.min(100, sVal)}%;"></div></div>
-        ${pVal !== null ? `<div class="bar-track" style="height:5px;"><div class="bar-pub" style="width:${Math.min(100, pVal)}%;"></div></div>` : ""}
-      </div>`;
+  const gapBars = ["1","X","2"].map(k => {
+    const sp = m.prob_sharp[k], pp = m.public_pct ? m.public_pct[k] : null;
+    return `<div class="gbar">
+      <div class="gbar-top"><span>${outcomeName(m, k)} (${k})</span><span>Gerçek <strong>%${sp}</strong>${pp !== null ? ` · Halk %${pp}` : ""}</span></div>
+      <div class="gbar-track"><div class="gbar-fill" style="width:${sp}%"></div>${pp !== null ? `<div class="gbar-pub" style="left:calc(${pp}% - 2px)"></div>` : ""}</div>
+    </div>`;
   }).join("");
 
   let tactHtml = "";
+  let ouHtml = "";
   if (m.tactical && m.tactical.home && m.tactical.away) {
     const h = m.tactical.home, a = m.tactical.away;
-    const fmtF = s => (s || "").split("").map(c => `<span class="fbadge f${c}">${c}</span>`).join("");
-    const smap = [["pres","Pres Şiddeti (PPDA)"],["kontrol","Topa Sahip Olma"],["direkt","Direkt Oyun"],["gecis","Geçiş (Kontra)"],["blok","Savunma Bloğu"],["durantop","Duran Top / Kanat"]];
-    const duels = smap.map(([k, lbl]) => `
-      <div class="sduel">
-        <div class="sduel-head"><span style="color:var(--plum); font-weight:700;">${h.styles[k]}</span><span>${lbl}</span><span style="color:var(--wine); font-weight:700;">${a.styles[k]}</span></div>
-        <div class="sduel-bars"><div class="sduel-l"><div class="sfill-h" style="width:${h.styles[k]}%;"></div></div><div class="sduel-r"><div class="sfill-a" style="width:${a.styles[k]}%;"></div></div></div>
+    const fmtF = (s) => (s || "—").split("").map(c => `<span class="fdot f${c}">${c}</span>`).join("");
+    const styleLabels = [["pres","Pres"],["kontrol","Kontrol"],["direkt","Direkt"],["gecis","Geçiş"],["blok","Blok"],["durantop","Duran Top"]];
+    const sBars = styleLabels.map(([k, lbl]) => `
+      <div class="sbar-row">
+        <span>${lbl}</span>
+        <div class="sbar-dual">
+          <div class="sbar-t"><div class="sbar-h" style="width:${h.styles[k]}%"></div></div>
+          <div class="sbar-t"><div class="sbar-a" style="width:${a.styles[k]}%"></div></div>
+        </div>
+        <span style="font-family:'IBM Plex Mono',monospace; text-align:right;">${Math.round(h.styles[k])}/${Math.round(a.styles[k])}</span>
       </div>`).join("");
     tactHtml = `
       <div class="dcard">
-        <div class="dsec-title">6 Somut Oyun Stili Karşılaştırması</div>
-        <div style="display:flex; justify-content:space-between; font-size:11.5px; font-weight:600; margin-bottom:10px;">
-          <span style="color:var(--plum);">● ${m.home} (${h.archetype})</span>
-          <span style="color:var(--wine);">${a.archetype} · ${m.away} ●</span>
-        </div>
-        ${duels}
-      </div>
-      <div class="dcard">
-        <div class="dsec-title">Form, xG &amp; Takvim Karnesi</div>
-        <div class="tgrid">
+        <div class="dsec-title">Oyun Stili &amp; Form (Mavi: Ev · Yeşil: Dep)</div>
+        ${sBars}
+        <div class="tgrid" style="margin-top:10px;">
           <div class="tbox"><div class="tbox-k">${m.home.toUpperCase()} · EV</div><div style="margin-top:4px;">${fmtF(h.form_venue)} <span style="font-size:11px; color:var(--mute);">(${h.rank}. · ${h.pts}p)</span></div></div>
           <div class="tbox"><div class="tbox-k">${m.away.toUpperCase()} · DEP</div><div style="margin-top:4px;">${fmtF(a.form_venue)} <span style="font-size:11px; color:var(--mute);">(${a.rank}. · ${a.pts}p)</span></div></div>
           <div class="tbox"><div class="tbox-k">npxG / ŞANS SAPMASI</div><div class="tbox-v">${h.npxg_pg} (${h.luck_goals>=0?"+":""}${h.luck_goals}) · ${a.npxg_pg} (${a.luck_goals>=0?"+":""}${a.luck_goals})</div></div>
-          <div class="tbox"><div class="tbox-k">DİNLENME / 14G YÜK</div><div class="tbox-v">${h.rest_days !== null && h.rest_days !== undefined ? h.rest_days + "g" : "—"} (${h.matches_14d ?? "—"}m) · ${a.rest_days !== null && a.rest_days !== undefined ? a.rest_days + "g" : "—"} (${a.matches_14d ?? "—"}m)</div></div>
+          <div class="tbox"><div class="tbox-k">DİNLENME / 14G YÜK (ESPN)</div><div class="tbox-v">${h.rest_days !== null && h.rest_days !== undefined ? h.rest_days + "g" : "—"} (${h.matches_14d ?? "—"}m) · ${a.rest_days !== null && a.rest_days !== undefined ? a.rest_days + "g" : "—"} (${a.matches_14d ?? "—"}m)</div></div>
         </div>
       </div>`;
-  }
 
-  document.getElementById("detail-content").innerHTML = `
-    <div class="detail-hero-card">
-      <div class="hero-crests">
-        <div class="hc-team">${crestImg(m.home, "crest-lg", m.home_logo)}<div class="hc-name">${m.home}</div></div>
-        <div class="hc-time">${fmtHour(m.commence_time)}<br><span style="font-size:10px; opacity:0.75;">${fmtDayLabel(m.commence_time)}</span></div>
-        <div class="hc-team">${crestImg(m.away, "crest-lg", m.away_logo)}<div class="hc-name">${m.away}</div></div>
-      </div>
-      <div class="pstrip">${pickCells}</div>
-    </div>
-    <div class="dcard"><div class="dsec-title">Bu Maç Ne Anlatıyor?</div><ul class="insight-list">${bulletsHtml}</ul></div>
-    <div class="dcard"><div class="dsec-title">Gerçek Olasılık (Mor) vs. Halk Yüzdesi (Gri)</div>${gapBars}</div>
-    ${tactHtml}
-    ${(m.tactical && m.tactical.home && m.tactical.away && m.tactical.home.goals_ou && m.tactical.away.goals_ou) ? (() => {
-      const hg = m.tactical.home.goals_ou, ag = m.tactical.away.goals_ou;
-      const hRel = m.tactical.home.goal_rel_vs_opp_style, aRel = m.tactical.away.goal_rel_vs_opp_style;
+    if (h.goals_ou && a.goals_ou) {
+      const hg = h.goals_ou, ag = a.goals_ou;
       const fmtRel = (team, oppArch, r) => {
         if (!r) return `<div class="crow"><span><strong>${team}</strong> vs ${oppArch}</span><span style="color:var(--mute); font-size:12px;">Örneklem yok</span></div>`;
         const col = r.significant ? (r.delta_g > 0 ? "var(--emerald)" : "var(--amber)") : "var(--mute)";
         const sgn = r.delta_g > 0 ? "+" : "";
         return `<div class="crow"><span><strong>${team}</strong> <span style="color:var(--mute); font-size:11.5px;">vs ${oppArch} (${r.n}m)</span></span><span style="font-size:12px; text-align:right;"><strong style="color:${col};">${r.label}</strong><br><span style="color:var(--mute); font-family:'IBM Plex Mono',monospace;">${r.avg_g}g (${sgn}${r.delta_g}) · 2,5Ü %${r.o25_pct} · z=${r.z}</span></span></div>`;
       };
-      return `<div class="dcard">
-        <div class="dsec-title">Gol Alt / Üst &amp; Benzer Rakip İlişkisi</div>
-        <div class="tgrid" style="margin-bottom:10px;">
-          <div class="tbox"><div class="tbox-k">${m.home.toUpperCase()} · 2,5 ÜST</div><div class="tbox-v">%${hg.o25_pct} <span style="font-size:11px; color:var(--mute);">(Ev: %${hg.o25_venue_pct ?? "—"})</span></div><div style="font-size:11px; color:var(--mute); margin-top:2px;">Ort ${hg.avg_total}g · 1,5Ü %${hg.o15_pct} · 3,5Ü %${hg.o35_pct} · KG %${hg.btts_pct}</div></div>
-          <div class="tbox"><div class="tbox-k">${m.away.toUpperCase()} · 2,5 ÜST</div><div class="tbox-v">%${ag.o25_pct} <span style="font-size:11px; color:var(--mute);">(Dep: %${ag.o25_venue_pct ?? "—"})</span></div><div style="font-size:11px; color:var(--mute); margin-top:2px;">Ort ${ag.avg_total}g · 1,5Ü %${ag.o15_pct} · 3,5Ü %${ag.o35_pct} · KG %${ag.btts_pct}</div></div>
-        </div>
-        ${fmtRel(m.home, m.tactical.away.archetype, hRel)}
-        ${fmtRel(m.away, m.tactical.home.archetype, aRel)}
-      </div>`;
-    })() : ""}
+      ouHtml = `
+        <div class="dcard">
+          <div class="dsec-title">Gol Alt / Üst &amp; Benzer Rakip İlişkisi</div>
+          <div class="tgrid" style="margin-bottom:10px;">
+            <div class="tbox"><div class="tbox-k">${m.home.toUpperCase()} · 2,5 ÜST</div><div class="tbox-v">%${hg.o25_pct} <span style="font-size:11px; color:var(--mute);">(Ev: %${hg.o25_venue_pct ?? "—"})</span></div><div style="font-size:11px; color:var(--mute); margin-top:2px;">Ort ${hg.avg_total}g · 1,5Ü %${hg.o15_pct} · 3,5Ü %${hg.o35_pct} · KG %${hg.btts_pct}</div></div>
+            <div class="tbox"><div class="tbox-k">${m.away.toUpperCase()} · 2,5 ÜST</div><div class="tbox-v">%${ag.o25_pct} <span style="font-size:11px; color:var(--mute);">(Dep: %${ag.o25_venue_pct ?? "—"})</span></div><div style="font-size:11px; color:var(--mute); margin-top:2px;">Ort ${ag.avg_total}g · 1,5Ü %${ag.o15_pct} · 3,5Ü %${ag.o35_pct} · KG %${ag.btts_pct}</div></div>
+          </div>
+          ${fmtRel(m.home, a.archetype, h.goal_rel_vs_opp_style)}
+          ${fmtRel(m.away, h.archetype, a.goal_rel_vs_opp_style)}
+        </div>`;
+    }
+  }
+
+  document.getElementById("detail-content").innerHTML = `
+    <div class="detail-hero-card">
+      <div class="hero-crests">
+        <div class="hc-team">${crestImg(m.home, "crest-lg", m.home_logo)}<div class="hc-name">${m.home}</div></div>
+        <div class="hc-time">${fmtHour(m.commence_time)}<br><span style="font-size:10.5px; color:var(--ink-2); font-weight:500;">${fmtDayLabel(m.commence_time)}</span></div>
+        <div class="hc-team">${crestImg(m.away, "crest-lg", m.away_logo)}<div class="hc-name">${m.away}</div></div>
+      </div>
+      <div class="pstrip">${pickCells}</div>
+    </div>
+    <div class="dcard"><div class="dsec-title">Bu Maç Ne Anlatıyor?</div><ul class="insight-list">${bulletsHtml}</ul></div>
+    <div class="dcard"><div class="dsec-title">Gerçek Olasılık (Mavi) vs. Halk Yüzdesi (Sarı Çizgi)</div>${gapBars}</div>
+    ${tactHtml}
+    ${ouHtml}
     <div class="dcard">
       <div class="dsec-title">Sayısal Telemetri</div>
       <div class="tgrid">
-        <div class="tbox"><div class="tbox-k">KESKİN ORAN (1/X/2)</div><div class="tbox-v">${m.odds["1"]} · ${m.odds["X"]} · ${m.odds["2"]}</div></div>
+        <div class="tbox"><div class="tbox-k">KESKİN ORAN (1/X/2)</div><div class="tbox-v">${m.odds && m.odds["1"] > 0 ? `${m.odds["1"]} · ${m.odds["X"]} · ${m.odds["2"]}` : "Oran bekleniyor"}</div></div>
         <div class="tbox"><div class="tbox-k">AÇILIŞ → FARK (PUAN)</div><div class="tbox-v">${m.delta_pp ? `${m.delta_pp["1"]>=0?"+":""}${m.delta_pp["1"]} / ${m.delta_pp["X"]>=0?"+":""}${m.delta_pp["X"]} / ${m.delta_pp["2"]>=0?"+":""}${m.delta_pp["2"]}` : "—"}</div></div>
         <div class="tbox"><div class="tbox-k">HAVA DURUMU</div><div class="tbox-v">${m.weather && m.weather.temp_c !== null && m.weather.temp_c !== undefined ? `${m.weather.temp_c}°C · %${m.weather.rain_prob} · ${m.weather.wind_kmh}km/s` : "Veri yok"}</div></div>
         <div class="tbox"><div class="tbox-k">6Y H2H (ZAMAN AĞIRLIKLI)</div><div class="tbox-v">${m.h2h ? `${m.h2h.raw_record} (${m.h2h.avg_goals}g)` : "Veri yok"}</div></div>
@@ -1101,11 +986,11 @@ function openMatchDetail(mid) {
 }
 
 function showView(name) {
-  if (name === "today" || name === "matches") state.lastListView = name;
   document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
   document.getElementById("view-" + name).classList.add("active");
   document.querySelectorAll(".nbtn").forEach(b => {
-    b.classList.toggle("active", b.dataset.nav === (name === "detail" ? state.lastListView : name));
+    const targetNav = name === "matches" ? (state.filterType === "toto" ? "toto" : "matches") : (name === "detail" ? (state.filterType === "toto" ? "toto" : "matches") : name);
+    b.classList.toggle("active", b.dataset.nav === targetNav);
   });
 }
 
@@ -1120,19 +1005,16 @@ function purgeStartedMatches() {
   Object.keys(state.picks).forEach(mid => { if (!activeIds.has(mid)) delete state.picks[mid]; });
   if (state.activeMatchId && !activeIds.has(state.activeMatchId)) {
     state.activeMatchId = null;
-    if (document.getElementById("view-detail").classList.contains("active")) showView(state.lastListView);
+    if (document.getElementById("view-detail").classList.contains("active")) showView("matches");
   }
   return state.data.matches.length !== before;
 }
 
 function renderMeta() {
   const m = state.data.meta || {};
-  const lbl = `${APP_VERSION} · ${state.data.matches.length} Maç`;
-  document.getElementById("hdr-meta").textContent = lbl;
-  document.getElementById("hdr-meta-today").textContent = lbl;
+  document.getElementById("hdr-meta").textContent = `${APP_VERSION} · ${state.data.matches.length} Maç`;
   document.getElementById("s-upd").textContent = fmtTime(m.updated_at);
-  document.getElementById("s-cred").textContent = m.odds_credits_remaining !== null && m.odds_credits_remaining !== undefined
-    ? `${m.odds_credits_remaining} / 500` : "—";
+  document.getElementById("s-cred").textContent = m.odds_credits_remaining !== null && m.odds_credits_remaining !== undefined ? `${m.odds_credits_remaining} / 500` : "—";
   const stBox = document.getElementById("st-src-box");
   if (stBox) {
     const stCnt = state.data.matches.filter(x => x.in_sportoto).length;
@@ -1149,12 +1031,13 @@ function renderCoupon() {
   const entries = Object.entries(state.picks).filter(([_, s]) => s.size > 0);
   document.getElementById("nav-cnt").textContent = entries.length;
   document.getElementById("k-cnt").textContent = entries.length;
+  document.getElementById("k-misli").textContent = state.misli;
   const box = document.getElementById("coupon-rows");
   if (!entries.length) {
     document.getElementById("k-cost").textContent = "0 · 0 TL";
     document.getElementById("k-full").textContent = "—";
     document.getElementById("k-one").textContent = "—";
-    box.innerHTML = "Günün Maçları veya Tüm Ligler sekmesinden 1 / X / 2 kutularına dokunarak kuponunu oluştur.";
+    box.innerHTML = "Maç listesinden 1 / X / 2 kutularına dokunarak kuponunu oluştur.";
     return;
   }
   let cols = 1, ps = [], rows = [];
@@ -1176,59 +1059,81 @@ function renderCoupon() {
     dp = ndp;
   });
   const n = ps.length, pFull = dp[n], pOne = dp[n] + (n >= 1 ? dp[n - 1] : 0);
-  document.getElementById("k-full").textContent = pFull > 0.0001 ? `%${(pFull * 100).toFixed(2)}` : `1/${Math.round(1 / pFull).toLocaleString("tr-TR")}`;
+  document.getElementById("k-full").textContent = pFull > 0.0001 ? `%${(pFull * 100).toFixed(2)}` : `1/${Math.round(1 / Math.max(pFull, 1e-9)).toLocaleString("tr-TR")}`;
   document.getElementById("k-one").textContent = `%${(pOne * 100).toFixed(2)}`;
   box.innerHTML = rows.join("");
 }
 
 function renderAll() {
-  purgeStartedMatches();
   renderMeta();
-  renderToday();
-  renderFilters();
+  renderDrawer();
   renderMatches();
   renderCoupon();
 }
 
-document.addEventListener("click", (e) => {
-  const pcell = e.target.closest("[data-pick-mid]");
+// EVENTS
+document.getElementById("open-menu").addEventListener("click", openDrawer);
+document.querySelectorAll(".open-menu-any").forEach(b => b.addEventListener("click", openDrawer));
+document.getElementById("drawer-close").addEventListener("click", closeDrawer);
+document.getElementById("drawer-backdrop").addEventListener("click", closeDrawer);
+document.getElementById("reset-filter").addEventListener("click", () => setFilter("all", null, "Tüm Maçlar"));
+document.getElementById("det-back").addEventListener("click", () => showView("matches"));
+document.getElementById("clear-coupon").addEventListener("click", () => { state.picks = {}; renderAll(); });
+document.getElementById("misli-dec").addEventListener("click", () => { state.misli = Math.max(1, state.misli - 1); renderCoupon(); });
+document.getElementById("misli-inc").addEventListener("click", () => { state.misli = Math.min(50, state.misli + 1); renderCoupon(); });
+
+document.getElementById("drawer-content").addEventListener("click", (e) => {
+  const btn = e.target.closest(".d-item");
+  if (!btn) return;
+  setFilter(btn.dataset.ft, btn.dataset.fv, btn.dataset.fl);
+});
+
+document.querySelectorAll(".nbtn").forEach(b => b.addEventListener("click", () => {
+  const nav = b.dataset.nav;
+  if (nav === "toto") {
+    setFilter("toto", "toto", "Spor Toto Bülteni");
+  } else if (nav === "matches") {
+    if (state.filterType === "toto") setFilter("all", null, "Tüm Maçlar");
+    else showView("matches");
+  } else {
+    showView(nav);
+  }
+}));
+
+document.body.addEventListener("click", (e) => {
+  const pcell = e.target.closest("[data-pick]");
   if (pcell) {
     e.stopPropagation();
-    const mid = pcell.dataset.pickMid, k = pcell.dataset.pickK;
+    const [mid, k] = pcell.dataset.pick.split(":");
     if (!state.picks[mid]) state.picks[mid] = new Set();
     if (state.picks[mid].has(k)) state.picks[mid].delete(k); else state.picks[mid].add(k);
-    renderToday(); renderMatches(); renderCoupon();
-    if (state.activeMatchId === mid && document.getElementById("view-detail").classList.contains("active")) openMatchDetail(mid);
-    return;
-  }
-  const mitem = e.target.closest("[data-open-mid]");
-  if (mitem) { openMatchDetail(mitem.dataset.openMid); return; }
-  if (e.target.id === "btn-back") { showView(state.lastListView); return; }
-  const ftag = e.target.closest(".ftag");
-  if (ftag) { state.filter = ftag.dataset.f; renderFilters(); renderMatches(); return; }
-  const nbtn = e.target.closest(".nbtn");
-  if (nbtn) { showView(nbtn.dataset.nav); return; }
-  const mbtn = e.target.closest(".mbtn");
-  if (mbtn) {
-    document.querySelectorAll(".mbtn").forEach(b => b.classList.remove("active"));
-    mbtn.classList.add("active");
-    state.misli = parseInt(mbtn.dataset.m, 10);
+    if (document.getElementById("view-detail").classList.contains("active")) openDetail(mid);
+    renderMatches();
     renderCoupon();
     return;
   }
-  if (e.target.id === "btn-clear") { state.picks = {}; renderToday(); renderMatches(); renderCoupon(); }
+  const openEl = e.target.closest("[data-open]");
+  if (openEl) openDetail(openEl.dataset.open);
 });
 
-fetch("data/latest.json?t=" + Date.now(), { cache: "no-store" })
-  .then(r => r.ok ? r.json() : null)
-  .then(d => { if (d && Array.isArray(d.matches)) { state.data = d; renderAll(); } })
-  .catch(() => {});
-
-if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
+async function loadLive() {
+  try {
+    const r = await fetch("./data/latest.json?t=" + Date.now(), { cache: "no-store" });
+    if (r.ok) {
+      const j = await r.json();
+      if (j && Array.isArray(j.matches)) state.data = j;
+    }
+  } catch {}
+  purgeStartedMatches();
+  renderAll();
 }
 
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
+purgeStartedMatches();
 renderAll();
+loadLive();
 setInterval(() => { if (purgeStartedMatches()) renderAll(); }, 30000);
 </script>
 </body>
