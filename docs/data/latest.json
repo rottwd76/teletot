@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "3.7",
-    "updated_at": "2026-12-01T10:17:38+03:00",
+    "updated_at": "2026-12-01T14:14:36+03:00",
     "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
-    "odds_credits_remaining": 478,
-    "odds_credits_used": 22,
+    "odds_credits_remaining": 467,
+    "odds_credits_used": 33,
     "week_label": "146 Aktif Maç",
     "sportoto_status": "masteranaliz.com (15 maç) + Hedef15 (15 maç yüzdesi)",
     "engine_status": "ESPN: 234 logo / 0 maç · xG/Form: 234 takım · H2H: 8 lig · Sakatlık: 150 takım",
@@ -12,11 +12,11 @@
       {
         "league": "Süper Lig",
         "n_matches": 250,
-        "rps_market": 0.1938,
-        "rps_model": 0.1939,
+        "rps_market": 0.1935,
+        "rps_model": 0.1936,
         "delta_rps": 0.0001,
-        "brier_market": 0.5643,
-        "brier_model": 0.565
+        "brier_market": 0.5615,
+        "brier_model": 0.5621
       },
       {
         "league": "Premier Lig",
@@ -30,20 +30,20 @@
       {
         "league": "La Liga",
         "n_matches": 250,
-        "rps_market": 0.189,
-        "rps_model": 0.1888,
+        "rps_market": 0.1888,
+        "rps_model": 0.1886,
         "delta_rps": -0.0002,
-        "brier_market": 0.5561,
-        "brier_model": 0.5551
+        "brier_market": 0.5573,
+        "brier_model": 0.5563
       },
       {
         "league": "Serie A",
         "n_matches": 250,
-        "rps_market": 0.187,
-        "rps_model": 0.187,
+        "rps_market": 0.1868,
+        "rps_model": 0.1868,
         "delta_rps": 0.0,
-        "brier_market": 0.5573,
-        "brier_model": 0.5573
+        "brier_market": 0.5568,
+        "brier_model": 0.5567
       },
       {
         "league": "Bundesliga",
@@ -75,11 +75,11 @@
       {
         "league": "Primeira Liga",
         "n_matches": 250,
-        "rps_market": 0.1775,
-        "rps_model": 0.1775,
+        "rps_market": 0.1769,
+        "rps_model": 0.1769,
         "delta_rps": -0.0,
-        "brier_market": 0.5357,
-        "brier_model": 0.5355
+        "brier_market": 0.5364,
+        "brier_model": 0.5361
       }
     ]
   },
@@ -119,19 +119,19 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 77.2,
-        "X": 15.2,
-        "2": 7.6
+        "1": 72.7,
+        "X": 18.2,
+        "2": 9.1
       },
       "edge": {
-        "1": 0.72,
-        "X": 1.2,
-        "2": 3.45
+        "1": 0.76,
+        "X": 1.0,
+        "2": 2.88
       },
       "weather": {
         "temp_c": 4,
         "rain_prob": 0,
-        "wind_kmh": 18,
+        "wind_kmh": 17,
         "flag": "Normal"
       },
       "tactical": {
@@ -309,19 +309,19 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 48.4,
-        "X": 25.4,
-        "2": 26.2
+        "1": 47.2,
+        "X": 26.1,
+        "2": 26.6
       },
       "edge": {
-        "1": 1.11,
-        "X": 0.71,
-        "2": 1.08
+        "1": 1.14,
+        "X": 0.69,
+        "2": 1.06
       },
       "weather": {
         "temp_c": 8,
-        "rain_prob": 11,
-        "wind_kmh": 16,
+        "rain_prob": 5,
+        "wind_kmh": 15,
         "flag": "Normal"
       },
       "tactical": {
@@ -525,18 +525,18 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 21.1,
-        "X": 28.5,
-        "2": 50.4
+        "1": 22.0,
+        "X": 29.7,
+        "2": 48.2
       },
       "edge": {
-        "1": 2.12,
-        "X": 0.69,
-        "2": 0.7
+        "1": 2.03,
+        "X": 0.67,
+        "2": 0.74
       },
       "weather": {
-        "temp_c": 7,
-        "rain_prob": 13,
+        "temp_c": 8,
+        "rain_prob": 1,
         "wind_kmh": 13,
         "flag": "Normal"
       },
@@ -712,13 +712,13 @@
       "odds": {
         "1": 1.58,
         "X": 4.64,
-        "2": 5.35
+        "2": 5.36
       },
-      "overround_pct": 3.53,
+      "overround_pct": 3.5,
       "prob_sharp": {
-        "1": 61.1,
+        "1": 61.2,
         "X": 20.8,
-        "2": 18.1
+        "2": 18.0
       },
       "opening_prob": {
         "1": 57.6,
@@ -726,24 +726,24 @@
         "2": 20.3
       },
       "delta_pp": {
-        "1": 3.5,
+        "1": 3.6,
         "X": -1.3,
-        "2": -2.2
+        "2": -2.3
       },
       "public_pct": {
-        "1": 75.5,
-        "X": 17.0,
-        "2": 7.5
+        "1": 74.3,
+        "X": 18.6,
+        "2": 7.1
       },
       "edge": {
-        "1": 0.81,
-        "X": 1.22,
-        "2": 2.41
+        "1": 0.82,
+        "X": 1.12,
+        "2": 2.54
       },
       "weather": {
         "temp_c": 10,
-        "rain_prob": 69,
-        "wind_kmh": 19,
+        "rain_prob": 75,
+        "wind_kmh": 12,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -946,15 +946,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.0,
+        "1": 4.01,
         "X": 3.66,
-        "2": 1.97
+        "2": 1.96
       },
-      "overround_pct": 3.08,
+      "overround_pct": 3.28,
       "prob_sharp": {
-        "1": 24.3,
+        "1": 24.1,
         "X": 26.5,
-        "2": 49.2
+        "2": 49.4
       },
       "opening_prob": {
         "1": 23.0,
@@ -962,24 +962,24 @@
         "2": 50.7
       },
       "delta_pp": {
-        "1": 1.3,
+        "1": 1.1,
         "X": 0.2,
-        "2": -1.5
+        "2": -1.3
       },
       "public_pct": {
-        "1": 37.1,
-        "X": 35.1,
-        "2": 27.8
+        "1": 36.9,
+        "X": 34.5,
+        "2": 28.6
       },
       "edge": {
         "1": 0.65,
-        "X": 0.75,
-        "2": 1.77
+        "X": 0.77,
+        "2": 1.73
       },
       "weather": {
         "temp_c": 10,
-        "rain_prob": 69,
-        "wind_kmh": 19,
+        "rain_prob": 75,
+        "wind_kmh": 12,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -1134,14 +1134,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.31,
-        "X": 5.79,
-        "2": 10.13
+        "X": 5.76,
+        "2": 10.07
       },
-      "overround_pct": 3.48,
+      "overround_pct": 3.63,
       "prob_sharp": {
-        "1": 73.8,
-        "X": 16.7,
-        "2": 9.5
+        "1": 73.7,
+        "X": 16.8,
+        "2": 9.6
       },
       "opening_prob": {
         "1": 69.1,
@@ -1149,24 +1149,24 @@
         "2": 12.6
       },
       "delta_pp": {
-        "1": 4.7,
-        "X": -1.6,
-        "2": -3.1
+        "1": 4.6,
+        "X": -1.5,
+        "2": -3.0
       },
       "public_pct": {
-        "1": 91.2,
-        "X": 6.8,
-        "2": 2.0
+        "1": 89.7,
+        "X": 7.8,
+        "2": 2.5
       },
       "edge": {
-        "1": 0.81,
-        "X": 2.46,
-        "2": 4.75
+        "1": 0.82,
+        "X": 2.15,
+        "2": 3.84
       },
       "weather": {
         "temp_c": 10,
-        "rain_prob": 69,
-        "wind_kmh": 19,
+        "rain_prob": 75,
+        "wind_kmh": 12,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -1362,15 +1362,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.65,
-        "X": 4.38,
-        "2": 4.99
+        "1": 1.66,
+        "X": 4.36,
+        "2": 4.92
       },
-      "overround_pct": 3.48,
+      "overround_pct": 3.5,
       "prob_sharp": {
-        "1": 58.6,
-        "X": 22.1,
-        "2": 19.4
+        "1": 58.2,
+        "X": 22.2,
+        "2": 19.6
       },
       "opening_prob": {
         "1": 57.7,
@@ -1378,24 +1378,24 @@
         "2": 19.9
       },
       "delta_pp": {
-        "1": 0.9,
-        "X": -0.2,
-        "2": -0.5
+        "1": 0.5,
+        "X": -0.1,
+        "2": -0.3
       },
       "public_pct": {
-        "1": 77.2,
-        "X": 15.3,
-        "2": 7.5
+        "1": 74.1,
+        "X": 17.3,
+        "2": 8.5
       },
       "edge": {
-        "1": 0.76,
-        "X": 1.44,
-        "2": 2.59
+        "1": 0.79,
+        "X": 1.28,
+        "2": 2.31
       },
       "weather": {
         "temp_c": 10,
-        "rain_prob": 69,
-        "wind_kmh": 19,
+        "rain_prob": 75,
+        "wind_kmh": 12,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -1563,15 +1563,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.97,
-        "X": 3.79,
-        "2": 3.85
+        "1": 1.99,
+        "X": 3.77,
+        "2": 3.79
       },
-      "overround_pct": 3.12,
+      "overround_pct": 3.16,
       "prob_sharp": {
-        "1": 49.2,
-        "X": 25.6,
-        "2": 25.2
+        "1": 48.7,
+        "X": 25.7,
+        "2": 25.6
       },
       "opening_prob": {
         "1": 48.6,
@@ -1579,24 +1579,24 @@
         "2": 25.6
       },
       "delta_pp": {
-        "1": 0.6,
-        "X": -0.2,
-        "2": -0.4
+        "1": 0.1,
+        "X": -0.1,
+        "2": 0.0
       },
       "public_pct": {
-        "1": 49.4,
-        "X": 30.9,
-        "2": 19.7
+        "1": 46.9,
+        "X": 31.4,
+        "2": 21.8
       },
       "edge": {
-        "1": 1.0,
-        "X": 0.83,
-        "2": 1.28
+        "1": 1.04,
+        "X": 0.82,
+        "2": 1.17
       },
       "weather": {
-        "temp_c": 9,
-        "rain_prob": 62,
-        "wind_kmh": 20,
+        "temp_c": 10,
+        "rain_prob": 65,
+        "wind_kmh": 18,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -1765,14 +1765,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 2.2,
-        "X": 3.65,
-        "2": 3.31
+        "X": 3.67,
+        "2": 3.3
       },
-      "overround_pct": 3.06,
+      "overround_pct": 3.01,
       "prob_sharp": {
         "1": 44.1,
-        "X": 26.6,
-        "2": 29.3
+        "X": 26.5,
+        "2": 29.4
       },
       "opening_prob": {
         "1": 38.8,
@@ -1781,23 +1781,23 @@
       },
       "delta_pp": {
         "1": 5.3,
-        "X": 0.1,
-        "2": -5.4
+        "X": 0.0,
+        "2": -5.3
       },
       "public_pct": {
-        "1": 39.7,
-        "X": 29.3,
-        "2": 31.0
+        "1": 40.3,
+        "X": 28.9,
+        "2": 30.7
       },
       "edge": {
-        "1": 1.11,
-        "X": 0.91,
-        "2": 0.95
+        "1": 1.09,
+        "X": 0.92,
+        "2": 0.96
       },
       "weather": {
-        "temp_c": 9,
-        "rain_prob": 62,
-        "wind_kmh": 20,
+        "temp_c": 10,
+        "rain_prob": 65,
+        "wind_kmh": 18,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -1991,14 +1991,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 3.98,
-        "X": 3.74,
-        "2": 1.95
+        "X": 3.75,
+        "2": 1.94
       },
-      "overround_pct": 3.15,
+      "overround_pct": 3.34,
       "prob_sharp": {
-        "1": 24.4,
-        "X": 25.9,
-        "2": 49.7
+        "1": 24.3,
+        "X": 25.8,
+        "2": 49.9
       },
       "opening_prob": {
         "1": 23.4,
@@ -2006,24 +2006,24 @@
         "2": 51.0
       },
       "delta_pp": {
-        "1": 1.0,
-        "X": 0.3,
-        "2": -1.3
+        "1": 0.9,
+        "X": 0.2,
+        "2": -1.1
       },
       "public_pct": {
-        "1": 15.2,
-        "X": 26.0,
-        "2": 58.8
+        "1": 15.5,
+        "X": 27.7,
+        "2": 56.8
       },
       "edge": {
-        "1": 1.61,
-        "X": 1.0,
-        "2": 0.85
+        "1": 1.57,
+        "X": 0.93,
+        "2": 0.88
       },
       "weather": {
-        "temp_c": 9,
-        "rain_prob": 62,
-        "wind_kmh": 20,
+        "temp_c": 10,
+        "rain_prob": 65,
+        "wind_kmh": 18,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -2211,15 +2211,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.34,
-        "X": 3.95,
-        "2": 2.85
+        "1": 2.33,
+        "X": 3.94,
+        "2": 2.87
       },
       "overround_pct": 3.14,
       "prob_sharp": {
-        "1": 41.4,
-        "X": 24.5,
-        "2": 34.0
+        "1": 41.6,
+        "X": 24.6,
+        "2": 33.8
       },
       "opening_prob": {
         "1": 41.1,
@@ -2227,24 +2227,24 @@
         "2": 34.3
       },
       "delta_pp": {
-        "1": 0.3,
-        "X": 0.0,
-        "2": -0.3
+        "1": 0.5,
+        "X": 0.1,
+        "2": -0.5
       },
       "public_pct": {
-        "1": 44.8,
-        "X": 26.3,
-        "2": 28.8
+        "1": 43.9,
+        "X": 27.4,
+        "2": 28.6
       },
       "edge": {
-        "1": 0.92,
-        "X": 0.93,
+        "1": 0.95,
+        "X": 0.9,
         "2": 1.18
       },
       "weather": {
-        "temp_c": 9,
-        "rain_prob": 62,
-        "wind_kmh": 20,
+        "temp_c": 10,
+        "rain_prob": 65,
+        "wind_kmh": 18,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -2432,15 +2432,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 6.08,
-        "X": 5.32,
-        "2": 1.47
+        "1": 6.16,
+        "X": 5.36,
+        "2": 1.46
       },
-      "overround_pct": 3.27,
+      "overround_pct": 3.38,
       "prob_sharp": {
-        "1": 15.9,
-        "X": 18.2,
-        "2": 65.9
+        "1": 15.7,
+        "X": 18.0,
+        "2": 66.3
       },
       "opening_prob": {
         "1": 16.6,
@@ -2448,19 +2448,19 @@
         "2": 64.7
       },
       "delta_pp": {
-        "1": -0.7,
-        "X": -0.6,
-        "2": 1.2
+        "1": -0.9,
+        "X": -0.8,
+        "2": 1.6
       },
       "public_pct": {
         "1": 6.4,
-        "X": 13.4,
-        "2": 80.2
+        "X": 13.8,
+        "2": 79.8
       },
       "edge": {
-        "1": 2.48,
-        "X": 1.36,
-        "2": 0.82
+        "1": 2.45,
+        "X": 1.3,
+        "2": 0.83
       },
       "weather": {
         "temp_c": 7,
@@ -2629,14 +2629,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.41,
-        "X": 5.73,
-        "2": 6.6
+        "X": 5.74,
+        "2": 6.56
       },
-      "overround_pct": 3.53,
+      "overround_pct": 3.59,
       "prob_sharp": {
         "1": 68.5,
-        "X": 16.9,
-        "2": 14.6
+        "X": 16.8,
+        "2": 14.7
       },
       "opening_prob": {
         "1": 69.1,
@@ -2645,23 +2645,23 @@
       },
       "delta_pp": {
         "1": -0.6,
-        "X": 0.3,
-        "2": 0.2
+        "X": 0.2,
+        "2": 0.3
       },
       "public_pct": {
-        "1": 61.7,
-        "X": 25.1,
-        "2": 13.2
+        "1": 60.3,
+        "X": 25.6,
+        "2": 14.1
       },
       "edge": {
-        "1": 1.11,
-        "X": 0.67,
-        "2": 1.11
+        "1": 1.14,
+        "X": 0.66,
+        "2": 1.04
       },
       "weather": {
         "temp_c": 6,
         "rain_prob": 0,
-        "wind_kmh": 0,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -2855,17 +2855,17 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 85.2,
-        "X": 11.8,
+        "1": 84.9,
+        "X": 12.1,
         "2": 3.0
       },
       "edge": {
         "1": 0.78,
-        "X": 1.42,
+        "X": 1.38,
         "2": 5.67
       },
       "weather": {
-        "temp_c": 2,
+        "temp_c": 3,
         "rain_prob": 0,
         "wind_kmh": 2,
         "flag": "Normal"
@@ -2893,7 +2893,7 @@
           "matches_14d": null,
           "stakes_label": "Şampiyonluk Yarışı",
           "stakes_score": 90,
-          "residual_vs_opp_style": 0.01,
+          "residual_vs_opp_style": 0.02,
           "goals_ou": {
             "mp": 13,
             "avg_total": 4.08,
@@ -2935,7 +2935,7 @@
           ]
         },
         "away": {
-          "rank": 10,
+          "rank": 11,
           "pts": 16,
           "form_all": "GGMGM",
           "form_venue": "MMGGM",
@@ -3051,25 +3051,25 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 82.1,
-        "X": 12.8,
+        "1": 81.4,
+        "X": 13.5,
         "2": 5.1
       },
       "edge": {
-        "1": 0.75,
-        "X": 1.42,
+        "1": 0.76,
+        "X": 1.35,
         "2": 3.96
       },
       "weather": {
-        "temp_c": -1,
+        "temp_c": 1,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 4,
+          "rank": 5,
           "pts": 29,
           "form_all": "GGMGG",
           "form_venue": "BGGGG",
@@ -3089,7 +3089,7 @@
           "matches_14d": null,
           "stakes_label": "Avrupa Potası",
           "stakes_score": 75,
-          "residual_vs_opp_style": 0.35,
+          "residual_vs_opp_style": 0.34,
           "goals_ou": {
             "mp": 13,
             "avg_total": 2.54,
@@ -3124,12 +3124,12 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Alex Valle",
+              "name": "Luis Milla",
               "status": "Kesin Yok",
               "detail": "Other"
             },
             {
-              "name": "Luis Milla",
+              "name": "Alex Valle",
               "status": "Kesin Yok",
               "detail": "Other"
             },
@@ -3215,15 +3215,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.45,
-        "X": 3.5,
-        "2": 2.97
+        "1": 2.55,
+        "X": 3.51,
+        "2": 2.88
       },
-      "overround_pct": 3.06,
+      "overround_pct": 2.43,
       "prob_sharp": {
-        "1": 39.6,
-        "X": 27.7,
-        "2": 32.7
+        "1": 38.3,
+        "X": 27.8,
+        "2": 33.9
       },
       "opening_prob": {
         "1": 42.0,
@@ -3231,16 +3231,16 @@
         "2": 31.3
       },
       "delta_pp": {
-        "1": -2.4,
-        "X": 1.0,
-        "2": 1.4
+        "1": -3.7,
+        "X": 1.1,
+        "2": 2.6
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 14,
-        "rain_prob": 27,
-        "wind_kmh": 19,
+        "rain_prob": 7,
+        "wind_kmh": 21,
         "flag": "Normal"
       },
       "tactical": {
@@ -3358,7 +3358,7 @@
       "weather": {
         "temp_c": 9,
         "rain_prob": 0,
-        "wind_kmh": 13,
+        "wind_kmh": 11,
         "flag": "Normal"
       },
       "tactical": {
@@ -3547,14 +3547,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.39,
-        "X": 5.49,
-        "2": 6.52
+        "X": 5.57,
+        "2": 6.47
       },
-      "overround_pct": 5.49,
+      "overround_pct": 5.35,
       "prob_sharp": {
-        "1": 68.2,
-        "X": 17.3,
-        "2": 14.5
+        "1": 68.3,
+        "X": 17.0,
+        "2": 14.7
       },
       "opening_prob": {
         "1": 76.5,
@@ -3562,36 +3562,36 @@
         "2": 9.0
       },
       "delta_pp": {
-        "1": -8.3,
-        "X": 2.7,
-        "2": 5.5
+        "1": -8.2,
+        "X": 2.4,
+        "2": 5.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 6,
-        "rain_prob": 8,
-        "wind_kmh": 8,
+        "rain_prob": 19,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
           "rank": 1,
-          "pts": 31,
-          "form_all": "GGGGG",
+          "pts": 32,
+          "form_all": "GGGGB",
           "form_venue": "GGGGG",
-          "npxg_pg": 3.06,
-          "npxga_pg": 1.58,
-          "luck_goals": -7.67,
+          "npxg_pg": 2.93,
+          "npxga_pg": 1.61,
+          "luck_goals": -8.09,
           "archetype": "Direkt & Fiziksel",
           "styles": {
-            "pres": 55.7,
-            "kontrol": 68.2,
-            "direkt": 64.7,
-            "gecis": 53.1,
-            "blok": 65.1,
-            "durantop": 95
+            "pres": 57.0,
+            "kontrol": 67.1,
+            "direkt": 65.0,
+            "gecis": 53.7,
+            "blok": 64.1,
+            "durantop": 90.3
           },
           "rest_days": null,
           "matches_14d": null,
@@ -3599,16 +3599,16 @@
           "stakes_score": 90,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.75,
-            "avg_gf": 2.42,
-            "avg_ga": 1.33,
-            "o15_pct": 83.3,
-            "o25_pct": 83.3,
+            "mp": 13,
+            "avg_total": 3.62,
+            "avg_gf": 2.31,
+            "avg_ga": 1.31,
+            "o15_pct": 84.6,
+            "o25_pct": 76.9,
             "o25_h_pct": 85.7,
-            "o25_a_pct": 80.0,
-            "o35_pct": 66.7,
-            "btts_pct": 58.3,
+            "o25_a_pct": 66.7,
+            "o35_pct": 61.5,
+            "btts_pct": 61.5,
             "o25_venue_pct": 85.7
           },
           "goal_rel_vs_opp_style": null,
@@ -3672,9 +3672,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
-        "rain_prob": 1,
-        "wind_kmh": 10,
+        "temp_c": 4,
+        "rain_prob": 0,
+        "wind_kmh": 7,
         "flag": "Normal"
       },
       "tactical": {
@@ -3823,14 +3823,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.21,
-        "X": 8.6,
-        "2": 10.32
+        "X": 8.67,
+        "2": 10.42
       },
-      "overround_pct": 3.96,
+      "overround_pct": 3.78,
       "prob_sharp": {
-        "1": 79.5,
-        "X": 11.2,
-        "2": 9.3
+        "1": 79.6,
+        "X": 11.1,
+        "2": 9.2
       },
       "opening_prob": {
         "1": 80.0,
@@ -3838,16 +3838,16 @@
         "2": 9.0
       },
       "delta_pp": {
-        "1": -0.5,
-        "X": 0.2,
-        "2": 0.3
+        "1": -0.4,
+        "X": 0.1,
+        "2": 0.2
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 1,
+        "temp_c": 4,
         "rain_prob": 0,
-        "wind_kmh": 7,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -4010,14 +4010,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 4.91,
-        "X": 4.18,
-        "2": 1.69
+        "X": 4.16,
+        "2": 1.7
       },
-      "overround_pct": 3.46,
+      "overround_pct": 3.23,
       "prob_sharp": {
         "1": 19.7,
-        "X": 23.1,
-        "2": 57.2
+        "X": 23.3,
+        "2": 57.0
       },
       "opening_prob": {
         "1": 22.1,
@@ -4026,8 +4026,8 @@
       },
       "delta_pp": {
         "1": -2.4,
-        "X": -1.0,
-        "2": 3.5
+        "X": -0.8,
+        "2": 3.3
       },
       "public_pct": null,
       "edge": null,
@@ -4245,7 +4245,7 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_prob": 0,
         "wind_kmh": 8,
         "flag": "Normal"
@@ -4405,15 +4405,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.0,
-        "X": 3.5,
-        "2": 4.04
+        "1": 2.02,
+        "X": 3.49,
+        "2": 4.0
       },
-      "overround_pct": 3.32,
+      "overround_pct": 3.16,
       "prob_sharp": {
-        "1": 48.4,
-        "X": 27.7,
-        "2": 24.0
+        "1": 48.0,
+        "X": 27.8,
+        "2": 24.2
       },
       "opening_prob": {
         "1": 49.9,
@@ -4421,9 +4421,9 @@
         "2": 22.9
       },
       "delta_pp": {
-        "1": -1.5,
-        "X": 0.5,
-        "2": 1.1
+        "1": -1.9,
+        "X": 0.6,
+        "2": 1.3
       },
       "public_pct": null,
       "edge": null,
@@ -4508,46 +4508,46 @@
           ]
         },
         "away": {
-          "rank": 12,
-          "pts": 15,
-          "form_all": "MMGBG",
+          "rank": 11,
+          "pts": 16,
+          "form_all": "MGBGB",
           "form_venue": "MBMGG",
           "npxg_pg": 1.53,
-          "npxga_pg": 2.08,
-          "luck_goals": -5.89,
+          "npxga_pg": 2.03,
+          "luck_goals": -7.38,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 65.0,
-            "kontrol": 47.6,
-            "direkt": 71.4,
-            "gecis": 65.9,
-            "blok": 40.4,
-            "durantop": 40.0
+            "pres": 64.1,
+            "kontrol": 48.1,
+            "direkt": 70.8,
+            "gecis": 65.3,
+            "blok": 41.3,
+            "durantop": 41.0
           },
           "rest_days": null,
           "matches_14d": null,
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "residual_vs_opp_style": -0.34,
+          "stakes_label": "Orta Sıra",
+          "stakes_score": 52,
+          "residual_vs_opp_style": -0.36,
           "goals_ou": {
-            "mp": 13,
-            "avg_total": 2.15,
-            "avg_gf": 1.08,
-            "avg_ga": 1.08,
-            "o15_pct": 69.2,
-            "o25_pct": 46.2,
-            "o25_h_pct": 50.0,
+            "mp": 14,
+            "avg_total": 2.0,
+            "avg_gf": 1.0,
+            "avg_ga": 1.0,
+            "o15_pct": 64.3,
+            "o25_pct": 42.9,
+            "o25_h_pct": 42.9,
             "o25_a_pct": 42.9,
-            "o35_pct": 7.7,
-            "btts_pct": 53.8,
+            "o35_pct": 7.1,
+            "btts_pct": 50.0,
             "o25_venue_pct": 42.9
           },
           "goal_rel_vs_opp_style": {
-            "n": 7,
-            "avg_g": 2.43,
-            "delta_g": 0.28,
-            "o25_pct": 57.1,
-            "z": 0.67,
+            "n": 8,
+            "avg_g": 2.12,
+            "delta_g": 0.12,
+            "o25_pct": 50.0,
+            "z": 0.28,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -4638,14 +4638,14 @@
       "weather": {
         "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": null,
         "away": {
-          "rank": 15,
+          "rank": 16,
           "pts": 8,
           "form_all": "BMMMM",
           "form_venue": "GMMBM",
@@ -4740,7 +4740,7 @@
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 30,
+        "rain_prob": 27,
         "wind_kmh": 22,
         "flag": "Normal"
       },
@@ -4785,9 +4785,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
-        "rain_prob": 0,
-        "wind_kmh": 6,
+        "temp_c": 7,
+        "rain_prob": 2,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -4990,15 +4990,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.53,
-        "X": 4.4,
-        "2": 5.86
+        "1": 1.5,
+        "X": 4.34,
+        "2": 6.44
       },
-      "overround_pct": 5.15,
+      "overround_pct": 5.24,
       "prob_sharp": {
-        "1": 62.2,
-        "X": 21.6,
-        "2": 16.2
+        "1": 63.3,
+        "X": 21.9,
+        "2": 14.8
       },
       "opening_prob": {
         "1": 62.1,
@@ -5006,16 +5006,16 @@
         "2": 16.2
       },
       "delta_pp": {
-        "1": 0.1,
-        "X": -0.1,
-        "2": 0.0
+        "1": 1.2,
+        "X": 0.2,
+        "2": -1.4
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 7,
-        "rain_prob": 32,
-        "wind_kmh": 21,
+        "rain_prob": 29,
+        "wind_kmh": 20,
         "flag": "Normal"
       },
       "tactical": {
@@ -5093,15 +5093,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.35,
-        "X": 3.8,
-        "2": 2.93
+        "1": 2.3,
+        "X": 3.79,
+        "2": 3.01
       },
-      "overround_pct": 3.0,
+      "overround_pct": 3.09,
       "prob_sharp": {
-        "1": 41.3,
-        "X": 25.5,
-        "2": 33.1
+        "1": 42.2,
+        "X": 25.6,
+        "2": 32.2
       },
       "opening_prob": {
         "1": 41.2,
@@ -5109,16 +5109,16 @@
         "2": 33.2
       },
       "delta_pp": {
-        "1": 0.1,
-        "X": -0.2,
-        "2": -0.1
+        "1": 1.0,
+        "X": -0.1,
+        "2": -1.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": null,
@@ -5139,15 +5139,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 7.91,
-        "X": 4.73,
-        "2": 1.43
+        "1": 7.89,
+        "X": 4.69,
+        "2": 1.44
       },
-      "overround_pct": 3.71,
+      "overround_pct": 3.44,
       "prob_sharp": {
-        "1": 12.2,
-        "X": 20.4,
-        "2": 67.4
+        "1": 12.3,
+        "X": 20.6,
+        "2": 67.1
       },
       "opening_prob": {
         "1": 13.4,
@@ -5155,16 +5155,16 @@
         "2": 65.3
       },
       "delta_pp": {
-        "1": -1.2,
-        "X": -0.9,
-        "2": 2.1
+        "1": -1.1,
+        "X": -0.7,
+        "2": 1.8
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 1,
         "rain_prob": 0,
-        "wind_kmh": 2,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -5227,7 +5227,7 @@
           ]
         },
         "away": {
-          "rank": 4,
+          "rank": 5,
           "pts": 29,
           "form_all": "GGMGG",
           "form_venue": "GMGGM",
@@ -5247,7 +5247,7 @@
           "matches_14d": null,
           "stakes_label": "Avrupa Potası",
           "stakes_score": 75,
-          "residual_vs_opp_style": 0.35,
+          "residual_vs_opp_style": 0.34,
           "goals_ou": {
             "mp": 13,
             "avg_total": 2.54,
@@ -5282,12 +5282,12 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Alex Valle",
+              "name": "Luis Milla",
               "status": "Kesin Yok",
               "detail": "Other"
             },
             {
-              "name": "Luis Milla",
+              "name": "Alex Valle",
               "status": "Kesin Yok",
               "detail": "Other"
             },
@@ -5350,9 +5350,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 1,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -5563,9 +5563,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 1,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -5740,9 +5740,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 1,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -5835,15 +5835,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.5,
-        "X": 3.46,
-        "2": 2.94
+        "1": 2.49,
+        "X": 3.44,
+        "2": 2.95
       },
-      "overround_pct": 2.92,
+      "overround_pct": 3.13,
       "prob_sharp": {
         "1": 38.9,
-        "X": 28.1,
-        "2": 33.1
+        "X": 28.2,
+        "2": 32.9
       },
       "opening_prob": {
         "1": 37.9,
@@ -5852,15 +5852,15 @@
       },
       "delta_pp": {
         "1": 1.0,
-        "X": 0.9,
-        "2": -1.8
+        "X": 1.0,
+        "2": -2.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 1,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -6048,15 +6048,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.85,
-        "X": 4.27,
-        "2": 3.9
+        "1": 1.83,
+        "X": 4.32,
+        "2": 3.92
       },
-      "overround_pct": 3.11,
+      "overround_pct": 3.3,
       "prob_sharp": {
-        "1": 52.4,
-        "X": 22.7,
-        "2": 24.9
+        "1": 52.9,
+        "X": 22.4,
+        "2": 24.7
       },
       "opening_prob": {
         "1": 44.4,
@@ -6064,16 +6064,16 @@
         "2": 30.5
       },
       "delta_pp": {
-        "1": 8.0,
-        "X": -2.5,
-        "2": -5.6
+        "1": 8.5,
+        "X": -2.8,
+        "2": -5.8
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 1,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -6271,7 +6271,7 @@
       "weather": {
         "temp_c": 8,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -6484,7 +6484,7 @@
       "weather": {
         "temp_c": 8,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -6668,7 +6668,7 @@
       "weather": {
         "temp_c": 8,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -6870,7 +6870,7 @@
       "weather": {
         "temp_c": 8,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -6967,8 +6967,8 @@
       "edge": null,
       "weather": {
         "temp_c": 12,
-        "rain_prob": 2,
-        "wind_kmh": 7,
+        "rain_prob": 0,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -7041,7 +7041,7 @@
           ]
         },
         "away": {
-          "rank": 17,
+          "rank": 18,
           "pts": 12,
           "form_all": "MMBBM",
           "form_venue": "BMBMB",
@@ -7061,7 +7061,7 @@
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": -0.54,
+          "residual_vs_opp_style": -0.55,
           "goals_ou": {
             "mp": 14,
             "avg_total": 3.07,
@@ -7154,9 +7154,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 3,
         "rain_prob": 0,
-        "wind_kmh": 8,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -7369,7 +7369,7 @@
       "weather": {
         "temp_c": 15,
         "rain_prob": 0,
-        "wind_kmh": 10,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -7395,7 +7395,7 @@
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": -0.53,
+          "residual_vs_opp_style": null,
           "goals_ou": {
             "mp": 12,
             "avg_total": 2.75,
@@ -7409,15 +7409,7 @@
             "btts_pct": 41.7,
             "o25_venue_pct": 50.0
           },
-          "goal_rel_vs_opp_style": {
-            "n": 3,
-            "avg_g": 3.33,
-            "delta_g": 0.58,
-            "o25_pct": 66.7,
-            "z": 0.65,
-            "significant": false,
-            "label": "Anlamlı sapma yok"
-          },
+          "goal_rel_vs_opp_style": null,
           "injuries": [
             {
               "name": "Name",
@@ -7438,45 +7430,45 @@
         },
         "away": {
           "rank": 2,
-          "pts": 28,
-          "form_all": "MGGGG",
+          "pts": 31,
+          "form_all": "GGGGG",
           "form_venue": "GGMGG",
-          "npxg_pg": 2.62,
-          "npxga_pg": 1.15,
-          "luck_goals": 1.19,
-          "archetype": "Direkt & Fiziksel",
+          "npxg_pg": 2.69,
+          "npxga_pg": 1.1,
+          "luck_goals": 1.75,
+          "archetype": "Dengeli Hibrit",
           "styles": {
-            "pres": 61.1,
-            "kontrol": 72.8,
-            "direkt": 60.2,
-            "gecis": 47.8,
-            "blok": 72.0,
+            "pres": 60.5,
+            "kontrol": 73.8,
+            "direkt": 59.7,
+            "gecis": 46.9,
+            "blok": 72.6,
             "durantop": 95
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Şampiyonluk Yarışı",
           "stakes_score": 90,
-          "residual_vs_opp_style": 0.23,
+          "residual_vs_opp_style": 0.26,
           "goals_ou": {
-            "mp": 11,
-            "avg_total": 3.64,
-            "avg_gf": 2.73,
-            "avg_ga": 0.91,
-            "o15_pct": 90.9,
-            "o25_pct": 81.8,
-            "o25_h_pct": 60.0,
+            "mp": 12,
+            "avg_total": 3.67,
+            "avg_gf": 2.83,
+            "avg_ga": 0.83,
+            "o15_pct": 91.7,
+            "o25_pct": 83.3,
+            "o25_h_pct": 66.7,
             "o25_a_pct": 100.0,
-            "o35_pct": 54.5,
-            "btts_pct": 54.5,
+            "o35_pct": 58.3,
+            "btts_pct": 50.0,
             "o25_venue_pct": 100.0
           },
           "goal_rel_vs_opp_style": {
-            "n": 7,
-            "avg_g": 3.86,
-            "delta_g": 0.22,
-            "o25_pct": 85.7,
-            "z": 0.39,
+            "n": 8,
+            "avg_g": 3.88,
+            "delta_g": 0.21,
+            "o25_pct": 87.5,
+            "z": 0.41,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -7527,15 +7519,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.63,
-        "X": 4.28,
-        "2": 1.85
+        "1": 3.45,
+        "X": 4.31,
+        "2": 1.9
       },
-      "overround_pct": 4.97,
+      "overround_pct": 4.82,
       "prob_sharp": {
-        "1": 26.2,
-        "X": 22.3,
-        "2": 51.5
+        "1": 27.7,
+        "X": 22.1,
+        "2": 50.2
       },
       "opening_prob": {
         "1": 25.7,
@@ -7543,16 +7535,16 @@
         "2": 49.9
       },
       "delta_pp": {
-        "1": 0.5,
-        "X": -2.1,
-        "2": 1.6
+        "1": 2.0,
+        "X": -2.3,
+        "2": 0.3
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 5,
-        "rain_prob": 23,
-        "wind_kmh": 17,
+        "rain_prob": 19,
+        "wind_kmh": 14,
         "flag": "Normal"
       },
       "tactical": {
@@ -7625,15 +7617,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.54,
-        "X": 4.39,
-        "2": 6.29
+        "1": 1.55,
+        "X": 4.32,
+        "2": 6.28
       },
-      "overround_pct": 3.61,
+      "overround_pct": 3.59,
       "prob_sharp": {
-        "1": 62.7,
-        "X": 22.0,
-        "2": 15.3
+        "1": 62.3,
+        "X": 22.3,
+        "2": 15.4
       },
       "opening_prob": {
         "1": 61.4,
@@ -7641,16 +7633,16 @@
         "2": 16.0
       },
       "delta_pp": {
-        "1": 1.3,
-        "X": -0.6,
-        "2": -0.7
+        "1": 0.9,
+        "X": -0.3,
+        "2": -0.6
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
+        "temp_c": 2,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 7,
         "flag": "Normal"
       },
       "tactical": {
@@ -7823,15 +7815,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 5.26,
-        "X": 5.51,
+        "1": 5.24,
+        "X": 5.49,
         "2": 1.51
       },
-      "overround_pct": 3.39,
+      "overround_pct": 3.52,
       "prob_sharp": {
         "1": 18.4,
         "X": 17.6,
-        "2": 64.1
+        "2": 64.0
       },
       "opening_prob": {
         "1": 16.8,
@@ -7841,7 +7833,7 @@
       "delta_pp": {
         "1": 1.6,
         "X": 0.2,
-        "2": -1.7
+        "2": -1.8
       },
       "public_pct": null,
       "edge": null,
@@ -8020,8 +8012,8 @@
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 0,
-        "wind_kmh": 6,
+        "rain_prob": 2,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -8209,15 +8201,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.8,
-        "X": 4.42,
+        "1": 1.79,
+        "X": 4.44,
         "2": 3.99
       },
-      "overround_pct": 3.24,
+      "overround_pct": 3.45,
       "prob_sharp": {
-        "1": 53.8,
-        "X": 21.9,
-        "2": 24.3
+        "1": 54.0,
+        "X": 21.8,
+        "2": 24.2
       },
       "opening_prob": {
         "1": 55.2,
@@ -8225,16 +8217,16 @@
         "2": 23.2
       },
       "delta_pp": {
-        "1": -1.4,
-        "X": 0.3,
-        "2": 1.1
+        "1": -1.2,
+        "X": 0.2,
+        "2": 1.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 11,
-        "rain_prob": 3,
-        "wind_kmh": 6,
+        "rain_prob": 0,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -8408,14 +8400,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 2.14,
-        "X": 4.03,
-        "2": 3.17
+        "X": 4.0,
+        "2": 3.18
       },
-      "overround_pct": 3.09,
+      "overround_pct": 3.18,
       "prob_sharp": {
         "1": 45.3,
-        "X": 24.1,
-        "2": 30.6
+        "X": 24.2,
+        "2": 30.5
       },
       "opening_prob": {
         "1": 44.9,
@@ -8424,15 +8416,15 @@
       },
       "delta_pp": {
         "1": 0.4,
-        "X": -0.5,
-        "2": 0.2
+        "X": -0.4,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 0,
+        "temp_c": -1,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -8628,9 +8620,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 1,
+        "temp_c": 2,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -8838,7 +8830,7 @@
       "weather": {
         "temp_c": 13,
         "rain_prob": 0,
-        "wind_kmh": 7,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -8894,14 +8886,14 @@
               "detail": "Info"
             },
             {
-              "name": "Emanuel Moreira",
-              "status": "Kesin Yok",
-              "detail": "Yellow cards"
-            },
-            {
               "name": "Pedro Pacheco",
               "status": "Kesin Yok",
               "detail": "Red card (direct)"
+            },
+            {
+              "name": "Emanuel Moreira",
+              "status": "Kesin Yok",
+              "detail": "Yellow cards"
             },
             {
               "name": "Matheus Nunes",
@@ -8941,7 +8933,7 @@
           "matches_14d": null,
           "stakes_label": "Şampiyonluk Yarışı",
           "stakes_score": 90,
-          "residual_vs_opp_style": 0.97,
+          "residual_vs_opp_style": 0.81,
           "goals_ou": {
             "mp": 12,
             "avg_total": 2.83,
@@ -8956,13 +8948,13 @@
             "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": {
-            "n": 3,
-            "avg_g": 2.33,
-            "delta_g": -0.5,
-            "o25_pct": 33.3,
-            "z": -0.81,
+            "n": 2,
+            "avg_g": 1.5,
+            "delta_g": -1.33,
+            "o25_pct": 0.0,
+            "z": -1.76,
             "significant": false,
-            "label": "Anlamlı sapma yok"
+            "label": "Yetersiz örneklem"
           },
           "injuries": [
             {
@@ -9045,8 +9037,8 @@
       "edge": null,
       "weather": {
         "temp_c": 1,
-        "rain_prob": 1,
-        "wind_kmh": 6,
+        "rain_prob": 0,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -9228,7 +9220,7 @@
       "weather": {
         "temp_c": -1,
         "rain_prob": 0,
-        "wind_kmh": 4,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -9313,36 +9305,36 @@
         "away": {
           "rank": 15,
           "pts": 10,
-          "form_all": "MMMBM",
+          "form_all": "MMBMM",
           "form_venue": "MGMBM",
-          "npxg_pg": 1.81,
-          "npxga_pg": 2.26,
-          "luck_goals": -9.75,
+          "npxg_pg": 1.92,
+          "npxga_pg": 2.2,
+          "luck_goals": -11.93,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 57.3,
-            "kontrol": 47.7,
-            "direkt": 77.0,
-            "gecis": 70.5,
-            "blok": 47.1,
-            "durantop": 58.9
+            "pres": 58.0,
+            "kontrol": 49.9,
+            "direkt": 76.1,
+            "gecis": 68.9,
+            "blok": 49.7,
+            "durantop": 64.6
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": -0.58,
+          "residual_vs_opp_style": -0.55,
           "goals_ou": {
-            "mp": 12,
+            "mp": 13,
             "avg_total": 3.08,
             "avg_gf": 1.0,
             "avg_ga": 2.08,
-            "o15_pct": 91.7,
-            "o25_pct": 66.7,
-            "o25_h_pct": 80.0,
+            "o15_pct": 92.3,
+            "o25_pct": 69.2,
+            "o25_h_pct": 83.3,
             "o25_a_pct": 57.1,
-            "o35_pct": 25.0,
-            "btts_pct": 41.7,
+            "o35_pct": 23.1,
+            "btts_pct": 46.2,
             "o25_venue_pct": 57.1
           },
           "goal_rel_vs_opp_style": {
@@ -9350,7 +9342,7 @@
             "avg_g": 3.6,
             "delta_g": 0.52,
             "o25_pct": 80.0,
-            "z": 0.88,
+            "z": 0.92,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -9359,6 +9351,11 @@
               "name": "Name",
               "status": "Kesin Yok",
               "detail": "Info"
+            },
+            {
+              "name": "Amar Fatah",
+              "status": "Kesin Yok",
+              "detail": "Other"
             },
             {
               "name": "Mohamed Kaba",
@@ -9406,15 +9403,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.27,
-        "X": 6.41,
-        "2": 10.65
+        "1": 1.28,
+        "X": 6.28,
+        "2": 10.32
       },
-      "overround_pct": 3.73,
+      "overround_pct": 3.74,
       "prob_sharp": {
-        "1": 75.9,
-        "X": 15.0,
-        "2": 9.1
+        "1": 75.3,
+        "X": 15.3,
+        "2": 9.3
       },
       "opening_prob": {
         "1": 73.3,
@@ -9422,16 +9419,16 @@
         "2": 10.4
       },
       "delta_pp": {
-        "1": 2.6,
-        "X": -1.2,
-        "2": -1.3
+        "1": 2.0,
+        "X": -0.9,
+        "2": -1.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
+        "temp_c": 2,
         "rain_prob": 0,
-        "wind_kmh": 3,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -9599,15 +9596,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.36,
-        "X": 5.5,
-        "2": 8.27
+        "1": 1.34,
+        "X": 5.76,
+        "2": 8.72
       },
-      "overround_pct": 3.8,
+      "overround_pct": 3.46,
       "prob_sharp": {
-        "1": 70.8,
-        "X": 17.5,
-        "2": 11.6
+        "1": 72.1,
+        "X": 16.8,
+        "2": 11.1
       },
       "opening_prob": {
         "1": 66.8,
@@ -9615,16 +9612,16 @@
         "2": 14.0
       },
       "delta_pp": {
-        "1": 4.0,
-        "X": -1.7,
-        "2": -2.4
+        "1": 5.3,
+        "X": -2.4,
+        "2": -2.9
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
+        "temp_c": 2,
         "rain_prob": 0,
-        "wind_kmh": 3,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -9797,15 +9794,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.47,
-        "X": 4.8,
-        "2": 6.76
+        "1": 1.49,
+        "X": 4.75,
+        "2": 6.51
       },
-      "overround_pct": 3.65,
+      "overround_pct": 3.53,
       "prob_sharp": {
-        "1": 65.6,
-        "X": 20.1,
-        "2": 14.3
+        "1": 64.8,
+        "X": 20.3,
+        "2": 14.8
       },
       "opening_prob": {
         "1": 65.8,
@@ -9813,16 +9810,16 @@
         "2": 14.2
       },
       "delta_pp": {
-        "1": -0.2,
-        "X": 0.1,
-        "2": 0.1
+        "1": -1.0,
+        "X": 0.3,
+        "2": 0.6
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
+        "temp_c": 2,
         "rain_prob": 0,
-        "wind_kmh": 3,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -9974,9 +9971,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
+        "temp_c": 2,
         "rain_prob": 0,
-        "wind_kmh": 3,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -10167,9 +10164,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 7,
-        "rain_prob": 6,
-        "wind_kmh": 6,
+        "temp_c": 8,
+        "rain_prob": 7,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -10358,14 +10355,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.12,
-        "X": 11.25,
-        "2": 16.29
+        "X": 11.12,
+        "2": 16.06
       },
-      "overround_pct": 4.31,
+      "overround_pct": 4.51,
       "prob_sharp": {
-        "1": 85.6,
-        "X": 8.5,
-        "2": 5.9
+        "1": 85.4,
+        "X": 8.6,
+        "2": 6.0
       },
       "opening_prob": {
         "1": 85.9,
@@ -10373,16 +10370,16 @@
         "2": 5.7
       },
       "delta_pp": {
-        "1": -0.3,
-        "X": 0.1,
-        "2": 0.2
+        "1": -0.5,
+        "X": 0.2,
+        "2": 0.3
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
-        "rain_prob": 3,
-        "wind_kmh": 8,
+        "temp_c": 9,
+        "rain_prob": 0,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -10484,8 +10481,8 @@
       "edge": null,
       "weather": {
         "temp_c": 1,
-        "rain_prob": 1,
-        "wind_kmh": 6,
+        "rain_prob": 0,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -10656,54 +10653,54 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 12,
+        "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 7,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
           "rank": 8,
-          "pts": 17,
-          "form_all": "MMMGG",
+          "pts": 18,
+          "form_all": "MMGGB",
           "form_venue": "GGMMG",
-          "npxg_pg": 1.86,
-          "npxga_pg": 1.13,
-          "luck_goals": -7.48,
+          "npxg_pg": 1.9,
+          "npxga_pg": 1.17,
+          "luck_goals": -8.85,
           "archetype": "Yüksek Pres & Set",
           "styles": {
             "pres": 70.0,
-            "kontrol": 67.4,
-            "direkt": 59.1,
-            "gecis": 48.8,
-            "blok": 64.9,
-            "durantop": 65.5
+            "kontrol": 68.0,
+            "direkt": 57.8,
+            "gecis": 47.5,
+            "blok": 66.3,
+            "durantop": 73.3
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": -0.19,
+          "residual_vs_opp_style": -0.06,
           "goals_ou": {
-            "mp": 11,
-            "avg_total": 2.18,
-            "avg_gf": 1.18,
+            "mp": 12,
+            "avg_total": 2.17,
+            "avg_gf": 1.17,
             "avg_ga": 1.0,
-            "o15_pct": 54.5,
-            "o25_pct": 54.5,
+            "o15_pct": 58.3,
+            "o25_pct": 50.0,
             "o25_h_pct": 60.0,
-            "o25_a_pct": 50.0,
-            "o35_pct": 18.2,
-            "btts_pct": 45.5,
+            "o25_a_pct": 42.9,
+            "o35_pct": 16.7,
+            "btts_pct": 50.0,
             "o25_venue_pct": 60.0
           },
           "goal_rel_vs_opp_style": {
-            "n": 6,
-            "avg_g": 2.17,
-            "delta_g": -0.01,
+            "n": 8,
+            "avg_g": 2.25,
+            "delta_g": 0.08,
             "o25_pct": 50.0,
-            "z": -0.02,
+            "z": 0.18,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -10712,6 +10709,11 @@
               "name": "Name",
               "status": "Kesin Yok",
               "detail": "Info"
+            },
+            {
+              "name": "Diogo Travassos",
+              "status": "Kesin Yok",
+              "detail": "2nd yellow (Red)"
             },
             {
               "name": "Carvalho",
@@ -10816,15 +10818,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.64,
-        "X": 3.02,
-        "2": 2.97
+        "1": 2.68,
+        "X": 3.07,
+        "2": 2.88
       },
-      "overround_pct": 4.66,
+      "overround_pct": 4.61,
       "prob_sharp": {
-        "1": 36.2,
-        "X": 31.6,
-        "2": 32.2
+        "1": 35.7,
+        "X": 31.1,
+        "2": 33.2
       },
       "opening_prob": {
         "1": 39.4,
@@ -10832,9 +10834,9 @@
         "2": 31.8
       },
       "delta_pp": {
-        "1": -3.2,
-        "X": 2.8,
-        "2": 0.4
+        "1": -3.7,
+        "X": 2.3,
+        "2": 1.4
       },
       "public_pct": null,
       "edge": null,
@@ -10942,9 +10944,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 1,
-        "rain_prob": 10,
-        "wind_kmh": 3,
+        "temp_c": 3,
+        "rain_prob": 4,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -11118,7 +11120,7 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 10,
+          "rank": 11,
           "pts": 16,
           "form_all": "GGMGM",
           "form_venue": "BGGGM",
@@ -11311,46 +11313,46 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 4,
-          "pts": 25,
-          "form_all": "MGBGG",
-          "form_venue": "GGGGG",
-          "npxg_pg": 2.63,
-          "npxga_pg": 1.55,
-          "luck_goals": -4.52,
+          "rank": 3,
+          "pts": 26,
+          "form_all": "GBGGB",
+          "form_venue": "GGGGB",
+          "npxg_pg": 2.58,
+          "npxga_pg": 1.54,
+          "luck_goals": -5.48,
           "archetype": "Yüksek Pres & Set",
           "styles": {
-            "pres": 66.4,
-            "kontrol": 67.5,
-            "direkt": 67.2,
-            "gecis": 55.4,
-            "blok": 64.5,
-            "durantop": 82.2
+            "pres": 67.3,
+            "kontrol": 66.6,
+            "direkt": 67.9,
+            "gecis": 56.2,
+            "blok": 64.2,
+            "durantop": 79.0
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Avrupa Potası",
           "stakes_score": 75,
-          "residual_vs_opp_style": 0.31,
+          "residual_vs_opp_style": 0.36,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.42,
-            "avg_gf": 2.25,
-            "avg_ga": 1.17,
-            "o15_pct": 83.3,
-            "o25_pct": 66.7,
-            "o25_h_pct": 66.7,
+            "mp": 13,
+            "avg_total": 3.31,
+            "avg_gf": 2.15,
+            "avg_ga": 1.15,
+            "o15_pct": 84.6,
+            "o25_pct": 61.5,
+            "o25_h_pct": 57.1,
             "o25_a_pct": 66.7,
-            "o35_pct": 33.3,
-            "btts_pct": 50.0,
-            "o25_venue_pct": 66.7
+            "o35_pct": 30.8,
+            "btts_pct": 53.8,
+            "o25_venue_pct": 57.1
           },
           "goal_rel_vs_opp_style": {
             "n": 8,
             "avg_g": 3.62,
-            "delta_g": 0.2,
+            "delta_g": 0.31,
             "o25_pct": 75.0,
-            "z": 0.29,
+            "z": 0.45,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -11646,15 +11648,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.09,
-        "X": 3.69,
-        "2": 3.54
+        "1": 2.07,
+        "X": 3.68,
+        "2": 3.62
       },
-      "overround_pct": 3.2,
+      "overround_pct": 3.11,
       "prob_sharp": {
-        "1": 46.4,
-        "X": 26.3,
-        "2": 27.4
+        "1": 46.9,
+        "X": 26.4,
+        "2": 26.8
       },
       "opening_prob": {
         "1": 46.1,
@@ -11662,9 +11664,9 @@
         "2": 27.8
       },
       "delta_pp": {
-        "1": 0.3,
-        "X": 0.2,
-        "2": -0.4
+        "1": 0.8,
+        "X": 0.3,
+        "2": -1.0
       },
       "public_pct": null,
       "edge": null,
@@ -11677,7 +11679,7 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 11,
+          "rank": 12,
           "pts": 16,
           "form_all": "MMBGB",
           "form_venue": "MBGBG",
@@ -11862,9 +11864,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
-        "rain_prob": 9,
-        "wind_kmh": 4,
+        "temp_c": 4,
+        "rain_prob": 4,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -12075,9 +12077,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
-        "rain_prob": 9,
-        "wind_kmh": 4,
+        "temp_c": 4,
+        "rain_prob": 4,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -12162,9 +12164,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 4,
-        "rain_prob": 2,
-        "wind_kmh": 3,
+        "temp_c": 7,
+        "rain_prob": 3,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -12332,14 +12334,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.86,
-        "X": 3.71,
+        "1": 1.87,
+        "X": 3.69,
         "2": 4.11
       },
-      "overround_pct": 5.05,
+      "overround_pct": 4.91,
       "prob_sharp": {
-        "1": 51.2,
-        "X": 25.7,
+        "1": 51.0,
+        "X": 25.8,
         "2": 23.2
       },
       "opening_prob": {
@@ -12348,16 +12350,16 @@
         "2": 24.4
       },
       "delta_pp": {
-        "1": 1.8,
-        "X": -0.5,
+        "1": 1.6,
+        "X": -0.4,
         "2": -1.2
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 4,
-        "rain_prob": 2,
-        "wind_kmh": 3,
+        "temp_c": 7,
+        "rain_prob": 3,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -12646,46 +12648,46 @@
           ]
         },
         "away": {
-          "rank": 12,
-          "pts": 15,
-          "form_all": "BBMGB",
-          "form_venue": "MMMBG",
-          "npxg_pg": 2.24,
-          "npxga_pg": 2.52,
-          "luck_goals": -5.94,
+          "rank": 10,
+          "pts": 18,
+          "form_all": "BMGBG",
+          "form_venue": "MMBGG",
+          "npxg_pg": 2.18,
+          "npxga_pg": 2.57,
+          "luck_goals": -5.4,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 39.7,
-            "kontrol": 46.4,
-            "direkt": 81.5,
-            "gecis": 74.6,
-            "blok": 43.2,
-            "durantop": 54.4
+            "pres": 39.4,
+            "kontrol": 45.3,
+            "direkt": 82.4,
+            "gecis": 75.8,
+            "blok": 41.6,
+            "durantop": 52.3
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.03,
+          "residual_vs_opp_style": -0.07,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.75,
-            "avg_gf": 1.75,
-            "avg_ga": 2.0,
-            "o15_pct": 83.3,
-            "o25_pct": 75.0,
+            "mp": 13,
+            "avg_total": 3.69,
+            "avg_gf": 1.77,
+            "avg_ga": 1.92,
+            "o15_pct": 84.6,
+            "o25_pct": 76.9,
             "o25_h_pct": 85.7,
-            "o25_a_pct": 60.0,
-            "o35_pct": 41.7,
-            "btts_pct": 66.7,
-            "o25_venue_pct": 60.0
+            "o25_a_pct": 66.7,
+            "o35_pct": 38.5,
+            "btts_pct": 69.2,
+            "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": {
             "n": 6,
             "avg_g": 4.33,
-            "delta_g": 0.58,
+            "delta_g": 0.64,
             "o25_pct": 66.7,
-            "z": 0.64,
+            "z": 0.74,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -12741,15 +12743,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.03,
-        "X": 3.75,
-        "2": 1.93
+        "1": 4.04,
+        "X": 3.72,
+        "2": 1.94
       },
-      "overround_pct": 3.29,
+      "overround_pct": 3.18,
       "prob_sharp": {
         "1": 24.0,
-        "X": 25.8,
-        "2": 50.2
+        "X": 26.1,
+        "2": 50.0
       },
       "opening_prob": {
         "1": 23.4,
@@ -12758,8 +12760,8 @@
       },
       "delta_pp": {
         "1": 0.6,
-        "X": 0.1,
-        "2": -0.7
+        "X": 0.4,
+        "2": -0.9
       },
       "public_pct": null,
       "edge": null,
@@ -12934,15 +12936,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 5.04,
-        "X": 4.39,
-        "2": 1.65
+        "1": 5.05,
+        "X": 4.4,
+        "2": 1.64
       },
-      "overround_pct": 3.23,
+      "overround_pct": 3.5,
       "prob_sharp": {
-        "1": 19.2,
-        "X": 22.1,
-        "2": 58.7
+        "1": 19.1,
+        "X": 22.0,
+        "2": 58.9
       },
       "opening_prob": {
         "1": 20.4,
@@ -12950,16 +12952,16 @@
         "2": 56.6
       },
       "delta_pp": {
-        "1": -1.2,
-        "X": -0.8,
-        "2": 2.1
+        "1": -1.3,
+        "X": -0.9,
+        "2": 2.3
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 0,
-        "rain_prob": 5,
-        "wind_kmh": 4,
+        "rain_prob": 7,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -13350,15 +13352,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.67,
-        "X": 3.3,
-        "2": 2.71
+        "1": 2.65,
+        "X": 3.37,
+        "2": 2.69
       },
-      "overround_pct": 4.66,
+      "overround_pct": 4.58,
       "prob_sharp": {
-        "1": 35.8,
-        "X": 29.0,
-        "2": 35.3
+        "1": 36.1,
+        "X": 28.4,
+        "2": 35.5
       },
       "opening_prob": {
         "1": 40.3,
@@ -13366,9 +13368,9 @@
         "2": 30.2
       },
       "delta_pp": {
-        "1": -4.5,
-        "X": -0.5,
-        "2": 5.1
+        "1": -4.2,
+        "X": -1.1,
+        "2": 5.3
       },
       "public_pct": null,
       "edge": null,
@@ -13401,7 +13403,7 @@
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": 0.0,
+          "residual_vs_opp_style": null,
           "goals_ou": {
             "mp": 12,
             "avg_total": 3.42,
@@ -13416,13 +13418,13 @@
             "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": {
-            "n": 3,
-            "avg_g": 4.33,
-            "delta_g": 0.91,
+            "n": 1,
+            "avg_g": 4.0,
+            "delta_g": 0.58,
             "o25_pct": 100.0,
-            "z": 1.09,
+            "z": 0.0,
             "significant": false,
-            "label": "Anlamlı sapma yok"
+            "label": "Yetersiz örneklem"
           },
           "injuries": [
             {
@@ -13463,7 +13465,7 @@
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.15,
+          "residual_vs_opp_style": 0.01,
           "goals_ou": {
             "mp": 12,
             "avg_total": 1.92,
@@ -13478,11 +13480,11 @@
             "o25_venue_pct": 60.0
           },
           "goal_rel_vs_opp_style": {
-            "n": 6,
-            "avg_g": 2.0,
-            "delta_g": 0.08,
-            "o25_pct": 16.7,
-            "z": 0.13,
+            "n": 7,
+            "avg_g": 1.71,
+            "delta_g": -0.21,
+            "o25_pct": 14.3,
+            "z": -0.37,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -13589,7 +13591,7 @@
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": 0.34,
+          "residual_vs_opp_style": 0.14,
           "goals_ou": {
             "mp": 12,
             "avg_total": 2.75,
@@ -13604,11 +13606,11 @@
             "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": {
-            "n": 6,
-            "avg_g": 2.83,
-            "delta_g": 0.08,
-            "o25_pct": 50.0,
-            "z": 0.11,
+            "n": 7,
+            "avg_g": 3.0,
+            "delta_g": 0.25,
+            "o25_pct": 57.1,
+            "z": 0.37,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -13646,46 +13648,46 @@
           ]
         },
         "away": {
-          "rank": 16,
-          "pts": 8,
-          "form_all": "GMGMB",
+          "rank": 15,
+          "pts": 9,
+          "form_all": "MGMBB",
           "form_venue": "MBGGB",
-          "npxg_pg": 1.31,
+          "npxg_pg": 1.34,
           "npxga_pg": 2.41,
-          "luck_goals": -8.43,
+          "luck_goals": -9.02,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 47.3,
-            "kontrol": 39.8,
-            "direkt": 74.3,
-            "gecis": 71.1,
-            "blok": 37.8,
-            "durantop": 50.9
+            "pres": 45.9,
+            "kontrol": 39.1,
+            "direkt": 75.4,
+            "gecis": 72.3,
+            "blok": 36.3,
+            "durantop": 48.9
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": 0.14,
+          "residual_vs_opp_style": 0.12,
           "goals_ou": {
-            "mp": 11,
-            "avg_total": 2.36,
-            "avg_gf": 0.55,
-            "avg_ga": 1.82,
-            "o15_pct": 63.6,
-            "o25_pct": 27.3,
-            "o25_h_pct": 40.0,
+            "mp": 12,
+            "avg_total": 2.33,
+            "avg_gf": 0.58,
+            "avg_ga": 1.75,
+            "o15_pct": 66.7,
+            "o25_pct": 25.0,
+            "o25_h_pct": 33.3,
             "o25_a_pct": 16.7,
-            "o35_pct": 18.2,
-            "btts_pct": 27.3,
+            "o35_pct": 16.7,
+            "btts_pct": 33.3,
             "o25_venue_pct": 16.7
           },
           "goal_rel_vs_opp_style": {
             "n": 5,
             "avg_g": 1.8,
-            "delta_g": -0.56,
+            "delta_g": -0.53,
             "o25_pct": 20.0,
-            "z": -0.65,
+            "z": -0.64,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -13694,6 +13696,16 @@
               "name": "Name",
               "status": "Kesin Yok",
               "detail": "Info"
+            },
+            {
+              "name": "Kaly",
+              "status": "Kesin Yok",
+              "detail": "2nd yellow (Red)"
+            },
+            {
+              "name": "Sebastian Perez",
+              "status": "Kesin Yok",
+              "detail": "Other"
             },
             {
               "name": "Ricardo Batista",
@@ -13759,9 +13771,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 1,
-        "rain_prob": 8,
-        "wind_kmh": 5,
+        "temp_c": 5,
+        "rain_prob": 4,
+        "wind_kmh": 7,
         "flag": "Normal"
       },
       "tactical": {
@@ -13898,15 +13910,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.44,
-        "X": 5.02,
-        "2": 6.31
+        "1": 1.4,
+        "X": 5.19,
+        "2": 6.89
       },
       "overround_pct": 5.21,
       "prob_sharp": {
-        "1": 66.0,
-        "X": 18.9,
-        "2": 15.1
+        "1": 67.9,
+        "X": 18.3,
+        "2": 13.8
       },
       "opening_prob": {
         "1": 64.4,
@@ -13914,9 +13926,9 @@
         "2": 15.2
       },
       "delta_pp": {
-        "1": 1.6,
-        "X": -1.4,
-        "2": -0.1
+        "1": 3.5,
+        "X": -2.0,
+        "2": -1.4
       },
       "public_pct": null,
       "edge": null,
@@ -13930,45 +13942,45 @@
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
           "rank": 2,
-          "pts": 28,
+          "pts": 31,
           "form_all": "GGGGG",
           "form_venue": "GGGGG",
-          "npxg_pg": 2.62,
-          "npxga_pg": 1.99,
-          "luck_goals": -4.49,
+          "npxg_pg": 2.59,
+          "npxga_pg": 2.05,
+          "luck_goals": -5.68,
           "archetype": "Direkt & Fiziksel",
           "styles": {
-            "pres": 48.1,
-            "kontrol": 56.6,
-            "direkt": 77.4,
-            "gecis": 67.6,
-            "blok": 55.7,
-            "durantop": 73.3
+            "pres": 46.8,
+            "kontrol": 55.6,
+            "direkt": 78.2,
+            "gecis": 68.6,
+            "blok": 53.9,
+            "durantop": 72.8
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Şampiyonluk Yarışı",
           "stakes_score": 90,
-          "residual_vs_opp_style": -0.19,
+          "residual_vs_opp_style": -0.22,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 2.92,
-            "avg_gf": 2.25,
-            "avg_ga": 0.67,
-            "o15_pct": 83.3,
-            "o25_pct": 50.0,
+            "mp": 13,
+            "avg_total": 2.77,
+            "avg_gf": 2.15,
+            "avg_ga": 0.62,
+            "o15_pct": 76.9,
+            "o25_pct": 46.2,
             "o25_h_pct": 50.0,
-            "o25_a_pct": 50.0,
-            "o35_pct": 25.0,
-            "btts_pct": 33.3,
+            "o25_a_pct": 42.9,
+            "o35_pct": 23.1,
+            "btts_pct": 30.8,
             "o25_venue_pct": 50.0
           },
           "goal_rel_vs_opp_style": {
             "n": 6,
             "avg_g": 2.33,
-            "delta_g": -0.59,
+            "delta_g": -0.44,
             "o25_pct": 33.3,
-            "z": -0.87,
+            "z": -0.64,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -14021,7 +14033,7 @@
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.12,
+          "residual_vs_opp_style": 0.09,
           "goals_ou": {
             "mp": 13,
             "avg_total": 3.77,
@@ -14080,14 +14092,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.04,
-        "X": 3.82,
+        "1": 2.03,
+        "X": 3.85,
         "2": 3.58
       },
-      "overround_pct": 3.13,
+      "overround_pct": 3.17,
       "prob_sharp": {
-        "1": 47.5,
-        "X": 25.4,
+        "1": 47.7,
+        "X": 25.2,
         "2": 27.1
       },
       "opening_prob": {
@@ -14096,8 +14108,8 @@
         "2": 23.9
       },
       "delta_pp": {
-        "1": -3.7,
-        "X": 0.4,
+        "1": -3.5,
+        "X": 0.2,
         "2": 3.2
       },
       "public_pct": null,
@@ -14281,9 +14293,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
-        "rain_prob": 2,
-        "wind_kmh": 3,
+        "temp_c": 7,
+        "rain_prob": 3,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -14494,9 +14506,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": -1,
-        "rain_prob": 6,
-        "wind_kmh": 4,
+        "temp_c": 0,
+        "rain_prob": 5,
+        "wind_kmh": 3,
         "flag": "Normal"
       },
       "tactical": {
@@ -14694,7 +14706,7 @@
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.0,
+          "residual_vs_opp_style": 0.01,
           "goals_ou": {
             "mp": 13,
             "avg_total": 2.62,
@@ -14806,12 +14818,12 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Thomas Kristensen",
+              "name": "Sandi Lovric",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
             },
             {
-              "name": "Sandi Lovric",
+              "name": "Thomas Kristensen",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
             },
@@ -14856,14 +14868,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.57,
-        "X": 2.99,
-        "2": 3.25
+        "1": 2.59,
+        "X": 2.97,
+        "2": 3.26
       },
-      "overround_pct": 3.12,
+      "overround_pct": 2.95,
       "prob_sharp": {
-        "1": 37.7,
-        "X": 32.4,
+        "1": 37.5,
+        "X": 32.7,
         "2": 29.8
       },
       "opening_prob": {
@@ -14872,8 +14884,8 @@
         "2": 28.3
       },
       "delta_pp": {
-        "1": -1.9,
-        "X": 0.4,
+        "1": -2.1,
+        "X": 0.7,
         "2": 1.5
       },
       "public_pct": null,
@@ -14887,48 +14899,48 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 18,
-          "pts": 12,
-          "form_all": "BMGMM",
+          "rank": 17,
+          "pts": 13,
+          "form_all": "MGMMB",
           "form_venue": "BGBGM",
-          "npxg_pg": 1.26,
-          "npxga_pg": 2.26,
-          "luck_goals": -8.36,
+          "npxg_pg": 1.27,
+          "npxga_pg": 2.2,
+          "luck_goals": -9.78,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 55.9,
-            "kontrol": 42.2,
-            "direkt": 69.2,
-            "gecis": 66.1,
-            "blok": 40.3,
-            "durantop": 51.3
+            "pres": 57.8,
+            "kontrol": 42.8,
+            "direkt": 69.1,
+            "gecis": 65.9,
+            "blok": 40.6,
+            "durantop": 50.5
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": 0.04,
+          "residual_vs_opp_style": 0.01,
           "goals_ou": {
-            "mp": 13,
-            "avg_total": 2.23,
-            "avg_gf": 0.62,
-            "avg_ga": 1.62,
-            "o15_pct": 69.2,
-            "o25_pct": 38.5,
+            "mp": 14,
+            "avg_total": 2.07,
+            "avg_gf": 0.57,
+            "avg_ga": 1.5,
+            "o15_pct": 64.3,
+            "o25_pct": 35.7,
             "o25_h_pct": 28.6,
-            "o25_a_pct": 50.0,
-            "o35_pct": 15.4,
-            "btts_pct": 30.8,
+            "o25_a_pct": 42.9,
+            "o35_pct": 14.3,
+            "btts_pct": 28.6,
             "o25_venue_pct": 28.6
           },
           "goal_rel_vs_opp_style": {
-            "n": 7,
-            "avg_g": 1.71,
-            "delta_g": -0.52,
-            "o25_pct": 14.3,
-            "z": -1.31,
-            "significant": false,
-            "label": "Anlamlı sapma yok"
+            "n": 8,
+            "avg_g": 1.5,
+            "delta_g": -0.57,
+            "o25_pct": 12.5,
+            "z": -1.39,
+            "significant": true,
+            "label": "Anlamlı Alt eğilimi"
           },
           "injuries": [
             {
@@ -14950,6 +14962,11 @@
               "name": "Martin Satriano",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
+            },
+            {
+              "name": "Mario Martin",
+              "status": "Kesin Yok",
+              "detail": "Other"
             },
             {
               "name": "Christantus Uche",
@@ -15049,15 +15066,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.46,
-        "X": 3.64,
-        "2": 2.06
+        "1": 3.48,
+        "X": 3.55,
+        "2": 2.09
       },
-      "overround_pct": 4.92,
+      "overround_pct": 4.75,
       "prob_sharp": {
-        "1": 27.5,
-        "X": 26.2,
-        "2": 46.3
+        "1": 27.4,
+        "X": 26.9,
+        "2": 45.7
       },
       "opening_prob": {
         "1": 25.9,
@@ -15065,9 +15082,9 @@
         "2": 48.6
       },
       "delta_pp": {
-        "1": 1.6,
-        "X": 0.7,
-        "2": -2.3
+        "1": 1.5,
+        "X": 1.4,
+        "2": -2.9
       },
       "public_pct": null,
       "edge": null,
@@ -15127,12 +15144,12 @@
               "detail": "Red card (direct)"
             },
             {
-              "name": "Xeka",
+              "name": "Ricard Sanchez",
               "status": "Kesin Yok",
               "detail": "Red card (direct)"
             },
             {
-              "name": "Ricard Sanchez",
+              "name": "Xeka",
               "status": "Kesin Yok",
               "detail": "Red card (direct)"
             },
@@ -15198,46 +15215,46 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 5,
-          "pts": 27,
-          "form_all": "GMGGG",
+          "rank": 4,
+          "pts": 30,
+          "form_all": "MGGGG",
           "form_venue": "GGMGG",
           "npxg_pg": 1.86,
-          "npxga_pg": 1.75,
-          "luck_goals": 5.64,
+          "npxga_pg": 1.74,
+          "luck_goals": 4.79,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 42.3,
-            "kontrol": 52.3,
-            "direkt": 77.9,
-            "gecis": 69.5,
-            "blok": 45.0,
-            "durantop": 35.6
+            "pres": 42.8,
+            "kontrol": 52.5,
+            "direkt": 76.8,
+            "gecis": 68.6,
+            "blok": 46.6,
+            "durantop": 40.0
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Avrupa Potası",
           "stakes_score": 75,
-          "residual_vs_opp_style": 0.35,
+          "residual_vs_opp_style": 0.38,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.5,
-            "avg_gf": 2.33,
-            "avg_ga": 1.17,
-            "o15_pct": 100.0,
-            "o25_pct": 66.7,
+            "mp": 13,
+            "avg_total": 3.31,
+            "avg_gf": 2.23,
+            "avg_ga": 1.08,
+            "o15_pct": 92.3,
+            "o25_pct": 61.5,
             "o25_h_pct": 83.3,
-            "o25_a_pct": 50.0,
-            "o35_pct": 41.7,
-            "btts_pct": 75.0,
+            "o25_a_pct": 42.9,
+            "o35_pct": 38.5,
+            "btts_pct": 69.2,
             "o25_venue_pct": 83.3
           },
           "goal_rel_vs_opp_style": {
-            "n": 7,
-            "avg_g": 2.86,
-            "delta_g": -0.64,
-            "o25_pct": 57.1,
-            "z": -1.17,
+            "n": 8,
+            "avg_g": 2.62,
+            "delta_g": -0.69,
+            "o25_pct": 50.0,
+            "z": -1.27,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -15295,7 +15312,7 @@
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": 0.31,
+          "residual_vs_opp_style": 0.32,
           "goals_ou": {
             "mp": 13,
             "avg_total": 2.69,
@@ -15365,14 +15382,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.96,
-        "X": 3.99,
+        "1": 1.95,
+        "X": 4.03,
         "2": 3.68
       },
-      "overround_pct": 3.26,
+      "overround_pct": 3.27,
       "prob_sharp": {
-        "1": 49.4,
-        "X": 24.3,
+        "1": 49.7,
+        "X": 24.0,
         "2": 26.3
       },
       "opening_prob": {
@@ -15381,8 +15398,8 @@
         "2": 26.0
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": -0.3,
+        "1": 0.3,
+        "X": -0.6,
         "2": 0.3
       },
       "public_pct": null,
@@ -15784,44 +15801,44 @@
         "home": {
           "rank": 11,
           "pts": 13,
-          "form_all": "GMGMG",
+          "form_all": "MGMGM",
           "form_venue": "MBBMG",
-          "npxg_pg": 1.44,
-          "npxga_pg": 1.52,
-          "luck_goals": -0.84,
-          "archetype": "Direkt & Fiziksel",
+          "npxg_pg": 1.37,
+          "npxga_pg": 1.68,
+          "luck_goals": -1.47,
+          "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 48.2,
-            "kontrol": 48.7,
-            "direkt": 73.7,
-            "gecis": 67.4,
-            "blok": 50.6,
-            "durantop": 70.3
+            "pres": 47.1,
+            "kontrol": 45.6,
+            "direkt": 74.7,
+            "gecis": 69.4,
+            "blok": 47.5,
+            "durantop": 67.8
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.04,
+          "residual_vs_opp_style": 0.12,
           "goals_ou": {
-            "mp": 11,
-            "avg_total": 2.64,
-            "avg_gf": 1.36,
-            "avg_ga": 1.27,
-            "o15_pct": 72.7,
-            "o25_pct": 54.5,
+            "mp": 12,
+            "avg_total": 2.75,
+            "avg_gf": 1.25,
+            "avg_ga": 1.5,
+            "o15_pct": 75.0,
+            "o25_pct": 58.3,
             "o25_h_pct": 40.0,
-            "o25_a_pct": 66.7,
-            "o35_pct": 36.4,
-            "btts_pct": 45.5,
+            "o25_a_pct": 71.4,
+            "o35_pct": 41.7,
+            "btts_pct": 41.7,
             "o25_venue_pct": 40.0
           },
           "goal_rel_vs_opp_style": {
             "n": 7,
             "avg_g": 3.29,
-            "delta_g": 0.65,
+            "delta_g": 0.54,
             "o25_pct": 71.4,
-            "z": 1.15,
+            "z": 0.97,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -15859,7 +15876,7 @@
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.7,
+          "residual_vs_opp_style": -0.33,
           "goals_ou": {
             "mp": 12,
             "avg_total": 2.58,
@@ -15874,11 +15891,11 @@
             "o25_venue_pct": 50.0
           },
           "goal_rel_vs_opp_style": {
-            "n": 4,
-            "avg_g": 2.25,
-            "delta_g": -0.33,
-            "o25_pct": 50.0,
-            "z": -0.64,
+            "n": 6,
+            "avg_g": 2.67,
+            "delta_g": 0.09,
+            "o25_pct": 66.7,
+            "z": 0.21,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -15902,15 +15919,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.54,
-        "X": 3.45,
-        "2": 2.76
+        "1": 2.53,
+        "X": 3.46,
+        "2": 2.75
       },
-      "overround_pct": 4.59,
+      "overround_pct": 4.79,
       "prob_sharp": {
-        "1": 37.6,
-        "X": 27.7,
-        "2": 34.6
+        "1": 37.7,
+        "X": 27.6,
+        "2": 34.7
       },
       "opening_prob": {
         "1": 37.7,
@@ -15918,9 +15935,9 @@
         "2": 34.6
       },
       "delta_pp": {
-        "1": -0.1,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.0,
+        "X": -0.1,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
@@ -15953,7 +15970,7 @@
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": -0.35,
+          "residual_vs_opp_style": -0.36,
           "goals_ou": {
             "mp": 13,
             "avg_total": 2.77,
@@ -16002,44 +16019,44 @@
         "away": {
           "rank": 10,
           "pts": 18,
-          "form_all": "GGGMG",
+          "form_all": "GGMGM",
           "form_venue": "BGGGG",
-          "npxg_pg": 2.31,
-          "npxga_pg": 2.18,
-          "luck_goals": -4.66,
+          "npxg_pg": 2.34,
+          "npxga_pg": 2.19,
+          "luck_goals": -7.41,
           "archetype": "Direkt & Fiziksel",
           "styles": {
-            "pres": 67.8,
-            "kontrol": 52.1,
+            "pres": 68.7,
+            "kontrol": 52.8,
             "direkt": 73.2,
-            "gecis": 65.8,
-            "blok": 50.3,
-            "durantop": 67.8
+            "gecis": 65.6,
+            "blok": 51.3,
+            "durantop": 72.8
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.28,
+          "residual_vs_opp_style": 0.37,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.5,
-            "avg_gf": 1.92,
-            "avg_ga": 1.58,
-            "o15_pct": 83.3,
-            "o25_pct": 75.0,
-            "o25_h_pct": 60.0,
+            "mp": 13,
+            "avg_total": 3.31,
+            "avg_gf": 1.77,
+            "avg_ga": 1.54,
+            "o15_pct": 76.9,
+            "o25_pct": 69.2,
+            "o25_h_pct": 50.0,
             "o25_a_pct": 85.7,
-            "o35_pct": 50.0,
-            "btts_pct": 66.7,
+            "o35_pct": 46.2,
+            "btts_pct": 61.5,
             "o25_venue_pct": 85.7
           },
           "goal_rel_vs_opp_style": {
             "n": 7,
             "avg_g": 3.0,
-            "delta_g": -0.5,
+            "delta_g": -0.31,
             "o25_pct": 57.1,
-            "z": -0.82,
+            "z": -0.49,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -16136,7 +16153,7 @@
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": -0.26,
+          "residual_vs_opp_style": -0.25,
           "goals_ou": {
             "mp": 13,
             "avg_total": 2.54,
@@ -16213,7 +16230,7 @@
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": -0.1,
+          "residual_vs_opp_style": -0.09,
           "goals_ou": {
             "mp": 13,
             "avg_total": 3.62,
@@ -16349,7 +16366,7 @@
           "matches_14d": null,
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
-          "residual_vs_opp_style": -0.2,
+          "residual_vs_opp_style": -0.18,
           "goals_ou": {
             "mp": 13,
             "avg_total": 3.54,
@@ -16406,46 +16423,46 @@
           ]
         },
         "away": {
-          "rank": 11,
+          "rank": 12,
           "pts": 16,
-          "form_all": "MMMGM",
+          "form_all": "MMGMM",
           "form_venue": "GMMMM",
           "npxg_pg": 1.56,
-          "npxga_pg": 2.53,
-          "luck_goals": -8.77,
+          "npxga_pg": 2.48,
+          "luck_goals": -10.31,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 48.0,
-            "kontrol": 38.5,
-            "direkt": 81.0,
-            "gecis": 77.1,
-            "blok": 37.0,
-            "durantop": 50.0
+            "pres": 47.3,
+            "kontrol": 39.3,
+            "direkt": 79.6,
+            "gecis": 75.6,
+            "blok": 37.1,
+            "durantop": 48.2
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": -0.19,
+          "residual_vs_opp_style": -0.13,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 2.25,
-            "avg_gf": 0.83,
-            "avg_ga": 1.42,
-            "o15_pct": 58.3,
-            "o25_pct": 33.3,
+            "mp": 13,
+            "avg_total": 2.15,
+            "avg_gf": 0.77,
+            "avg_ga": 1.38,
+            "o15_pct": 53.8,
+            "o25_pct": 30.8,
             "o25_h_pct": 0.0,
             "o25_a_pct": 57.1,
-            "o35_pct": 16.7,
-            "btts_pct": 33.3,
+            "o35_pct": 15.4,
+            "btts_pct": 30.8,
             "o25_venue_pct": 57.1
           },
           "goal_rel_vs_opp_style": {
             "n": 7,
             "avg_g": 2.43,
-            "delta_g": 0.18,
+            "delta_g": 0.28,
             "o25_pct": 28.6,
-            "z": 0.32,
+            "z": 0.51,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -16459,6 +16476,11 @@
               "name": "Roberto Gagliardini",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
+            },
+            {
+              "name": "Raphael Kofler",
+              "status": "Kesin Yok",
+              "detail": "Other"
             },
             {
               "name": "Kingstone Mutandwa",
@@ -16501,14 +16523,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.44,
-        "X": 4.71,
-        "2": 7.4
+        "1": 1.45,
+        "X": 4.67,
+        "2": 7.38
       },
-      "overround_pct": 4.19,
+      "overround_pct": 3.93,
       "prob_sharp": {
-        "1": 66.7,
-        "X": 20.4,
+        "1": 66.4,
+        "X": 20.6,
         "2": 13.0
       },
       "opening_prob": {
@@ -16517,8 +16539,8 @@
         "2": 14.2
       },
       "delta_pp": {
-        "1": 1.8,
-        "X": -0.5,
+        "1": 1.5,
+        "X": -0.3,
         "2": -1.2
       },
       "public_pct": null,
@@ -16698,15 +16720,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.85,
-        "X": 3.6,
-        "2": 4.29
+        "1": 1.87,
+        "X": 3.53,
+        "2": 4.33
       },
-      "overround_pct": 5.14,
+      "overround_pct": 4.9,
       "prob_sharp": {
-        "1": 51.4,
-        "X": 26.4,
-        "2": 22.2
+        "1": 51.0,
+        "X": 27.0,
+        "2": 22.0
       },
       "opening_prob": {
         "1": 51.4,
@@ -16714,9 +16736,9 @@
         "2": 22.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.4,
+        "X": 0.6,
+        "2": -0.2
       },
       "public_pct": null,
       "edge": null,
@@ -16749,7 +16771,7 @@
           "matches_14d": null,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "residual_vs_opp_style": 0.4,
+          "residual_vs_opp_style": 0.56,
           "goals_ou": {
             "mp": 12,
             "avg_total": 2.67,
@@ -16764,11 +16786,11 @@
             "o25_venue_pct": 33.3
           },
           "goal_rel_vs_opp_style": {
-            "n": 6,
-            "avg_g": 2.5,
-            "delta_g": -0.17,
-            "o25_pct": 50.0,
-            "z": -0.32,
+            "n": 7,
+            "avg_g": 2.86,
+            "delta_g": 0.19,
+            "o25_pct": 57.1,
+            "z": 0.38,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -16883,13 +16905,13 @@
       "odds": {
         "1": 2.74,
         "X": 3.9,
-        "2": 2.34
+        "2": 2.35
       },
-      "overround_pct": 4.87,
+      "overround_pct": 4.69,
       "prob_sharp": {
-        "1": 34.8,
-        "X": 24.4,
-        "2": 40.7
+        "1": 34.9,
+        "X": 24.5,
+        "2": 40.6
       },
       "opening_prob": {
         "1": 34.7,
@@ -16897,9 +16919,9 @@
         "2": 40.5
       },
       "delta_pp": {
-        "1": 0.1,
-        "X": -0.4,
-        "2": 0.2
+        "1": 0.2,
+        "X": -0.3,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
@@ -17150,20 +17172,20 @@
         "home": null,
         "away": {
           "rank": 1,
-          "pts": 31,
-          "form_all": "GGGGG",
-          "form_venue": "GGMGG",
-          "npxg_pg": 3.06,
-          "npxga_pg": 1.58,
-          "luck_goals": -7.67,
+          "pts": 32,
+          "form_all": "GGGGB",
+          "form_venue": "GMGGB",
+          "npxg_pg": 2.93,
+          "npxga_pg": 1.61,
+          "luck_goals": -8.09,
           "archetype": "Direkt & Fiziksel",
           "styles": {
-            "pres": 55.7,
-            "kontrol": 68.2,
-            "direkt": 64.7,
-            "gecis": 53.1,
-            "blok": 65.1,
-            "durantop": 95
+            "pres": 57.0,
+            "kontrol": 67.1,
+            "direkt": 65.0,
+            "gecis": 53.7,
+            "blok": 64.1,
+            "durantop": 90.3
           },
           "rest_days": null,
           "matches_14d": null,
@@ -17171,17 +17193,17 @@
           "stakes_score": 90,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.75,
-            "avg_gf": 2.42,
-            "avg_ga": 1.33,
-            "o15_pct": 83.3,
-            "o25_pct": 83.3,
+            "mp": 13,
+            "avg_total": 3.62,
+            "avg_gf": 2.31,
+            "avg_ga": 1.31,
+            "o15_pct": 84.6,
+            "o25_pct": 76.9,
             "o25_h_pct": 85.7,
-            "o25_a_pct": 80.0,
-            "o35_pct": 66.7,
-            "btts_pct": 58.3,
-            "o25_venue_pct": 80.0
+            "o25_a_pct": 66.7,
+            "o35_pct": 61.5,
+            "btts_pct": 61.5,
+            "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": null,
           "injuries": [
@@ -18218,7 +18240,7 @@
           ]
         },
         "away": {
-          "rank": 4,
+          "rank": 5,
           "pts": 29,
           "form_all": "GGMGG",
           "form_venue": "GMGGM",
@@ -18273,12 +18295,12 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Alex Valle",
+              "name": "Luis Milla",
               "status": "Kesin Yok",
               "detail": "Other"
             },
             {
-              "name": "Luis Milla",
+              "name": "Alex Valle",
               "status": "Kesin Yok",
               "detail": "Other"
             },
@@ -19745,15 +19767,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.39,
+        "1": 2.43,
         "X": 3.43,
-        "2": 2.96
+        "2": 2.92
       },
-      "overround_pct": 4.78,
+      "overround_pct": 4.55,
       "prob_sharp": {
-        "1": 39.9,
-        "X": 27.8,
-        "2": 32.2
+        "1": 39.4,
+        "X": 27.9,
+        "2": 32.8
       },
       "opening_prob": {
         "1": 39.9,
@@ -19761,9 +19783,9 @@
         "2": 32.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.5,
+        "X": 0.1,
+        "2": 0.6
       },
       "public_pct": null,
       "edge": null,
@@ -20397,15 +20419,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.72,
-        "X": 4.13,
-        "2": 1.66
+        "1": 4.64,
+        "X": 4.11,
+        "2": 1.67
       },
-      "overround_pct": 5.64,
+      "overround_pct": 5.76,
       "prob_sharp": {
-        "1": 20.1,
-        "X": 22.9,
-        "2": 57.0
+        "1": 20.4,
+        "X": 23.0,
+        "2": 56.6
       },
       "opening_prob": {
         "1": 20.1,
@@ -20413,9 +20435,9 @@
         "2": 57.0
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.3,
+        "X": 0.1,
+        "2": -0.4
       },
       "public_pct": null,
       "edge": null,
@@ -20429,21 +20451,21 @@
         "xg_source": "Şut-Kalite xG Vekili",
         "home": null,
         "away": {
-          "rank": 12,
-          "pts": 15,
-          "form_all": "BBMGB",
-          "form_venue": "MMMBG",
-          "npxg_pg": 2.24,
-          "npxga_pg": 2.52,
-          "luck_goals": -5.94,
+          "rank": 10,
+          "pts": 18,
+          "form_all": "BMGBG",
+          "form_venue": "MMBGG",
+          "npxg_pg": 2.18,
+          "npxga_pg": 2.57,
+          "luck_goals": -5.4,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 39.7,
-            "kontrol": 46.4,
-            "direkt": 81.5,
-            "gecis": 74.6,
-            "blok": 43.2,
-            "durantop": 54.4
+            "pres": 39.4,
+            "kontrol": 45.3,
+            "direkt": 82.4,
+            "gecis": 75.8,
+            "blok": 41.6,
+            "durantop": 52.3
           },
           "rest_days": null,
           "matches_14d": null,
@@ -20451,17 +20473,17 @@
           "stakes_score": 52,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.75,
-            "avg_gf": 1.75,
-            "avg_ga": 2.0,
-            "o15_pct": 83.3,
-            "o25_pct": 75.0,
+            "mp": 13,
+            "avg_total": 3.69,
+            "avg_gf": 1.77,
+            "avg_ga": 1.92,
+            "o15_pct": 84.6,
+            "o25_pct": 76.9,
             "o25_h_pct": 85.7,
-            "o25_a_pct": 60.0,
-            "o35_pct": 41.7,
-            "btts_pct": 66.7,
-            "o25_venue_pct": 60.0
+            "o25_a_pct": 66.7,
+            "o35_pct": 38.5,
+            "btts_pct": 69.2,
+            "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": null,
           "injuries": [
@@ -20551,15 +20573,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.9,
-        "X": 4.06,
-        "2": 1.65
+        "1": 4.83,
+        "X": 4.04,
+        "2": 1.66
       },
-      "overround_pct": 5.64,
+      "overround_pct": 5.7,
       "prob_sharp": {
-        "1": 19.3,
-        "X": 23.3,
-        "2": 57.4
+        "1": 19.6,
+        "X": 23.4,
+        "2": 57.0
       },
       "opening_prob": {
         "1": 19.3,
@@ -20567,9 +20589,9 @@
         "2": 57.4
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.3,
+        "X": 0.1,
+        "2": -0.4
       },
       "public_pct": null,
       "edge": null,
@@ -20597,15 +20619,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 7.59,
-        "X": 5.42,
-        "2": 1.33
+        "1": 7.23,
+        "X": 5.32,
+        "2": 1.36
       },
-      "overround_pct": 6.81,
+      "overround_pct": 6.16,
       "prob_sharp": {
-        "1": 12.3,
-        "X": 17.3,
-        "2": 70.4
+        "1": 13.0,
+        "X": 17.7,
+        "2": 69.3
       },
       "opening_prob": {
         "1": 12.3,
@@ -20613,9 +20635,9 @@
         "2": 70.4
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.7,
+        "X": 0.4,
+        "2": -1.1
       },
       "public_pct": null,
       "edge": null,
@@ -20643,15 +20665,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.54,
-        "X": 4.74,
-        "2": 5.02
+        "1": 1.57,
+        "X": 4.66,
+        "2": 4.77
       },
-      "overround_pct": 5.95,
+      "overround_pct": 6.12,
       "prob_sharp": {
-        "1": 61.3,
-        "X": 19.9,
-        "2": 18.8
+        "1": 60.0,
+        "X": 20.2,
+        "2": 19.8
       },
       "opening_prob": {
         "1": 61.3,
@@ -20659,9 +20681,9 @@
         "2": 18.8
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -1.3,
+        "X": 0.3,
+        "2": 1.0
       },
       "public_pct": null,
       "edge": null,
@@ -20675,20 +20697,20 @@
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
           "rank": 2,
-          "pts": 28,
+          "pts": 31,
           "form_all": "GGGGG",
           "form_venue": "GGGGG",
-          "npxg_pg": 2.62,
-          "npxga_pg": 1.99,
-          "luck_goals": -4.49,
+          "npxg_pg": 2.59,
+          "npxga_pg": 2.05,
+          "luck_goals": -5.68,
           "archetype": "Direkt & Fiziksel",
           "styles": {
-            "pres": 48.1,
-            "kontrol": 56.6,
-            "direkt": 77.4,
-            "gecis": 67.6,
-            "blok": 55.7,
-            "durantop": 73.3
+            "pres": 46.8,
+            "kontrol": 55.6,
+            "direkt": 78.2,
+            "gecis": 68.6,
+            "blok": 53.9,
+            "durantop": 72.8
           },
           "rest_days": null,
           "matches_14d": null,
@@ -20696,16 +20718,16 @@
           "stakes_score": 90,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 2.92,
-            "avg_gf": 2.25,
-            "avg_ga": 0.67,
-            "o15_pct": 83.3,
-            "o25_pct": 50.0,
+            "mp": 13,
+            "avg_total": 2.77,
+            "avg_gf": 2.15,
+            "avg_ga": 0.62,
+            "o15_pct": 76.9,
+            "o25_pct": 46.2,
             "o25_h_pct": 50.0,
-            "o25_a_pct": 50.0,
-            "o35_pct": 25.0,
-            "btts_pct": 33.3,
+            "o25_a_pct": 42.9,
+            "o35_pct": 23.1,
+            "btts_pct": 30.8,
             "o25_venue_pct": 50.0
           },
           "goal_rel_vs_opp_style": null,
@@ -20787,21 +20809,21 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 18,
-          "pts": 12,
-          "form_all": "BMGMM",
+          "rank": 17,
+          "pts": 13,
+          "form_all": "MGMMB",
           "form_venue": "BGBGM",
-          "npxg_pg": 1.26,
-          "npxga_pg": 2.26,
-          "luck_goals": -8.36,
+          "npxg_pg": 1.27,
+          "npxga_pg": 2.2,
+          "luck_goals": -9.78,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 55.9,
-            "kontrol": 42.2,
-            "direkt": 69.2,
-            "gecis": 66.1,
-            "blok": 40.3,
-            "durantop": 51.3
+            "pres": 57.8,
+            "kontrol": 42.8,
+            "direkt": 69.1,
+            "gecis": 65.9,
+            "blok": 40.6,
+            "durantop": 50.5
           },
           "rest_days": null,
           "matches_14d": null,
@@ -20809,16 +20831,16 @@
           "stakes_score": 88,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 13,
-            "avg_total": 2.23,
-            "avg_gf": 0.62,
-            "avg_ga": 1.62,
-            "o15_pct": 69.2,
-            "o25_pct": 38.5,
+            "mp": 14,
+            "avg_total": 2.07,
+            "avg_gf": 0.57,
+            "avg_ga": 1.5,
+            "o15_pct": 64.3,
+            "o25_pct": 35.7,
             "o25_h_pct": 28.6,
-            "o25_a_pct": 50.0,
-            "o35_pct": 15.4,
-            "btts_pct": 30.8,
+            "o25_a_pct": 42.9,
+            "o35_pct": 14.3,
+            "btts_pct": 28.6,
             "o25_venue_pct": 28.6
           },
           "goal_rel_vs_opp_style": null,
@@ -20842,6 +20864,11 @@
               "name": "Martin Satriano",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
+            },
+            {
+              "name": "Mario Martin",
+              "status": "Kesin Yok",
+              "detail": "Other"
             },
             {
               "name": "Christantus Uche",
@@ -20869,15 +20896,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.92,
-        "X": 3.67,
-        "2": 1.89
+        "1": 3.75,
+        "X": 3.62,
+        "2": 1.95
       },
-      "overround_pct": 5.67,
+      "overround_pct": 5.57,
       "prob_sharp": {
-        "1": 24.1,
-        "X": 25.8,
-        "2": 50.1
+        "1": 25.3,
+        "X": 26.2,
+        "2": 48.6
       },
       "opening_prob": {
         "1": 24.1,
@@ -20885,9 +20912,9 @@
         "2": 50.1
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.2,
+        "X": 0.4,
+        "2": -1.5
       },
       "public_pct": null,
       "edge": null,
@@ -21018,15 +21045,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.01,
-        "X": 3.77,
-        "2": 1.85
+        "1": 3.91,
+        "X": 3.73,
+        "2": 1.88
       },
-      "overround_pct": 5.52,
+      "overround_pct": 5.58,
       "prob_sharp": {
-        "1": 23.6,
-        "X": 25.1,
-        "2": 51.2
+        "1": 24.2,
+        "X": 25.4,
+        "2": 50.4
       },
       "opening_prob": {
         "1": 23.6,
@@ -21034,9 +21061,9 @@
         "2": 51.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.6,
+        "X": 0.3,
+        "2": -0.8
       },
       "public_pct": null,
       "edge": null,
@@ -21051,20 +21078,20 @@
         "home": null,
         "away": {
           "rank": 8,
-          "pts": 17,
-          "form_all": "MMMGG",
-          "form_venue": "GMBMG",
-          "npxg_pg": 1.86,
-          "npxga_pg": 1.13,
-          "luck_goals": -7.48,
+          "pts": 18,
+          "form_all": "MMGGB",
+          "form_venue": "MBMGB",
+          "npxg_pg": 1.9,
+          "npxga_pg": 1.17,
+          "luck_goals": -8.85,
           "archetype": "Yüksek Pres & Set",
           "styles": {
             "pres": 70.0,
-            "kontrol": 67.4,
-            "direkt": 59.1,
-            "gecis": 48.8,
-            "blok": 64.9,
-            "durantop": 65.5
+            "kontrol": 68.0,
+            "direkt": 57.8,
+            "gecis": 47.5,
+            "blok": 66.3,
+            "durantop": 73.3
           },
           "rest_days": null,
           "matches_14d": null,
@@ -21072,17 +21099,17 @@
           "stakes_score": 52,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 11,
-            "avg_total": 2.18,
-            "avg_gf": 1.18,
+            "mp": 12,
+            "avg_total": 2.17,
+            "avg_gf": 1.17,
             "avg_ga": 1.0,
-            "o15_pct": 54.5,
-            "o25_pct": 54.5,
+            "o15_pct": 58.3,
+            "o25_pct": 50.0,
             "o25_h_pct": 60.0,
-            "o25_a_pct": 50.0,
-            "o35_pct": 18.2,
-            "btts_pct": 45.5,
-            "o25_venue_pct": 50.0
+            "o25_a_pct": 42.9,
+            "o35_pct": 16.7,
+            "btts_pct": 50.0,
+            "o25_venue_pct": 42.9
           },
           "goal_rel_vs_opp_style": null,
           "injuries": [
@@ -21090,6 +21117,11 @@
               "name": "Name",
               "status": "Kesin Yok",
               "detail": "Info"
+            },
+            {
+              "name": "Diogo Travassos",
+              "status": "Kesin Yok",
+              "detail": "2nd yellow (Red)"
             },
             {
               "name": "Carvalho",
@@ -21152,46 +21184,46 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
-          "rank": 5,
-          "pts": 27,
-          "form_all": "GMGGG",
+          "rank": 4,
+          "pts": 30,
+          "form_all": "MGGGG",
           "form_venue": "GGMGG",
           "npxg_pg": 1.86,
-          "npxga_pg": 1.75,
-          "luck_goals": 5.64,
+          "npxga_pg": 1.74,
+          "luck_goals": 4.79,
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 42.3,
-            "kontrol": 52.3,
-            "direkt": 77.9,
-            "gecis": 69.5,
-            "blok": 45.0,
-            "durantop": 35.6
+            "pres": 42.8,
+            "kontrol": 52.5,
+            "direkt": 76.8,
+            "gecis": 68.6,
+            "blok": 46.6,
+            "durantop": 40.0
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Avrupa Potası",
           "stakes_score": 75,
-          "residual_vs_opp_style": 0.35,
+          "residual_vs_opp_style": 0.38,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.5,
-            "avg_gf": 2.33,
-            "avg_ga": 1.17,
-            "o15_pct": 100.0,
-            "o25_pct": 66.7,
+            "mp": 13,
+            "avg_total": 3.31,
+            "avg_gf": 2.23,
+            "avg_ga": 1.08,
+            "o15_pct": 92.3,
+            "o25_pct": 61.5,
             "o25_h_pct": 83.3,
-            "o25_a_pct": 50.0,
-            "o35_pct": 41.7,
-            "btts_pct": 75.0,
+            "o25_a_pct": 42.9,
+            "o35_pct": 38.5,
+            "btts_pct": 69.2,
             "o25_venue_pct": 83.3
           },
           "goal_rel_vs_opp_style": {
-            "n": 7,
-            "avg_g": 2.86,
-            "delta_g": -0.64,
-            "o25_pct": 57.1,
-            "z": -1.17,
+            "n": 8,
+            "avg_g": 2.62,
+            "delta_g": -0.69,
+            "o25_pct": 50.0,
+            "z": -1.27,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -21418,46 +21450,46 @@
           ]
         },
         "away": {
-          "rank": 4,
-          "pts": 25,
-          "form_all": "MGBGG",
+          "rank": 3,
+          "pts": 26,
+          "form_all": "GBGGB",
           "form_venue": "GMMBG",
-          "npxg_pg": 2.63,
-          "npxga_pg": 1.55,
-          "luck_goals": -4.52,
+          "npxg_pg": 2.58,
+          "npxga_pg": 1.54,
+          "luck_goals": -5.48,
           "archetype": "Yüksek Pres & Set",
           "styles": {
-            "pres": 66.4,
-            "kontrol": 67.5,
-            "direkt": 67.2,
-            "gecis": 55.4,
-            "blok": 64.5,
-            "durantop": 82.2
+            "pres": 67.3,
+            "kontrol": 66.6,
+            "direkt": 67.9,
+            "gecis": 56.2,
+            "blok": 64.2,
+            "durantop": 79.0
           },
           "rest_days": null,
           "matches_14d": null,
           "stakes_label": "Avrupa Potası",
           "stakes_score": 75,
-          "residual_vs_opp_style": 0.56,
+          "residual_vs_opp_style": 0.47,
           "goals_ou": {
-            "mp": 12,
-            "avg_total": 3.42,
-            "avg_gf": 2.25,
-            "avg_ga": 1.17,
-            "o15_pct": 83.3,
-            "o25_pct": 66.7,
-            "o25_h_pct": 66.7,
+            "mp": 13,
+            "avg_total": 3.31,
+            "avg_gf": 2.15,
+            "avg_ga": 1.15,
+            "o15_pct": 84.6,
+            "o25_pct": 61.5,
+            "o25_h_pct": 57.1,
             "o25_a_pct": 66.7,
-            "o35_pct": 33.3,
-            "btts_pct": 50.0,
+            "o35_pct": 30.8,
+            "btts_pct": 53.8,
             "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": {
-            "n": 3,
-            "avg_g": 2.33,
-            "delta_g": -1.09,
-            "o25_pct": 33.3,
-            "z": -0.95,
+            "n": 4,
+            "avg_g": 2.25,
+            "delta_g": -1.06,
+            "o25_pct": 25.0,
+            "z": -1.09,
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
@@ -21519,19 +21551,19 @@
         "xg_source": "Şut-Kalite xG Vekili",
         "home": {
           "rank": 2,
-          "pts": 28,
-          "form_all": "MGGGG",
-          "form_venue": "BGGGG",
-          "npxg_pg": 2.62,
-          "npxga_pg": 1.15,
-          "luck_goals": 1.19,
-          "archetype": "Direkt & Fiziksel",
+          "pts": 31,
+          "form_all": "GGGGG",
+          "form_venue": "GGGGG",
+          "npxg_pg": 2.69,
+          "npxga_pg": 1.1,
+          "luck_goals": 1.75,
+          "archetype": "Dengeli Hibrit",
           "styles": {
-            "pres": 61.1,
-            "kontrol": 72.8,
-            "direkt": 60.2,
-            "gecis": 47.8,
-            "blok": 72.0,
+            "pres": 60.5,
+            "kontrol": 73.8,
+            "direkt": 59.7,
+            "gecis": 46.9,
+            "blok": 72.6,
             "durantop": 95
           },
           "rest_days": null,
@@ -21540,17 +21572,17 @@
           "stakes_score": 90,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 11,
-            "avg_total": 3.64,
-            "avg_gf": 2.73,
-            "avg_ga": 0.91,
-            "o15_pct": 90.9,
-            "o25_pct": 81.8,
-            "o25_h_pct": 60.0,
+            "mp": 12,
+            "avg_total": 3.67,
+            "avg_gf": 2.83,
+            "avg_ga": 0.83,
+            "o15_pct": 91.7,
+            "o25_pct": 83.3,
+            "o25_h_pct": 66.7,
             "o25_a_pct": 100.0,
-            "o35_pct": 54.5,
-            "btts_pct": 54.5,
-            "o25_venue_pct": 60.0
+            "o35_pct": 58.3,
+            "btts_pct": 50.0,
+            "o25_venue_pct": 66.7
           },
           "goal_rel_vs_opp_style": null,
           "injuries": [
@@ -22103,15 +22135,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.58,
-        "X": 4.32,
-        "2": 5.13
+        "1": 1.62,
+        "X": 4.24,
+        "2": 4.88
       },
-      "overround_pct": 5.93,
+      "overround_pct": 5.81,
       "prob_sharp": {
-        "1": 59.7,
-        "X": 21.9,
-        "2": 18.4
+        "1": 58.3,
+        "X": 22.3,
+        "2": 19.4
       },
       "opening_prob": {
         "1": 59.7,
@@ -22119,9 +22151,9 @@
         "2": 18.4
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -1.4,
+        "X": 0.4,
+        "2": 1.0
       },
       "public_pct": null,
       "edge": null,
