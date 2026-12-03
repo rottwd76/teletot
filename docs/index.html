@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#0A1222">
 <meta name="mobile-web-app-capable" content="yes">
-<title>TotoRadar v3.7</title>
+<title>TotoRadar v3.8</title>
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -376,6 +376,90 @@ html, body {
   padding: 11px; border-radius: 11px; cursor: pointer; margin-top: 8px;
 }
 
+/* EDITORIAL GUIDE TAB (Düz Yazı Okuma Modu) */
+.guide-wrap {
+  padding: 16px 18px 28px;
+  max-width: 540px;
+  margin: 0 auto;
+}
+.guide-intro {
+  background: #0E182B;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 18px 16px;
+  margin-bottom: 18px;
+}
+.guide-kicker {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 6px;
+}
+.guide-h1 {
+  font-size: 19px; font-weight: 700; line-height: 1.3;
+  color: var(--ink); margin: 0 0 8px; letter-spacing: -0.015em;
+}
+.guide-lead {
+  font-size: 14.5px; line-height: 1.72; color: var(--ink-2); margin: 0;
+}
+.guide-sec {
+  margin-bottom: 22px;
+}
+.guide-sec-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.guide-sec-title {
+  font-size: 15.5px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em;
+}
+.guide-sec-sub {
+  font-size: 11.5px; color: var(--mute);
+}
+.g-article {
+  background: #0E182B;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 14px;
+  padding: 16px 17px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: background 0.18s var(--ease), border-color 0.18s;
+}
+.g-article:active { background: var(--card); }
+.g-article.g-sep { border-left-color: var(--amber); }
+.g-article.g-safe { border-left-color: var(--emerald); }
+.g-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  margin-bottom: 8px;
+}
+.g-match {
+  font-size: 15px; font-weight: 700; color: var(--ink); line-height: 1.35;
+}
+.g-pick {
+  font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 700;
+  color: var(--accent); background: var(--accent-bg);
+  padding: 3px 9px; border-radius: 8px; flex-shrink: 0;
+}
+.g-article.g-sep .g-pick { color: var(--amber); background: var(--amber-bg); }
+.g-article.g-safe .g-pick { color: var(--emerald); background: var(--emerald-bg); }
+.g-meta {
+  font-size: 12px; color: var(--mute); margin-bottom: 9px;
+}
+.g-body {
+  font-size: 14.5px; line-height: 1.74; color: #C5D2E4; margin: 0;
+}
+.g-body + .g-body { margin-top: 8px; }
+.g-body strong { color: var(--ink); font-weight: 600; }
+.g-hint {
+  font-size: 12px; color: var(--mute); margin-top: 10px;
+  padding-top: 8px; border-top: 1px dashed var(--line);
+}
+.g-banko-box {
+  background: #0E182B; border: 1px solid var(--line); border-left: 3px solid var(--emerald);
+  border-radius: 14px; padding: 15px 17px;
+  font-size: 14.5px; line-height: 1.74; color: #C5D2E4;
+}
+.g-banko-box strong { color: var(--ink); }
+
 /* BOTTOM NAV */
 .nav {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
@@ -384,7 +468,7 @@ html, body {
   background: rgba(10, 18, 34, 0.96);
   backdrop-filter: blur(14px);
   border-top: 1px solid var(--line);
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
 }
 .nbtn {
   border: none; background: transparent; color: var(--mute);
@@ -403,7 +487,7 @@ html, body {
   <div class="drawer-head">
     <div>
       <div class="drawer-title">TotoRadar</div>
-      <div class="drawer-ver">v3.7 · Koyu Mod</div>
+      <div class="drawer-ver">v3.8 · Koyu Mod</div>
     </div>
     <button class="drawer-close" id="drawer-close" aria-label="Kapat">✕</button>
   </div>
@@ -424,7 +508,7 @@ html, body {
           <div class="brand-sub" id="hdr-sub">Soldan gün, lig veya Spor Toto seç</div>
         </div>
       </div>
-      <div class="hdr-meta" id="hdr-meta">v3.7</div>
+      <div class="hdr-meta" id="hdr-meta">v3.8</div>
     </header>
     <div class="list-wrap">
       <div class="active-bar" id="active-bar" style="display:none;">
@@ -444,7 +528,24 @@ html, body {
     <div class="det-wrap" id="detail-content"></div>
   </div>
 
-  <!-- VIEW 3: KUPON -->
+    <!-- VIEW: SPOR TOTO KUPON REHBERİ (Düz Yazı Modu) -->
+  <div id="view-guide" class="view">
+    <header class="hdr">
+      <div class="hdr-left">
+        <button class="menu-btn open-menu-any" aria-label="Menüyü Aç">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="brand-wrap">
+          <div class="brand">Kupon Rehberi</div>
+          <div class="brand-sub">Güncel Spor Toto bülteni · sade okuma</div>
+        </div>
+      </div>
+      <div class="hdr-meta" id="hdr-meta-guide">v3.8</div>
+    </header>
+    <div class="guide-wrap" id="guide-content"></div>
+  </div>
+
+<!-- VIEW 3: KUPON -->
   <div id="view-coupon" class="view">
     <header class="hdr">
       <div class="hdr-left">
@@ -456,7 +557,7 @@ html, body {
           <div class="brand-sub">Seçilen maçlar: <span id="k-cnt">0</span></div>
         </div>
       </div>
-      <div class="hdr-meta">v3.7</div>
+      <div class="hdr-meta">v3.8</div>
     </header>
     <div class="kpi-strip">
       <div class="kpi-box"><div class="kpi-l">KOLON · TUTAR</div><div class="kpi-v" id="k-cost">0 · 0 TL</div></div>
@@ -485,7 +586,7 @@ html, body {
           <div class="brand-sub">S25 · Koyu Lacivert Mod</div>
         </div>
       </div>
-      <div class="hdr-meta">v3.7</div>
+      <div class="hdr-meta">v3.8</div>
     </header>
     <div class="kpi-strip">
       <div class="kpi-box"><div class="kpi-l">KALAN API KREDİSİ</div><div class="kpi-v" id="s-cred" style="color:var(--emerald);">—</div></div>
@@ -501,7 +602,7 @@ html, body {
         <div id="rps-box" style="font-size:13px; color:var(--ink-2);">Veri bekleniyor...</div>
       </div>
       <div class="dcard">
-        <div class="dsec-title">Aktif Veri Motoru (v3.7)</div>
+        <div class="dsec-title">Aktif Veri Motoru (v3.8)</div>
         <ul class="insight-list">
           <li class="imp-green"><strong>Tam Otomatik Motor:</strong> Keskin marjsız oranlar, Spor Toto bülteni &amp; Edge, ESPN canlı takvim &amp; doğrulanmış logolar, sezonluk Gol Alt/Üst + benzer rakip ilişkisi, Understat/Football-Data xG, 6 oyun stili, sakatlıklar, 6Y H2H ve başlayan maçları anında silme.</li>
         </ul>
@@ -514,12 +615,13 @@ html, body {
 <nav class="nav">
   <button class="nbtn active" data-nav="matches">Maçlar</button>
   <button class="nbtn" data-nav="toto">Spor Toto</button>
+  <button class="nbtn" data-nav="guide">Rehber</button>
   <button class="nbtn" data-nav="coupon">Kupon (<span id="nav-cnt">0</span>)</button>
   <button class="nbtn" data-nav="system">Sistem</button>
 </nav>
 
 <script>
-const APP_VERSION = "v3.7";
+const APP_VERSION = "v3.8";
 const TZ = "Europe/Istanbul";
 const SEED_DATA = {"meta": {"version": "3.2", "updated_at": "2026-11-29T14:15:00+03:00", "source": "v3.1 Tam Paket (GitHub Actions ile canlı güncellenir)", "odds_credits_remaining": 500, "odds_credits_used": 0, "week_label": "9 Aktif Maç", "rps_backtest": [{"league": "Premier Lig", "n_matches": 110, "rps_market": 0.1842, "rps_model": 0.1836, "delta_rps": -0.0006, "brier_market": 0.541, "brier_model": 0.5392}, {"league": "Bundesliga", "n_matches": 90, "rps_market": 0.1915, "rps_model": 0.1908, "delta_rps": -0.0007, "brier_market": 0.558, "brier_model": 0.5561}, {"league": "Süper Lig", "n_matches": 108, "rps_market": 0.1984, "rps_model": 0.1971, "delta_rps": -0.0013, "brier_market": 0.579, "brier_model": 0.5754}, {"league": "La Liga", "n_matches": 120, "rps_market": 0.1879, "rps_model": 0.1875, "delta_rps": -0.0004, "brier_market": 0.5495, "brier_model": 0.5481}]}, "matches": [{"id": "m_eyup_bfk", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 6, "commence_time": "2026-11-29T16:00:00+03:00", "home": "Eyüpspor", "away": "Başakşehir FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 5.9, "X": 4.48, "2": 1.57}, "overround_pct": 2.9, "prob_sharp": {"1": 16.5, "X": 21.7, "2": 61.8}, "opening_prob": {"1": 18.0, "X": 22.5, "2": 59.5}, "delta_pp": {"1": -1.5, "X": -0.8, "2": 2.3}, "public_pct": {"1": 3.0, "X": 9.0, "2": 87.0}, "edge": {"1": 5.5, "X": 2.41, "2": 0.71}, "weather": {"temp_c": 12, "rain_prob": 35, "wind_kmh": 18, "flag": "Normal"}, "notes": "Halk Başakşehir'e %87 yığılmış (gerçek %61,8). Büyük şişmiş banko.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 18, "pts": 6, "form_all": "MMMMM", "form_venue": "MMBMM", "npxg_pg": 0.78, "npxga_pg": 1.92, "luck_goals": -1.2, "archetype": "Alçak Blok & Geçiş", "styles": {"pres": 38, "kontrol": 40, "direkt": 65, "gecis": 52, "blok": 36, "durantop": 48}, "rest_days": 7, "matches_14d": 2, "stakes_label": "Küme Düşme Hattı", "stakes_score": 88, "residual_vs_opp_style": -0.45, "injuries": []}, "away": {"rank": 6, "pts": 20, "form_all": "GGBGM", "form_venue": "GBGMG", "npxg_pg": 1.54, "npxga_pg": 1.08, "luck_goals": 1.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 60, "kontrol": 59, "direkt": 49, "gecis": 57, "blok": 58, "durantop": 61}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Avrupa Potası", "stakes_score": 74, "residual_vs_opp_style": 0.22, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_fb_erzurum", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 7, "commence_time": "2026-11-29T19:00:00+03:00", "home": "Fenerbahçe", "away": "Erzurumspor FK", "sharp_book": "Pinnacle / EU", "odds": {"1": 1.23, "X": 6.4, "2": 12.5}, "overround_pct": 4.9, "prob_sharp": {"1": 82.0, "X": 11.0, "2": 7.0}, "opening_prob": {"1": 81.2, "X": 11.5, "2": 7.3}, "delta_pp": {"1": 0.8, "X": -0.5, "2": -0.3}, "public_pct": {"1": 97.0, "X": 2.0, "2": 1.0}, "edge": {"1": 0.85, "X": 5.5, "2": 7.0}, "weather": {"temp_c": 11, "rain_prob": 20, "wind_kmh": 15, "flag": "Normal"}, "notes": "Haftanın en net bankosu; halk %97 ile aşırı yoğunlaşmış.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_goztepe_ts", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 8, "commence_time": "2026-11-30T19:00:00+03:00", "home": "Göztepe", "away": "Trabzonspor", "sharp_book": "Pinnacle / EU", "odds": {"1": 3.4, "X": 3.9, "2": 2.12}, "overround_pct": 2.2, "prob_sharp": {"1": 28.8, "X": 25.1, "2": 46.1}, "opening_prob": {"1": 27.5, "X": 25.0, "2": 47.5}, "delta_pp": {"1": 1.3, "X": 0.1, "2": -1.4}, "public_pct": {"1": 20.0, "X": 28.0, "2": 51.0}, "edge": {"1": 1.44, "X": 0.9, "2": 0.9}, "weather": {"temp_c": 14, "rain_prob": 15, "wind_kmh": 19, "flag": "Normal"}, "notes": "Trabzonspor Perşembe Sofya deplasmanından dönüyor; Göztepe 1'de 1,44x değer var.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bjk_gs", "league_key": "soccer_turkey_super_league", "league_name": "Süper Lig", "group": "tr", "in_sportoto": true, "toto_no": 9, "commence_time": "2026-11-30T21:00:00+03:00", "home": "Beşiktaş", "away": "Galatasaray", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.03, "X": 3.78, "2": 3.08}, "overround_pct": 8.2, "prob_sharp": {"1": 47.0, "X": 23.0, "2": 30.0}, "opening_prob": {"1": 48.5, "X": 24.4, "2": 27.1}, "delta_pp": {"1": -1.5, "X": -1.4, "2": 2.9}, "public_pct": {"1": 41.0, "X": 26.0, "2": 33.0}, "edge": {"1": 1.15, "X": 0.88, "2": 0.91}, "weather": {"temp_c": 10, "rain_prob": 40, "wind_kmh": 22, "flag": "Rüzgarlı"}, "notes": "Galatasaray'a +2,9 puan kapanış kayması; Beşiktaş Perşembe Avrupa'dan dönüyor.", "tactical": {"xg_source": "Şut-Kalite xG Vekili", "home": {"rank": 4, "pts": 22, "form_all": "GGBMG", "form_venue": "GGGBG", "npxg_pg": 1.68, "npxga_pg": 1.05, "luck_goals": 1.4, "archetype": "Yüksek Pres & Set", "styles": {"pres": 71, "kontrol": 64, "direkt": 48, "gecis": 56, "blok": 63, "durantop": 68}, "rest_days": 4, "matches_14d": 4, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.25, "injuries": [{"name": "E. Topçu", "status": "Şüpheli", "detail": "Darbe"}]}, "away": {"rank": 1, "pts": 31, "form_all": "GGGGG", "form_venue": "GGGGB", "npxg_pg": 2.15, "npxga_pg": 0.88, "luck_goals": 2.9, "archetype": "Yüksek Pres & Set", "styles": {"pres": 78, "kontrol": 68, "direkt": 52, "gecis": 66, "blok": 72, "durantop": 74}, "rest_days": 6, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 90, "residual_vs_opp_style": 0.42, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "4G - 2B - 6M", "weighted_pct": {"1": 34.5, "X": 18.0, "2": 47.5}, "avg_goals": 2.65, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_freiburg_leipzig", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 10, "commence_time": "2026-11-29T17:30:00+03:00", "home": "Freiburg", "away": "RB Leipzig", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.82, "X": 3.92, "2": 2.42}, "overround_pct": 2.3, "prob_sharp": {"1": 34.7, "X": 24.9, "2": 40.4}, "opening_prob": {"1": 36.0, "X": 25.0, "2": 39.0}, "delta_pp": {"1": -1.3, "X": -0.1, "2": 1.4}, "public_pct": {"1": 33.0, "X": 27.0, "2": 40.0}, "edge": {"1": 1.05, "X": 0.92, "2": 1.01}, "weather": {"temp_c": 6, "rain_prob": 60, "wind_kmh": 16, "flag": "Yağmur Riski"}, "notes": "Freiburg Perşembe Konferans Ligi'nden çıkıyor; Leipzig 2 gün daha dinlenmiş.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 3, "pts": 22, "form_all": "GGMGG", "form_venue": "GGGGM", "npxg_pg": 1.38, "npxga_pg": 1.29, "luck_goals": 4.1, "archetype": "Direkt & Fiziksel", "styles": {"pres": 58, "kontrol": 49, "direkt": 72, "gecis": 61, "blok": 51, "durantop": 79}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": -0.35, "injuries": []}, "away": {"rank": 4, "pts": 21, "form_all": "GMBGG", "form_venue": "MGBMG", "npxg_pg": 1.84, "npxga_pg": 1.02, "luck_goals": -1.6, "archetype": "Yüksek Pres & Set", "styles": {"pres": 76, "kontrol": 62, "direkt": 59, "gecis": 74, "blok": 66, "durantop": 60}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Avrupa Potası", "stakes_score": 78, "residual_vs_opp_style": 0.48, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "1G - 3B - 8M", "weighted_pct": {"1": 11.2, "X": 22.8, "2": 66.0}, "avg_goals": 2.95, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_bvb_b04", "league_key": "soccer_germany_bundesliga", "league_name": "Bundesliga", "group": "top5", "in_sportoto": true, "toto_no": 11, "commence_time": "2026-11-29T21:30:00+03:00", "home": "Borussia Dortmund", "away": "Bayer Leverkusen", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.05, "X": 3.85, "2": 3.45}, "overround_pct": 3.7, "prob_sharp": {"1": 46.0, "X": 25.5, "2": 28.5}, "opening_prob": {"1": 44.0, "X": 26.0, "2": 30.0}, "delta_pp": {"1": 2.0, "X": -0.5, "2": -1.5}, "public_pct": {"1": 52.0, "X": 24.0, "2": 24.0}, "edge": {"1": 0.88, "X": 1.06, "2": 1.19}, "weather": {"temp_c": 5, "rain_prob": 45, "wind_kmh": 12, "flag": "Normal"}, "notes": "Leverkusen Perşembe Dinamo Zagreb deplasmanından dönüyor; BVB iç sahada namağlup.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 24, "form_all": "GGBGG", "form_venue": "GGGBG", "npxg_pg": 2.04, "npxga_pg": 0.94, "luck_goals": 1.1, "archetype": "Yüksek Pres & Set", "styles": {"pres": 74, "kontrol": 65, "direkt": 55, "gecis": 71, "blok": 69, "durantop": 65}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": 0.3, "injuries": []}, "away": {"rank": 5, "pts": 19, "form_all": "BGBMG", "form_venue": "BBGMB", "npxg_pg": 1.56, "npxga_pg": 1.18, "luck_goals": -0.8, "archetype": "Dengeli Hibrit", "styles": {"pres": 66, "kontrol": 63, "direkt": 44, "gecis": 58, "blok": 62, "durantop": 57}, "rest_days": 3, "matches_14d": 4, "stakes_label": "Avrupa Potası", "stakes_score": 75, "residual_vs_opp_style": -0.22, "injuries": []}}, "h2h": {"n_matches": 12, "raw_record": "5G - 4B - 3M", "weighted_pct": {"1": 43.0, "X": 31.5, "2": 25.5}, "avg_goals": 3.1, "regime_shifted": true, "ref_anomalies": []}}, {"id": "m_lyon_monaco", "league_key": "soccer_france_ligue_one", "league_name": "Ligue 1", "group": "top5", "in_sportoto": true, "toto_no": 12, "commence_time": "2026-11-29T22:45:00+03:00", "home": "Olympique Lyon", "away": "Monaco", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.41, "X": 3.59, "2": 3.1}, "overround_pct": 1.6, "prob_sharp": {"1": 40.8, "X": 27.4, "2": 31.8}, "opening_prob": {"1": 41.0, "X": 27.5, "2": 31.5}, "delta_pp": {"1": -0.2, "X": -0.1, "2": 0.3}, "public_pct": {"1": 43.0, "X": 28.0, "2": 29.0}, "edge": {"1": 0.95, "X": 0.98, "2": 1.1}, "weather": {"temp_c": 7, "rain_prob": 20, "wind_kmh": 10, "flag": "Normal"}, "notes": "Dengeli 3 ihtimalli maç; keskin piyasa marjı çok düşük (%1,6).", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}, {"id": "m_ars_mci", "league_key": "soccer_epl", "league_name": "Premier Lig", "group": "top5", "in_sportoto": true, "toto_no": 14, "commence_time": "2026-11-29T19:30:00+03:00", "home": "Arsenal", "away": "Manchester City", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.06, "X": 3.87, "2": 3.7}, "overround_pct": 1.4, "prob_sharp": {"1": 47.9, "X": 25.6, "2": 26.5}, "opening_prob": {"1": 45.5, "X": 26.0, "2": 28.5}, "delta_pp": {"1": 2.4, "X": -0.4, "2": -2.0}, "public_pct": {"1": 50.0, "X": 25.0, "2": 25.0}, "edge": {"1": 0.96, "X": 1.02, "2": 1.06}, "weather": {"temp_c": 9, "rain_prob": 30, "wind_kmh": 17, "flag": "Normal"}, "notes": "Arsenal lider; keskin para Arsenal'e +2,4 puan kaydı.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 1, "pts": 28, "form_all": "GGGGG", "form_venue": "GGGGG", "npxg_pg": 2.12, "npxga_pg": 0.72, "luck_goals": 1.3, "archetype": "Yüksek Pres & Set", "styles": {"pres": 81, "kontrol": 67, "direkt": 46, "gecis": 62, "blok": 76, "durantop": 86}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 94, "residual_vs_opp_style": 0.45, "injuries": [{"name": "B. White", "status": "Kesin Yok", "detail": "Diz sakatlığı"}]}, "away": {"rank": 3, "pts": 22, "form_all": "GMGMB", "form_venue": "GMBGM", "npxg_pg": 1.91, "npxga_pg": 1.14, "luck_goals": -0.7, "archetype": "Yüksek Pres & Set", "styles": {"pres": 72, "kontrol": 73, "direkt": 38, "gecis": 54, "blok": 78, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Şampiyonluk Yarışı", "stakes_score": 92, "residual_vs_opp_style": -0.18, "injuries": [{"name": "Rodri", "status": "Kesin Yok", "detail": "Çapraz bağ"}, {"name": "J. Stones", "status": "Şüpheli", "detail": "Kas zorlanması"}]}}, "h2h": {"n_matches": 12, "raw_record": "4G - 3B - 5M", "weighted_pct": {"1": 46.2, "X": 26.8, "2": 27.0}, "avg_goals": 2.45, "regime_shifted": true, "ref_anomalies": [{"team": "Arsenal", "referee": "M. Oliver", "n": 11, "z": 1.72, "bias": "aleyhine (sert kart)"}]}}, {"id": "m_rso_sev", "league_key": "soccer_spain_la_liga", "league_name": "La Liga", "group": "top5", "in_sportoto": true, "toto_no": 15, "commence_time": "2026-11-29T23:00:00+03:00", "home": "Real Sociedad", "away": "Sevilla", "sharp_book": "Pinnacle / EU", "odds": {"1": 2.18, "X": 3.72, "2": 3.35}, "overround_pct": 2.6, "prob_sharp": {"1": 45.0, "X": 26.0, "2": 29.0}, "opening_prob": {"1": 46.2, "X": 25.8, "2": 28.0}, "delta_pp": {"1": -1.2, "X": 0.2, "2": 1.0}, "public_pct": {"1": 48.0, "X": 27.0, "2": 25.0}, "edge": {"1": 0.94, "X": 0.96, "2": 1.16}, "weather": {"temp_c": 13, "rain_prob": 15, "wind_kmh": 11, "flag": "Normal"}, "notes": "Sevilla daha dinlenmiş; deplasman galibiyetinde 1,16x hafif değer var.", "tactical": {"xg_source": "Understat 2026", "home": {"rank": 8, "pts": 17, "form_all": "GBGMB", "form_venue": "GGBMB", "npxg_pg": 1.42, "npxga_pg": 1.18, "luck_goals": 0.6, "archetype": "Dengeli Hibrit", "styles": {"pres": 56, "kontrol": 54, "direkt": 55, "gecis": 58, "blok": 53, "durantop": 62}, "rest_days": 6, "matches_14d": 2, "stakes_label": "Orta Sıra", "stakes_score": 55, "residual_vs_opp_style": 0.1, "injuries": []}, "away": {"rank": 7, "pts": 18, "form_all": "BGGBM", "form_venue": "MBGGB", "npxg_pg": 1.35, "npxga_pg": 1.22, "luck_goals": -0.4, "archetype": "Direkt & Fiziksel", "styles": {"pres": 52, "kontrol": 48, "direkt": 64, "gecis": 62, "blok": 49, "durantop": 59}, "rest_days": 5, "matches_14d": 3, "stakes_label": "Orta Sıra", "stakes_score": 58, "residual_vs_opp_style": 0.05, "injuries": []}}, "h2h": {"n_matches": 10, "raw_record": "4G - 3B - 3M", "weighted_pct": {"1": 41.0, "X": 29.0, "2": 30.0}, "avg_goals": 2.4, "regime_shifted": false, "ref_anomalies": []}}]};
 
@@ -529,6 +631,7 @@ let state = {
   filterValue: null,
   filterLabel: "Tüm Maçlar",
   activeMatchId: null,
+  lastMainView: "matches",
   picks: {},
   misli: 1
 };
@@ -655,6 +758,9 @@ function renderDrawer() {
     <div class="d-sec">Bülten</div>
     <button class="d-item toto-hl ${state.filterType === 'toto' ? 'active' : ''}" data-ft="toto" data-fv="toto" data-fl="Spor Toto Bülteni">
       <span>Spor Toto Bülteni</span><span class="d-cnt">${totoCnt}</span>
+    </button>
+    <button class="d-item" data-ft="guide" data-fv="guide" data-fl="Kupon Rehberi">
+      <span>Kupon Rehberi (Düz Yazı)</span><span class="d-cnt">Oku</span>
     </button>
     <button class="d-item ${state.filterType === 'all' ? 'active' : ''}" data-ft="all" data-fv="" data-fl="Tüm Maçlar">
       <span>Tüm Maçlar</span><span class="d-cnt">${ms.length}</span>
@@ -986,6 +1092,7 @@ function openDetail(id) {
 }
 
 function showView(name) {
+  if (name === "matches" || name === "guide" || name === "coupon" || name === "system") state.lastMainView = name;
   document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
   document.getElementById("view-" + name).classList.add("active");
   document.querySelectorAll(".nbtn").forEach(b => {
@@ -1064,11 +1171,247 @@ function renderCoupon() {
   box.innerHTML = rows.join("");
 }
 
+
+function comboCode(k1, k2) {
+  const ord = { "1": 0, "X": 1, "2": 2 };
+  return [k1, k2].sort((a, b) => ord[a] - ord[b]).join("");
+}
+
+function outcomePhrase(m, k) {
+  if (k === "1") return `${m.home} galibiyeti`;
+  if (k === "2") return `${m.away} galibiyeti`;
+  return "beraberlik";
+}
+
+function renderGuide() {
+  const box = document.getElementById("guide-content");
+  if (!box) return;
+  const toto = (state.data.matches || [])
+    .filter(m => m.in_sportoto)
+    .sort((a, b) => (a.toto_no || 99) - (b.toto_no || 99));
+
+  const hdrG = document.getElementById("hdr-meta-guide");
+  if (hdrG) hdrG.textContent = `${APP_VERSION} · ${toto.length} Maç`;
+
+  if (!toto.length) {
+    box.innerHTML = `<div class="guide-intro"><div class="guide-kicker">Kupon Rehberi</div><h1 class="guide-h1">Aktif Spor Toto bülteni bekleniyor</h1><p class="guide-lead">Şu an başlamamış Spor Toto maçı görünmüyor. Yeni bülten açıklandığında hangi maçları çiftlemen gerektiği ve kitleden sıyrılma fırsatları burada düz yazı olarak hazırlanacak.</p></div>`;
+    return;
+  }
+
+  // Her Spor Toto maçını iki eksende puanla:
+  // 1) Çifte Şans Önceliği (doubleScore): Belirsizlik + çifte şansın sağladığı koruma + kupa/deplasman/dengesizlik
+  // 2) Kitleden Sıyrılma / Sürpriz Fırsatı (sepScore): Çok uçuk olmayan (gerçek şansı makul) ama favorinin sallanabileceği maçlar
+  const analyzed = toto.map(m => {
+    const p = m.prob_sharp || { "1": 34, "X": 33, "2": 33 };
+    const sorted = ["1", "X", "2"].sort((a, b) => p[b] - p[a]);
+    const fav = sorted[0], sec = sorted[1], thr = sorted[2];
+    const pFav = p[fav], pSec = p[sec], pThr = p[thr];
+    const gap = pFav - pSec;
+    const isCup = m.league_key === "sportoto_cup" || /pokal|coppa|kupa/i.test(m.league_name || "");
+    const isAwayFav = fav === "2";
+    const t = m.tactical && m.tactical.home && m.tactical.away ? m.tactical : null;
+
+    // Çifte önceliği skoru
+    let dblScore = 0;
+    if (pFav < 62) {
+      dblScore += (62 - pFav) * 1.4;           // Favori ne kadar kırılgansa çifte o kadar değerli
+      dblScore += Math.max(0, 26 - gap) * 1.1; // İlk iki ihtimal ne kadar yakınsa o kadar belirsiz
+      dblScore += pSec * 0.45;                 // İkinci ihtimal ne kadar canlıysa çifte o kadar çok koruma sağlar
+      if (isCup) dblScore += 10;               // Tek maçlık kupa / 90 dk kuralı belirsizliği artırır
+      if (isAwayFav && pFav < 56) dblScore += 6;
+    }
+
+    // Kitleden sıyrılma / sürpriz (Como - Cremonese tipi) skoru
+    let sepScore = 0;
+    let sepReasons = [];
+    let sepPick = sec;
+    let sepKind = "";
+
+    // A) Halk favoriye gereğinden fazla yığılmışsa (şişmiş banko)
+    if (m.public_pct && m.edge) {
+      const ovFav = m.public_pct[fav] - pFav;
+      if (ovFav >= 9 && pFav <= 68) {
+        const bestAlt = [sec, thr].find(k => p[k] >= 16 && m.edge[k] >= 1.18) || sec;
+        sepScore += ovFav * 1.6 + (m.edge[bestAlt] || 1) * 12;
+        sepPick = bestAlt;
+        sepKind = "overbet";
+        sepReasons.push(`Çoğunluk bu maçı gözü kapalı <strong>${outcomePhrase(m, fav)}</strong> diye geçiyor; oysa sahadaki gerçek güç dengesi bu kadar tek taraflı değil.`);
+      }
+    }
+
+    // B) Favorinin skoru oyunundan daha iyi duruyorsa (xG şişmesi) veya rakip şanssız kalmışsa
+    if (t) {
+      const favSide = fav === "1" ? t.home : (fav === "2" ? t.away : null);
+      const dogSide = fav === "1" ? t.away : (fav === "2" ? t.home : null);
+      const favTeam = fav === "1" ? m.home : m.away;
+      const dogTeam = fav === "1" ? m.away : m.home;
+      if (favSide && favSide.luck_goals >= 2.0 && pFav <= 66 && pSec >= 20) {
+        sepScore += 16 + favSide.luck_goals * 2;
+        sepReasons.push(`${favTeam} son haftalarda ürettiği pozisyonlardan daha fazla gol bularak olduğundan güçlü görünüyor; bu tip seriler genelde beklenmedik bir puan kaybıyla dengelenir.`);
+      }
+      if (dogSide && dogSide.luck_goals <= -1.5 && pFav <= 66 && pSec >= 18) {
+        sepScore += 14 + Math.abs(dogSide.luck_goals) * 2;
+        sepReasons.push(`${dogTeam} ise puan tablosunda göründüğünden daha diri bir oyun oynuyor ama bitiricilik şanssızlığı yaşamış; bu da maçı sanılandan daha tehlikeli yapıyor.`);
+      }
+      if (favSide && dogSide && favSide.rest_days !== null && dogSide.rest_days !== null && (dogSide.rest_days - favSide.rest_days) >= 2 && pFav <= 65) {
+        sepScore += 12;
+        sepReasons.push(`${dogTeam} bu maça daha dinlenmiş çıkarken ${favTeam} sıkışık bir takvimden geliyor.`);
+      }
+      if (favSide && favSide.injuries && favSide.injuries.filter(x => x.status === "Kesin Yok").length >= 2 && pFav <= 66) {
+        sepScore += 11;
+        sepReasons.push(`${favTeam} cephesinde önemli eksikler var; favori kadro tam gücünde değil.`);
+      }
+    }
+
+    // C) Kupa maçı veya orta-alt seviye / az takip edilen dengeli maçlarda gizli sürpriz (Como-Cremonese profili)
+    if (isCup && pFav >= 45 && pFav <= 68 && pSec >= 18) {
+      sepScore += 18;
+      sepReasons.push(`Tek maçlı kupa eşleşmelerinde rotasyon ve 90 dakika kuralı favorileri sıkça tökezletiyor; herkesin düz geçtiği bu tip maçlar 15'e giden yolda en sert elemeyi yapıyor.`);
+    } else if (isAwayFav && pFav >= 44 && pFav <= 58 && pSec >= 22) {
+      sepScore += 13;
+      sepReasons.push(`Favori deplasmanda oynuyor ve rakibine karşı net bir kopma yaratacak kadar üstün değil; bu tür deplasman tekleri kuponların büyük bölümünü aynı anda düşürebiliyor.`);
+    }
+
+    // D) Keskin para favorinin aleyhine kaydıysa
+    if (m.delta_pp && m.delta_pp[fav] <= -1.8 && pSec >= 20) {
+      sepScore += 14;
+      sepReasons.push(`Maç yaklaştıkça piyasa favoriye olan güvenini biraz geri çekmiş; arka planda favoriyi zorlayacak bir gelişme fiyatlanıyor.`);
+    }
+
+    // Çok uçuk (pSec < 16) veya aşırı ağır banko (pFav > 74) maçları sürpriz listesinden ele
+    if (pFav > 74 || pSec < 16) sepScore = 0;
+
+    return { m, fav, sec, thr, pFav, pSec, pThr, gap, isCup, isAwayFav, t, dblScore, sepScore, sepPick, sepReasons, sepKind };
+  });
+
+  // 1. Önerilen Çifteler (en yüksek belirsizlik/koruma değerine sahip 4-5 maç)
+  const doubles = [...analyzed]
+    .filter(x => x.dblScore > 14)
+    .sort((a, b) => b.dblScore - a.dblScore)
+    .slice(0, 5);
+
+  const doubleIds = new Set(doubles.map(x => x.m.id));
+
+  // 2. Kitleden Sıyrılma & Sürpriz Fırsatları (en anlamlı 3-4 maç; çiftelerde olmayanlara hafif öncelik ama gerçekten güçlü olanları da göster)
+  const seps = [...analyzed]
+    .filter(x => x.sepScore >= 14 && x.sepReasons.length > 0)
+    .sort((a, b) => (b.sepScore + (doubleIds.has(b.m.id) ? -4 : 4)) - (a.sepScore + (doubleIds.has(a.m.id) ? -4 : 4)))
+    .slice(0, 4);
+
+  // 3. Güvenle Tek Geçilebilecek Bankolar
+  const bankos = [...analyzed]
+    .filter(x => x.pFav >= 60 && !doubleIds.has(x.m.id))
+    .sort((a, b) => b.pFav - a.pFav)
+    .slice(0, 5);
+
+  function buildDoubleProse(x) {
+    const m = x.m;
+    const code = comboCode(x.fav, x.sec);
+    const favTxt = outcomePhrase(m, x.fav);
+    const secTxt = outcomePhrase(m, x.sec);
+    let p1 = "";
+    if (x.gap <= 9) {
+      p1 = `Bu eşleşmede ibre kimseye net dönmüyor; <strong>${favTxt}</strong> kağıt üstünde bir adım önde görünse de <strong>${secTxt}</strong> neredeyse aynı ağırlıkta. Tek işaretle geçmek bu maçı tamamen yazı turaya bırakmak olur, <strong>${code}</strong> ile kapatmak kupona doğrudan nefes aldırır.`;
+    } else if (x.isCup) {
+      p1 = `Kupa atmosferi ve 90 dakika kuralı bu maçı lig maçlarına göre çok daha kaygan yapıyor. <strong>${favTxt}</strong> ağır basıyor gibi dursa da maçın kilitlenme ihtimali yüksek; çifte hakkını <strong>${code}</strong> yönünde kullanmak en mantıklı koruma.`;
+    } else if (x.isAwayFav) {
+      p1 = `${m.away} deplasmanda favori çıkıyor ama bu sahada maçı tek hamlede koparması garanti değil. Bütçeni çok takip ettiğin büyük maçlarda harcamak yerine, sonucu kestirmesi daha zor olan bu deplasmanı <strong>${code}</strong> ile sağlama alman daha akıllıca.`;
+    } else {
+      p1 = `<strong>${favTxt}</strong> ilk akla gelen seçenek ama rakibin direnci ve maçın dengesi <strong>${secTxt}</strong> kapısını açık bırakıyor. Bu maçı <strong>${code}</strong> şeklinde çiftlemek, kuponun ayakta kalma şansını en çok yükselten hamlelerden biri.`;
+    }
+
+    let p2 = "";
+    if (x.t) {
+      const h = x.t.home, a = x.t.away;
+      if (h.rest_days !== null && a.rest_days !== null && Math.abs(h.rest_days - a.rest_days) >= 2) {
+        const fresher = h.rest_days > a.rest_days ? m.home : m.away;
+        p2 = `Ayrıca ${fresher} maça daha dinlenmiş çıkıyor; bu da temponun düştüğü anlarda skoru dengeleyebilecek önemli bir detay.`;
+      } else if (h.goals_ou && a.goals_ou && h.goals_ou.avg_total <= 2.3 && a.goals_ou.avg_total <= 2.3) {
+        p2 = `İki tarafın da sezon boyu düşük skorlu ve kısır maçlar oynaması beraberlik ihtimalini ekstra canlı tutuyor.`;
+      }
+    }
+    return `<p class="g-body">${p1}</p>` + (p2 ? `<p class="g-body">${p2}</p>` : "");
+  }
+
+  function buildSepProse(x) {
+    const m = x.m;
+    const altCode = comboCode(x.fav, x.sepPick);
+    const body1 = x.sepReasons.slice(0, 2).join(" ");
+    const body2 = `Çok uçuk bir kumar değil; tam aksine <strong>${outcomePhrase(m, x.sepPick)}</strong> ihtimali gerçekçi duruyor. Kitleden sıyrılmak için ikinci bir kuponda tek sürpriz olarak deneyebilir ya da ana kuponda <strong>${altCode}</strong> ile bu tuzağı önceden kapatabilirsin.`;
+    return `<p class="g-body">${body1}</p><p class="g-body">${body2}</p>`;
+  }
+
+  const doublesHtml = doubles.length ? doubles.map(x => {
+    const m = x.m;
+    const code = comboCode(x.fav, x.sec);
+    return `<article class="g-article" data-open="${m.id}">
+      <div class="g-top">
+        <div class="g-match">#${m.toto_no} ${m.home} — ${m.away}</div>
+        <span class="g-pick">Öneri: ${code}</span>
+      </div>
+      <div class="g-meta">${m.league_name} · ${fmtDayLabel(m.commence_time)} · ${fmtHour(m.commence_time)}</div>
+      ${buildDoubleProse(x)}
+      <div class="g-hint">Detaylı veri ve grafikleri görmek için dokun →</div>
+    </article>`;
+  }).join("") : `<div class="g-article"><p class="g-body">Bu bültende öne çıkan belirgin bir çifte adayı henüz oluşmadı; oranlar güncellendikçe burası dolacak.</p></div>`;
+
+  const sepsHtml = seps.length ? seps.map(x => {
+    const m = x.m;
+    const altCode = comboCode(x.fav, x.sepPick);
+    return `<article class="g-article g-sep" data-open="${m.id}">
+      <div class="g-top">
+        <div class="g-match">#${m.toto_no} ${m.home} — ${m.away}</div>
+        <span class="g-pick">Sürpriz: ${x.sepPick} (${altCode})</span>
+      </div>
+      <div class="g-meta">${m.league_name} · ${fmtDayLabel(m.commence_time)} · ${fmtHour(m.commence_time)}</div>
+      ${buildSepProse(x)}
+      <div class="g-hint">Maçın arka planını incelemek için dokun →</div>
+    </article>`;
+  }).join("") : `<div class="g-article g-sep"><p class="g-body">Şu anki verilerde çoğunluğun aşırı yanıldığı net bir sürpriz tuzağı görünmüyor. Halk oynanma yüzdeleri ve oran hareketleri oturdukça kitleden sıyrılma maçları burada kendiliğinden belirecek.</p></div>`;
+
+  const bankosHtml = bankos.length
+    ? `<div class="g-banko-box">Çifte bütçeni yukarıdaki kaygan maçlara saklamak için şu eşleşmeleri tek geçmek en mantıklı zemin gibi duruyor: <strong>${bankos.map(x => `${x.m.home}–${x.m.away} (${x.fav})`).join("</strong>, <strong>")}</strong>. Bu maçlarda favoriler oyunun iki yönünde de rakiplerinden belirgin şekilde önde.</div>`
+    : `<div class="g-banko-box">Bu hafta çok açık ara öne çıkan net banko sayısı az; bütçeni birkaç kritik maça dengeli dağıtman daha sağlıklı olur.</div>`;
+
+  box.innerHTML = `
+    <div class="guide-intro">
+      <div class="guide-kicker">Güncel Spor Toto Bülteni · ${toto.length} Maç</div>
+      <h1 class="guide-h1">Bu Hafta Kuponu Nasıl Kurmalısın?</h1>
+      <p class="guide-lead">Aşağıdaki notlar, bültendeki tüm maçların güç dengesi, yorgunluk, oyun tarzı ve sürpriz riski taranarak sade bir dille çıkarıldı. İyi tanıdığın büyük takımların maçlarında çifte yakmak yerine, belirsizliği yüksek ve herkesin tökezleyebileceği maçlara odaklanmak 14–15 yolunda asıl farkı yaratır.</p>
+    </div>
+
+    <section class="guide-sec">
+      <div class="guide-sec-head">
+        <span class="guide-sec-title">Çiftlemen Önerilen Maçlar</span>
+        <span class="guide-sec-sub">En yüksek koruma</span>
+      </div>
+      ${doublesHtml}
+    </section>
+
+    <section class="guide-sec">
+      <div class="guide-sec-head">
+        <span class="guide-sec-title">Kitleden Sıyrılma &amp; Sürpriz Fırsatları</span>
+        <span class="guide-sec-sub">Uçuk olmayan, gerçekçi riskler</span>
+      </div>
+      ${sepsHtml}
+    </section>
+
+    <section class="guide-sec">
+      <div class="guide-sec-head">
+        <span class="guide-sec-title">Bütçe Saklayabileceğin Tekler</span>
+        <span class="guide-sec-sub">En net zemin</span>
+      </div>
+      ${bankosHtml}
+    </section>
+  `;
+}
+
 function renderAll() {
   renderMeta();
   renderDrawer();
   renderMatches();
   renderCoupon();
+  renderGuide();
 }
 
 // EVENTS
@@ -1077,7 +1420,7 @@ document.querySelectorAll(".open-menu-any").forEach(b => b.addEventListener("cli
 document.getElementById("drawer-close").addEventListener("click", closeDrawer);
 document.getElementById("drawer-backdrop").addEventListener("click", closeDrawer);
 document.getElementById("reset-filter").addEventListener("click", () => setFilter("all", null, "Tüm Maçlar"));
-document.getElementById("det-back").addEventListener("click", () => showView("matches"));
+document.getElementById("det-back").addEventListener("click", () => showView(state.lastMainView || "matches"));
 document.getElementById("clear-coupon").addEventListener("click", () => { state.picks = {}; renderAll(); });
 document.getElementById("misli-dec").addEventListener("click", () => { state.misli = Math.max(1, state.misli - 1); renderCoupon(); });
 document.getElementById("misli-inc").addEventListener("click", () => { state.misli = Math.min(50, state.misli + 1); renderCoupon(); });
@@ -1085,6 +1428,13 @@ document.getElementById("misli-inc").addEventListener("click", () => { state.mis
 document.getElementById("drawer-content").addEventListener("click", (e) => {
   const btn = e.target.closest(".d-item");
   if (!btn) return;
+  if (btn.dataset.ft === "guide") {
+    showView("guide");
+    renderGuide();
+    closeDrawer();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    return;
+  }
   setFilter(btn.dataset.ft, btn.dataset.fv, btn.dataset.fl);
 });
 
@@ -1095,6 +1445,10 @@ document.querySelectorAll(".nbtn").forEach(b => b.addEventListener("click", () =
   } else if (nav === "matches") {
     if (state.filterType === "toto") setFilter("all", null, "Tüm Maçlar");
     else showView("matches");
+  } else if (nav === "guide") {
+    showView("guide");
+    renderGuide();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   } else {
     showView(nav);
   }
