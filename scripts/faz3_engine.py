@@ -9,20 +9,24 @@ TotoRadar Faz 3 Motoru (v3.0 — 0 TL, Sıfır Ekstra API Anahtarı)
 import csv
 import io
 import math
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import ssl
 from urllib.request import urlopen, Request
 
+import tactical_engine as _te
 from tactical_engine import FD_LEAGUES, CHROME_HEADERS, parse_fd_date, match_team_key
 
 SEASONS_6Y = ["2627", "2526", "2425", "2324", "2223", "2122"]
 
 def _get_csv_rows(season_code, fd_code):
+    if _te._FD_CONSEC_FAILS >= 2:
+        return []
     url = f"https://www.football-data.co.uk/mmz4281/{season_code}/{fd_code}.csv"
     try:
         req = Request(url, headers=CHROME_HEADERS)
         ctx = ssl._create_unverified_context()
-        with urlopen(req, timeout=14, context=ctx) as r:
+        with urlopen(req, timeout=8, context=ctx) as r:
             txt = r.read().decode("utf-8", errors="ignore")
         if "HomeTeam" not in txt[:300]:
             return []
@@ -64,8 +68,14 @@ def build_faz3_league_data(sport_key, now_utc):
     brier_mkt_vals = []
     brier_adj_vals = []
 
+    if _te._FD_CONSEC_FAILS >= 2:
+        return {"h2h_rows": [], "team_names": set(), "ref_anomalies": {}, "rps": None}
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        season_rows = list(ex.map(lambda sc: _get_csv_rows(sc, fd_code), SEASONS_6Y))
+
     for s_idx, sc in enumerate(SEASONS_6Y):
-        rows = _get_csv_rows(sc, fd_code)
+        rows = season_rows[s_idx]
         if not rows:
             continue
         for r in rows:

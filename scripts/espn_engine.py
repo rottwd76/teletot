@@ -46,11 +46,13 @@ def _parse_espn_teams(data):
                     logos[name] = href
     return logos
 
-def _parse_espn_scoreboard(data):
+def _parse_espn_scoreboard(data, comp_slug=""):
     logos = {}
     dates = {}
-    n_events = 0
+    upcoming = []
+    completed_ids = set()
     for ev in data.get("events", []):
+        ev_id = str(ev.get("id") or "").strip()
         ev_date_str = ev.get("date")
         if not ev_date_str:
             continue
@@ -64,6 +66,7 @@ def _parse_espn_scoreboard(data):
         comp = comps[0]
         st_type = (comp.get("status") or ev.get("status") or {}).get("type") or {}
         is_completed = bool(st_type.get("completed")) or st_type.get("state") == "post" or "FINAL" in str(st_type.get("name", "")).upper()
+        home_name = away_name = None
         for c in comp.get("competitors", []):
             t = c.get("team") or {}
             name = (t.get("displayName") or t.get("name") or "").strip()
@@ -74,18 +77,47 @@ def _parse_espn_scoreboard(data):
                 logos[name] = href
             if name and is_completed:
                 dates.setdefault(name, []).append(ev_dt)
-        if is_completed:
-            n_events += 1
-    return logos, dates, n_events
+            ha = (c.get("homeAway") or "").lower()
+            if ha == "home":
+                home_name = name
+            elif ha == "away":
+                away_name = name
+        if is_completed and ev_id:
+            completed_ids.add(ev_id)
+        elif not is_completed and ev_id and home_name and away_name:
+            upcoming.append({
+                "comp": comp_slug,
+                "event_id": ev_id,
+                "dt": ev_dt,
+                "home": home_name,
+                "away": away_name,
+            })
+    return logos, dates, completed_ids, upcoming
+
+
+def _month_keys(start_dt, end_dt):
+    """[start_dt, end_dt] aralığını kapsayan benzersiz YYYYMM ay dizgelerini döndürür."""
+    keys = []
+    cur = datetime(start_dt.year, start_dt.month, 1, tzinfo=timezone.utc)
+    last = datetime(end_dt.year, end_dt.month, 1, tzinfo=timezone.utc)
+    while cur <= last:
+        keys.append(cur.strftime("%Y%m"))
+        if cur.month == 12:
+            cur = datetime(cur.year + 1, 1, 1, tzinfo=timezone.utc)
+        else:
+            cur = datetime(cur.year, cur.month + 1, 1, tzinfo=timezone.utc)
+    return keys
+
 
 def build_espn_data(now_utc):
-    """Son 21 günde tamamlanan tüm resmi maç tarihlerini ve resmî takım logolarını ESPN'den çeker."""
-    start_str = (now_utc - timedelta(days=21)).strftime("%Y%m%d")
-    end_str = now_utc.strftime("%Y%m%d")
+    """Son 21 günde tamamlanan tüm resmi maç tarihlerini, yaklaşan kupa/lig fikstürlerini ve resmî logoları ESPN'den çeker."""
+    months = _month_keys(now_utc - timedelta(days=21), now_utc + timedelta(days=10))
 
     all_logos = {}
     all_dates = {}
-    total_events = 0
+    completed_ids = set()
+    seen_upcoming = set()
+    upcoming = []
 
     def fetch_teams_slug(slug):
         url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams?limit=100"
@@ -94,24 +126,30 @@ def build_espn_data(now_utc):
         except Exception:
             return {}
 
-    def fetch_sb_slug(slug):
-        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={start_str}-{end_str}&limit=500"
+    def fetch_sb_slug_month(slug, ym):
+        # Not: ESPN soccer scoreboard YYYYMMDD-YYYYMMDD aralığında HTTP 400 döndürür; YYYYMM aylık sorgu tam ay verisini verir.
+        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={ym}"
         try:
-            return _parse_espn_scoreboard(_get_json(url))
+            return _parse_espn_scoreboard(_get_json(url), comp_slug=slug)
         except Exception:
-            return {}, {}, 0
+            return {}, {}, set(), []
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=8) as ex:
         f_teams = [ex.submit(fetch_teams_slug, s) for s in ESPN_TEAM_LEAGUES]
-        f_sbs = [ex.submit(fetch_sb_slug, s) for s in ESPN_SCOREBOARD_COMPS]
+        f_sbs = [ex.submit(fetch_sb_slug_month, s, ym) for s in ESPN_SCOREBOARD_COMPS for ym in months]
         for f in as_completed(f_teams):
             all_logos.update(f.result())
         for f in as_completed(f_sbs):
-            lgs, dts, cnt = f.result()
+            lgs, dts, c_ids, up_list = f.result()
             all_logos.update(lgs)
-            total_events += cnt
+            completed_ids.update(c_ids)
             for k, v in dts.items():
                 all_dates.setdefault(k, []).extend(v)
+            for u in up_list:
+                uk = (u["comp"], u["event_id"])
+                if uk not in seen_upcoming:
+                    seen_upcoming.add(uk)
+                    upcoming.append(u)
 
     # Her takımın tarihlerini tekilleştirip sırala
     for k in list(all_dates.keys()):
@@ -120,9 +158,78 @@ def build_espn_data(now_utc):
     return {
         "logos": all_logos,
         "dates": all_dates,
+        "upcoming": upcoming,
         "n_teams": len(all_logos),
-        "n_events": total_events,
+        "n_events": len(completed_ids),
     }
+
+
+def american_to_decimal(val):
+    """Amerikan oranını (+225, -125, 'EVEN') ondalık (Avrupa) orana çevirir."""
+    if val is None:
+        return None
+    s = str(val).strip().upper()
+    if not s:
+        return None
+    if s in ("EVEN", "EV", "PK"):
+        return 2.0
+    try:
+        v = float(s)
+    except ValueError:
+        return None
+    if v == 0:
+        return None
+    if v > 0:
+        return round(1.0 + v / 100.0, 4)
+    return round(1.0 + 100.0 / abs(v), 4)
+
+
+def _extract_pickcenter_1x2(pickcenter):
+    """ESPN summary pickcenter listesinden 1-X-2 kapanış ve (varsa) açılış ondalık oranlarını çıkarır."""
+    for pc in pickcenter or []:
+        prov = ((pc.get("provider") or {}).get("name") or "ESPN Bet").strip()
+        ml = pc.get("moneyline") or {}
+        o1 = american_to_decimal(((ml.get("home") or {}).get("close") or {}).get("odds")) or american_to_decimal((pc.get("homeTeamOdds") or {}).get("moneyLine"))
+        ox = american_to_decimal(((ml.get("draw") or {}).get("close") or {}).get("odds")) or american_to_decimal((pc.get("drawOdds") or {}).get("moneyLine"))
+        o2 = american_to_decimal(((ml.get("away") or {}).get("close") or {}).get("odds")) or american_to_decimal((pc.get("awayTeamOdds") or {}).get("moneyLine"))
+        if o1 and ox and o2 and min(o1, ox, o2) > 1.01:
+            oo1 = american_to_decimal(((ml.get("home") or {}).get("open") or {}).get("odds"))
+            oox = american_to_decimal(((ml.get("draw") or {}).get("open") or {}).get("odds"))
+            oo2 = american_to_decimal(((ml.get("away") or {}).get("open") or {}).get("odds"))
+            open_triple = (oo1, oox, oo2) if (oo1 and oox and oo2 and min(oo1, oox, oo2) > 1.01) else None
+            return {
+                "book": f"{prov} (ESPN · 0 Kredi)",
+                "odds": (o1, ox, o2),
+                "open_odds": open_triple,
+            }
+    return None
+
+
+def fetch_espn_event_odds(home_name, away_name, commence_utc, espn_data):
+    """
+    The Odds API'de yer almayan kupa/bülten maçları için (0 kredi harcayarak) ESPN summary/pickcenter
+    üzerinden gerçek 1X2 bahis oranlarını çeker. Bulunamazsa None döner.
+    """
+    upcoming = (espn_data or {}).get("upcoming") or []
+    if not upcoming:
+        return None
+    cand = None
+    for u in upcoming:
+        if commence_utc is not None and abs((u["dt"] - commence_utc).total_seconds()) > 72 * 3600:
+            continue
+        mh = match_team_key(home_name, [u["home"]])
+        ma = match_team_key(away_name, [u["away"]])
+        if mh and ma:
+            cand = u
+            break
+    if not cand:
+        return None
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{cand['comp']}/summary?event={cand['event_id']}"
+    try:
+        summary = _get_json(url, timeout=10)
+    except Exception:
+        return None
+    return _extract_pickcenter_1x2(summary.get("pickcenter"))
 
 def lookup_espn_logo(team_name, espn_data):
     logos = (espn_data or {}).get("logos") or {}

@@ -49,7 +49,11 @@ UNDERSTAT_LEAGUES = {
     "soccer_france_ligue_one": "Ligue_1",
 }
 
-def _get_text(url, timeout=15):
+_FD_CONSEC_FAILS = 0
+_USTAT_CONSEC_FAILS = 0
+
+
+def _get_text(url, timeout=8):
     req = Request(url, headers=CHROME_HEADERS)
     ctx = ssl._create_unverified_context()
     with urlopen(req, timeout=timeout, context=ctx) as r:
@@ -98,6 +102,12 @@ TEAM_ALIASES = {
     "como 1907": "como", "como": "como",
     "us cremonese": "cremonese", "cremonese": "cremonese",
     "genoa cfc": "genoa", "genoa": "genoa",
+    "basaksehir": "basaksehir", "istanbul basaksehir": "basaksehir", "rams basaksehir": "basaksehir", "medipol basaksehir": "basaksehir", "buyuksehyr": "basaksehir",
+    "torku konyaspor": "konyaspor", "konyaspor": "konyaspor",
+    "gazisehir gaziantep": "gaziantep", "gaziantep": "gaziantep",
+    "caykur rizespor": "rizespor", "rizespor": "rizespor",
+    "amed sfk": "amed", "amed": "amed",
+    "erzurum bb": "erzurumspor", "erzurum": "erzurumspor", "erzurumspor": "erzurumspor",
 }
 
 FORBIDDEN_PAIRS = {
@@ -111,6 +121,7 @@ FORBIDDEN_PAIRS = {
     frozenset({"sheffieldunited", "sheffieldwednesday"}),
     frozenset({"bristolcity", "bristolrovers"}),
     frozenset({"sportingcp", "sportinggijon"}),
+    frozenset({"basaksehir", "istanbulspor"}),
 }
 
 def _norm(name):
@@ -150,6 +161,10 @@ def match_team_key(target, pool_keys):
 
 def fetch_understat_league(league_slug, season="2026"):
     """Understat'tan 5 büyük lig için gerçek npxG, npxGA, PPDA, deep completions çeker."""
+    global _USTAT_CONSEC_FAILS
+    if _USTAT_CONSEC_FAILS >= 2:
+        return {}
+    got_valid_page = False
     for yr in (season, str(int(season) - 1)):
         url = f"https://understat.com/league/{league_slug}/{yr}"
         try:
@@ -157,6 +172,8 @@ def fetch_understat_league(league_slug, season="2026"):
             m = re.search(r"var\s+teamsData\s*=\s*JSON\.parse\('([^']+)'\)", html)
             if not m:
                 continue
+            got_valid_page = True
+            _USTAT_CONSEC_FAILS = 0
             raw = m.group(1).encode("utf-8").decode("unicode_escape")
             tdata = json.loads(raw)
             out = {}
@@ -194,10 +211,15 @@ def fetch_understat_league(league_slug, season="2026"):
                 return out
         except Exception:
             continue
+    if not got_valid_page:
+        _USTAT_CONSEC_FAILS += 1
     return {}
 
 def fetch_fd_csv(code):
     """Football-Data.co.uk güncel sezon CSV'sini çeker (tüm 8 lig)."""
+    global _FD_CONSEC_FAILS
+    if _FD_CONSEC_FAILS >= 2:
+        return []
     for season_code in ("2627", "2526"):
         url = f"https://www.football-data.co.uk/mmz4281/{season_code}/{code}.csv"
         try:
@@ -206,9 +228,11 @@ def fetch_fd_csv(code):
                 continue
             rows = list(csv.DictReader(io.StringIO(txt)))
             if len(rows) >= 10:
+                _FD_CONSEC_FAILS = 0
                 return rows
         except Exception:
             continue
+    _FD_CONSEC_FAILS += 1
     return []
 
 def parse_fd_date(s):

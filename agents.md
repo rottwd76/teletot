@@ -7,7 +7,7 @@
 ## 1. Proje Özeti ve Hedef
 
 - **Uygulama Adı:** TotoRadar
-- **Güncel Sürüm:** `v3.8` (Aralık 2026 itibarıyla)
+- **Güncel Sürüm:** `v4.0` (Aralık 2026 itibarıyla)
 - **Canlı URL:** `https://rottwd76.github.io/teletot/`
 - **GitHub Deposu:** `rottwd76/teletot` (Public repo, GitHub Pages `/docs` klasöründen yayın yapıyor)
 - **Hedef Cihaz:** Samsung Galaxy S25 (Android, Chrome PWA — ana ekrana ekli)
@@ -44,17 +44,18 @@
 
 ```text
 rottwd76/teletot/
-├── .github/workflows/update.yml   # GitHub Actions zamanlayıcı + manuel Run workflow
+├── .github/workflows/update_data.yml # GitHub Actions zamanlayıcı + manuel Run workflow + regresyon testi
 ├── scripts/
-│   ├── fetch_and_analyze.py       # Ana orkestratör (latest.json & history_odds.json üretir)
+│   ├── fetch_and_analyze.py       # Ana orkestratör (latest.json, history_odds.json & yerel xG/H2H önbellek koruması)
 │   ├── tactical_engine.py         # Understat xG + Football-Data CSV (form, 6 stil, residual, Gol Alt/Üst + benzer rakip gol z-testi, 2. lig havuzu)
 │   ├── faz3_engine.py             # 6 yıllık Time-Decay & Rejim filtreli H2H, Hakem Z-Score, RPS & Brier geri-testi
-│   ├── sportoto_scraper.py        # Çok kaynaklı Spor Toto bülteni + Hedef15 halk yüzdeleri
-│   ├── espn_engine.py             # ESPN canlı takvim (dinlenme günü & 14G yük) + doğrulanmış takım logo URL'leri
-│   └── injuries_scraper.py        # SportsGambler sakat & cezalı listesi
+│   ├── sportoto_scraper.py        # Çok kaynaklı Spor Toto bülteni + aktif hafta koruması + Hedef15 halk yüzdeleri
+│   ├── espn_engine.py             # ESPN aylık canlı takvim (dinlenme günü & 14G yük) + resmî logolar + 0 kredili kupa oranları
+│   ├── injuries_scraper.py        # SportsGambler sakat & cezalı listesi
+│   └── test_engines.py            # 13 çevrimdışı birim & regresyon testi (unittest, sıfır bağımlılık)
 └── docs/                          # GitHub Pages kök dizini
     ├── index.html                 # Tek dosyalı PWA (Koyu Lacivert UI + Sol Menü + Kupon Rehberi + Detay + Kupon + Sistem)
-    ├── sw.js                      # Network-first Service Worker (CACHE = "totoradar-v3-8")
+    ├── sw.js                      # Network-first Service Worker (CACHE = "totoradar-v4-0")
     ├── manifest.json              # PWA manifest
     ├── icon-192.png / icon-512.png
     └── data/
@@ -64,8 +65,6 @@ rottwd76/teletot/
         ├── sportoto_public.json   # (Opsiyonel) manuel halk yüzdesi override dosyası
         └── injuries.json          # (Opsiyonel) manuel sakatlık override dosyası
 ```
-
-*(Not: Depoda yanlışlıkla `scripts/index.html` veya `scripts/sw.js` kalmış olabilir; Python motoru bunları görmezden gelir ama istersen temizleyebilirsin.)*
 
 ---
 
@@ -115,7 +114,7 @@ rottwd76/teletot/
 
 ---
 
-## 5. Frontend (`docs/index.html` — v3.8)
+## 5. Frontend (`docs/index.html` — v4.0)
 
 - **Tasarım Sistemi:**
   - Koyu Lacivert arka plan (`--bg: #0A1222`, `--card: #13203A`, `--drawer: #0C1528`), parlamayan mat kırık beyaz metin (`--ink: #D8E2F0`, `--ink-2: #A6B6CE`), sakin buz mavisi vurgu (`--accent: #6E9EEB`), yeşil/amber/mercan sinyal renkleri.
@@ -138,16 +137,15 @@ rottwd76/teletot/
 4. **La Liga maçlarının "Kupa" görünmesi:** `detect_league_for_unmatched()` ile çözüldü.
 5. **Tahmini logo ID'leri:** Eski sabit `TEAM_IDS` haritası kaldırıldı; tüm logolar ESPN API'den (`m.home_logo`, `m.away_logo`) gelir, yüklenmezse kulüp rengi monogram SVG kalkanı gösterilir.
 6. **Service Worker eski sürüm kilidi:** `docs/sw.js` network-first çalışır; her sürümde `CACHE` string'ini artır.
+7. **ESPN Scoreboard `HTTP 400` (`0 maç` dinlenme hatası):** `?dates=YYYYMMDD-YYYYMMDD&limit=500` sorgusu ESPN'de HTTP 400 döndürdüğü için aylık `?dates=YYYYMM` sorgusuna geçildi (`674+` maç ve eksiksiz dinlenme günü — **bozma**).
+8. **Hafta sonu erken bülten geçişi:** `masteranaliz.com` Cumartesi günü hafta içi yeni bültene geçse bile `sportoto_scraper.py` mevcut bültende oynanmamış maç kaldığı sürece aktif bülteni ve `Hedef15` eşleşmesini korur; son maç başlar başlamaz yeni bültene geçer.
+9. **Süper Lig takım takma adları (`Buyuksehyr` / `Istanbul Basaksehir`):** Football-Data CSV (`Buyuksehyr`) ve ESPN (`Istanbul Basaksehir`, `Amed SFK`, `Erzurum BB`) eşleşmeleri `TEAM_ALIASES` içine eklendi (`basaksehir`↔`istanbulspor` yasaklı çift olarak korundu).
 
 ---
 
-## 7. Antigravity'de Öncelikli İlk Görevler & İyileştirme Fırsatları
+## 7. v4.0 Tamamlanan Görevler Özeti
 
-Antigravity ortamında yerel terminal + canlı internet + tarayıcı paneli erişimi olduğu için ilk olarak şu kontrolleri ve iyileştirmeleri yapabilirsin:
-
-1. **Canlı Uçtan Uca Doğrulama:** `python3 scripts/fetch_and_analyze.py` komutunu canlı çalıştırıp `docs/data/latest.json` çıktısını incele:
-   - `meta.sportoto_status` ve `meta.engine_status` alanlarında tüm motorların (ESPN, Understat, Football-Data, SportsGambler, Hedef15) kaç kayıt döndürdüğünü doğrula.
-   - `sportotohedef15.com` HTML yapısı değiştiyse halk yüzdelerini çekecek parser'ı canlı HTML'e göre güncelle (kullanıcı için Spor Toto Edge/şişmiş banko sinyalleri buna bağlı).
-2. **`Rehber` Sekmesi `12` vs `1X / X2` İyileştirmesi:** Kullanıcı en son şu geri bildirimi verdi: dengeli maçlarda beraberlik `%24–28` bandında kaldığı için `sorted[0] + sorted[1]` neredeyse tüm çifte önerilerini `12` olarak veriyor. Gol ortalaması düşük (`<= 2.4`) veya beraberlik olasılığı ikinci seçeneğe yakın (3–4 puan fark) maçlarda `1X` / `X2` önerecek ve nedenini düz yazıda açıklayacak şekilde `renderGuide()` mantığını geliştir.
-3. **Kupa Maçlarına Gerçek Oran / Daha Zengin Veri:** The Odds API'de DFB-Pokal / Coppa Italia yoksa (ekstra kredi yakmadan) ESPN veya ücretsiz kaynaklardan kupa maçlarının oran/kadro verisi çekilip çekilemeyeceğini değerlendir.
-4. **Temizlik:** `scripts/` altında yanlışlıkla kalmış olabilecek `index.html` / `sw.js` varsa sil; test suite'i (`pytest` veya `scripts/test_engines.py`) ekleyip GitHub Actions içine bağla.
+1. **Canlı Uçtan Uca Doğrulama & Yerel İSS Önbellek Koruması:** `fetch_and_analyze.py` canlı çalıştırıldı; Türkiye İSS'lerinde `football-data.co.uk` / `understat.com` engellendiğinde hızlı devre kesici devreye girip önceki `latest.json` içindeki xG/H2H/RPS verilerini korur ve canlı Odds API + ESPN + SportsGambler + Open-Meteo + Hedef15 ile birleştirir (GitHub Actions ABD sunucularında ise tüm CSV/xG kaynakları doğrudan çekilir).
+2. **`Rehber` Sekmesi `12` vs `1X / X2` İyileştirmesi:** Beraberlik olasılığı ikinci seçeneğe ≤ 4 puan yakınsa veya iki takımın gol ortalaması ≤ 2.4 ise çifte şans önerisi `1X` / `X2` yönünde kurulur ve düz yazıda nedeni açıklanır.
+3. **Kupa Maçlarına 0 Kredili Gerçek Oran (`fetch_espn_event_odds`):** The Odds API'de yer almayan kupa/bülten maçları için ESPN `summary/pickcenter` üzerinden kapanış ve açılış 1X2 oranları 0 krediyle çekilir; henüz açılmamışsa Poisson xG modeline düşer.
+4. **Temizlik & Otomatik Regresyon Testleri:** Kök dizindeki eski v3.5 `.py` kopyaları ve `scripts/index.html`, `scripts/sw.js` silindi; `scripts/test_engines.py` (13 test) yazılıp `.github/workflows/update_data.yml` içine bağlandı.

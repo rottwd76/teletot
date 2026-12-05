@@ -65,7 +65,10 @@ def _clean_team(name):
     s = re.sub(r"\s+", " ", s).strip()
     if s in TR_ALIASES:
         return TR_ALIASES[s]
-    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|sportif|faaliyetler|spor|olympique|and|de)\b", "", s)
+    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|s f|sportif|faaliyetler|spor|olympique|and|de)\b", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    if s in TR_ALIASES:
+        return TR_ALIASES[s]
     return re.sub(r"[^a-z0-9]", "", s)
 
 def _fetch_html(url, timeout=15):
@@ -281,55 +284,97 @@ def _filter_future(items, now_utc):
         out.append(it)
     return out
 
+def _earliest_utc(items):
+    dts = []
+    for it in items:
+        ct = it.get("commence_time")
+        if ct:
+            try:
+                dts.append(datetime.fromisoformat(ct).astimezone(timezone.utc))
+            except Exception:
+                pass
+    return min(dts) if dts else None
+
+
 def fetch_sportoto_bulletin(cache_path=None):
     """
     Çok kaynaklı Spor Toto bülteni çeker ve (matches_list, status_text) döndürür.
     Sıra: sportoto.gov.tr -> masteranaliz.com -> yerel sportoto_bulletin.json -> hedef15.
+    Aktif hafta koruması: Canlı kaynak hafta sonu bitmeden bir sonraki bültene geçse bile,
+    mevcut bültende oynanmamış maç kaldığı sürece aktif bülteni korur; son maç başlar başlamaz yeni bültene geçer.
     """
     now_utc = datetime.now(timezone.utc)
     errs = []
-    bulletin = []
-    source_used = None
+    live_bulletin = []
+    live_source = None
+
+    # Mevcut yerel bülteni oku (varsa)
+    c_matches, fut_cached = [], []
+    if cache_path and os.path.exists(cache_path):
+        try:
+            cached = json.load(open(cache_path, encoding="utf-8"))
+            c_matches = cached.get("matches", []) if isinstance(cached, dict) else cached
+            fut_cached = _filter_future(c_matches, now_utc)
+        except Exception as e:
+            errs.append(f"yedek: {e}")
 
     # 1. Resmî sportoto.gov.tr
     off, err1 = fetch_official_sportoto()
     if len(_filter_future(off, now_utc)) >= 5:
-        bulletin = off
-        source_used = f"sportoto.gov.tr ({len(off)} maç)"
+        live_bulletin = off
+        live_source = f"sportoto.gov.tr ({len(_filter_future(off, now_utc))} aktif maç)"
     elif err1:
         errs.append(f"gov.tr: {err1}")
 
     # 2. Canlı ayna: masteranaliz.com
-    if not bulletin:
+    if not live_bulletin:
         ma, err2 = fetch_masteranaliz_sportoto()
         if len(_filter_future(ma, now_utc)) >= 5:
-            bulletin = ma
-            source_used = f"masteranaliz.com ({len(ma)} maç)"
+            live_bulletin = ma
+            live_source = f"masteranaliz.com ({len(_filter_future(ma, now_utc))} aktif maç)"
         elif err2:
             errs.append(f"masteranaliz: {err2}")
 
-    # Canlı başarı olduysa yerel yedeği tazele
-    if bulletin and cache_path:
+    h15 = fetch_hedef15_pcts()
+
+    bulletin = []
+    source_used = None
+    should_save_cache = False
+
+    if live_bulletin and fut_cached:
+        same_round = sum(1 for m in live_bulletin if match_sportoto_entry(m["home"], m["away"], c_matches)) >= 8
+        if same_round:
+            bulletin = live_bulletin
+            source_used = live_source
+            should_save_cache = True
+        else:
+            min_c = _earliest_utc(fut_cached)
+            min_l = _earliest_utc(_filter_future(live_bulletin, now_utc))
+            h15_c = sum(1 for om in c_matches if match_sportoto_entry(om["home"], om["away"], h15)) if h15 else 0
+            h15_l = sum(1 for om in live_bulletin if match_sportoto_entry(om["home"], om["away"], h15)) if h15 else 0
+            if (min_c and min_l and min_c < min_l) or (h15_c > h15_l):
+                bulletin = c_matches
+                source_used = f"Aktif bülten korundu ({len(fut_cached)} kalan maç; sıradaki bülten hazır)"
+            else:
+                bulletin = live_bulletin
+                source_used = live_source
+                should_save_cache = True
+    elif live_bulletin:
+        bulletin = live_bulletin
+        source_used = live_source
+        should_save_cache = True
+    elif fut_cached:
+        bulletin = c_matches
+        source_used = f"Yerel bülten ({len(fut_cached)} aktif maç)" + (f" · {'; '.join(errs)}" if errs else "")
+
+    if should_save_cache and bulletin and cache_path:
         try:
             with open(cache_path, "w", encoding="utf-8") as f:
                 json.dump({"source": source_used, "updated_at": now_utc.isoformat(), "matches": bulletin}, f, ensure_ascii=False, indent=2)
         except Exception:
             pass
 
-    # 3. Yerel doğrulanmış yedek (docs/data/sportoto_bulletin.json)
-    if not bulletin and cache_path and os.path.exists(cache_path):
-        try:
-            cached = json.load(open(cache_path, encoding="utf-8"))
-            c_matches = cached.get("matches", []) if isinstance(cached, dict) else cached
-            fut = _filter_future(c_matches, now_utc)
-            if fut:
-                bulletin = c_matches
-                source_used = f"Yerel bülten ({len(fut)} aktif maç)" + (f" · {'; '.join(errs)}" if errs else "")
-        except Exception as e:
-            errs.append(f"yedek: {e}")
-
-    # 4. Hedef15 halk yüzdelerini çek ve eşleştir (veya son çare olarak kullan)
-    h15 = fetch_hedef15_pcts()
+    # Hedef15 halk yüzdelerini eşleştir (veya son çare olarak kullan)
     if not bulletin and h15:
         bulletin = h15
         source_used = f"hedef15.com ({len(h15)} maç)"
