@@ -23,13 +23,15 @@ from espn_engine import (
     american_to_decimal,
     _extract_pickcenter_1x2,
 )
-from faz3_engine import rps_single, brier_single, compute_h2h_for_match
+from faz3_engine import rps_single, brier_single, compute_h2h_for_match, evaluate_signal_feedback
+from ai_coupon_engine import build_ai_coupons_payload, _dixon_coles_probs
 from fetch_and_analyze import (
     devig_1x2,
     extract_sharp_odds,
     detect_league_for_unmatched,
     estimate_probs_from_tactical,
 )
+from injuries_scraper import _HEADER_NOISE
 
 
 class TestTeamMatchingRegressions(unittest.TestCase):
@@ -245,6 +247,77 @@ class TestVersionSync(unittest.TestCase):
         self.assertEqual(m_title.group(1), ver)
         self.assertEqual(m_py.group(1), ver)
         self.assertEqual(m_sw.group(1), ver.replace(".", "-"))
+
+
+class TestV42DeepEngines(unittest.TestCase):
+    def test_injury_header_noise_filtered(self):
+        self.assertIn("name", _HEADER_NOISE)
+        self.assertIn("player", _HEADER_NOISE)
+
+    def test_dixon_coles_and_signal_feedback_and_ai_coupons(self):
+        dc = _dixon_coles_probs(1.4, 1.1)
+        self.assertAlmostEqual(sum(dc.values()), 1.0, places=4)
+
+        # Sentetik 40 maçlık kronolojik veri üzerinde walk-forward RPS sinyal geri-bildirimi
+        synth_matches = []
+        teams = ["T1", "T2", "T3", "T4", "T5", "T6"]
+        for i in range(42):
+            h = teams[i % len(teams)]
+            a = teams[(i + 1 + (i // len(teams))) % len(teams)]
+            hg, ag = (2, 1) if i % 3 == 0 else ((1, 1) if i % 3 == 1 else (0, 2))
+            synth_matches.append({
+                "dt": datetime(2026, 11, 1, tzinfo=timezone.utc) + timedelta(days=i),
+                "home": h, "away": a, "hg": hg, "ag": ag,
+                "h_xg": 1.6 if hg >= 1 else 0.9, "a_xg": 1.1,
+                "h_poss": 58.0, "a_poss": 42.0,
+                "p_mkt": [0.46, 0.27, 0.27],
+            })
+        fb = evaluate_signal_feedback(synth_matches)
+        self.assertGreaterEqual(fb["n_matches"], 10)
+        self.assertEqual(len(fb["signals"]), 6)
+
+        # 15 maçlık AI kupon optimizasyonu (10 / 16 / 32 kolon)
+        toto15 = []
+        for idx in range(1, 16):
+            p1 = 36.0 + (idx % 4) * 9.0
+            px = 26.0 - (idx % 3) * 2.0
+            p2 = round(100.0 - p1 - px, 1)
+            toto15.append({
+                "id": f"m_{idx}",
+                "toto_no": idx,
+                "home": f"Home{idx}",
+                "away": f"Away{idx}",
+                "league_name": "UCL",
+                "commence_time": "2026-12-09T23:00:00+03:00",
+                "prob_sharp": {"1": p1, "X": px, "2": p2},
+                "tactical": {
+                    "xg_source": "Test",
+                    "home": {
+                        "npxg_pg": 1.5, "npxga_pg": 1.1, "luck_goals": 2.1 if idx % 3 == 0 else -0.5,
+                        "concede_luck": 1.8 if idx % 2 == 0 else -1.2,
+                        "archetype": "Yüksek Pres & Set",
+                        "styles": {"pres": 70, "kontrol": 62, "direkt": 45, "gecis": 55, "blok": 60, "durantop": 58},
+                        "last5_home": {"form": "GGBGM", "pts": 10, "gf": 8, "ga": 4, "n": 5},
+                        "goals_ou": {"avg_total": 2.2 if idx % 2 == 0 else 2.9},
+                        "injuries": [], "rest_days": 5,
+                    },
+                    "away": {
+                        "npxg_pg": 1.2, "npxga_pg": 1.3, "luck_goals": -1.6 if idx % 4 == 0 else 0.4,
+                        "concede_luck": -0.8,
+                        "archetype": "Alçak Blok & Geçiş",
+                        "styles": {"pres": 48, "kontrol": 43, "direkt": 60, "gecis": 66, "blok": 44, "durantop": 67},
+                        "last5_away": {"form": "MBGBM", "pts": 5, "gf": 4, "ga": 6, "n": 5},
+                        "goals_ou": {"avg_total": 2.3 if idx % 2 == 0 else 2.8},
+                        "injuries": [], "rest_days": 7 if idx % 5 == 0 else 5,
+                    },
+                },
+            })
+        coupons = build_ai_coupons_payload(toto15, fb)
+        self.assertEqual(coupons["100"]["cols"], 10)
+        self.assertEqual(coupons["160"]["cols"], 16)
+        self.assertEqual(coupons["320"]["cols"], 32)
+        self.assertEqual(len(coupons["160"]["rows"]), 15)
+        self.assertTrue(all(r["analysis"]["summary"] and r["analysis"]["variant"] for r in coupons["160"]["rows"]))
 
 
 if __name__ == "__main__":

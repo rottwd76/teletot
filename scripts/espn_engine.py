@@ -17,14 +17,23 @@ from tactical_engine import CHROME_HEADERS, match_team_key
 
 ESPN_TEAM_LEAGUES = [
     "eng.1", "esp.1", "ita.1", "ger.1", "fra.1", "tur.1", "ned.1", "por.1",
+    "bel.1", "gre.1", "aut.1", "nor.1", "sco.1",
     "eng.2", "ger.2", "ita.2", "esp.2",
+    "uefa.champions", "uefa.europa", "uefa.europa.conf",
 ]
 
 ESPN_SCOREBOARD_COMPS = [
     "eng.1", "esp.1", "ita.1", "ger.1", "fra.1", "tur.1", "ned.1", "por.1",
+    "bel.1", "gre.1", "aut.1", "nor.1", "sco.1",
     "eng.2", "ger.2", "ita.2", "esp.2",
     "uefa.champions", "uefa.europa", "uefa.europa.conf",
     "ger.dfb_pokal", "ita.coppa_italia", "eng.fa", "eng.league_cup", "esp.copa_del_rey",
+]
+
+ESPN_STANDINGS_LEAGUES = [
+    "uefa.champions", "uefa.europa", "uefa.europa.conf",
+    "eng.1", "esp.1", "ita.1", "ger.1", "fra.1", "tur.1", "ned.1", "por.1",
+    "bel.1", "gre.1", "aut.1", "nor.1", "sco.1",
 ]
 
 def _get_json(url, timeout=12):
@@ -33,18 +42,43 @@ def _get_json(url, timeout=12):
     with urlopen(req, timeout=timeout, context=ctx) as r:
         return json.loads(r.read().decode("utf-8", errors="ignore"))
 
-def _parse_espn_teams(data):
+def _parse_espn_teams(data, slug=""):
     logos = {}
+    ids = {}
     for sp in data.get("sports", []):
         for lg in sp.get("leagues", []):
             for item in lg.get("teams", []):
                 t = item.get("team", {})
                 name = (t.get("displayName") or t.get("name") or "").strip()
+                tid = str(t.get("id") or "").strip()
                 logo_list = t.get("logos") or []
                 href = logo_list[0].get("href") if logo_list else t.get("logo")
                 if name and href:
                     logos[name] = href
-    return logos
+                if name and tid and slug:
+                    ids.setdefault(name, []).append((slug, tid))
+    return logos, ids
+
+
+def _parse_espn_standings(data):
+    out = {}
+    for ch in data.get("children", []):
+        for e in (ch.get("standings") or {}).get("entries", []):
+            name = ((e.get("team") or {}).get("displayName") or "").strip()
+            if not name:
+                continue
+            smap = {s.get("name"): s.get("value") for s in (e.get("stats") or []) if s.get("name")}
+            try:
+                out[name] = {
+                    "rank": int(float(smap.get("rank") or 0)),
+                    "pts": int(float(smap.get("points") or 0)),
+                    "gp": int(float(smap.get("gamesPlayed") or 0)),
+                    "gf": int(float(smap.get("pointsFor") or 0)),
+                    "ga": int(float(smap.get("pointsAgainst") or 0)),
+                }
+            except Exception:
+                pass
+    return out
 
 def _parse_espn_scoreboard(data, comp_slug=""):
     logos = {}
@@ -115,6 +149,8 @@ def build_espn_data(now_utc):
 
     all_logos = {}
     all_dates = {}
+    team_ids = {}
+    standings = {}
     completed_ids = set()
     seen_upcoming = set()
     upcoming = []
@@ -122,9 +158,16 @@ def build_espn_data(now_utc):
     def fetch_teams_slug(slug):
         url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams?limit=100"
         try:
-            return _parse_espn_teams(_get_json(url))
+            return _parse_espn_teams(_get_json(url), slug=slug)
         except Exception:
-            return {}
+            return {}, {}
+
+    def fetch_standings_slug(slug):
+        url = f"https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings"
+        try:
+            return slug, _parse_espn_standings(_get_json(url, timeout=10))
+        except Exception:
+            return slug, {}
 
     def fetch_sb_slug_month(slug, ym):
         # Not: ESPN soccer scoreboard YYYYMMDD-YYYYMMDD aralığında HTTP 400 döndürür; YYYYMM aylık sorgu tam ay verisini verir.
@@ -136,9 +179,17 @@ def build_espn_data(now_utc):
 
     with ThreadPoolExecutor(max_workers=8) as ex:
         f_teams = [ex.submit(fetch_teams_slug, s) for s in ESPN_TEAM_LEAGUES]
+        f_st = [ex.submit(fetch_standings_slug, s) for s in ESPN_STANDINGS_LEAGUES]
         f_sbs = [ex.submit(fetch_sb_slug_month, s, ym) for s in ESPN_SCOREBOARD_COMPS for ym in months]
         for f in as_completed(f_teams):
-            all_logos.update(f.result())
+            lgs, tids = f.result()
+            all_logos.update(lgs)
+            for k, v in tids.items():
+                team_ids.setdefault(k, []).extend(v)
+        for f in as_completed(f_st):
+            sl, st_map = f.result()
+            if st_map:
+                standings[sl] = st_map
         for f in as_completed(f_sbs):
             lgs, dts, c_ids, up_list = f.result()
             all_logos.update(lgs)
@@ -151,13 +202,17 @@ def build_espn_data(now_utc):
                     seen_upcoming.add(uk)
                     upcoming.append(u)
 
-    # Her takımın tarihlerini tekilleştirip sırala
+    # Her takımın tarihlerini tekilleştirip sırala; yerel lig slug'larını UEFA'dan önce sırala
     for k in list(all_dates.keys()):
         all_dates[k] = sorted(set(all_dates[k]))
+    for k, lst in team_ids.items():
+        lst.sort(key=lambda x: (1 if x[0].startswith("uefa.") else 0, x[0]))
 
     return {
         "logos": all_logos,
         "dates": all_dates,
+        "team_ids": team_ids,
+        "standings": standings,
         "upcoming": upcoming,
         "n_teams": len(all_logos),
         "n_events": len(completed_ids),
@@ -257,3 +312,381 @@ def compute_espn_rest(team_name, match_commence_utc, espn_data):
     rest_days = max(0, int((match_commence_utc - last_dt).total_seconds() // 86400))
     matches_14d = sum(1 for d in past if 0 < (match_commence_utc - d).total_seconds() <= 14.5 * 86400)
     return rest_days, matches_14d
+
+
+def _stats_dict(stat_list):
+    out = {}
+    for item in stat_list or []:
+        nm = item.get("name")
+        if nm:
+            try:
+                out[nm] = float(item.get("displayValue") or 0)
+            except Exception:
+                pass
+    return out
+
+
+def _uefa_context_for_team(team_name, espn_data):
+    standings = (espn_data or {}).get("standings") or {}
+    comp_labels = {
+        "uefa.champions": "UCL",
+        "uefa.europa": "UEL",
+        "uefa.europa.conf": "UECL",
+    }
+    for sl, lbl in comp_labels.items():
+        st_map = standings.get(sl) or {}
+        k = match_team_key(team_name, st_map.keys()) if st_map else None
+        if k:
+            row = st_map[k]
+            rk = row["rank"]
+            if rk <= 8:
+                zone = "İlk 8 (Doğrudan Son 16)"
+            elif rk <= 24:
+                zone = "Play-off Hattı (9–24)"
+            else:
+                zone = "Eleme Altı (25+)"
+            return {
+                "comp": lbl,
+                "rank": rk,
+                "pts": row["pts"],
+                "gp": row["gp"],
+                "gf": row["gf"],
+                "ga": row["ga"],
+                "zone": zone,
+            }
+    return None
+
+
+def _domestic_standing(team_name, slug_pairs, espn_data):
+    standings = (espn_data or {}).get("standings") or {}
+    for sl, _ in slug_pairs:
+        if sl.startswith("uefa."):
+            continue
+        st_map = standings.get(sl) or {}
+        k = match_team_key(team_name, st_map.keys()) if st_map else None
+        if k:
+            return st_map[k]
+    return None
+
+
+def build_espn_deep_profile(team_name, espn_data, now_utc, max_boxscores=6):
+    """
+    ESPN /teams/{id}/schedule ve son maçların 28-metrikli /summary boxscore verilerinden
+    tam bir takım profili çıkarır (son 5 iç/dış saha, hücum & savunma xGA şansı, 6 oyun stili, Gol Alt/Üst, UEFA bağlamı).
+    """
+    team_ids = (espn_data or {}).get("team_ids") or {}
+    if not team_ids:
+        return None
+    tk = match_team_key(team_name, team_ids.keys())
+    if not tk:
+        return None
+    slug_pairs = []
+    seen_sl = set()
+    for sl, tid in team_ids[tk]:
+        if sl not in seen_sl:
+            seen_sl.add(sl)
+            slug_pairs.append((sl, tid))
+
+    all_events = {}  # ev_id -> {dt, comp, tid, is_home, gf, ga, pts, res}
+    def fetch_sched(sl, tid):
+        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{sl}/teams/{tid}/schedule"
+        try:
+            return sl, tid, _get_json(url, timeout=10)
+        except Exception:
+            return sl, tid, {}
+
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for sl, tid, sc in ex.map(lambda p: fetch_sched(p[0], p[1]), slug_pairs[:3]):
+            for ev in sc.get("events", []):
+                eid = str(ev.get("id") or "").strip()
+                comps = ev.get("competitions") or []
+                if not eid or not comps:
+                    continue
+                comp = comps[0]
+                st_type = (comp.get("status") or {}).get("type") or {}
+                if not st_type.get("completed"):
+                    continue
+                try:
+                    dt = datetime.fromisoformat(ev["date"].replace("Z", "+00:00"))
+                except Exception:
+                    continue
+                me = opp = None
+                for cp in comp.get("competitors", []):
+                    cid = str((cp.get("team") or {}).get("id") or "")
+                    if cid == tid:
+                        me = cp
+                    else:
+                        opp = cp
+                if not me or not opp:
+                    continue
+                try:
+                    gf = int(float((me.get("score") or {}).get("value")))
+                    ga = int(float((opp.get("score") or {}).get("value")))
+                except Exception:
+                    continue
+                is_home = (me.get("homeAway") or "").lower() == "home"
+                pts = 3 if gf > ga else (1 if gf == ga else 0)
+                res = "G" if gf > ga else ("B" if gf == ga else "M")
+                if eid not in all_events or (sl.startswith("uefa.") and not all_events[eid]["comp"].startswith("uefa.")):
+                    # Yerel lig maçlarını öncele, sadece UEFA varsa ekle
+                    if eid not in all_events:
+                        all_events[eid] = {"eid": eid, "dt": dt, "comp": sl, "tid": tid, "is_home": is_home, "gf": gf, "ga": ga, "pts": pts, "res": res}
+
+    if not all_events:
+        return None
+
+    ordered = sorted(all_events.values(), key=lambda x: x["dt"])
+    home_list = [e for e in ordered if e["is_home"]]
+    away_list = [e for e in ordered if not e["is_home"]]
+    dom_list = [e for e in ordered if not e["comp"].startswith("uefa.")]
+    base_list = dom_list if len(dom_list) >= 5 else ordered
+
+    mp = len(base_list)
+    tot_gf = sum(e["gf"] for e in base_list)
+    tot_ga = sum(e["ga"] for e in base_list)
+    tot_pts = sum(e["pts"] for e in base_list)
+    goals_all = [e["gf"] + e["ga"] for e in base_list]
+    goals_h = [e["gf"] + e["ga"] for e in base_list if e["is_home"]]
+    goals_a = [e["gf"] + e["ga"] for e in base_list if not e["is_home"]]
+    btts_cnt = sum(1 for e in base_list if e["gf"] > 0 and e["ga"] > 0)
+
+    h5 = home_list[-5:]
+    a5 = away_list[-5:]
+    last5_home = {
+        "form": "".join(x["res"] for x in h5),
+        "pts": sum(x["pts"] for x in h5),
+        "gf": sum(x["gf"] for x in h5),
+        "ga": sum(x["ga"] for x in h5),
+        "n": len(h5),
+    }
+    last5_away = {
+        "form": "".join(x["res"] for x in a5),
+        "pts": sum(x["pts"] for x in a5),
+        "gf": sum(x["gf"] for x in a5),
+        "ga": sum(x["ga"] for x in a5),
+        "n": len(a5),
+    }
+
+    # Son maçların 28-metrikli ESPN boxscore verisini çek (boxscore boş veya sıfır dolu liglerde UEFA maçlarını otomatik içerir)
+    recent_pool = sorted(ordered[-20:], key=lambda x: x["dt"], reverse=True)
+    # Yerel lig + UEFA karışık en güncel 18 maçı dene; sıfır yer tutucuları eleyip en fazla max_boxscores (6) gerçek boxscore kullan
+    def fetch_box(ev):
+        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{ev['comp']}/summary?event={ev['eid']}"
+        try:
+            sm = _get_json(url, timeout=8)
+            bs = (sm.get("boxscore") or {}).get("teams") or []
+            if len(bs) >= 2 and bs[0].get("statistics") and bs[1].get("statistics"):
+                d0 = _stats_dict(bs[0].get("statistics"))
+                d1 = _stats_dict(bs[1].get("statistics"))
+                if (d0.get("totalShots", 0.0) + d1.get("totalShots", 0.0)) >= 4.0 and (d0.get("possessionPct", 0.0) + d1.get("possessionPct", 0.0)) > 50.0:
+                    return ev, bs
+        except Exception:
+            pass
+        return ev, None
+
+    box_rows = []
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for ev, bs in ex.map(fetch_box, recent_pool[:18]):
+            if bs:
+                box_rows.append((ev, bs))
+                if len(box_rows) >= max_boxscores:
+                    break
+
+    def clamp(v, lo=10, hi=95):
+        return round(max(lo, min(hi, v)), 1)
+
+    used_n = 0
+    npxg_sum = npxga_sum = gf_np = ga_np = 0.0
+    poss_vals, long_ratios, opp_pass_pcts, pres_acts, corner_cross, transition_vals, clr_vals = [], [], [], [], [], [], []
+    for ev, bs in box_rows:
+        me_bs = opp_bs = None
+        for bt in bs:
+            if str((bt.get("team") or {}).get("id") or "") == ev["tid"]:
+                me_bs = _stats_dict(bt.get("statistics"))
+            else:
+                opp_bs = _stats_dict(bt.get("statistics"))
+        if not me_bs or not opp_bs:
+            continue
+        sh = me_bs.get("totalShots", 0.0)
+        osh = opp_bs.get("totalShots", 0.0)
+        if (sh + osh) < 4.0:
+            continue
+        used_n += 1
+        sot = me_bs.get("shotsOnTarget", 0.0)
+        pen_sh = me_bs.get("penaltyKickShots", 0.0)
+        pen_g = me_bs.get("penaltyKickGoals", 0.0)
+        off_sh = max(0.0, sh - sot)
+        np_sot = max(0.0, sot - pen_sh)
+        # Understat-kalibreli şut-kalite xG katsayıları (~0.045 isabetsiz + ~0.19 isabetli şut)
+        npxg_sum += off_sh * 0.045 + np_sot * 0.19
+        gf_np += max(0.0, ev["gf"] - pen_g)
+
+        osot = opp_bs.get("shotsOnTarget", 0.0)
+        open_sh = max(0.0, osh - osot)
+        onp_sot = max(0.0, osot - opp_bs.get("penaltyKickShots", 0.0))
+        npxga_sum += open_sh * 0.045 + onp_sot * 0.19
+        ga_np += max(0.0, ev["ga"] - opp_bs.get("penaltyKickGoals", 0.0))
+
+        poss = me_bs.get("possessionPct", 50.0)
+        if poss > 0:
+            poss_vals.append(poss)
+        tpass = max(me_bs.get("totalPasses", 0.0), 1.0)
+        long_ratios.append(me_bs.get("totalLongBalls", 0.0) / tpass)
+        op_pct = opp_bs.get("passPct", 0.80)
+        if op_pct > 1:
+            op_pct /= 100.0
+        opp_pass_pcts.append(op_pct)
+        pres_acts.append(me_bs.get("interceptions", 0.0) + me_bs.get("effectiveTackles", 0.0))
+        corner_cross.append(me_bs.get("wonCorners", 0.0) * 1.4 + me_bs.get("totalCrosses", 0.0) * 0.35)
+        transition_vals.append((100.0 - poss) * 0.55 + (sot / max(sh, 1.0)) * 75.0)
+        clr_vals.append(me_bs.get("effectiveClearance", 14.0))
+
+    if used_n > 0:
+        npxg_pg = round(npxg_sum / used_n, 2)
+        npxga_pg = round(npxga_sum / used_n, 2)
+        # Son gerçek boxscore maçlarındaki xG/xGA şans sapması
+        luck_goals = round(gf_np - npxg_sum, 2)
+        concede_luck = round(npxga_sum - ga_np, 2)
+        avg_poss = sum(poss_vals) / max(len(poss_vals), 1) if poss_vals else 50.0
+        avg_long = sum(long_ratios) / max(len(long_ratios), 1)
+        avg_opass = sum(opp_pass_pcts) / max(len(opp_pass_pcts), 1)
+        avg_pres = sum(pres_acts) / max(len(pres_acts), 1)
+        avg_cc = sum(corner_cross) / max(len(corner_cross), 1)
+        avg_tr = sum(transition_vals) / max(len(transition_vals), 1)
+        avg_clr = sum(clr_vals) / max(len(clr_vals), 1)
+
+        kontrol = clamp(avg_poss * 1.15 - 6)
+        pres = clamp(42 + (avg_pres - 18) * 1.6 + (0.82 - avg_opass) * 140)
+        direkt = clamp(32 + avg_long * 260)
+        gecis = clamp(avg_tr)
+        blok = clamp(avg_poss * 0.85 + max(0.0, 26 - avg_clr) * 1.3)
+        durantop = clamp(avg_cc / 16.0 * 80)
+        xg_src = f"ESPN 28-Metrik ({used_n}m)"
+    else:
+        # Sadece skor tabanlı minimal yedek (ör. gerçek boxscore hiç yoksa)
+        npxg_pg = round((tot_gf / max(mp, 1)) * 0.92, 2)
+        npxga_pg = round((tot_ga / max(mp, 1)) * 0.92, 2)
+        luck_goals = 0.0
+        concede_luck = 0.0
+        kontrol = pres = direkt = gecis = blok = durantop = 50.0
+        xg_src = f"ESPN Skor Profili ({mp}m)"
+
+    if pres >= 62 and blok >= 55:
+        archetype = "Yüksek Pres & Set"
+    elif gecis >= 60 and blok < 50:
+        archetype = "Alçak Blok & Geçiş"
+    elif direkt >= 60:
+        archetype = "Direkt & Fiziksel"
+    else:
+        archetype = "Dengeli Hibrit"
+
+    dom_st = _domestic_standing(team_name, slug_pairs, espn_data)
+    rk = dom_st["rank"] if dom_st and dom_st["rank"] > 0 else 5
+    pts = dom_st["pts"] if dom_st else tot_pts
+    if rk <= 2:
+        stakes = ("Şampiyonluk Yarışı", 90)
+    elif rk <= 5:
+        stakes = ("Avrupa Potası", 75)
+    elif rk >= 14:
+        stakes = ("Küme Düşme Hattı", 85)
+    else:
+        stakes = ("Orta Sıra", 52)
+
+    uefa_ctx = _uefa_context_for_team(team_name, espn_data)
+    if uefa_ctx:
+        if uefa_ctx["rank"] <= 8:
+            stakes = (f"{uefa_ctx['comp']} İlk 8 ({uefa_ctx['rank']}.)", 88)
+        elif uefa_ctx["rank"] <= 24:
+            stakes = (f"{uefa_ctx['comp']} Play-off ({uefa_ctx['rank']}.)", 82)
+        else:
+            stakes = (f"{uefa_ctx['comp']} Son Şans ({uefa_ctx['rank']}.)", 86)
+
+    return {
+        "rank": rk,
+        "pts": pts,
+        "ppg": round(tot_pts / max(mp, 1), 2),
+        "form_all": "".join(e["res"] for e in base_list[-5:]),
+        "form_h": last5_home["form"],
+        "form_a": last5_away["form"],
+        "last5_home": last5_home,
+        "last5_away": last5_away,
+        "npxg_pg": npxg_pg,
+        "npxga_pg": npxga_pg,
+        "luck_goals": luck_goals,
+        "concede_luck": concede_luck,
+        "xg_source": xg_src,
+        "archetype": archetype,
+        "styles": {
+            "pres": pres,
+            "kontrol": kontrol,
+            "direkt": direkt,
+            "gecis": gecis,
+            "blok": blok,
+            "durantop": durantop,
+        },
+        "stakes_label": stakes[0],
+        "stakes_score": stakes[1],
+        "uefa_context": uefa_ctx,
+        "goals_ou": {
+            "mp": mp,
+            "avg_total": round(sum(goals_all) / max(mp, 1), 2),
+            "avg_gf": round(tot_gf / max(mp, 1), 2),
+            "avg_ga": round(tot_ga / max(mp, 1), 2),
+            "o15_pct": round(sum(1 for g in goals_all if g >= 2) / max(mp, 1) * 100, 1),
+            "o25_pct": round(sum(1 for g in goals_all if g >= 3) / max(mp, 1) * 100, 1),
+            "o25_h_pct": round(sum(1 for g in goals_h if g >= 3) / max(len(goals_h), 1) * 100, 1) if goals_h else None,
+            "o25_a_pct": round(sum(1 for g in goals_a if g >= 3) / max(len(goals_a), 1) * 100, 1) if goals_a else None,
+            "o35_pct": round(sum(1 for g in goals_all if g >= 4) / max(mp, 1) * 100, 1),
+            "btts_pct": round(btts_cnt / max(mp, 1) * 100, 1),
+        },
+        "arch_residuals": {},
+        "arch_goal_rel": {},
+    }
+
+
+def enrich_side_with_espn(team_name, existing_side, espn_data, now_utc, venue_key, match_commence_utc=None):
+    """
+    Mevcut taktik profilinde eksik olan concede_luck, last5_home/last5_away veya uefa_context alanlarını
+    ESPN'den tamamlar; profil hiç yoksa sıfırdan ESPN 28-metrik profili kurar.
+    """
+    if existing_side is None:
+        deep = build_espn_deep_profile(team_name, espn_data, now_utc)
+        if not deep:
+            return None, None
+        rd, m14 = compute_espn_rest(team_name, match_commence_utc, espn_data)
+        return {
+            "rank": deep["rank"], "pts": deep["pts"],
+            "form_all": deep["form_all"], "form_venue": deep[venue_key],
+            "last5_home": deep["last5_home"], "last5_away": deep["last5_away"],
+            "npxg_pg": deep["npxg_pg"], "npxga_pg": deep["npxga_pg"],
+            "luck_goals": deep["luck_goals"], "concede_luck": deep["concede_luck"],
+            "archetype": deep["archetype"], "styles": deep["styles"],
+            "rest_days": rd, "matches_14d": m14,
+            "stakes_label": deep["stakes_label"], "stakes_score": deep["stakes_score"],
+            "uefa_context": deep["uefa_context"],
+            "residual_vs_opp_style": None,
+            "goals_ou": {
+                **deep["goals_ou"],
+                "o25_venue_pct": deep["goals_ou"]["o25_h_pct"] if venue_key == "form_h" else deep["goals_ou"]["o25_a_pct"],
+            },
+            "goal_rel_vs_opp_style": None,
+            "injuries": [],
+        }, deep["xg_source"]
+
+    if existing_side is not None:
+        side = dict(existing_side)
+        if side.get("uefa_context") is None:
+            side["uefa_context"] = _uefa_context_for_team(team_name, espn_data)
+        needs_splits = not side.get("last5_home") or not side.get("last5_away") or side.get("concede_luck") is None
+        if needs_splits:
+            deep = build_espn_deep_profile(team_name, espn_data, now_utc, max_boxscores=4)
+            if deep:
+                if not side.get("last5_home"):
+                    side["last5_home"] = deep["last5_home"]
+                if not side.get("last5_away"):
+                    side["last5_away"] = deep["last5_away"]
+                if side.get("concede_luck") is None:
+                    side["concede_luck"] = deep["concede_luck"]
+                if side.get("luck_goals") is None:
+                    side["luck_goals"] = deep["luck_goals"]
+        return side, None

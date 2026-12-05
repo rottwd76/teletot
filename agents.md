@@ -7,7 +7,7 @@
 ## 1. Proje Özeti ve Hedef
 
 - **Uygulama Adı:** TotoRadar
-- **Güncel Sürüm:** `v4.1` (Aralık 2026 itibarıyla)
+- **Güncel Sürüm:** `v4.2` (Aralık 2026 itibarıyla)
 - **Canlı URL:** `https://rottwd76.github.io/teletot/`
 - **GitHub Deposu:** `rottwd76/teletot` (Public repo, GitHub Pages `/docs` klasöründen yayın yapıyor)
 - **Hedef Cihaz:** Samsung Galaxy S25 (Android, Chrome PWA — ana ekrana ekli)
@@ -55,7 +55,7 @@ rottwd76/teletot/
 │   └── test_engines.py            # 13 çevrimdışı birim & regresyon testi (unittest, sıfır bağımlılık)
 └── docs/                          # GitHub Pages kök dizini
     ├── index.html                 # Tek dosyalı PWA (Koyu Lacivert UI + Sol Menü + Kupon Rehberi + Detay + Kupon + Sistem)
-    ├── sw.js                      # Network-first Service Worker (CACHE = "totoradar-v4-1")
+    ├── sw.js                      # Network-first Service Worker (CACHE = "totoradar-v4-2")
     ├── manifest.json              # PWA manifest
     ├── icon-192.png / icon-512.png
     └── data/
@@ -114,7 +114,7 @@ rottwd76/teletot/
 
 ---
 
-## 5. Frontend (`docs/index.html` — v4.1)
+## 5. Frontend (`docs/index.html` — v4.2)
 
 - **Tasarım Sistemi:**
   - Koyu Lacivert arka plan (`--bg: #0A1222`, `--card: #13203A`, `--drawer: #0C1528`), parlamayan mat kırık beyaz metin (`--ink: #D8E2F0`, `--ink-2: #A6B6CE`), sakin buz mavisi vurgu (`--accent: #6E9EEB`), yeşil/amber/mercan sinyal renkleri.
@@ -143,7 +143,7 @@ rottwd76/teletot/
 
 ---
 
-## 7. v4.1 Tamamlanan Görevler Özeti
+## 7. v4.2 Tamamlanan Görevler Özeti
 
 1. **Canlı Uçtan Uca Doğrulama & Yerel İSS Önbellek Koruması:** `fetch_and_analyze.py` canlı çalıştırıldı; Türkiye İSS'lerinde `football-data.co.uk` / `understat.com` engellendiğinde hızlı devre kesici devreye girip önceki `latest.json` içindeki xG/H2H/RPS verilerini korur ve canlı Odds API + ESPN + SportsGambler + Open-Meteo + Hedef15 ile birleştirir (GitHub Actions ABD sunucularında ise tüm CSV/xG kaynakları doğrudan çekilir).
 2. **`Rehber` Sekmesi `12` vs `1X / X2` İyileştirmesi:** Beraberlik olasılığı ikinci seçeneğe ≤ 4 puan yakınsa veya iki takımın gol ortalaması ≤ 2.4 ise çifte şans önerisi `1X` / `X2` yönünde kurulur ve düz yazıda nedeni açıklanır.

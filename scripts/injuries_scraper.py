@@ -4,6 +4,7 @@ TotoRadar v3.1 — Otomatik Sakat & Cezalı Oyuncu Çekici (0 TL)
 Kaynak: sportsgambler.com/injuries/football/ (8 lig ücretsiz açık tablolar)
 """
 
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import re
 import ssl
 from urllib.request import urlopen, Request
@@ -18,7 +19,14 @@ SG_SLUGS = {
     "soccer_turkey_super_league": "turkey-super-lig",
     "soccer_netherlands_eredivisie": "netherlands-eredivisie",
     "soccer_portugal_primeira_liga": "portugal-primeira-liga",
+    "soccer_belgium_first_div": "belgium-first-division-a",
+    "soccer_scotland_premiership": "scotland-premiership",
+    "soccer_austria_bundesliga": "austria-bundesliga",
+    "soccer_norway_eliteserien": "norway-eliteserien",
+    "soccer_greece_super_league": "greece-super-league",
 }
+
+_HEADER_NOISE = {"name", "player", "oyuncu", "pos", "position", "status", "injury", "reason"}
 
 def fetch_league_injuries(sport_key):
     """
@@ -53,14 +61,31 @@ def fetch_league_injuries(sport_key):
         # Match player name + status/info
         for pm in re.finditer(r'class="inj-player"[^>]*>([^<]+)<.*?class="inj-info"[^>]*>([^<]*)<', chunk, re.S):
             pname = pm.group(1).strip()
+            if not pname or pname.lower() in _HEADER_NOISE:
+                continue
             pinfo = re.sub(r"\s+", " ", pm.group(2)).strip()
             low = pinfo.lower()
             status = "Şüpheli" if ("doubt" in low or "question" in low) else "Kesin Yok"
-            if pname and len(players) < 10:
+            if len(players) < 10:
                 players.append({"name": pname, "status": status, "detail": pinfo[:40]})
         if players:
             injuries_by_team[team] = players
     return injuries_by_team
+
+
+def fetch_all_injuries_parallel(keys=None):
+    """Tüm tanımlı liglerin sakatlık listelerini paralel olarak çeker."""
+    target_keys = list(keys) if keys else list(SG_SLUGS.keys())
+    out = {}
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        futs = {ex.submit(fetch_league_injuries, k): k for k in target_keys if k in SG_SLUGS}
+        for f in as_completed(futs):
+            k = futs[f]
+            try:
+                out[k] = f.result() or {}
+            except Exception:
+                out[k] = {}
+    return out
 
 def lookup_team_injuries(team_name, league_injuries, manual_map):
     if manual_map and team_name in manual_map:

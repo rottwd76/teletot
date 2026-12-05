@@ -7,6 +7,8 @@ TotoRadar v3.0 — Tam Sürüm Veri & Analiz Motoru
 - Faz 3: Time-decay & rejim filtreli 6 yıllık H2H, Hakem Z-Score ve otomatik RPS geri-testi
 """
 
+import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import sys
@@ -17,10 +19,11 @@ from urllib.error import HTTPError, URLError
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import math
 from tactical_engine import build_league_profiles, build_secondary_profiles, match_team_key, _norm
-from faz3_engine import build_faz3_league_data, compute_h2h_for_match, compute_h2h_any_league
+from faz3_engine import build_faz3_league_data, compute_h2h_for_match, compute_h2h_any_league, build_rps_signal_feedback
 from sportoto_scraper import fetch_sportoto_bulletin, match_sportoto_entry
-from injuries_scraper import fetch_league_injuries, lookup_team_injuries
-from espn_engine import build_espn_data, lookup_espn_logo, compute_espn_rest, fetch_espn_event_odds
+from injuries_scraper import fetch_all_injuries_parallel, lookup_team_injuries
+from espn_engine import build_espn_data, lookup_espn_logo, compute_espn_rest, fetch_espn_event_odds, enrich_side_with_espn
+from ai_coupon_engine import build_ai_coupons_payload
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "docs", "data")
@@ -148,11 +151,14 @@ def build_tactical_block(home_name, away_name, hp, ap, opp_inj_pool, injuries_ma
         return {
             "rank": p["rank"], "pts": p["pts"],
             "form_all": p["form_all"], "form_venue": p[venue_key],
+            "last5_home": p.get("last5_home"), "last5_away": p.get("last5_away"),
             "npxg_pg": p["npxg_pg"], "npxga_pg": p["npxga_pg"],
-            "luck_goals": p["luck_goals"], "archetype": p["archetype"],
+            "luck_goals": p["luck_goals"], "concede_luck": p.get("concede_luck"),
+            "archetype": p["archetype"],
             "styles": p["styles"], "rest_days": rd,
             "matches_14d": m14,
             "stakes_label": p["stakes_label"], "stakes_score": p["stakes_score"],
+            "uefa_context": p.get("uefa_context"),
             "residual_vs_opp_style": p.get("arch_residuals", {}).get(opp_p["archetype"]) if opp_p else None,
             "goals_ou": {
                 **p["goals_ou"],
@@ -196,6 +202,58 @@ def fallback_tactical_block(home_name, away_name, prev_sides, opp_inj_pool, inju
     }
 
 
+def enrich_matches_deep(matches_out, espn_data, flat_injuries, injuries_map, now_utc):
+    """
+    Spor Toto maçları ve eksik taktik profili olan karşılaşmalar için ESPN 28-metrikli
+    boxscore verilerini, UEFA sıralamalarını, son 5 iç/dış saha ayrımını ve savunma xGA şansını tamamlar.
+    """
+    targets = [
+        m for m in matches_out
+        if m.get("in_sportoto") or not (m.get("tactical") and m["tactical"].get("home") and m["tactical"].get("away"))
+    ]
+
+    def process_match(m):
+        try:
+            ct_utc = datetime.fromisoformat(m["commence_time"]).astimezone(timezone.utc)
+        except Exception:
+            ct_utc = now_utc
+        tac = dict(m.get("tactical") or {"xg_source": None, "home": None, "away": None})
+        cur_src = tac.get("xg_source") or ""
+        # Eski şişirilmiş xG vekili veya eski ESPN katsayıları varsa Spor Toto maçında taze 28-metrik ESPN profiliyle yenile
+        if m.get("in_sportoto") and ("Vekil" in cur_src or "ESPN" in cur_src):
+            tac["home"] = None
+            tac["away"] = None
+            tac["xg_source"] = None
+        h_side, h_src = enrich_side_with_espn(m["home"], tac.get("home"), espn_data, now_utc, "form_h", match_commence_utc=ct_utc)
+        a_side, a_src = enrich_side_with_espn(m["away"], tac.get("away"), espn_data, now_utc, "form_a", match_commence_utc=ct_utc)
+        if h_side is not None:
+            injs = lookup_team_injuries(m["home"], flat_injuries, injuries_map)
+            if injs or "injuries" not in h_side:
+                h_side["injuries"] = injs
+        if a_side is not None:
+            injs = lookup_team_injuries(m["away"], flat_injuries, injuries_map)
+            if injs or "injuries" not in a_side:
+                a_side["injuries"] = injs
+        if h_side or a_side:
+            cur_src = tac.get("xg_source")
+            new_src = cur_src or h_src or a_src or "ESPN 28-Metrik"
+            if h_src and cur_src and "ESPN" not in cur_src:
+                new_src = f"{cur_src} + {h_src}"
+            elif a_src and cur_src and "ESPN" not in cur_src:
+                new_src = f"{cur_src} + {a_src}"
+            m["tactical"] = {"xg_source": new_src, "home": h_side, "away": a_side}
+        if not m.get("home_logo"):
+            m["home_logo"] = lookup_espn_logo(m["home"], espn_data)
+        if not m.get("away_logo"):
+            m["away_logo"] = lookup_espn_logo(m["away"], espn_data)
+
+    # Yalnızca Spor Toto maçları + en fazla 25 eksik maç üzerinde paralel çalıştır
+    toto_targets = [m for m in targets if m.get("in_sportoto")]
+    other_targets = [m for m in targets if not m.get("in_sportoto")][:20]
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        list(ex.map(process_match, toto_targets + other_targets))
+
+
 def estimate_probs_from_tactical(hp, ap):
     """Oranlar henüz açılmadıysa iki takımın npxG/npxGA farkından Poisson tabanlı 1/X/2 tahmini üretir."""
     if not hp or not ap:
@@ -213,7 +271,104 @@ def estimate_probs_from_tactical(hp, ap):
     tot = p1 + px + p2 or 1.0
     return {"1": round(p1 / tot * 100, 1), "X": round(px / tot * 100, 1), "2": round(p2 / tot * 100, 1)}
 
+def run_refresh_free():
+    """0 Odds API kredisi harcayarak mevcut oranları korur; açık kaynakları (ESPN, SG, Spor Toto, RPS, AI Kupon) yeniler."""
+    if not os.path.exists(LATEST_PATH):
+        print("HATA: latest.json yok.")
+        return 1
+    now_utc = datetime.now(timezone.utc)
+    tsi = timezone(timedelta(hours=3))
+    public_map = json.load(open(PUBLIC_PATH, encoding="utf-8")) if os.path.exists(PUBLIC_PATH) else {}
+    injuries_map = json.load(open(INJURIES_PATH, encoding="utf-8")) if os.path.exists(INJURIES_PATH) else {}
+    prev_payload = json.load(open(LATEST_PATH, encoding="utf-8"))
+    prev_meta = prev_payload.get("meta") or {}
+
+    st_bulletin, st_status = fetch_sportoto_bulletin(BULLETIN_PATH)
+    print(f"Spor Toto bülteninden {len(st_bulletin)} maç çekildi. Kaynak: {st_status}")
+
+    all_injuries = fetch_all_injuries_parallel()
+    flat_injuries = {}
+    for injs in all_injuries.values():
+        flat_injuries.update(injs)
+
+    espn_data = build_espn_data(now_utc)
+    matches_out = []
+    for m in prev_payload.get("matches") or []:
+        try:
+            ct_utc = datetime.fromisoformat(m["commence_time"]).astimezone(timezone.utc)
+            if ct_utc <= now_utc:
+                continue
+        except Exception:
+            ct_utc = now_utc
+
+        pub = (
+            public_map.get(m["id"])
+            or public_map.get(f"{m['home']} - {m['away']}")
+            or (match_sportoto_entry(m["home"], m["away"], st_bulletin, commence_utc=ct_utc) if st_bulletin else None)
+        )
+        if pub:
+            m["in_sportoto"] = True
+            m["toto_no"] = pub.get("no")
+            if all(pub.get(k) is not None for k in ("1", "X", "2")):
+                m["public_pct"] = {k: pub[k] for k in ("1", "X", "2")}
+                m["edge"] = {k: round(m["prob_sharp"][k] / max(float(pub[k]), 0.5), 2) for k in ("1", "X", "2")}
+            else:
+                m["public_pct"] = None
+                m["edge"] = None
+        else:
+            m["in_sportoto"] = False
+            m["toto_no"] = None
+            m["public_pct"] = None
+            m["edge"] = None
+        matches_out.append(m)
+
+    matches_out.sort(key=lambda m: (0 if m["in_sportoto"] else 1, m["toto_no"] or 99, m["commence_time"]))
+    enrich_matches_deep(matches_out, espn_data, flat_injuries, injuries_map, now_utc)
+    rps_signals = build_rps_signal_feedback(all_faz3=None, now_utc=now_utc)
+    toto_matches = [m for m in matches_out if m.get("in_sportoto")]
+    ai_coupons = build_ai_coupons_payload(toto_matches, rps_signals)
+
+    st_first_kickoff = None
+    if st_bulletin:
+        st_dts = [bm["commence_time"] for bm in st_bulletin if bm.get("commence_time")]
+        if st_dts:
+            st_first_kickoff = min(st_dts, key=lambda s: datetime.fromisoformat(s).timestamp())
+
+    toto_full = sum(1 for m in toto_matches if m.get("tactical") and m["tactical"].get("home") and m["tactical"].get("away"))
+    engine_status = f"ESPN: {espn_data['n_teams']} logo / {espn_data['n_events']} maç · Spor Toto tam profil: {toto_full}/{len(toto_matches)} · Sakatlık: {len(flat_injuries)} takım"
+    print(f"Motor durumu: {engine_status}")
+    print(f"RPS Sinyal Geri-Bildirimi: {rps_signals.get('source')} ({rps_signals.get('n_matches')} maç)")
+
+    payload = {
+        "meta": {
+            "version": "4.2",
+            "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
+            "source": "The Odds API + Open-Meteo + Understat + Football-Data + ESPN 28-Metrik + SporToto + Injuries",
+            "odds_credits_remaining": prev_meta.get("odds_credits_remaining"),
+            "odds_credits_used": prev_meta.get("odds_credits_used"),
+            "week_label": f"{len(matches_out)} Aktif Maç",
+            "sportoto_status": st_status,
+            "sportoto_first_kickoff": st_first_kickoff,
+            "engine_status": engine_status,
+            "rps_signals": rps_signals,
+            "rps_backtest": prev_meta.get("rps_backtest") or [],
+        },
+        "ai_coupons": ai_coupons,
+        "matches": matches_out,
+    }
+    with open(LATEST_PATH, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    print(f"OK v4.2 (--refresh-free): {len(matches_out)} aktif maç, 0 kredi harcandı.")
+    return 0
+
+
 def main():
+    parser = argparse.ArgumentParser(description="TotoRadar Veri ve Analiz Motoru")
+    parser.add_argument("--refresh-free", action="store_true", help="Odds API kotası harcamadan ücretsiz kaynakları ve AI kuponları yeniler")
+    args, _ = parser.parse_known_args()
+    if args.refresh_free:
+        return run_refresh_free()
+
     os.makedirs(DATA_DIR, exist_ok=True)
     if not ODDS_API_KEY:
         print("UYARI: ODDS_API_KEY yok; mevcut latest.json korunuyor.")
@@ -273,11 +428,8 @@ def main():
         except Exception as e:
             print(f"[FAZ3 ATLA] {sk}: {e}")
             all_faz3[sk] = {}
-        try:
-            all_injuries[sk] = fetch_league_injuries(sk)
-        except Exception as e:
-            print(f"[INJ ATLA] {sk}: {e}")
-            all_injuries[sk] = {}
+
+    all_injuries = fetch_all_injuries_parallel()
 
     secondary_profiles = build_secondary_profiles(now_utc)
     flat_profiles = dict(secondary_profiles)
@@ -491,6 +643,10 @@ def main():
         })
 
     matches_out.sort(key=lambda m: (0 if m["in_sportoto"] else 1, m["toto_no"] or 99, m["commence_time"]))
+    enrich_matches_deep(matches_out, espn_data, flat_injuries, injuries_map, now_utc)
+    rps_signals = build_rps_signal_feedback(all_faz3=all_faz3, now_utc=now_utc)
+    toto_matches = [m for m in matches_out if m.get("in_sportoto")]
+    ai_coupons = build_ai_coupons_payload(toto_matches, rps_signals)
 
     # Başlayan/geçmiş maçları history_odds.json'dan da anında temizle!
     history = {k: v for k, v in history.items() if k in active_ids}
@@ -505,22 +661,24 @@ def main():
 
     payload = {
         "meta": {
-            "version": "4.1",
+            "version": "4.2",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
-            "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
+            "source": "The Odds API + Open-Meteo + Understat + Football-Data + ESPN 28-Metrik + SporToto + Injuries",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
             "odds_credits_used": int(credits_used) if credits_used is not None else None,
             "week_label": f"{len(matches_out)} Aktif Maç",
             "sportoto_status": st_status,
             "sportoto_first_kickoff": st_first_kickoff,
             "engine_status": engine_status,
+            "rps_signals": rps_signals,
             "rps_backtest": rps_by_league
         },
+        "ai_coupons": ai_coupons,
         "matches": matches_out
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v4.1: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v4.2: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":

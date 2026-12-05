@@ -109,6 +109,16 @@ TEAM_ALIASES = {
     "amed sfk": "amed", "amed": "amed",
     "erzurum bb": "erzurumspor", "erzurum": "erzurumspor", "erzurumspor": "erzurumspor",
     "psv": "psveindhoven", "psv eindhoven": "psveindhoven",
+    "club brugge": "clubbrugge", "club brugge kv": "clubbrugge",
+    "cercle brugge": "cerclebrugge", "cercle brugge ksv": "cerclebrugge",
+    "bodo glimt": "bodoglimt", "bodo/glimt": "bodoglimt", "fk bodo glimt": "bodoglimt",
+    "aek athens": "aekathens", "aek": "aekathens",
+    "lask": "lasklinz", "lask linz": "lasklinz",
+    "jablonec": "jablonec", "fk jablonec": "jablonec",
+    "rc lens": "lens", "lens": "lens",
+    "vfb stuttgart": "stuttgart", "stuttgart": "stuttgart",
+    "lille": "lille", "losc lille": "lille",
+    "sporting lisbon": "sportingcp", "sporting lizbon": "sportingcp",
 }
 
 FORBIDDEN_PAIRS = {
@@ -123,6 +133,7 @@ FORBIDDEN_PAIRS = {
     frozenset({"bristolcity", "bristolrovers"}),
     frozenset({"sportingcp", "sportinggijon"}),
     frozenset({"basaksehir", "istanbulspor"}),
+    frozenset({"clubbrugge", "cerclebrugge"}),
 }
 
 def _norm(name):
@@ -202,6 +213,7 @@ def fetch_understat_league(league_slug, season="2026"):
                     "npxg_pg": round(npxg / n, 2),
                     "npxga_pg": round(npxga / n, 2),
                     "luck_goals": round(scored - npxg, 2),
+                    "concede_luck": round(npxga - missed, 2),
                     "luck_pts": round(pts - xpts, 1),
                     "ppda": round(ppda, 2),
                     "deep_pg": round(deep, 1),
@@ -262,7 +274,8 @@ def build_league_profiles(sport_key, now_utc):
                 "dates": [], "shots": 0, "sot": 0, "shots_a": 0, "sot_a": 0,
                 "corners": 0, "corners_a": 0, "fouls": 0, "fouls_a": 0,
                 "results_vs": [],  # (opp, pts_earned, is_home, tot_goals, btts)
-                "goals_all": [], "goals_h": [], "goals_a": [], "btts_cnt": 0
+                "goals_all": [], "goals_h": [], "goals_a": [], "btts_cnt": 0,
+                "home_matches": [], "away_matches": [],
             }
         return teams[t]
 
@@ -294,6 +307,8 @@ def build_league_profiles(sport_key, now_utc):
         a["goals_all"].append(tot_g); a["goals_a"].append(tot_g); a["btts_cnt"] += btts
         h["results_vs"].append((at, hp, True, tot_g, btts))
         a["results_vs"].append((ht, ap, False, tot_g, btts))
+        h["home_matches"].append((hg, ag, hp, hr))
+        a["away_matches"].append((ag, hg, ap, ar))
         if dt:
             h["dates"].append(dt); a["dates"].append(dt)
         # Shot / corner / foul stats (for style & xG proxy)
@@ -331,14 +346,16 @@ def build_league_profiles(sport_key, now_utc):
         if u:
             npxg_pg, npxga_pg = u["npxg_pg"], u["npxga_pg"]
             luck_goals = u["luck_goals"]
+            concede_luck = u["concede_luck"]
             xg_src = u["source"]
         else:
-            # Shot-quality proxy: ~0.07 per off-target shot + 0.30 per shot on target
-            xg_tot = (st["shots"] - st["sot"]) * 0.065 + st["sot"] * 0.30
-            xga_tot = (st["shots_a"] - st["sot_a"]) * 0.065 + st["sot_a"] * 0.30
+            # Understat-kalibreli şut-kalite xG vekili (~0.045 isabetsiz + ~0.19 isabetli şut)
+            xg_tot = (st["shots"] - st["sot"]) * 0.045 + st["sot"] * 0.19
+            xga_tot = (st["shots_a"] - st["sot_a"]) * 0.045 + st["sot_a"] * 0.19
             npxg_pg = round(xg_tot / mp, 2)
             npxga_pg = round(xga_tot / mp, 2)
             luck_goals = round(st["gf"] - xg_tot, 2)
+            concede_luck = round(xga_tot - st["ga"], 2)
             xg_src = "Şut-Kalite xG Vekili"
 
         # 6 Concrete Style Metrics (0-100 scale)
@@ -385,6 +402,23 @@ def build_league_profiles(sport_key, now_utc):
         else:
             stakes = ("Orta Sıra", 52)
 
+        h5 = st["home_matches"][-5:]
+        a5 = st["away_matches"][-5:]
+        last5_home = {
+            "form": "".join(x[3] for x in h5),
+            "pts": sum(x[2] for x in h5),
+            "gf": sum(x[0] for x in h5),
+            "ga": sum(x[1] for x in h5),
+            "n": len(h5),
+        }
+        last5_away = {
+            "form": "".join(x[3] for x in a5),
+            "pts": sum(x[2] for x in a5),
+            "gf": sum(x[0] for x in a5),
+            "ga": sum(x[1] for x in a5),
+            "n": len(a5),
+        }
+
         profiles[t] = {
             "rank": rk,
             "pts": st["pts"],
@@ -392,9 +426,12 @@ def build_league_profiles(sport_key, now_utc):
             "form_all": "".join(st["form_all"][-5:]),
             "form_h": "".join(st["form_h"][-5:]),
             "form_a": "".join(st["form_a"][-5:]),
+            "last5_home": last5_home,
+            "last5_away": last5_away,
             "npxg_pg": npxg_pg,
             "npxga_pg": npxga_pg,
             "luck_goals": luck_goals,
+            "concede_luck": concede_luck,
             "xg_source": xg_src,
             "archetype": archetype,
             "styles": {
