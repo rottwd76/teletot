@@ -108,6 +108,7 @@ TEAM_ALIASES = {
     "caykur rizespor": "rizespor", "rizespor": "rizespor",
     "amed sfk": "amed", "amed": "amed",
     "erzurum bb": "erzurumspor", "erzurum": "erzurumspor", "erzurumspor": "erzurumspor",
+    "psv": "psveindhoven", "psv eindhoven": "psveindhoven",
 }
 
 FORBIDDEN_PAIRS = {

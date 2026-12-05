@@ -40,6 +40,10 @@ TR_ALIASES = {
     "b leverkusen": "bayerleverkusen", "r sociedad": "realsociedad", "psg": "parissaintgermain",
     "as roma": "roma", "s lizbon": "sporting", "ca sofya": "cskasofia",
     "bayern munih": "bayernmunich", "bayern munich": "bayernmunich",
+    "psv": "psveindhoven", "psv eindhoven": "psveindhoven",
+    "sporting lizbon": "sporting", "sporting lisbon": "sporting", "sporting cp": "sporting",
+    "bodo glimt": "bodoglimt", "bodo/glimt": "bodoglimt",
+    "vfb stuttgart": "stuttgart",
     "hertha bsc berlin": "herthaberlin", "afc bournemouth": "bournemouth",
     "brighton hove albion": "brighton", "brighton & hove albion": "brighton",
     "brighton and hove albion": "brighton",
@@ -55,7 +59,7 @@ TR_ALIASES = {
 
 def _norm_tr(s):
     s = s.lower().strip()
-    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ç","c"),("ı","i"),("İ","i"),("é","e"),("á","a"),("ñ","n")]:
+    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ø","o"),("ç","c"),("ı","i"),("İ","i"),("é","e"),("á","a"),("ñ","n")]:
         s = s.replace(a, b)
     return s
 
@@ -284,88 +288,67 @@ def _filter_future(items, now_utc):
         out.append(it)
     return out
 
-def _earliest_utc(items):
+def _is_playable_bulletin(items, now_utc):
+    """
+    Bir Spor Toto bülteni YALNIZCA ilk maçı henüz başlamamışsa (tüm maçları gelecekteyse) oynanabilirdir.
+    İlk maç başladığı anda bülten kapanır ve False döner.
+    """
+    if not items or len(items) < 10:
+        return False
     dts = []
     for it in items:
         ct = it.get("commence_time")
-        if ct:
-            try:
-                dts.append(datetime.fromisoformat(ct).astimezone(timezone.utc))
-            except Exception:
-                pass
-    return min(dts) if dts else None
+        if not ct:
+            return False
+        try:
+            dts.append(datetime.fromisoformat(ct).astimezone(timezone.utc))
+        except Exception:
+            return False
+    return bool(dts) and min(dts) > now_utc
 
 
 def fetch_sportoto_bulletin(cache_path=None):
     """
-    Çok kaynaklı Spor Toto bülteni çeker ve (matches_list, status_text) döndürür.
-    Sıra: sportoto.gov.tr -> masteranaliz.com -> yerel sportoto_bulletin.json -> hedef15.
-    Aktif hafta koruması: Canlı kaynak hafta sonu bitmeden bir sonraki bültene geçse bile,
-    mevcut bültende oynanmamış maç kaldığı sürece aktif bülteni korur; son maç başlar başlamaz yeni bültene geçer.
+    Yalnızca oynanabilir (ilk maçı henüz başlamamış) Spor Toto bültenini döndürür.
+    Bir bültendeki ilk maç başladığı anda bülten boş döner; yeni oynanabilir bülten geldiği an yüklenir.
     """
     now_utc = datetime.now(timezone.utc)
     errs = []
-    live_bulletin = []
-    live_source = None
-
-    # Mevcut yerel bülteni oku (varsa)
-    c_matches, fut_cached = [], []
-    if cache_path and os.path.exists(cache_path):
-        try:
-            cached = json.load(open(cache_path, encoding="utf-8"))
-            c_matches = cached.get("matches", []) if isinstance(cached, dict) else cached
-            fut_cached = _filter_future(c_matches, now_utc)
-        except Exception as e:
-            errs.append(f"yedek: {e}")
-
-    # 1. Resmî sportoto.gov.tr
-    off, err1 = fetch_official_sportoto()
-    if len(_filter_future(off, now_utc)) >= 5:
-        live_bulletin = off
-        live_source = f"sportoto.gov.tr ({len(_filter_future(off, now_utc))} aktif maç)"
-    elif err1:
-        errs.append(f"gov.tr: {err1}")
-
-    # 2. Canlı ayna: masteranaliz.com
-    if not live_bulletin:
-        ma, err2 = fetch_masteranaliz_sportoto()
-        if len(_filter_future(ma, now_utc)) >= 5:
-            live_bulletin = ma
-            live_source = f"masteranaliz.com ({len(_filter_future(ma, now_utc))} aktif maç)"
-        elif err2:
-            errs.append(f"masteranaliz: {err2}")
-
-    h15 = fetch_hedef15_pcts()
-
     bulletin = []
     source_used = None
     should_save_cache = False
 
-    if live_bulletin and fut_cached:
-        same_round = sum(1 for m in live_bulletin if match_sportoto_entry(m["home"], m["away"], c_matches)) >= 8
-        if same_round:
-            bulletin = live_bulletin
-            source_used = live_source
-            should_save_cache = True
-        else:
-            min_c = _earliest_utc(fut_cached)
-            min_l = _earliest_utc(_filter_future(live_bulletin, now_utc))
-            h15_c = sum(1 for om in c_matches if match_sportoto_entry(om["home"], om["away"], h15)) if h15 else 0
-            h15_l = sum(1 for om in live_bulletin if match_sportoto_entry(om["home"], om["away"], h15)) if h15 else 0
-            if (min_c and min_l and min_c < min_l) or (h15_c > h15_l):
-                bulletin = c_matches
-                source_used = f"Aktif bülten korundu ({len(fut_cached)} kalan maç; sıradaki bülten hazır)"
-            else:
-                bulletin = live_bulletin
-                source_used = live_source
-                should_save_cache = True
-    elif live_bulletin:
-        bulletin = live_bulletin
-        source_used = live_source
+    # 1. Resmî sportoto.gov.tr (yalnızca ilk maçı başlamamış tam bültense)
+    off, err1 = fetch_official_sportoto()
+    if _is_playable_bulletin(off, now_utc):
+        bulletin = off
+        source_used = f"sportoto.gov.tr ({len(off)} maç · açık bülten)"
         should_save_cache = True
-    elif fut_cached:
-        bulletin = c_matches
-        source_used = f"Yerel bülten ({len(fut_cached)} aktif maç)" + (f" · {'; '.join(errs)}" if errs else "")
+    elif err1:
+        errs.append(f"gov.tr: {err1}")
+
+    # 2. Canlı ayna: masteranaliz.com (yalnızca ilk maçı başlamamış açık bültense)
+    if not bulletin:
+        ma, err2 = fetch_masteranaliz_sportoto()
+        if _is_playable_bulletin(ma, now_utc):
+            bulletin = ma
+            source_used = f"masteranaliz.com ({len(ma)} maç · açık bülten)"
+            should_save_cache = True
+        elif ma:
+            errs.append("canlı bülten başladı/kapandı")
+        elif err2:
+            errs.append(f"masteranaliz: {err2}")
+
+    # 3. Yerel yedek (YALNIZCA ilk maçı henüz başlamamışsa geçerlidir; ilk maç başladıysa boşalt!)
+    if not bulletin and cache_path and os.path.exists(cache_path):
+        try:
+            cached = json.load(open(cache_path, encoding="utf-8"))
+            c_matches = cached.get("matches", []) if isinstance(cached, dict) else cached
+            if _is_playable_bulletin(c_matches, now_utc):
+                bulletin = c_matches
+                source_used = f"Açık bülten ({len(c_matches)} maç)"
+        except Exception as e:
+            errs.append(f"yedek: {e}")
 
     if should_save_cache and bulletin and cache_path:
         try:
@@ -374,22 +357,23 @@ def fetch_sportoto_bulletin(cache_path=None):
         except Exception:
             pass
 
-    # Hedef15 halk yüzdelerini eşleştir (veya son çare olarak kullan)
-    if not bulletin and h15:
-        bulletin = h15
-        source_used = f"hedef15.com ({len(h15)} maç)"
-    elif bulletin and h15:
-        matched_pct = 0
-        for om in bulletin:
-            m = match_sportoto_entry(om["home"], om["away"], h15)
-            if m and all(m.get(k) is not None for k in ("1", "X", "2")):
-                om["1"], om["X"], om["2"] = m["1"], m["X"], m["2"]
-                matched_pct += 1
-        if matched_pct:
-            source_used += f" + Hedef15 ({matched_pct} maç yüzdesi)"
-
-    if not source_used:
-        source_used = "Bülten çekilemedi" + (f" ({'; '.join(errs)})" if errs else "")
+    # Hedef15 halk yüzdelerini YALNIZCA açık bültenle örtüşüyorsa (>=5 maç) eşleştir; kapalı bülteni asla geri getirme!
+    if bulletin:
+        h15 = fetch_hedef15_pcts()
+        if h15:
+            matched_pct = 0
+            for om in bulletin:
+                m = match_sportoto_entry(om["home"], om["away"], h15)
+                if m and all(m.get(k) is not None for k in ("1", "X", "2")):
+                    om["1"], om["X"], om["2"] = m["1"], m["X"], m["2"]
+                    matched_pct += 1
+            if matched_pct >= 5:
+                source_used += f" + Hedef15 ({matched_pct} maç yüzdesi)"
+            else:
+                for om in bulletin:
+                    om["1"] = om["X"] = om["2"] = None
+    else:
+        source_used = "Bülten kapandı · Yeni oynanabilir bülten bekleniyor"
 
     return bulletin, source_used
 

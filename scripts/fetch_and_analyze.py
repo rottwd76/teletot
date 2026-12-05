@@ -497,6 +497,12 @@ def main():
     with open(HISTORY_PATH, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=2)
 
+    st_first_kickoff = None
+    if st_bulletin:
+        st_dts = [bm["commence_time"] for bm in st_bulletin if bm.get("commence_time")]
+        if st_dts:
+            st_first_kickoff = min(st_dts, key=lambda s: datetime.fromisoformat(s).timestamp())
+
     payload = {
         "meta": {
             "version": "4.1",
@@ -506,6 +512,7 @@ def main():
             "odds_credits_used": int(credits_used) if credits_used is not None else None,
             "week_label": f"{len(matches_out)} Aktif Maç",
             "sportoto_status": st_status,
+            "sportoto_first_kickoff": st_first_kickoff,
             "engine_status": engine_status,
             "rps_backtest": rps_by_league
         },

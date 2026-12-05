@@ -15,7 +15,7 @@ ROOT_DIR = os.path.dirname(SCRIPT_DIR)
 sys.path.insert(0, SCRIPT_DIR)
 
 from tactical_engine import match_team_key, _norm
-from sportoto_scraper import parse_masteranaliz_html, match_sportoto_entry, _clean_team
+from sportoto_scraper import parse_masteranaliz_html, match_sportoto_entry, _clean_team, _is_playable_bulletin
 from espn_engine import (
     _month_keys,
     _parse_espn_scoreboard,
@@ -95,6 +95,17 @@ class TestSportotoScraperRegressions(unittest.TestCase):
         self.assertEqual(_clean_team("amed s.f"), "amed")
         self.assertIsNotNone(match_sportoto_entry("Amed SK", "Alanyaspor", bulletin, commence_utc=near_dt))
         self.assertIsNone(match_sportoto_entry("Amed SK", "Alanyaspor", bulletin, commence_utc=far_dt))
+
+    def test_is_playable_bulletin_closes_on_first_kickoff(self):
+        now_u = datetime(2026, 12, 8, 19, 59, tzinfo=timezone.utc)
+        items = [
+            {"no": i, "home": f"T{i}A", "away": f"T{i}B", "commence_time": "2026-12-08T23:00:00+03:00" if i == 1 else "2026-12-09T23:00:00+03:00"}
+            for i in range(1, 16)
+        ]
+        # 22:59 TSİ (19:59 UTC): ilk maç 23:00 TSİ -> henüz başlamadı (oynanabilir)
+        self.assertTrue(_is_playable_bulletin(items, now_u))
+        # 23:00 TSİ (20:00 UTC): ilk maç başladı -> bülten anında kapanır!
+        self.assertFalse(_is_playable_bulletin(items, datetime(2026, 12, 8, 20, 0, tzinfo=timezone.utc)))
 
 
 class TestEspnEngine(unittest.TestCase):

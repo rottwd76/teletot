@@ -906,7 +906,10 @@ function renderMatches() {
 
   const el = document.getElementById("match-list");
   if (!filtered.length) {
-    el.innerHTML = `<div class="dcard" style="color:var(--mute); text-align:center; padding:28px 16px;">Bu seçimde yaklaşan maç bulunamadı.</div>`;
+    const emptyMsg = state.filterType === "toto"
+      ? "Mevcut bülten ilk maçın başlamasıyla kapandı. Yeni oynanabilir Spor Toto bülteni açıklandığında otomatik yüklenecek."
+      : "Bu seçimde yaklaşan maç bulunamadı.";
+    el.innerHTML = `<div class="dcard" style="color:var(--mute); text-align:center; padding:28px 16px;">${emptyMsg}</div>`;
     return;
   }
 
@@ -1176,17 +1179,31 @@ function showView(name) {
 function purgeStartedMatches() {
   const nowMs = Date.now();
   const before = state.data.matches.length;
+  const beforeToto = state.data.matches.filter(m => m.in_sportoto).length;
+
+  // KURAL: Bir Spor Toto bültenindeki İLK maç başladığı anda bülten kapanır ve Spor Toto menüsü boşalır!
+  const metaFirst = state.data.meta && state.data.meta.sportoto_first_kickoff ? Date.parse(state.data.meta.sportoto_first_kickoff) : NaN;
+  const totoTimes = state.data.matches.filter(m => m.in_sportoto).map(m => Date.parse(m.commence_time)).filter(t => !isNaN(t));
+  const earliestToto = !isNaN(metaFirst) ? metaFirst : (totoTimes.length ? Math.min(...totoTimes) : NaN);
+  if ((!isNaN(earliestToto) && earliestToto <= nowMs) || (beforeToto > 0 && totoTimes.some(t => t <= nowMs))) {
+    state.data.matches.forEach(m => {
+      m.in_sportoto = false;
+      m.toto_no = null;
+    });
+  }
+
   state.data.matches = state.data.matches.filter(m => {
     const t = Date.parse(m.commence_time);
     return isNaN(t) ? true : t > nowMs;
   });
+  const afterToto = state.data.matches.filter(m => m.in_sportoto).length;
   const activeIds = new Set(state.data.matches.map(m => m.id));
   Object.keys(state.picks).forEach(mid => { if (!activeIds.has(mid)) delete state.picks[mid]; });
   if (state.activeMatchId && !activeIds.has(state.activeMatchId)) {
     state.activeMatchId = null;
     if (document.getElementById("view-detail").classList.contains("active")) showView("matches");
   }
-  return state.data.matches.length !== before;
+  return state.data.matches.length !== before || afterToto !== beforeToto;
 }
 
 function renderMeta() {
@@ -1517,7 +1534,7 @@ function renderGuide() {
 
   if (!toto.length) {
     currentAiBundle = null;
-    box.innerHTML = `<div style="padding:24px 0; color:var(--mute); font-size:13.5px;">Şu an başlamamış Spor Toto maçı görünmüyor. Yeni bülten açıklandığında 100, 160 ve 320 TL yapay zeka kuponları burada dizilecek.</div>`;
+    box.innerHTML = `<div style="padding:24px 0; color:var(--mute); font-size:13.5px;">Mevcut bülten ilk maçın başlamasıyla kapandı. Yeni oynanabilir Spor Toto bülteni açıklandığında 100, 160 ve 320 TL yapay zeka kuponları otomatik dizilecek.</div>`;
     return;
   }
 
