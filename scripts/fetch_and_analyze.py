@@ -499,7 +499,7 @@ def main():
 
     payload = {
         "meta": {
-            "version": "4.0",
+            "version": "4.1",
             "updated_at": datetime.now(tsi).isoformat(timespec="seconds"),
             "source": "The Odds API + Open-Meteo + Understat + Football-Data + SporToto + Injuries",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else None,
@@ -513,7 +513,7 @@ def main():
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v4.0: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v4.1: {len(matches_out)} aktif (henüz başlamamış) maç kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 if __name__ == "__main__":
