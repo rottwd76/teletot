@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "4.2",
-    "updated_at": "2026-12-11T13:33:47+03:00",
+    "updated_at": "2026-12-11T20:23:53+03:00",
     "source": "The Odds API + Open-Meteo + Understat + Football-Data + ESPN 28-Metrik + SporToto + Injuries",
-    "odds_credits_remaining": 302,
-    "odds_credits_used": 198,
-    "week_label": "140 Aktif Maç",
-    "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
-    "sportoto_first_kickoff": "2026-12-11T20:00:00+03:00",
-    "engine_status": "ESPN: 419 logo / 1028 maç · xG/Form: 234 takım · H2H: 8 lig · Sakatlık: 186 takım",
+    "odds_credits_remaining": 291,
+    "odds_credits_used": 209,
+    "week_label": "139 Aktif Maç",
+    "sportoto_status": "masteranaliz.com (14 maç · açık bülten) + Hedef15 (14 maç yüzdesi)",
+    "sportoto_first_kickoff": "2026-12-12T13:30:00+03:00",
+    "engine_status": "ESPN: 419 logo / 1028 maç · xG/Form: 234 takım · H2H: 8 lig · Sakatlık: 185 takım",
     "rps_signals": {
       "n_matches": 3508,
       "signals": [
@@ -170,36 +170,9 @@
       "cost": 100,
       "label": "10 Kolon · 100 TL",
       "sub": "3 Tam + 1 Daraltmalı Çifte",
-      "p15_pct": 0.0069,
-      "p14_plus_pct": 0.104,
+      "p15_pct": 0.0172,
+      "p14_plus_pct": 0.233,
       "rows": [
-        {
-          "match_id": "7d708975904b236fd85b683792334805",
-          "toto_no": 1,
-          "signs": [
-            "1",
-            "X"
-          ],
-          "alt_sign": "X",
-          "role": "filtered",
-          "ai_probs": {
-            "1": 38.1,
-            "X": 29.4,
-            "2": 32.5
-          },
-          "analysis": {
-            "summary": "Bültenin 4. kritik kırılma noktası (%38.1·%29.4·%32.5). 100 TL (10 kolon) bütçeye sığdırmak için bu maç daraltmalı 1X çifte olarak kupona eklendi (4 çifteden en az 2 ana tercihin tutmasıyla 16 yerine 10 kolon ödenir). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%29.4) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Çorum FK 1.23 npxG / 1.34 npxGA, Amed SK 1.49 npxG / 1.17 npxGA üretiyor. Son 5 iç/dış saha serisinde Çorum FK evde GMGMM (6:9), Amed SK deplasmanda BBGMG (11:10).",
-            "variant": "Çorum FK xG'sinin -2.4 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. Amed SK xG beklentisinin +4.1 gol üzerinde skor bulmuş; regresyon riski taşıyor.",
-            "budget_role": "15/15 katkısı 1.63×",
-            "gain_15x": 1.63,
-            "metrics": {
-              "mkt_vs_ai": "Kapsama %67.5",
-              "xg_luck": "Hüc -2.4/+4.1 · Sav -8.0/-3.0",
-              "venue5": "Ev GMGMM · Dep BBGMG",
-              "inj_rest": "Eksik 4/0 · Dinl 5g / 6g"
-            }
-          }
-        },
         {
           "match_id": "3d638be17e2915d1d80ad916bd21aaf3",
           "toto_no": 2,
@@ -210,17 +183,17 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 36.8,
-            "X": 29.7,
-            "2": 33.5
+            "1": 36.2,
+            "X": 30.7,
+            "2": 33.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.81× artırıyor (kapsanan toplam olasılık %66.5). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%29.7) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Erzurum BB 0.96 npxG / 1.71 npxGA, Kasimpasa SK 1.25 npxG / 1.12 npxGA üretiyor. Son 5 iç/dış saha serisinde Erzurum BB evde GGMMB (6:6), Kasimpasa SK deplasmanda GMGGM (8:7).",
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.85× artırıyor (kapsanan toplam olasılık %66.9). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%30.7) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Erzurum BB 0.96 npxG / 1.71 npxGA, Kasimpasa SK 1.25 npxG / 1.12 npxGA üretiyor. Son 5 iç/dış saha serisinde Erzurum BB evde GGMMB (6:6), Kasimpasa SK deplasmanda GMGGM (8:7).",
             "variant": "Kasimpasa SK xG beklentisinin +2.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Erzurum BB kalesinde xGA'sından 1.7 gol fazla görmüş; savunma şanssızlığı normale dönebilir.",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.85×",
+            "gain_15x": 1.85,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %66.5",
+              "mkt_vs_ai": "Kapsama %66.9",
               "xg_luck": "Hüc +1.3/+2.5 · Sav -1.7/-0.3",
               "venue5": "Ev GGMMB · Dep GMGGM",
               "inj_rest": "Eksik 1/2 · Dinl 6g / 4g"
@@ -237,17 +210,17 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 39.0,
-            "X": 31.6,
-            "2": 29.4
+            "1": 39.7,
+            "X": 31.2,
+            "2": 29.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.81× artırıyor (kapsanan toplam olasılık %70.6). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.6) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Alanyaspor 0.87 npxG / 1.32 npxGA, Samsunspor 1.11 npxG / 1.67 npxGA üretiyor. Son 5 iç/dış saha serisinde Alanyaspor evde BBMMM (4:8), Samsunspor deplasmanda MMMMM (6:18).",
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.79× artırıyor (kapsanan toplam olasılık %70.9). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.2) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Alanyaspor 0.87 npxG / 1.32 npxGA, Samsunspor 1.11 npxG / 1.67 npxGA üretiyor. Son 5 iç/dış saha serisinde Alanyaspor evde BBMMM (4:8), Samsunspor deplasmanda MMMMM (6:18).",
             "variant": "Samsunspor xG beklentisinin +3.4 gol üzerinde skor bulmuş; regresyon riski taşıyor. Alanyaspor kalesinde xGA'sından 6.1 gol fazla görmüş; savunma şanssızlığı normale dönebilir.",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.79×",
+            "gain_15x": 1.79,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %70.6",
+              "mkt_vs_ai": "Kapsama %70.9",
               "xg_luck": "Hüc -1.2/+3.4 · Sav -6.1/-6.0",
               "venue5": "Ev BBMMM · Dep MMMMM",
               "inj_rest": "Eksik 4/3 · Dinl 7g / 6g"
@@ -263,17 +236,17 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 12.9,
-            "X": 18.6,
-            "2": 68.5
+            "1": 12.7,
+            "X": 18.5,
+            "2": 68.8
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Galatasaray ihtimalini %68.5 (piyasa %84.4) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Eyüpspor 0.73 npxG / 1.58 npxGA, Galatasaray 1.29 npxG / 1.23 npxGA üretiyor. Son 5 iç/dış saha serisinde Eyüpspor evde MMMMM (1:14), Galatasaray deplasmanda GGGBB (13:6).",
+            "summary": "Yapay zeka modeli Galatasaray ihtimalini %68.8 (piyasa %84.7) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Eyüpspor 0.73 npxG / 1.58 npxGA, Galatasaray 1.29 npxG / 1.23 npxGA üretiyor. Son 5 iç/dış saha serisinde Eyüpspor evde MMMMM (1:14), Galatasaray deplasmanda GGGBB (13:6).",
             "variant": "Eyüpspor xG'sinin -2.4 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. Galatasaray xG beklentisinin +6.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%68.5)",
+            "budget_role": "Tek omurga (%68.8)",
             "gain_15x": 1.0,
             "metrics": {
-              "mkt_vs_ai": "%84 → %69",
+              "mkt_vs_ai": "%85 → %69",
               "xg_luck": "Hüc -2.4/+6.3 · Sav -4.5/-2.6",
               "venue5": "Ev MMMMM · Dep GGGBB",
               "inj_rest": "Eksik 4/2 · Dinl 6g / 3g"
@@ -289,14 +262,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 55.9,
-            "X": 25.5,
-            "2": 18.5
+            "1": 56.2,
+            "X": 25.2,
+            "2": 18.6
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Kocaelispor ihtimalini %55.9 (piyasa %53.8) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Kocaelispor 1.38 npxG / 1.09 npxGA, Genclerbirligi SK 0.86 npxG / 1.31 npxGA üretiyor. Son 5 iç/dış saha serisinde Kocaelispor evde GGMBB (6:4), Genclerbirligi SK deplasmanda MMMMM (1:17).",
+            "summary": "Yapay zeka modeli Kocaelispor ihtimalini %56.2 (piyasa %54.1) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Kocaelispor 1.38 npxG / 1.09 npxGA, Genclerbirligi SK 0.86 npxG / 1.31 npxGA üretiyor. Son 5 iç/dış saha serisinde Kocaelispor evde GGMBB (6:4), Genclerbirligi SK deplasmanda MMMMM (1:17).",
             "variant": "Genclerbirligi SK xG beklentisinin +1.8 gol üzerinde skor bulmuş; regresyon riski taşıyor. İki takımın maçları sezonluk 2.46 gol ortalamasıyla kısır geçiyor; 0-0 / 1-1 kilitlenme ihtimali yüksek. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%55.9)",
+            "budget_role": "Tek omurga (%56.2)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%54 → %56",
@@ -419,14 +392,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 30.7,
-            "X": 24.2,
-            "2": 45.1
+            "1": 30.6,
+            "X": 24.5,
+            "2": 44.9
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Bayer Leverkusen ihtimalini %45.1 (piyasa %51.8) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Werder Bremen 1.62 npxG / 1.45 npxGA, Bayer Leverkusen 1.85 npxG / 1.15 npxGA üretiyor. Son 5 iç/dış saha serisinde Werder Bremen evde GBGGB (14:7), Bayer Leverkusen deplasmanda GMGGG (8:5).",
+            "summary": "Yapay zeka modeli Bayer Leverkusen ihtimalini %44.9 (piyasa %51.6) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Werder Bremen 1.62 npxG / 1.45 npxGA, Bayer Leverkusen 1.85 npxG / 1.15 npxGA üretiyor. Son 5 iç/dış saha serisinde Werder Bremen evde GBGGB (14:7), Bayer Leverkusen deplasmanda GMGGG (8:5).",
             "variant": "Werder Bremen ürettiğinden +3.2 gol fazla atmış; bitiricilik soğuması skoru aşağı çekebilir. Bayer Leverkusen xG beklentisinin +5.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%45.1)",
+            "budget_role": "Tek omurga (%44.9)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%52 → %45",
@@ -446,20 +419,20 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 40.0,
-            "X": 27.3,
-            "2": 32.7
+            "1": 39.4,
+            "X": 27.5,
+            "2": 33.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 12 ile çiftlemek 15/15 olasılığını tek başına 1.82× artırıyor (kapsanan toplam olasılık %72.7). Lyon 1.20 npxG / 1.37 npxGA, Marseille 1.23 npxG / 1.22 npxGA üretiyor. Son 5 iç/dış saha serisinde Lyon evde GGBMB (7:6), Marseille deplasmanda GMGGG (10:4).",
+            "summary": "Kombinatoryal taramada bu maçı 12 ile çiftlemek 15/15 olasılığını tek başına 1.84× artırıyor (kapsanan toplam olasılık %72.5). Lyon 1.20 npxG / 1.37 npxGA, Marseille 1.23 npxG / 1.22 npxGA üretiyor. Son 5 iç/dış saha serisinde Lyon evde GGBMB (7:6), Marseille deplasmanda GMGGG (10:4).",
             "variant": "Marseille savunması xGA'sından +2.3 gol daha az yiyerek şanslı kalmış; bu maçta açık verme riski yüksek. Lyon duran top/orta etkinliğiyle (78/100) kapalı savunmayı kilitten çıkarabilir.",
-            "budget_role": "15/15 katkısı 1.82×",
-            "gain_15x": 1.82,
+            "budget_role": "15/15 katkısı 1.84×",
+            "gain_15x": 1.84,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %72.7",
+              "mkt_vs_ai": "Kapsama %72.5",
               "xg_luck": "Hüc -1.2/+1.6 · Sav +0.2/+2.3",
               "venue5": "Ev GGBMB · Dep GMGGG",
-              "inj_rest": "Eksik 5/2 · Dinl 2g / 3g"
+              "inj_rest": "Eksik 5/3 · Dinl 2g / 3g"
             }
           }
         },
@@ -467,22 +440,23 @@
           "match_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
           "toto_no": 12,
           "signs": [
-            "1"
+            "1",
+            "X"
           ],
-          "alt_sign": null,
-          "role": "single",
+          "alt_sign": "X",
+          "role": "filtered",
           "ai_probs": {
-            "1": 42.7,
-            "X": 31.1,
-            "2": 26.2
+            "1": 41.2,
+            "X": 31.2,
+            "2": 27.6
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Liverpool ihtimalini %42.7 (piyasa %51.5) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Liverpool 1.71 npxG / 1.31 npxGA, Leeds United 1.18 npxG / 0.89 npxGA üretiyor. Son 5 iç/dış saha serisinde Liverpool evde GMGGM (9:4), Leeds United deplasmanda MBMGM (5:7).",
-            "variant": "Leeds United xG beklentisinin +2.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Leeds United direkt oyun ve duran top (70/100) üzerinden beklenmedik gol bulabilir. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%42.7)",
-            "gain_15x": 1.0,
+            "summary": "Bültenin 4. kritik kırılma noktası (%41.2·%31.2·%27.6). 100 TL (10 kolon) bütçeye sığdırmak için bu maç daraltmalı 1X çifte olarak kupona eklendi (4 çifteden en az 2 ana tercihin tutmasıyla 16 yerine 10 kolon ödenir). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.2) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Liverpool 1.71 npxG / 1.31 npxGA, Leeds United 1.18 npxG / 0.89 npxGA üretiyor. Son 5 iç/dış saha serisinde Liverpool evde GMGGM (9:4), Leeds United deplasmanda MBMGM (5:7).",
+            "variant": "Leeds United xG beklentisinin +2.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Leeds United direkt oyun ve duran top (70/100) üzerinden beklenmedik gol bulabilir.",
+            "budget_role": "15/15 katkısı 1.62×",
+            "gain_15x": 1.62,
             "metrics": {
-              "mkt_vs_ai": "%52 → %43",
+              "mkt_vs_ai": "Kapsama %72.4",
               "xg_luck": "Hüc +0.7/+2.9 · Sav +0.9/-0.7",
               "venue5": "Ev GMGGM · Dep MBMGM",
               "inj_rest": "Eksik 5/3 · Dinl 2g / 7g"
@@ -498,14 +472,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 50.8,
+            "1": 50.9,
             "X": 25.3,
-            "2": 23.9
+            "2": 23.8
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Manchester City ihtimalini %50.8 (piyasa %59.6) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Manchester City 1.35 npxG / 1.05 npxGA, Chelsea 1.65 npxG / 1.06 npxGA üretiyor. Son 5 iç/dış saha serisinde Manchester City evde GMBBG (10:5), Chelsea deplasmanda MMGMM (5:9).",
+            "summary": "Yapay zeka modeli Manchester City ihtimalini %50.9 (piyasa %59.7) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Manchester City 1.35 npxG / 1.05 npxGA, Chelsea 1.65 npxG / 1.06 npxGA üretiyor. Son 5 iç/dış saha serisinde Manchester City evde GMBBG (10:5), Chelsea deplasmanda MMGMM (5:9).",
             "variant": "Manchester City kalesinde xGA'sından 1.7 gol fazla görmüş; savunma şanssızlığı normale dönebilir. Chelsea verdiği şansa göre 2.6 gol fazla yemiş; gerçek savunma direnci daha sağlam. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%50.8)",
+            "budget_role": "Tek omurga (%50.9)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%60 → %51",
@@ -525,13 +499,13 @@
           "role": "single",
           "ai_probs": {
             "1": 30.6,
-            "X": 26.2,
-            "2": 43.2
+            "X": 26.4,
+            "2": 43.0
           },
           "analysis": {
-            "summary": "Yapay zeka modeli AS Roma ihtimalini %43.2 (piyasa %47.3) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Lazio 1.39 npxG / 1.14 npxGA, AS Roma 1.68 npxG / 1.16 npxGA üretiyor. Son 5 iç/dış saha serisinde Lazio evde GGGGB (12:5), AS Roma deplasmanda GMGBM (14:9).",
+            "summary": "Yapay zeka modeli AS Roma ihtimalini %43.0 (piyasa %47.1) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Lazio 1.39 npxG / 1.14 npxGA, AS Roma 1.68 npxG / 1.16 npxGA üretiyor. Son 5 iç/dış saha serisinde Lazio evde GGGGB (12:5), AS Roma deplasmanda GMGBM (14:9).",
             "variant": "Lazio ürettiğinden +7.7 gol fazla atmış; bitiricilik soğuması skoru aşağı çekebilir. AS Roma xG beklentisinin +3.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%43.2)",
+            "budget_role": "Tek omurga (%43.0)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%47 → %43",
@@ -550,17 +524,17 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 45.6,
-            "X": 26.4,
-            "2": 28.0
+            "1": 44.6,
+            "X": 26.9,
+            "2": 28.5
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Napoli ihtimalini %45.6 (piyasa %42.3) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Napoli 1.67 npxG / 1.23 npxGA, AC Milan 1.35 npxG / 1.05 npxGA üretiyor. Son 5 iç/dış saha serisinde Napoli evde BBGMG (7:6), AC Milan deplasmanda MGGGG (9:6).",
+            "summary": "Yapay zeka modeli Napoli ihtimalini %44.6 (piyasa %41.3) hesaplıyor; 100 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Napoli 1.67 npxG / 1.23 npxGA, AC Milan 1.35 npxG / 1.05 npxGA üretiyor. Son 5 iç/dış saha serisinde Napoli evde BBGMG (7:6), AC Milan deplasmanda MGGGG (9:6).",
             "variant": "Napoli xG'sinin -4.0 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. AC Milan xG beklentisinin +7.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%45.6)",
+            "budget_role": "Tek omurga (%44.6)",
             "gain_15x": 1.0,
             "metrics": {
-              "mkt_vs_ai": "%42 → %46",
+              "mkt_vs_ai": "%41 → %45",
               "xg_luck": "Hüc -4.0/+7.9 · Sav +2.4/+2.3",
               "venue5": "Ev BBGMG · Dep MGGGG",
               "inj_rest": "Eksik 5/5 · Dinl 4g / 2g"
@@ -575,36 +549,9 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte",
-      "p15_pct": 0.0075,
-      "p14_plus_pct": 0.112,
+      "p15_pct": 0.0187,
+      "p14_plus_pct": 0.251,
       "rows": [
-        {
-          "match_id": "7d708975904b236fd85b683792334805",
-          "toto_no": 1,
-          "signs": [
-            "1",
-            "X"
-          ],
-          "alt_sign": null,
-          "role": "double",
-          "ai_probs": {
-            "1": 38.1,
-            "X": 29.4,
-            "2": 32.5
-          },
-          "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.77× artırıyor (kapsanan toplam olasılık %67.5). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%29.4) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Çorum FK 1.23 npxG / 1.34 npxGA, Amed SK 1.49 npxG / 1.17 npxGA üretiyor. Son 5 iç/dış saha serisinde Çorum FK evde GMGMM (6:9), Amed SK deplasmanda BBGMG (11:10).",
-            "variant": "Çorum FK xG'sinin -2.4 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. Amed SK xG beklentisinin +4.1 gol üzerinde skor bulmuş; regresyon riski taşıyor.",
-            "budget_role": "15/15 katkısı 1.77×",
-            "gain_15x": 1.77,
-            "metrics": {
-              "mkt_vs_ai": "Kapsama %67.5",
-              "xg_luck": "Hüc -2.4/+4.1 · Sav -8.0/-3.0",
-              "venue5": "Ev GMGMM · Dep BBGMG",
-              "inj_rest": "Eksik 4/0 · Dinl 5g / 6g"
-            }
-          }
-        },
         {
           "match_id": "3d638be17e2915d1d80ad916bd21aaf3",
           "toto_no": 2,
@@ -615,17 +562,17 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 36.8,
-            "X": 29.7,
-            "2": 33.5
+            "1": 36.2,
+            "X": 30.7,
+            "2": 33.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.81× artırıyor (kapsanan toplam olasılık %66.5). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%29.7) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Erzurum BB 0.96 npxG / 1.71 npxGA, Kasimpasa SK 1.25 npxG / 1.12 npxGA üretiyor. Son 5 iç/dış saha serisinde Erzurum BB evde GGMMB (6:6), Kasimpasa SK deplasmanda GMGGM (8:7).",
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.85× artırıyor (kapsanan toplam olasılık %66.9). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%30.7) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Erzurum BB 0.96 npxG / 1.71 npxGA, Kasimpasa SK 1.25 npxG / 1.12 npxGA üretiyor. Son 5 iç/dış saha serisinde Erzurum BB evde GGMMB (6:6), Kasimpasa SK deplasmanda GMGGM (8:7).",
             "variant": "Kasimpasa SK xG beklentisinin +2.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Erzurum BB kalesinde xGA'sından 1.7 gol fazla görmüş; savunma şanssızlığı normale dönebilir.",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.85×",
+            "gain_15x": 1.85,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %66.5",
+              "mkt_vs_ai": "Kapsama %66.9",
               "xg_luck": "Hüc +1.3/+2.5 · Sav -1.7/-0.3",
               "venue5": "Ev GGMMB · Dep GMGGM",
               "inj_rest": "Eksik 1/2 · Dinl 6g / 4g"
@@ -642,17 +589,17 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 39.0,
-            "X": 31.6,
-            "2": 29.4
+            "1": 39.7,
+            "X": 31.2,
+            "2": 29.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.81× artırıyor (kapsanan toplam olasılık %70.6). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.6) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Alanyaspor 0.87 npxG / 1.32 npxGA, Samsunspor 1.11 npxG / 1.67 npxGA üretiyor. Son 5 iç/dış saha serisinde Alanyaspor evde BBMMM (4:8), Samsunspor deplasmanda MMMMM (6:18).",
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.79× artırıyor (kapsanan toplam olasılık %70.9). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.2) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Alanyaspor 0.87 npxG / 1.32 npxGA, Samsunspor 1.11 npxG / 1.67 npxGA üretiyor. Son 5 iç/dış saha serisinde Alanyaspor evde BBMMM (4:8), Samsunspor deplasmanda MMMMM (6:18).",
             "variant": "Samsunspor xG beklentisinin +3.4 gol üzerinde skor bulmuş; regresyon riski taşıyor. Alanyaspor kalesinde xGA'sından 6.1 gol fazla görmüş; savunma şanssızlığı normale dönebilir.",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.79×",
+            "gain_15x": 1.79,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %70.6",
+              "mkt_vs_ai": "Kapsama %70.9",
               "xg_luck": "Hüc -1.2/+3.4 · Sav -6.1/-6.0",
               "venue5": "Ev BBMMM · Dep MMMMM",
               "inj_rest": "Eksik 4/3 · Dinl 7g / 6g"
@@ -668,17 +615,17 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 12.9,
-            "X": 18.6,
-            "2": 68.5
+            "1": 12.7,
+            "X": 18.5,
+            "2": 68.8
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Galatasaray ihtimalini %68.5 (piyasa %84.4) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Eyüpspor 0.73 npxG / 1.58 npxGA, Galatasaray 1.29 npxG / 1.23 npxGA üretiyor. Son 5 iç/dış saha serisinde Eyüpspor evde MMMMM (1:14), Galatasaray deplasmanda GGGBB (13:6).",
+            "summary": "Yapay zeka modeli Galatasaray ihtimalini %68.8 (piyasa %84.7) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Eyüpspor 0.73 npxG / 1.58 npxGA, Galatasaray 1.29 npxG / 1.23 npxGA üretiyor. Son 5 iç/dış saha serisinde Eyüpspor evde MMMMM (1:14), Galatasaray deplasmanda GGGBB (13:6).",
             "variant": "Eyüpspor xG'sinin -2.4 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. Galatasaray xG beklentisinin +6.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%68.5)",
+            "budget_role": "Tek omurga (%68.8)",
             "gain_15x": 1.0,
             "metrics": {
-              "mkt_vs_ai": "%84 → %69",
+              "mkt_vs_ai": "%85 → %69",
               "xg_luck": "Hüc -2.4/+6.3 · Sav -4.5/-2.6",
               "venue5": "Ev MMMMM · Dep GGGBB",
               "inj_rest": "Eksik 4/2 · Dinl 6g / 3g"
@@ -694,14 +641,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 55.9,
-            "X": 25.5,
-            "2": 18.5
+            "1": 56.2,
+            "X": 25.2,
+            "2": 18.6
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Kocaelispor ihtimalini %55.9 (piyasa %53.8) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Kocaelispor 1.38 npxG / 1.09 npxGA, Genclerbirligi SK 0.86 npxG / 1.31 npxGA üretiyor. Son 5 iç/dış saha serisinde Kocaelispor evde GGMBB (6:4), Genclerbirligi SK deplasmanda MMMMM (1:17).",
+            "summary": "Yapay zeka modeli Kocaelispor ihtimalini %56.2 (piyasa %54.1) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Kocaelispor 1.38 npxG / 1.09 npxGA, Genclerbirligi SK 0.86 npxG / 1.31 npxGA üretiyor. Son 5 iç/dış saha serisinde Kocaelispor evde GGMBB (6:4), Genclerbirligi SK deplasmanda MMMMM (1:17).",
             "variant": "Genclerbirligi SK xG beklentisinin +1.8 gol üzerinde skor bulmuş; regresyon riski taşıyor. İki takımın maçları sezonluk 2.46 gol ortalamasıyla kısır geçiyor; 0-0 / 1-1 kilitlenme ihtimali yüksek. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%55.9)",
+            "budget_role": "Tek omurga (%56.2)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%54 → %56",
@@ -824,14 +771,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 30.7,
-            "X": 24.2,
-            "2": 45.1
+            "1": 30.6,
+            "X": 24.5,
+            "2": 44.9
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Bayer Leverkusen ihtimalini %45.1 (piyasa %51.8) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Werder Bremen 1.62 npxG / 1.45 npxGA, Bayer Leverkusen 1.85 npxG / 1.15 npxGA üretiyor. Son 5 iç/dış saha serisinde Werder Bremen evde GBGGB (14:7), Bayer Leverkusen deplasmanda GMGGG (8:5).",
+            "summary": "Yapay zeka modeli Bayer Leverkusen ihtimalini %44.9 (piyasa %51.6) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Werder Bremen 1.62 npxG / 1.45 npxGA, Bayer Leverkusen 1.85 npxG / 1.15 npxGA üretiyor. Son 5 iç/dış saha serisinde Werder Bremen evde GBGGB (14:7), Bayer Leverkusen deplasmanda GMGGG (8:5).",
             "variant": "Werder Bremen ürettiğinden +3.2 gol fazla atmış; bitiricilik soğuması skoru aşağı çekebilir. Bayer Leverkusen xG beklentisinin +5.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%45.1)",
+            "budget_role": "Tek omurga (%44.9)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%52 → %45",
@@ -851,20 +798,20 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 40.0,
-            "X": 27.3,
-            "2": 32.7
+            "1": 39.4,
+            "X": 27.5,
+            "2": 33.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 12 ile çiftlemek 15/15 olasılığını tek başına 1.82× artırıyor (kapsanan toplam olasılık %72.7). Lyon 1.20 npxG / 1.37 npxGA, Marseille 1.23 npxG / 1.22 npxGA üretiyor. Son 5 iç/dış saha serisinde Lyon evde GGBMB (7:6), Marseille deplasmanda GMGGG (10:4).",
+            "summary": "Kombinatoryal taramada bu maçı 12 ile çiftlemek 15/15 olasılığını tek başına 1.84× artırıyor (kapsanan toplam olasılık %72.5). Lyon 1.20 npxG / 1.37 npxGA, Marseille 1.23 npxG / 1.22 npxGA üretiyor. Son 5 iç/dış saha serisinde Lyon evde GGBMB (7:6), Marseille deplasmanda GMGGG (10:4).",
             "variant": "Marseille savunması xGA'sından +2.3 gol daha az yiyerek şanslı kalmış; bu maçta açık verme riski yüksek. Lyon duran top/orta etkinliğiyle (78/100) kapalı savunmayı kilitten çıkarabilir.",
-            "budget_role": "15/15 katkısı 1.82×",
-            "gain_15x": 1.82,
+            "budget_role": "15/15 katkısı 1.84×",
+            "gain_15x": 1.84,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %72.7",
+              "mkt_vs_ai": "Kapsama %72.5",
               "xg_luck": "Hüc -1.2/+1.6 · Sav +0.2/+2.3",
               "venue5": "Ev GGBMB · Dep GMGGG",
-              "inj_rest": "Eksik 5/2 · Dinl 2g / 3g"
+              "inj_rest": "Eksik 5/3 · Dinl 2g / 3g"
             }
           }
         },
@@ -872,22 +819,23 @@
           "match_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
           "toto_no": 12,
           "signs": [
-            "1"
+            "1",
+            "X"
           ],
           "alt_sign": null,
-          "role": "single",
+          "role": "double",
           "ai_probs": {
-            "1": 42.7,
-            "X": 31.1,
-            "2": 26.2
+            "1": 41.2,
+            "X": 31.2,
+            "2": 27.6
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Liverpool ihtimalini %42.7 (piyasa %51.5) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Liverpool 1.71 npxG / 1.31 npxGA, Leeds United 1.18 npxG / 0.89 npxGA üretiyor. Son 5 iç/dış saha serisinde Liverpool evde GMGGM (9:4), Leeds United deplasmanda MBMGM (5:7).",
-            "variant": "Leeds United xG beklentisinin +2.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Leeds United direkt oyun ve duran top (70/100) üzerinden beklenmedik gol bulabilir. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%42.7)",
-            "gain_15x": 1.0,
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.76× artırıyor (kapsanan toplam olasılık %72.4). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.2) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Liverpool 1.71 npxG / 1.31 npxGA, Leeds United 1.18 npxG / 0.89 npxGA üretiyor. Son 5 iç/dış saha serisinde Liverpool evde GMGGM (9:4), Leeds United deplasmanda MBMGM (5:7).",
+            "variant": "Leeds United xG beklentisinin +2.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Leeds United direkt oyun ve duran top (70/100) üzerinden beklenmedik gol bulabilir.",
+            "budget_role": "15/15 katkısı 1.76×",
+            "gain_15x": 1.76,
             "metrics": {
-              "mkt_vs_ai": "%52 → %43",
+              "mkt_vs_ai": "Kapsama %72.4",
               "xg_luck": "Hüc +0.7/+2.9 · Sav +0.9/-0.7",
               "venue5": "Ev GMGGM · Dep MBMGM",
               "inj_rest": "Eksik 5/3 · Dinl 2g / 7g"
@@ -903,14 +851,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 50.8,
+            "1": 50.9,
             "X": 25.3,
-            "2": 23.9
+            "2": 23.8
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Manchester City ihtimalini %50.8 (piyasa %59.6) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Manchester City 1.35 npxG / 1.05 npxGA, Chelsea 1.65 npxG / 1.06 npxGA üretiyor. Son 5 iç/dış saha serisinde Manchester City evde GMBBG (10:5), Chelsea deplasmanda MMGMM (5:9).",
+            "summary": "Yapay zeka modeli Manchester City ihtimalini %50.9 (piyasa %59.7) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Manchester City 1.35 npxG / 1.05 npxGA, Chelsea 1.65 npxG / 1.06 npxGA üretiyor. Son 5 iç/dış saha serisinde Manchester City evde GMBBG (10:5), Chelsea deplasmanda MMGMM (5:9).",
             "variant": "Manchester City kalesinde xGA'sından 1.7 gol fazla görmüş; savunma şanssızlığı normale dönebilir. Chelsea verdiği şansa göre 2.6 gol fazla yemiş; gerçek savunma direnci daha sağlam. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%50.8)",
+            "budget_role": "Tek omurga (%50.9)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%60 → %51",
@@ -930,13 +878,13 @@
           "role": "single",
           "ai_probs": {
             "1": 30.6,
-            "X": 26.2,
-            "2": 43.2
+            "X": 26.4,
+            "2": 43.0
           },
           "analysis": {
-            "summary": "Yapay zeka modeli AS Roma ihtimalini %43.2 (piyasa %47.3) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Lazio 1.39 npxG / 1.14 npxGA, AS Roma 1.68 npxG / 1.16 npxGA üretiyor. Son 5 iç/dış saha serisinde Lazio evde GGGGB (12:5), AS Roma deplasmanda GMGBM (14:9).",
+            "summary": "Yapay zeka modeli AS Roma ihtimalini %43.0 (piyasa %47.1) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Lazio 1.39 npxG / 1.14 npxGA, AS Roma 1.68 npxG / 1.16 npxGA üretiyor. Son 5 iç/dış saha serisinde Lazio evde GGGGB (12:5), AS Roma deplasmanda GMGBM (14:9).",
             "variant": "Lazio ürettiğinden +7.7 gol fazla atmış; bitiricilik soğuması skoru aşağı çekebilir. AS Roma xG beklentisinin +3.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%43.2)",
+            "budget_role": "Tek omurga (%43.0)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%47 → %43",
@@ -955,17 +903,17 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 45.6,
-            "X": 26.4,
-            "2": 28.0
+            "1": 44.6,
+            "X": 26.9,
+            "2": 28.5
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Napoli ihtimalini %45.6 (piyasa %42.3) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Napoli 1.67 npxG / 1.23 npxGA, AC Milan 1.35 npxG / 1.05 npxGA üretiyor. Son 5 iç/dış saha serisinde Napoli evde BBGMG (7:6), AC Milan deplasmanda MGGGG (9:6).",
+            "summary": "Yapay zeka modeli Napoli ihtimalini %44.6 (piyasa %41.3) hesaplıyor; 160 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Napoli 1.67 npxG / 1.23 npxGA, AC Milan 1.35 npxG / 1.05 npxGA üretiyor. Son 5 iç/dış saha serisinde Napoli evde BBGMG (7:6), AC Milan deplasmanda MGGGG (9:6).",
             "variant": "Napoli xG'sinin -4.0 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. AC Milan xG beklentisinin +7.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%45.6)",
+            "budget_role": "Tek omurga (%44.6)",
             "gain_15x": 1.0,
             "metrics": {
-              "mkt_vs_ai": "%42 → %46",
+              "mkt_vs_ai": "%41 → %45",
               "xg_luck": "Hüc -4.0/+7.9 · Sav +2.4/+2.3",
               "venue5": "Ev BBGMG · Dep MGGGG",
               "inj_rest": "Eksik 5/5 · Dinl 4g / 2g"
@@ -980,36 +928,9 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte",
-      "p15_pct": 0.013,
-      "p14_plus_pct": 0.18,
+      "p15_pct": 0.032,
+      "p14_plus_pct": 0.398,
       "rows": [
-        {
-          "match_id": "7d708975904b236fd85b683792334805",
-          "toto_no": 1,
-          "signs": [
-            "1",
-            "X"
-          ],
-          "alt_sign": null,
-          "role": "double",
-          "ai_probs": {
-            "1": 38.1,
-            "X": 29.4,
-            "2": 32.5
-          },
-          "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.77× artırıyor (kapsanan toplam olasılık %67.5). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%29.4) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Çorum FK 1.23 npxG / 1.34 npxGA, Amed SK 1.49 npxG / 1.17 npxGA üretiyor. Son 5 iç/dış saha serisinde Çorum FK evde GMGMM (6:9), Amed SK deplasmanda BBGMG (11:10).",
-            "variant": "Çorum FK xG'sinin -2.4 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. Amed SK xG beklentisinin +4.1 gol üzerinde skor bulmuş; regresyon riski taşıyor.",
-            "budget_role": "15/15 katkısı 1.77×",
-            "gain_15x": 1.77,
-            "metrics": {
-              "mkt_vs_ai": "Kapsama %67.5",
-              "xg_luck": "Hüc -2.4/+4.1 · Sav -8.0/-3.0",
-              "venue5": "Ev GMGMM · Dep BBGMG",
-              "inj_rest": "Eksik 4/0 · Dinl 5g / 6g"
-            }
-          }
-        },
         {
           "match_id": "3d638be17e2915d1d80ad916bd21aaf3",
           "toto_no": 2,
@@ -1020,17 +941,17 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 36.8,
-            "X": 29.7,
-            "2": 33.5
+            "1": 36.2,
+            "X": 30.7,
+            "2": 33.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.81× artırıyor (kapsanan toplam olasılık %66.5). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%29.7) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Erzurum BB 0.96 npxG / 1.71 npxGA, Kasimpasa SK 1.25 npxG / 1.12 npxGA üretiyor. Son 5 iç/dış saha serisinde Erzurum BB evde GGMMB (6:6), Kasimpasa SK deplasmanda GMGGM (8:7).",
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.85× artırıyor (kapsanan toplam olasılık %66.9). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%30.7) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Erzurum BB 0.96 npxG / 1.71 npxGA, Kasimpasa SK 1.25 npxG / 1.12 npxGA üretiyor. Son 5 iç/dış saha serisinde Erzurum BB evde GGMMB (6:6), Kasimpasa SK deplasmanda GMGGM (8:7).",
             "variant": "Kasimpasa SK xG beklentisinin +2.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Erzurum BB kalesinde xGA'sından 1.7 gol fazla görmüş; savunma şanssızlığı normale dönebilir.",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.85×",
+            "gain_15x": 1.85,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %66.5",
+              "mkt_vs_ai": "Kapsama %66.9",
               "xg_luck": "Hüc +1.3/+2.5 · Sav -1.7/-0.3",
               "venue5": "Ev GGMMB · Dep GMGGM",
               "inj_rest": "Eksik 1/2 · Dinl 6g / 4g"
@@ -1047,17 +968,17 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 39.0,
-            "X": 31.6,
-            "2": 29.4
+            "1": 39.7,
+            "X": 31.2,
+            "2": 29.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.81× artırıyor (kapsanan toplam olasılık %70.6). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.6) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Alanyaspor 0.87 npxG / 1.32 npxGA, Samsunspor 1.11 npxG / 1.67 npxGA üretiyor. Son 5 iç/dış saha serisinde Alanyaspor evde BBMMM (4:8), Samsunspor deplasmanda MMMMM (6:18).",
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.79× artırıyor (kapsanan toplam olasılık %70.9). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.2) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Alanyaspor 0.87 npxG / 1.32 npxGA, Samsunspor 1.11 npxG / 1.67 npxGA üretiyor. Son 5 iç/dış saha serisinde Alanyaspor evde BBMMM (4:8), Samsunspor deplasmanda MMMMM (6:18).",
             "variant": "Samsunspor xG beklentisinin +3.4 gol üzerinde skor bulmuş; regresyon riski taşıyor. Alanyaspor kalesinde xGA'sından 6.1 gol fazla görmüş; savunma şanssızlığı normale dönebilir.",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.79×",
+            "gain_15x": 1.79,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %70.6",
+              "mkt_vs_ai": "Kapsama %70.9",
               "xg_luck": "Hüc -1.2/+3.4 · Sav -6.1/-6.0",
               "venue5": "Ev BBMMM · Dep MMMMM",
               "inj_rest": "Eksik 4/3 · Dinl 7g / 6g"
@@ -1073,17 +994,17 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 12.9,
-            "X": 18.6,
-            "2": 68.5
+            "1": 12.7,
+            "X": 18.5,
+            "2": 68.8
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Galatasaray ihtimalini %68.5 (piyasa %84.4) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Eyüpspor 0.73 npxG / 1.58 npxGA, Galatasaray 1.29 npxG / 1.23 npxGA üretiyor. Son 5 iç/dış saha serisinde Eyüpspor evde MMMMM (1:14), Galatasaray deplasmanda GGGBB (13:6).",
+            "summary": "Yapay zeka modeli Galatasaray ihtimalini %68.8 (piyasa %84.7) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Eyüpspor 0.73 npxG / 1.58 npxGA, Galatasaray 1.29 npxG / 1.23 npxGA üretiyor. Son 5 iç/dış saha serisinde Eyüpspor evde MMMMM (1:14), Galatasaray deplasmanda GGGBB (13:6).",
             "variant": "Eyüpspor xG'sinin -2.4 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. Galatasaray xG beklentisinin +6.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%68.5)",
+            "budget_role": "Tek omurga (%68.8)",
             "gain_15x": 1.0,
             "metrics": {
-              "mkt_vs_ai": "%84 → %69",
+              "mkt_vs_ai": "%85 → %69",
               "xg_luck": "Hüc -2.4/+6.3 · Sav -4.5/-2.6",
               "venue5": "Ev MMMMM · Dep GGGBB",
               "inj_rest": "Eksik 4/2 · Dinl 6g / 3g"
@@ -1099,14 +1020,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 55.9,
-            "X": 25.5,
-            "2": 18.5
+            "1": 56.2,
+            "X": 25.2,
+            "2": 18.6
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Kocaelispor ihtimalini %55.9 (piyasa %53.8) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Kocaelispor 1.38 npxG / 1.09 npxGA, Genclerbirligi SK 0.86 npxG / 1.31 npxGA üretiyor. Son 5 iç/dış saha serisinde Kocaelispor evde GGMBB (6:4), Genclerbirligi SK deplasmanda MMMMM (1:17).",
+            "summary": "Yapay zeka modeli Kocaelispor ihtimalini %56.2 (piyasa %54.1) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Kocaelispor 1.38 npxG / 1.09 npxGA, Genclerbirligi SK 0.86 npxG / 1.31 npxGA üretiyor. Son 5 iç/dış saha serisinde Kocaelispor evde GGMBB (6:4), Genclerbirligi SK deplasmanda MMMMM (1:17).",
             "variant": "Genclerbirligi SK xG beklentisinin +1.8 gol üzerinde skor bulmuş; regresyon riski taşıyor. İki takımın maçları sezonluk 2.46 gol ortalamasıyla kısır geçiyor; 0-0 / 1-1 kilitlenme ihtimali yüksek. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%55.9)",
+            "budget_role": "Tek omurga (%56.2)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%54 → %56",
@@ -1120,22 +1041,23 @@
           "match_id": "99d848d898eb91d58263d1667d614bf0",
           "toto_no": 6,
           "signs": [
-            "1"
+            "1",
+            "X"
           ],
           "alt_sign": null,
-          "role": "single",
+          "role": "double",
           "ai_probs": {
             "1": 42.1,
             "X": 29.9,
             "2": 28.0
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Goztepe ihtimalini %42.1 (piyasa %49.9) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Goztepe 1.39 npxG / 1.36 npxGA, Torku Konyaspor 1.04 npxG / 1.14 npxGA üretiyor. Son 5 iç/dış saha serisinde Goztepe evde MBGMM (7:9), Torku Konyaspor deplasmanda MBMMG (2:4).",
-            "variant": "Goztepe verdiği pozisyonlara göre +3.2 gol az yemiş (sürdürülemez kaleci şansı); savunma kırılma riski var. Torku Konyaspor verdiği şansa göre 3.2 gol fazla yemiş; gerçek savunma direnci daha sağlam. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%42.1)",
-            "gain_15x": 1.0,
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.71× artırıyor (kapsanan toplam olasılık %72.0). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%29.9) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Goztepe 1.39 npxG / 1.36 npxGA, Torku Konyaspor 1.04 npxG / 1.14 npxGA üretiyor. Son 5 iç/dış saha serisinde Goztepe evde MBGMM (7:9), Torku Konyaspor deplasmanda MBMMG (2:4).",
+            "variant": "Goztepe verdiği pozisyonlara göre +3.2 gol az yemiş (sürdürülemez kaleci şansı); savunma kırılma riski var. Torku Konyaspor verdiği şansa göre 3.2 gol fazla yemiş; gerçek savunma direnci daha sağlam.",
+            "budget_role": "15/15 katkısı 1.71×",
+            "gain_15x": 1.71,
             "metrics": {
-              "mkt_vs_ai": "%50 → %42",
+              "mkt_vs_ai": "Kapsama %72.0",
               "xg_luck": "Hüc -1.4/+1.8 · Sav +3.2/-3.2",
               "venue5": "Ev MBGMM · Dep MBMMG",
               "inj_rest": "Eksik 4/2 · Dinl 5g / 8g"
@@ -1229,14 +1151,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 30.7,
-            "X": 24.2,
-            "2": 45.1
+            "1": 30.6,
+            "X": 24.5,
+            "2": 44.9
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Bayer Leverkusen ihtimalini %45.1 (piyasa %51.8) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Werder Bremen 1.62 npxG / 1.45 npxGA, Bayer Leverkusen 1.85 npxG / 1.15 npxGA üretiyor. Son 5 iç/dış saha serisinde Werder Bremen evde GBGGB (14:7), Bayer Leverkusen deplasmanda GMGGG (8:5).",
+            "summary": "Yapay zeka modeli Bayer Leverkusen ihtimalini %44.9 (piyasa %51.6) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Werder Bremen 1.62 npxG / 1.45 npxGA, Bayer Leverkusen 1.85 npxG / 1.15 npxGA üretiyor. Son 5 iç/dış saha serisinde Werder Bremen evde GBGGB (14:7), Bayer Leverkusen deplasmanda GMGGG (8:5).",
             "variant": "Werder Bremen ürettiğinden +3.2 gol fazla atmış; bitiricilik soğuması skoru aşağı çekebilir. Bayer Leverkusen xG beklentisinin +5.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%45.1)",
+            "budget_role": "Tek omurga (%44.9)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%52 → %45",
@@ -1256,20 +1178,20 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 40.0,
-            "X": 27.3,
-            "2": 32.7
+            "1": 39.4,
+            "X": 27.5,
+            "2": 33.1
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 12 ile çiftlemek 15/15 olasılığını tek başına 1.82× artırıyor (kapsanan toplam olasılık %72.7). Lyon 1.20 npxG / 1.37 npxGA, Marseille 1.23 npxG / 1.22 npxGA üretiyor. Son 5 iç/dış saha serisinde Lyon evde GGBMB (7:6), Marseille deplasmanda GMGGG (10:4).",
+            "summary": "Kombinatoryal taramada bu maçı 12 ile çiftlemek 15/15 olasılığını tek başına 1.84× artırıyor (kapsanan toplam olasılık %72.5). Lyon 1.20 npxG / 1.37 npxGA, Marseille 1.23 npxG / 1.22 npxGA üretiyor. Son 5 iç/dış saha serisinde Lyon evde GGBMB (7:6), Marseille deplasmanda GMGGG (10:4).",
             "variant": "Marseille savunması xGA'sından +2.3 gol daha az yiyerek şanslı kalmış; bu maçta açık verme riski yüksek. Lyon duran top/orta etkinliğiyle (78/100) kapalı savunmayı kilitten çıkarabilir.",
-            "budget_role": "15/15 katkısı 1.82×",
-            "gain_15x": 1.82,
+            "budget_role": "15/15 katkısı 1.84×",
+            "gain_15x": 1.84,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %72.7",
+              "mkt_vs_ai": "Kapsama %72.5",
               "xg_luck": "Hüc -1.2/+1.6 · Sav +0.2/+2.3",
               "venue5": "Ev GGBMB · Dep GMGGG",
-              "inj_rest": "Eksik 5/2 · Dinl 2g / 3g"
+              "inj_rest": "Eksik 5/3 · Dinl 2g / 3g"
             }
           }
         },
@@ -1283,17 +1205,17 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 42.7,
-            "X": 31.1,
-            "2": 26.2
+            "1": 41.2,
+            "X": 31.2,
+            "2": 27.6
           },
           "analysis": {
-            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.73× artırıyor (kapsanan toplam olasılık %73.8). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.1) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Liverpool 1.71 npxG / 1.31 npxGA, Leeds United 1.18 npxG / 0.89 npxGA üretiyor. Son 5 iç/dış saha serisinde Liverpool evde GMGGM (9:4), Leeds United deplasmanda MBMGM (5:7).",
+            "summary": "Kombinatoryal taramada bu maçı 1X ile çiftlemek 15/15 olasılığını tek başına 1.76× artırıyor (kapsanan toplam olasılık %72.4). 12 yerine 1X seçilme nedeni: oyun tarzı/tempo kilitlenmesi ve beraberliğin (%31.2) maçı dengeleme gücü açık deplasman/ev sürprizinden daha yüksek koruma sağlıyor. Liverpool 1.71 npxG / 1.31 npxGA, Leeds United 1.18 npxG / 0.89 npxGA üretiyor. Son 5 iç/dış saha serisinde Liverpool evde GMGGM (9:4), Leeds United deplasmanda MBMGM (5:7).",
             "variant": "Leeds United xG beklentisinin +2.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Leeds United direkt oyun ve duran top (70/100) üzerinden beklenmedik gol bulabilir.",
-            "budget_role": "15/15 katkısı 1.73×",
-            "gain_15x": 1.73,
+            "budget_role": "15/15 katkısı 1.76×",
+            "gain_15x": 1.76,
             "metrics": {
-              "mkt_vs_ai": "Kapsama %73.8",
+              "mkt_vs_ai": "Kapsama %72.4",
               "xg_luck": "Hüc +0.7/+2.9 · Sav +0.9/-0.7",
               "venue5": "Ev GMGGM · Dep MBMGM",
               "inj_rest": "Eksik 5/3 · Dinl 2g / 7g"
@@ -1309,14 +1231,14 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 50.8,
+            "1": 50.9,
             "X": 25.3,
-            "2": 23.9
+            "2": 23.8
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Manchester City ihtimalini %50.8 (piyasa %59.6) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Manchester City 1.35 npxG / 1.05 npxGA, Chelsea 1.65 npxG / 1.06 npxGA üretiyor. Son 5 iç/dış saha serisinde Manchester City evde GMBBG (10:5), Chelsea deplasmanda MMGMM (5:9).",
+            "summary": "Yapay zeka modeli Manchester City ihtimalini %50.9 (piyasa %59.7) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Manchester City 1.35 npxG / 1.05 npxGA, Chelsea 1.65 npxG / 1.06 npxGA üretiyor. Son 5 iç/dış saha serisinde Manchester City evde GMBBG (10:5), Chelsea deplasmanda MMGMM (5:9).",
             "variant": "Manchester City kalesinde xGA'sından 1.7 gol fazla görmüş; savunma şanssızlığı normale dönebilir. Chelsea verdiği şansa göre 2.6 gol fazla yemiş; gerçek savunma direnci daha sağlam. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%50.8)",
+            "budget_role": "Tek omurga (%50.9)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%60 → %51",
@@ -1336,13 +1258,13 @@
           "role": "single",
           "ai_probs": {
             "1": 30.6,
-            "X": 26.2,
-            "2": 43.2
+            "X": 26.4,
+            "2": 43.0
           },
           "analysis": {
-            "summary": "Yapay zeka modeli AS Roma ihtimalini %43.2 (piyasa %47.3) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Lazio 1.39 npxG / 1.14 npxGA, AS Roma 1.68 npxG / 1.16 npxGA üretiyor. Son 5 iç/dış saha serisinde Lazio evde GGGGB (12:5), AS Roma deplasmanda GMGBM (14:9).",
+            "summary": "Yapay zeka modeli AS Roma ihtimalini %43.0 (piyasa %47.1) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 2 seçildi. Lazio 1.39 npxG / 1.14 npxGA, AS Roma 1.68 npxG / 1.16 npxGA üretiyor. Son 5 iç/dış saha serisinde Lazio evde GGGGB (12:5), AS Roma deplasmanda GMGBM (14:9).",
             "variant": "Lazio ürettiğinden +7.7 gol fazla atmış; bitiricilik soğuması skoru aşağı çekebilir. AS Roma xG beklentisinin +3.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (2) bırakıldı.",
-            "budget_role": "Tek omurga (%43.2)",
+            "budget_role": "Tek omurga (%43.0)",
             "gain_15x": 1.0,
             "metrics": {
               "mkt_vs_ai": "%47 → %43",
@@ -1361,17 +1283,17 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 45.6,
-            "X": 26.4,
-            "2": 28.0
+            "1": 44.6,
+            "X": 26.9,
+            "2": 28.5
           },
           "analysis": {
-            "summary": "Yapay zeka modeli Napoli ihtimalini %45.6 (piyasa %42.3) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Napoli 1.67 npxG / 1.23 npxGA, AC Milan 1.35 npxG / 1.05 npxGA üretiyor. Son 5 iç/dış saha serisinde Napoli evde BBGMG (7:6), AC Milan deplasmanda MGGGG (9:6).",
+            "summary": "Yapay zeka modeli Napoli ihtimalini %44.6 (piyasa %41.3) hesaplıyor; 320 TL bütçe optimizasyonunda çifte hakkını daha kırılgan maçlara saklamak için net 1 seçildi. Napoli 1.67 npxG / 1.23 npxGA, AC Milan 1.35 npxG / 1.05 npxGA üretiyor. Son 5 iç/dış saha serisinde Napoli evde BBGMG (7:6), AC Milan deplasmanda MGGGG (9:6).",
             "variant": "Napoli xG'sinin -4.0 gol altında kalarak şanssız dönem geçirmiş; patlama potansiyeli taşıyor. AC Milan xG beklentisinin +7.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Buna rağmen bu sapma riskini karşılamak için gereken kolon maliyeti diğer çifteler kadar verim vermediğinden kontrollü tek (1) bırakıldı.",
-            "budget_role": "Tek omurga (%45.6)",
+            "budget_role": "Tek omurga (%44.6)",
             "gain_15x": 1.0,
             "metrics": {
-              "mkt_vs_ai": "%42 → %46",
+              "mkt_vs_ai": "%41 → %45",
               "xg_luck": "Hüc -4.0/+7.9 · Sav +2.4/+2.3",
               "venue5": "Ev BBGMG · Dep MGGGG",
               "inj_rest": "Eksik 5/5 · Dinl 4g / 2g"
@@ -1382,191 +1304,6 @@
     }
   },
   "matches": [
-    {
-      "id": "7d708975904b236fd85b683792334805",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": true,
-      "toto_no": 1,
-      "commence_time": "2026-12-11T20:00:00+03:00",
-      "home": "Çorum FK",
-      "away": "Amed SK",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.51,
-        "X": 3.47,
-        "2": 2.91
-      },
-      "overround_pct": 3.02,
-      "prob_sharp": {
-        "1": 38.7,
-        "X": 28.0,
-        "2": 33.4
-      },
-      "opening_prob": {
-        "1": 37.0,
-        "X": 26.6,
-        "2": 36.4
-      },
-      "delta_pp": {
-        "1": 1.7,
-        "X": 1.4,
-        "2": -3.0
-      },
-      "public_pct": {
-        "1": 35.5,
-        "X": 26.8,
-        "2": 37.7
-      },
-      "edge": {
-        "1": 1.09,
-        "X": 1.04,
-        "2": 0.89
-      },
-      "weather": {
-        "temp_c": 8,
-        "rain_prob": 0,
-        "wind_kmh": 5,
-        "flag": "Normal"
-      },
-      "tactical": {
-        "xg_source": "ESPN 28-Metrik (6m)",
-        "home": {
-          "rank": 11,
-          "pts": 16,
-          "form_all": "GMMMM",
-          "form_venue": "GMGMM",
-          "last5_home": {
-            "form": "GMGMM",
-            "pts": 6,
-            "gf": 6,
-            "ga": 9,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GMGMM",
-            "pts": 6,
-            "gf": 8,
-            "ga": 10,
-            "n": 5
-          },
-          "npxg_pg": 1.23,
-          "npxga_pg": 1.34,
-          "luck_goals": -2.36,
-          "concede_luck": -7.95,
-          "archetype": "Dengeli Hibrit",
-          "styles": {
-            "pres": 26.5,
-            "kontrol": 51.1,
-            "direkt": 32.0,
-            "gecis": 50.3,
-            "blok": 76.0,
-            "durantop": 24.5
-          },
-          "rest_days": 5,
-          "matches_14d": 2,
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "goals_ou": {
-            "mp": 14,
-            "avg_total": 3.71,
-            "avg_gf": 1.64,
-            "avg_ga": 2.07,
-            "o15_pct": 85.7,
-            "o25_pct": 78.6,
-            "o25_h_pct": 66.7,
-            "o25_a_pct": 87.5,
-            "o35_pct": 42.9,
-            "btts_pct": 50.0,
-            "o25_venue_pct": 66.7
-          },
-          "goal_rel_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Huseyin Bulut",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Cengiz Under",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Gokhan Sazdagi",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            },
-            {
-              "name": "Berat Ozdemir",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            }
-          ]
-        },
-        "away": {
-          "rank": 4,
-          "pts": 27,
-          "form_all": "GMMGB",
-          "form_venue": "BBGMG",
-          "last5_home": {
-            "form": "GGGMB",
-            "pts": 10,
-            "gf": 10,
-            "ga": 6,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "BBGMG",
-            "pts": 8,
-            "gf": 11,
-            "ga": 10,
-            "n": 5
-          },
-          "npxg_pg": 1.49,
-          "npxga_pg": 1.17,
-          "luck_goals": 4.09,
-          "concede_luck": -2.96,
-          "archetype": "Dengeli Hibrit",
-          "styles": {
-            "pres": 35.1,
-            "kontrol": 55.0,
-            "direkt": 32.0,
-            "gecis": 52.4,
-            "blok": 78.9,
-            "durantop": 50.2
-          },
-          "rest_days": 6,
-          "matches_14d": 2,
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "goals_ou": {
-            "mp": 14,
-            "avg_total": 3.57,
-            "avg_gf": 2.21,
-            "avg_ga": 1.36,
-            "o15_pct": 92.9,
-            "o25_pct": 71.4,
-            "o25_h_pct": 62.5,
-            "o25_a_pct": 83.3,
-            "o35_pct": 42.9,
-            "btts_pct": 64.3,
-            "o25_venue_pct": 83.3
-          },
-          "goal_rel_vs_opp_style": null,
-          "injuries": []
-        }
-      },
-      "h2h": null,
-      "notes": ""
-    },
     {
       "id": "3d638be17e2915d1d80ad916bd21aaf3",
       "league_key": "soccer_turkey_super_league",
@@ -1581,15 +1318,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.57,
-        "X": 3.3,
-        "2": 2.82
+        "1": 2.64,
+        "X": 3.23,
+        "2": 2.89
       },
-      "overround_pct": 4.67,
+      "overround_pct": 3.44,
       "prob_sharp": {
-        "1": 37.2,
-        "X": 28.9,
-        "2": 33.9
+        "1": 36.6,
+        "X": 29.9,
+        "2": 33.5
       },
       "opening_prob": {
         "1": 37.4,
@@ -1597,25 +1334,25 @@
         "2": 34.5
       },
       "delta_pp": {
-        "1": -0.2,
-        "X": 0.8,
-        "2": -0.6
+        "1": -0.8,
+        "X": 1.8,
+        "2": -1.0
       },
       "public_pct": {
-        "1": 26.1,
-        "X": 35.3,
-        "2": 38.6
+        "1": 27.4,
+        "X": 35.2,
+        "2": 37.5
       },
       "edge": {
-        "1": 1.43,
-        "X": 0.82,
-        "2": 0.88
+        "1": 1.34,
+        "X": 0.85,
+        "2": 0.89
       },
       "weather": {
-        "temp_c": 12,
-        "rain_prob": 55,
-        "wind_kmh": 5,
-        "flag": "Yağmur"
+        "temp_c": 13,
+        "rain_prob": 53,
+        "wind_kmh": 8,
+        "flag": "Normal"
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (6m)",
@@ -1762,15 +1499,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.39,
-        "X": 3.49,
-        "2": 2.93
+        "1": 2.37,
+        "X": 3.58,
+        "2": 2.99
       },
-      "overround_pct": 4.62,
+      "overround_pct": 3.57,
       "prob_sharp": {
-        "1": 40.0,
-        "X": 27.4,
-        "2": 32.6
+        "1": 40.7,
+        "X": 27.0,
+        "2": 32.3
       },
       "opening_prob": {
         "1": 40.0,
@@ -1778,24 +1515,24 @@
         "2": 32.8
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.2,
-        "2": -0.2
+        "1": 0.7,
+        "X": -0.2,
+        "2": -0.5
       },
       "public_pct": {
-        "1": 43.5,
-        "X": 27.6,
-        "2": 28.9
+        "1": 40.3,
+        "X": 28.4,
+        "2": 31.2
       },
       "edge": {
-        "1": 0.92,
-        "X": 0.99,
-        "2": 1.13
+        "1": 1.01,
+        "X": 0.95,
+        "2": 1.04
       },
       "weather": {
-        "temp_c": 7,
-        "rain_prob": 98,
-        "wind_kmh": 28,
+        "temp_c": 8,
+        "rain_prob": 100,
+        "wind_kmh": 27,
         "flag": "Yağmur + Rüzgar"
       },
       "tactical": {
@@ -1974,15 +1711,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 16.73,
-        "X": 9.52,
-        "2": 1.12
+        "1": 17.53,
+        "X": 9.76,
+        "2": 1.13
       },
-      "overround_pct": 5.77,
+      "overround_pct": 4.45,
       "prob_sharp": {
-        "1": 5.7,
-        "X": 9.9,
-        "2": 84.4
+        "1": 5.5,
+        "X": 9.8,
+        "2": 84.7
       },
       "opening_prob": {
         "1": 5.8,
@@ -1990,24 +1727,24 @@
         "2": 83.0
       },
       "delta_pp": {
-        "1": -0.1,
-        "X": -1.3,
-        "2": 1.4
+        "1": -0.3,
+        "X": -1.4,
+        "2": 1.7
       },
       "public_pct": {
-        "1": 2.3,
-        "X": 4.3,
-        "2": 93.4
+        "1": 1.7,
+        "X": 3.7,
+        "2": 94.6
       },
       "edge": {
-        "1": 2.48,
-        "X": 2.3,
+        "1": 3.24,
+        "X": 2.65,
         "2": 0.9
       },
       "weather": {
         "temp_c": 4,
         "rain_prob": 100,
-        "wind_kmh": 31,
+        "wind_kmh": 29,
         "flag": "Yağmur + Rüzgar"
       },
       "tactical": {
@@ -2189,14 +1926,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.77,
-        "X": 3.79,
+        "1": 1.76,
+        "X": 3.84,
         "2": 4.51
       },
-      "overround_pct": 5.06,
+      "overround_pct": 5.03,
       "prob_sharp": {
-        "1": 53.8,
-        "X": 25.1,
+        "1": 54.1,
+        "X": 24.8,
         "2": 21.1
       },
       "opening_prob": {
@@ -2205,24 +1942,24 @@
         "2": 27.8
       },
       "delta_pp": {
-        "1": 10.6,
-        "X": -4.0,
+        "1": 10.9,
+        "X": -4.3,
         "2": -6.7
       },
       "public_pct": {
-        "1": 71.3,
-        "X": 20.6,
-        "2": 8.1
+        "1": 70.6,
+        "X": 21.4,
+        "2": 8.0
       },
       "edge": {
-        "1": 0.75,
-        "X": 1.22,
-        "2": 2.6
+        "1": 0.77,
+        "X": 1.16,
+        "2": 2.64
       },
       "weather": {
-        "temp_c": 6,
-        "rain_prob": 4,
-        "wind_kmh": 16,
+        "temp_c": 7,
+        "rain_prob": 8,
+        "wind_kmh": 18,
         "flag": "Normal"
       },
       "tactical": {
@@ -2422,19 +2159,19 @@
         "2": -1.4
       },
       "public_pct": {
-        "1": 60.2,
-        "X": 29.2,
-        "2": 10.6
+        "1": 58.6,
+        "X": 29.9,
+        "2": 11.5
       },
       "edge": {
-        "1": 0.83,
-        "X": 0.92,
-        "2": 2.19
+        "1": 0.85,
+        "X": 0.9,
+        "2": 2.02
       },
       "weather": {
         "temp_c": 6,
         "rain_prob": 2,
-        "wind_kmh": 11,
+        "wind_kmh": 13,
         "flag": "Normal"
       },
       "tactical": {
@@ -2630,18 +2367,18 @@
       },
       "public_pct": {
         "1": 37.6,
-        "X": 28.6,
-        "2": 33.8
+        "X": 28.2,
+        "2": 34.2
       },
       "edge": {
         "1": 1.16,
-        "X": 0.86,
-        "2": 0.93
+        "X": 0.87,
+        "2": 0.92
       },
       "weather": {
         "temp_c": 6,
         "rain_prob": 2,
-        "wind_kmh": 11,
+        "wind_kmh": 13,
         "flag": "Normal"
       },
       "tactical": {
@@ -2851,14 +2588,14 @@
         "2": 0.8
       },
       "public_pct": {
-        "1": 44.9,
-        "X": 29.8,
-        "2": 25.3
+        "1": 45.5,
+        "X": 28.6,
+        "2": 25.9
       },
       "edge": {
-        "1": 1.18,
-        "X": 0.76,
-        "2": 0.96
+        "1": 1.17,
+        "X": 0.79,
+        "2": 0.94
       },
       "weather": {
         "temp_c": 4,
@@ -3058,19 +2795,19 @@
         "2": -3.5
       },
       "public_pct": {
-        "1": 7.0,
-        "X": 15.4,
-        "2": 77.5
+        "1": 7.1,
+        "X": 15.8,
+        "2": 77.1
       },
       "edge": {
-        "1": 2.33,
-        "X": 1.29,
-        "2": 0.82
+        "1": 2.3,
+        "X": 1.26,
+        "2": 0.83
       },
       "weather": {
-        "temp_c": 7,
+        "temp_c": 6,
         "rain_prob": 0,
-        "wind_kmh": 7,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -3252,15 +2989,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.76,
-        "X": 4.33,
-        "2": 1.87
+        "1": 3.77,
+        "X": 4.27,
+        "2": 1.88
       },
-      "overround_pct": 3.17,
+      "overround_pct": 3.14,
       "prob_sharp": {
-        "1": 25.8,
-        "X": 22.4,
-        "2": 51.8
+        "1": 25.7,
+        "X": 22.7,
+        "2": 51.6
       },
       "opening_prob": {
         "1": 28.2,
@@ -3268,25 +3005,25 @@
         "2": 48.3
       },
       "delta_pp": {
-        "1": -2.4,
-        "X": -1.1,
-        "2": 3.5
+        "1": -2.5,
+        "X": -0.8,
+        "2": 3.3
       },
       "public_pct": {
-        "1": 20.7,
-        "X": 27.2,
-        "2": 52.0
+        "1": 21.0,
+        "X": 28.4,
+        "2": 50.7
       },
       "edge": {
-        "1": 1.25,
-        "X": 0.82,
-        "2": 1.0
+        "1": 1.22,
+        "X": 0.8,
+        "2": 1.02
       },
       "weather": {
-        "temp_c": 7,
-        "rain_prob": 59,
-        "wind_kmh": 18,
-        "flag": "Yağmur"
+        "temp_c": 8,
+        "rain_prob": 47,
+        "wind_kmh": 21,
+        "flag": "Normal"
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (6m)",
@@ -3344,6 +3081,21 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
+              "name": "Markus Kolke",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Justin Njinmah",
+              "status": "Kesin Yok",
+              "detail": "Muscle"
+            },
+            {
+              "name": "Olivier Deman",
+              "status": "Kesin Yok",
+              "detail": "Foot"
+            },
+            {
               "name": "Mitchell Weiser",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -3352,21 +3104,6 @@
               "name": "Niklas Stark",
               "status": "Kesin Yok",
               "detail": "Illness"
-            },
-            {
-              "name": "Felix Agu",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            },
-            {
-              "name": "Justin Njinmah",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            },
-            {
-              "name": "Markus Kolke",
-              "status": "Kesin Yok",
-              "detail": "Other"
             }
           ]
         },
@@ -3437,6 +3174,11 @@
               "detail": "Red card (direct)"
             },
             {
+              "name": "Martin Terrier",
+              "status": "Kesin Yok",
+              "detail": "Hamstring"
+            },
+            {
               "name": "Arthur",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -3450,11 +3192,6 @@
               "name": "Luca Erlein",
               "status": "Kesin Yok",
               "detail": "Other"
-            },
-            {
-              "name": "Martin Terrier",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
             }
           ]
         }
@@ -3487,15 +3224,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.2,
-        "X": 3.52,
-        "2": 3.41
+        "1": 2.25,
+        "X": 3.5,
+        "2": 3.32
       },
-      "overround_pct": 3.19,
+      "overround_pct": 3.14,
       "prob_sharp": {
-        "1": 44.0,
-        "X": 27.5,
-        "2": 28.4
+        "1": 43.1,
+        "X": 27.7,
+        "2": 29.2
       },
       "opening_prob": {
         "1": 45.5,
@@ -3503,24 +3240,24 @@
         "2": 28.6
       },
       "delta_pp": {
-        "1": -1.5,
-        "X": 1.6,
-        "2": -0.2
+        "1": -2.4,
+        "X": 1.8,
+        "2": 0.6
       },
       "public_pct": {
-        "1": 46.3,
-        "X": 28.3,
-        "2": 25.5
+        "1": 45.0,
+        "X": 28.0,
+        "2": 27.0
       },
       "edge": {
-        "1": 0.95,
-        "X": 0.97,
-        "2": 1.11
+        "1": 0.96,
+        "X": 0.99,
+        "2": 1.08
       },
       "weather": {
-        "temp_c": 8,
-        "rain_prob": 1,
-        "wind_kmh": 4,
+        "temp_c": 9,
+        "rain_prob": 2,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -3592,6 +3329,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Julien Duranville",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
               "name": "A. Gomes Rodriguez",
               "status": "Kesin Yok",
               "detail": "Thigh"
@@ -3605,11 +3347,6 @@
               "name": "Mohamed Ouedraogo",
               "status": "Kesin Yok",
               "detail": "Knee"
-            },
-            {
-              "name": "Clinton Mata",
-              "status": "Kesin Yok",
-              "detail": "Other"
             }
           ]
         },
@@ -3675,6 +3412,11 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
+              "name": "P. Hoejbjerg",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
               "name": "Emerson",
               "status": "Kesin Yok",
               "detail": "Knee"
@@ -3715,15 +3457,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.88,
-        "X": 3.85,
-        "2": 4.16
+        "1": 1.95,
+        "X": 3.8,
+        "2": 3.89
       },
-      "overround_pct": 3.2,
+      "overround_pct": 3.3,
       "prob_sharp": {
-        "1": 51.5,
-        "X": 25.2,
-        "2": 23.3
+        "1": 49.6,
+        "X": 25.5,
+        "2": 24.9
       },
       "opening_prob": {
         "1": 57.0,
@@ -3731,24 +3473,24 @@
         "2": 19.9
       },
       "delta_pp": {
-        "1": -5.5,
-        "X": 2.1,
-        "2": 3.4
+        "1": -7.4,
+        "X": 2.4,
+        "2": 5.0
       },
       "public_pct": {
-        "1": 64.9,
-        "X": 21.5,
-        "2": 13.6
+        "1": 61.9,
+        "X": 22.9,
+        "2": 15.2
       },
       "edge": {
-        "1": 0.79,
-        "X": 1.17,
-        "2": 1.71
+        "1": 0.8,
+        "X": 1.11,
+        "2": 1.64
       },
       "weather": {
         "temp_c": 8,
-        "rain_prob": 0,
-        "wind_kmh": 7,
+        "rain_prob": 12,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -3956,14 +3698,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.62,
-        "X": 4.63,
-        "2": 4.97
+        "X": 4.62,
+        "2": 4.99
       },
-      "overround_pct": 3.45,
+      "overround_pct": 3.41,
       "prob_sharp": {
         "1": 59.7,
         "X": 20.9,
-        "2": 19.5
+        "2": 19.4
       },
       "opening_prob": {
         "1": 65.0,
@@ -3973,22 +3715,22 @@
       "delta_pp": {
         "1": -5.3,
         "X": 1.8,
-        "2": 3.6
+        "2": 3.5
       },
       "public_pct": {
-        "1": 68.7,
-        "X": 19.3,
-        "2": 12.0
+        "1": 67.6,
+        "X": 20.8,
+        "2": 11.6
       },
       "edge": {
-        "1": 0.87,
-        "X": 1.08,
-        "2": 1.62
+        "1": 0.88,
+        "X": 1.0,
+        "2": 1.67
       },
       "weather": {
-        "temp_c": 8,
-        "rain_prob": 20,
-        "wind_kmh": 8,
+        "temp_c": 9,
+        "rain_prob": 24,
+        "wind_kmh": 9,
         "flag": "Normal"
       },
       "tactical": {
@@ -4120,19 +3862,14 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
-              "name": "Dastan Satpaev",
+              "name": "Wesley Fofana",
               "status": "Kesin Yok",
-              "detail": "Muscle"
+              "detail": "Other"
             },
             {
-              "name": "Mykhaylo Mudryk",
+              "name": "Danny Welbeck",
               "status": "Kesin Yok",
-              "detail": "Ankle"
-            },
-            {
-              "name": "Joao Pedro",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
+              "detail": "Other"
             },
             {
               "name": "Maxence Lacroix",
@@ -4140,9 +3877,14 @@
               "detail": "Thigh"
             },
             {
-              "name": "Aaron Anselmino",
+              "name": "Joao Pedro",
               "status": "Kesin Yok",
               "detail": "Thigh"
+            },
+            {
+              "name": "Dastan Satpaev",
+              "status": "Kesin Yok",
+              "detail": "Muscle"
             }
           ]
         }
@@ -4190,15 +3932,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.65,
-        "X": 3.71,
-        "2": 2.05
+        "1": 3.66,
+        "X": 3.69,
+        "2": 2.06
       },
-      "overround_pct": 3.13,
+      "overround_pct": 2.97,
       "prob_sharp": {
-        "1": 26.6,
-        "X": 26.1,
-        "2": 47.3
+        "1": 26.5,
+        "X": 26.3,
+        "2": 47.1
       },
       "opening_prob": {
         "1": 27.5,
@@ -4206,24 +3948,24 @@
         "2": 44.7
       },
       "delta_pp": {
-        "1": -0.9,
-        "X": -1.8,
-        "2": 2.6
+        "1": -1.0,
+        "X": -1.6,
+        "2": 2.4
       },
       "public_pct": {
-        "1": 39.2,
-        "X": 34.9,
-        "2": 25.9
+        "1": 37.9,
+        "X": 34.6,
+        "2": 27.4
       },
       "edge": {
-        "1": 0.68,
-        "X": 0.75,
-        "2": 1.83
+        "1": 0.7,
+        "X": 0.76,
+        "2": 1.72
       },
       "weather": {
         "temp_c": 4,
         "rain_prob": 0,
-        "wind_kmh": 2,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -4375,9 +4117,9 @@
               "detail": "Red card (direct)"
             },
             {
-              "name": "Anass Salah-Eddine",
+              "name": "Gianluca Mancini",
               "status": "Kesin Yok",
-              "detail": "Other"
+              "detail": "Ankle"
             },
             {
               "name": "Wesley",
@@ -4385,14 +4127,14 @@
               "detail": "Other"
             },
             {
-              "name": "Robinio Vaz",
+              "name": "Anass Salah-Eddine",
               "status": "Kesin Yok",
               "detail": "Other"
             },
             {
-              "name": "Devyne Rensch",
+              "name": "Robinio Vaz",
               "status": "Kesin Yok",
-              "detail": "Thigh"
+              "detail": "Other"
             }
           ]
         }
@@ -4425,15 +4167,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.29,
-        "X": 3.51,
-        "2": 3.22
+        "1": 2.35,
+        "X": 3.45,
+        "2": 3.17
       },
-      "overround_pct": 3.21,
+      "overround_pct": 3.08,
       "prob_sharp": {
-        "1": 42.3,
-        "X": 27.6,
-        "2": 30.1
+        "1": 41.3,
+        "X": 28.1,
+        "2": 30.6
       },
       "opening_prob": {
         "1": 41.9,
@@ -4441,19 +4183,19 @@
         "2": 30.5
       },
       "delta_pp": {
-        "1": 0.4,
-        "X": 0.1,
-        "2": -0.4
+        "1": -0.6,
+        "X": 0.6,
+        "2": 0.1
       },
       "public_pct": {
-        "1": 27.3,
-        "X": 36.7,
-        "2": 35.9
+        "1": 27.5,
+        "X": 36.6,
+        "2": 35.8
       },
       "edge": {
-        "1": 1.55,
-        "X": 0.75,
-        "2": 0.84
+        "1": 1.5,
+        "X": 0.77,
+        "2": 0.85
       },
       "weather": {
         "temp_c": 2,
@@ -4525,19 +4267,9 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
-              "name": "Cyril Ngonge",
+              "name": "A. Buongiorno",
               "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Jesper Lindstroem",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            },
-            {
-              "name": "Antonio Vergara",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
+              "detail": "Knee"
             },
             {
               "name": "Alisson Santos",
@@ -4548,6 +4280,16 @@
               "name": "Alex Meret",
               "status": "Kesin Yok",
               "detail": "Low back"
+            },
+            {
+              "name": "Stanislav Lobotka",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
+            },
+            {
+              "name": "Pasquale Mazzocchi",
+              "status": "Kesin Yok",
+              "detail": "Hand"
             }
           ]
         },
@@ -4668,15 +4410,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.28,
-        "X": 3.63,
-        "2": 3.16
+        "1": 2.22,
+        "X": 3.6,
+        "2": 3.37
       },
-      "overround_pct": 3.05,
+      "overround_pct": 2.5,
       "prob_sharp": {
-        "1": 42.6,
-        "X": 26.7,
-        "2": 30.7
+        "1": 43.9,
+        "X": 27.1,
+        "2": 29.0
       },
       "opening_prob": {
         "1": 42.6,
@@ -4684,17 +4426,17 @@
         "2": 30.5
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": -0.1,
-        "2": 0.2
+        "1": 1.3,
+        "X": 0.3,
+        "2": -1.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 5,
-        "rain_prob": 68,
-        "wind_kmh": 12,
-        "flag": "Yağmur"
+        "rain_prob": 41,
+        "wind_kmh": 15,
+        "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
@@ -4760,9 +4502,14 @@
           },
           "injuries": [
             {
-              "name": "Fabio Vieira",
+              "name": "Warmed Omari",
               "status": "Kesin Yok",
-              "detail": "Other"
+              "detail": "Ankle"
+            },
+            {
+              "name": "Immanuel Pherai",
+              "status": "Kesin Yok",
+              "detail": "Illness"
             },
             {
               "name": "Miro Muheim",
@@ -4778,11 +4525,6 @@
               "name": "Nicolai Remberg",
               "status": "Kesin Yok",
               "detail": "Knee"
-            },
-            {
-              "name": "Bilal Nadir",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
             }
           ]
         },
@@ -4848,11 +4590,6 @@
           },
           "injuries": [
             {
-              "name": "Satoshi Tanaka",
-              "status": "Kesin Yok",
-              "detail": "Illness"
-            },
-            {
               "name": "Eric Ebimbe",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -4871,6 +4608,11 @@
               "name": "Maximilian Woeber",
               "status": "Kesin Yok",
               "detail": "Thigh"
+            },
+            {
+              "name": "Ron Schallenberg",
+              "status": "Kesin Yok",
+              "detail": "Lower leg"
             }
           ]
         }
@@ -4892,15 +4634,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.04,
-        "X": 3.72,
-        "2": 2.31
+        "1": 3.1,
+        "X": 3.62,
+        "2": 2.35
       },
-      "overround_pct": 3.07,
+      "overround_pct": 2.44,
       "prob_sharp": {
-        "1": 31.9,
-        "X": 26.1,
-        "2": 42.0
+        "1": 31.5,
+        "X": 27.0,
+        "2": 41.5
       },
       "opening_prob": {
         "1": 33.2,
@@ -4908,16 +4650,16 @@
         "2": 41.9
       },
       "delta_pp": {
-        "1": -1.3,
-        "X": 1.2,
-        "2": 0.1
+        "1": -1.7,
+        "X": 2.1,
+        "2": -0.4
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 4,
         "rain_prob": 0,
-        "wind_kmh": 5,
+        "wind_kmh": 1,
         "flag": "Normal"
       },
       "tactical": {
@@ -4999,14 +4741,14 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Keinan Davis",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
               "name": "Alessandro Zanoli",
               "status": "Kesin Yok",
               "detail": "Thigh"
-            },
-            {
-              "name": "Jakub Piotrowski",
-              "status": "Kesin Yok",
-              "detail": "Other"
             }
           ]
         },
@@ -5070,13 +4812,7 @@
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
-          "injuries": [
-            {
-              "name": "Giorgi Kvernadze",
-              "status": "Kesin Yok",
-              "detail": "Lower leg"
-            }
-          ]
+          "injuries": []
         }
       },
       "h2h": {
@@ -5107,15 +4843,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.15,
-        "X": 3.83,
-        "2": 1.88
+        "1": 4.4,
+        "X": 3.88,
+        "2": 1.85
       },
-      "overround_pct": 3.4,
+      "overround_pct": 2.55,
       "prob_sharp": {
-        "1": 23.3,
-        "X": 25.3,
-        "2": 51.4
+        "1": 22.2,
+        "X": 25.1,
+        "2": 52.7
       },
       "opening_prob": {
         "1": 26.6,
@@ -5123,16 +4859,16 @@
         "2": 47.3
       },
       "delta_pp": {
-        "1": -3.3,
-        "X": -0.9,
-        "2": 4.1
+        "1": -4.4,
+        "X": -1.1,
+        "2": 5.4
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 6,
-        "rain_prob": 0,
-        "wind_kmh": 6,
+        "rain_prob": 3,
+        "wind_kmh": 7,
         "flag": "Normal"
       },
       "tactical": {
@@ -5204,6 +4940,11 @@
               "detail": "Red card (direct)"
             },
             {
+              "name": "Arthur Piedfort",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
               "name": "Lamine Sy",
               "status": "Kesin Yok",
               "detail": "Knee"
@@ -5217,11 +4958,6 @@
               "name": "Sekou Fofana",
               "status": "Kesin Yok",
               "detail": "Groin"
-            },
-            {
-              "name": "Assane Diousse",
-              "status": "Kesin Yok",
-              "detail": "Knee"
             }
           ]
         },
@@ -5332,15 +5068,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.05,
+        "1": 4.3,
         "X": 3.64,
-        "2": 1.96
+        "2": 1.93
       },
-      "overround_pct": 3.18,
+      "overround_pct": 2.54,
       "prob_sharp": {
-        "1": 23.9,
-        "X": 26.6,
-        "2": 49.4
+        "1": 22.7,
+        "X": 26.8,
+        "2": 50.5
       },
       "opening_prob": {
         "1": 28.7,
@@ -5348,14 +5084,14 @@
         "2": 43.0
       },
       "delta_pp": {
-        "1": -4.8,
-        "X": -1.7,
-        "2": 6.4
+        "1": -6.0,
+        "X": -1.5,
+        "2": 7.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
+        "temp_c": 6,
         "rain_prob": 0,
         "wind_kmh": 4,
         "flag": "Normal"
@@ -5552,15 +5288,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.9,
-        "X": 3.27,
-        "2": 2.64
+        "1": 2.94,
+        "X": 3.23,
+        "2": 2.63
       },
-      "overround_pct": 2.94,
+      "overround_pct": 3.0,
       "prob_sharp": {
-        "1": 33.5,
-        "X": 29.7,
-        "2": 36.8
+        "1": 33.0,
+        "X": 30.1,
+        "2": 36.9
       },
       "opening_prob": {
         "1": 37.2,
@@ -5568,16 +5304,16 @@
         "2": 34.4
       },
       "delta_pp": {
-        "1": -3.7,
-        "X": 1.3,
-        "2": 2.4
+        "1": -4.2,
+        "X": 1.7,
+        "2": 2.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 10,
+        "temp_c": 9,
         "rain_prob": 0,
-        "wind_kmh": 3,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -5735,15 +5471,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.73,
-        "X": 3.42,
-        "2": 2.69
+        "1": 2.85,
+        "X": 3.43,
+        "2": 2.58
       },
-      "overround_pct": 3.04,
+      "overround_pct": 3.0,
       "prob_sharp": {
-        "1": 35.5,
-        "X": 28.4,
-        "2": 36.1
+        "1": 34.1,
+        "X": 28.3,
+        "2": 37.6
       },
       "opening_prob": {
         "1": 35.4,
@@ -5751,16 +5487,16 @@
         "2": 36.2
       },
       "delta_pp": {
-        "1": 0.1,
-        "X": 0.0,
-        "2": -0.1
+        "1": -1.3,
+        "X": -0.1,
+        "2": 1.4
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 4,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -5950,15 +5686,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.73,
-        "X": 3.25,
-        "2": 2.81
+        "1": 2.95,
+        "X": 3.26,
+        "2": 2.6
       },
-      "overround_pct": 2.99,
+      "overround_pct": 3.03,
       "prob_sharp": {
-        "1": 35.6,
-        "X": 29.9,
-        "2": 34.6
+        "1": 32.9,
+        "X": 29.8,
+        "2": 37.3
       },
       "opening_prob": {
         "1": 36.3,
@@ -5966,16 +5702,16 @@
         "2": 34.5
       },
       "delta_pp": {
-        "1": -0.7,
-        "X": 0.8,
-        "2": 0.1
+        "1": -3.4,
+        "X": 0.7,
+        "2": 2.8
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 4,
+        "temp_c": 7,
         "rain_prob": 0,
-        "wind_kmh": 7,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -6185,15 +5921,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.57,
-        "X": 4.19,
-        "2": 1.94
+        "1": 3.8,
+        "X": 4.29,
+        "2": 1.86
       },
-      "overround_pct": 3.42,
+      "overround_pct": 3.39,
       "prob_sharp": {
-        "1": 27.1,
-        "X": 23.1,
-        "2": 49.8
+        "1": 25.5,
+        "X": 22.5,
+        "2": 52.0
       },
       "opening_prob": {
         "1": 25.6,
@@ -6201,16 +5937,16 @@
         "2": 52.1
       },
       "delta_pp": {
-        "1": 1.5,
-        "X": 0.8,
-        "2": -2.3
+        "1": -0.1,
+        "X": 0.2,
+        "2": -0.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
-        "rain_prob": 36,
-        "wind_kmh": 17,
+        "temp_c": 6,
+        "rain_prob": 43,
+        "wind_kmh": 18,
         "flag": "Normal"
       },
       "tactical": {
@@ -6277,6 +6013,11 @@
           },
           "injuries": [
             {
+              "name": "Rav van den Berg",
+              "status": "Kesin Yok",
+              "detail": "Muscle"
+            },
+            {
               "name": "Joel Schmied",
               "status": "Kesin Yok",
               "detail": "Muscle"
@@ -6285,11 +6026,6 @@
               "name": "A. Castro-Montes",
               "status": "Kesin Yok",
               "detail": "Calf"
-            },
-            {
-              "name": "Rav van den Berg",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
             },
             {
               "name": "Ellyes Skhiri",
@@ -6370,14 +6106,14 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Nicolas Seiwald",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            },
-            {
               "name": "Maxime Esteve",
               "status": "Kesin Yok",
               "detail": "Other"
+            },
+            {
+              "name": "Nicolas Seiwald",
+              "status": "Kesin Yok",
+              "detail": "Calf"
             },
             {
               "name": "Viggo Gebel",
@@ -6385,9 +6121,9 @@
               "detail": "Other"
             },
             {
-              "name": "Benno Kaltefleiter",
+              "name": "F. Assan Ouedraogo",
               "status": "Kesin Yok",
-              "detail": "Knock"
+              "detail": "Shoulder"
             }
           ]
         }
@@ -6420,15 +6156,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.56,
-        "X": 4.89,
-        "2": 5.34
+        "1": 1.54,
+        "X": 4.94,
+        "2": 5.47
       },
-      "overround_pct": 3.28,
+      "overround_pct": 3.46,
       "prob_sharp": {
-        "1": 62.1,
-        "X": 19.8,
-        "2": 18.1
+        "1": 62.8,
+        "X": 19.6,
+        "2": 17.7
       },
       "opening_prob": {
         "1": 66.4,
@@ -6436,16 +6172,16 @@
         "2": 15.7
       },
       "delta_pp": {
-        "1": -4.3,
-        "X": 1.9,
-        "2": 2.4
+        "1": -3.6,
+        "X": 1.7,
+        "2": 2.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
-        "rain_prob": 36,
-        "wind_kmh": 17,
+        "temp_c": 6,
+        "rain_prob": 43,
+        "wind_kmh": 18,
         "flag": "Normal"
       },
       "tactical": {
@@ -6517,24 +6253,24 @@
               "detail": "Other"
             },
             {
-              "name": "Luca Reggiani",
-              "status": "Kesin Yok",
-              "detail": "Foot"
-            },
-            {
               "name": "Daniel Svensson",
               "status": "Kesin Yok",
               "detail": "Hip"
             },
             {
-              "name": "K. Karetsas",
-              "status": "Kesin Yok",
-              "detail": "Knock"
-            },
-            {
-              "name": "Samuele Inacio",
+              "name": "Gregor Kobel",
               "status": "Kesin Yok",
               "detail": "Knee"
+            },
+            {
+              "name": "Mussa Kaba",
+              "status": "Kesin Yok",
+              "detail": "Shoulder"
+            },
+            {
+              "name": "Luca Reggiani",
+              "status": "Kesin Yok",
+              "detail": "Foot"
             }
           ]
         },
@@ -6605,6 +6341,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Chrislain Matsima",
+              "status": "Kesin Yok",
+              "detail": "Muscle"
+            },
+            {
               "name": "Jeffrey Gouweleeuw",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -6613,11 +6354,6 @@
               "name": "Kristijan Jakic",
               "status": "Kesin Yok",
               "detail": "Knee"
-            },
-            {
-              "name": "Chrislain Matsima",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
             },
             {
               "name": "Noahkai Banks",
@@ -6655,15 +6391,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.37,
-        "X": 3.83,
-        "2": 2.88
+        "1": 2.38,
+        "X": 3.84,
+        "2": 2.86
       },
-      "overround_pct": 3.03,
+      "overround_pct": 3.02,
       "prob_sharp": {
-        "1": 41.0,
+        "1": 40.8,
         "X": 25.3,
-        "2": 33.7
+        "2": 33.9
       },
       "opening_prob": {
         "1": 43.2,
@@ -6671,16 +6407,16 @@
         "2": 31.7
       },
       "delta_pp": {
-        "1": -2.2,
+        "1": -2.4,
         "X": 0.3,
-        "2": 2.0
+        "2": 2.2
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
-        "rain_prob": 36,
-        "wind_kmh": 17,
+        "temp_c": 6,
+        "rain_prob": 43,
+        "wind_kmh": 18,
         "flag": "Normal"
       },
       "tactical": {
@@ -6747,12 +6483,7 @@
           },
           "injuries": [
             {
-              "name": "Raphael Obermair",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Laurin Curda",
+              "name": "Gabriel Vidovic",
               "status": "Kesin Yok",
               "detail": "Other"
             },
@@ -6762,7 +6493,12 @@
               "detail": "Other"
             },
             {
-              "name": "Gabriel Vidovic",
+              "name": "Raphael Obermair",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Laurin Curda",
               "status": "Kesin Yok",
               "detail": "Other"
             },
@@ -6835,14 +6571,14 @@
           },
           "injuries": [
             {
-              "name": "Cole Campbell",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
-            },
-            {
               "name": "Luis Seifert",
               "status": "Kesin Yok",
               "detail": "Foot"
+            },
+            {
+              "name": "Cole Campbell",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
             }
           ]
         }
@@ -6864,15 +6600,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.41,
-        "X": 5.48,
-        "2": 6.83
+        "1": 1.42,
+        "X": 5.45,
+        "2": 6.76
       },
-      "overround_pct": 3.81,
+      "overround_pct": 3.56,
       "prob_sharp": {
-        "1": 68.3,
-        "X": 17.6,
-        "2": 14.1
+        "1": 68.0,
+        "X": 17.7,
+        "2": 14.3
       },
       "opening_prob": {
         "1": 71.6,
@@ -6880,16 +6616,16 @@
         "2": 12.7
       },
       "delta_pp": {
-        "1": -3.3,
-        "X": 1.9,
-        "2": 1.4
+        "1": -3.6,
+        "X": 2.0,
+        "2": 1.6
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
-        "rain_prob": 36,
-        "wind_kmh": 17,
+        "temp_c": 6,
+        "rain_prob": 43,
+        "wind_kmh": 18,
         "flag": "Normal"
       },
       "tactical": {
@@ -6955,6 +6691,11 @@
             "label": "Anlamlı sapma yok"
           },
           "injuries": [
+            {
+              "name": "Ramon Hendriks",
+              "status": "Kesin Yok",
+              "detail": "Foot"
+            },
             {
               "name": "M. Mittelstaedt",
               "status": "Kesin Yok",
@@ -7039,6 +6780,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Felix Uduokhai",
+              "status": "Kesin Yok",
+              "detail": "Thigh"
+            },
+            {
               "name": "Rani Khedira",
               "status": "Kesin Yok",
               "detail": "Physical discom"
@@ -7047,11 +6793,6 @@
               "name": "Josip Juranovic",
               "status": "Kesin Yok",
               "detail": "Illness"
-            },
-            {
-              "name": "Felix Uduokhai",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
             },
             {
               "name": "Stanley N'Soki",
@@ -7089,15 +6830,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.18,
-        "X": 3.59,
-        "2": 2.28
+        "1": 3.12,
+        "X": 3.62,
+        "2": 2.31
       },
-      "overround_pct": 3.16,
+      "overround_pct": 2.97,
       "prob_sharp": {
-        "1": 30.5,
-        "X": 27.0,
-        "2": 42.5
+        "1": 31.1,
+        "X": 26.8,
+        "2": 42.0
       },
       "opening_prob": {
         "1": 37.5,
@@ -7105,16 +6846,16 @@
         "2": 36.3
       },
       "delta_pp": {
-        "1": -7.0,
-        "X": 0.8,
-        "2": 6.2
+        "1": -6.4,
+        "X": 0.6,
+        "2": 5.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 0,
-        "wind_kmh": 7,
+        "rain_prob": 12,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -7269,12 +7010,12 @@
           },
           "injuries": [
             {
-              "name": "Jayden Meghoma",
+              "name": "Jannik Schuster",
               "status": "Kesin Yok",
-              "detail": "Ankle"
+              "detail": "Knock"
             },
             {
-              "name": "Antoni Milambo",
+              "name": "Nathan Collins",
               "status": "Kesin Yok",
               "detail": "Knee"
             },
@@ -7284,14 +7025,14 @@
               "detail": "Foot"
             },
             {
+              "name": "Aaron Hickey",
+              "status": "Kesin Yok",
+              "detail": "Thigh"
+            },
+            {
               "name": "Rico Henry",
               "status": "Kesin Yok",
               "detail": "Groin"
-            },
-            {
-              "name": "Nathan Collins",
-              "status": "Kesin Yok",
-              "detail": "Knee"
             }
           ]
         }
@@ -7339,15 +7080,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.67,
-        "X": 3.58,
-        "2": 2.08
+        "1": 3.65,
+        "X": 3.57,
+        "2": 2.1
       },
-      "overround_pct": 3.26,
+      "overround_pct": 3.03,
       "prob_sharp": {
-        "1": 26.4,
-        "X": 27.1,
-        "2": 46.6
+        "1": 26.6,
+        "X": 27.2,
+        "2": 46.2
       },
       "opening_prob": {
         "1": 31.3,
@@ -7355,16 +7096,16 @@
         "2": 42.2
       },
       "delta_pp": {
-        "1": -4.9,
-        "X": 0.6,
-        "2": 4.4
+        "1": -4.7,
+        "X": 0.7,
+        "2": 4.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 0,
-        "wind_kmh": 7,
+        "rain_prob": 12,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -7522,14 +7263,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.66,
-        "X": 4.39,
-        "2": 4.93
+        "X": 4.35,
+        "2": 4.97
       },
-      "overround_pct": 3.3,
+      "overround_pct": 3.35,
       "prob_sharp": {
         "1": 58.3,
-        "X": 22.1,
-        "2": 19.6
+        "X": 22.2,
+        "2": 19.5
       },
       "opening_prob": {
         "1": 58.0,
@@ -7538,8 +7279,8 @@
       },
       "delta_pp": {
         "1": 0.3,
-        "X": -0.2,
-        "2": -0.1
+        "X": -0.1,
+        "2": -0.2
       },
       "public_pct": null,
       "edge": null,
@@ -7612,6 +7353,11 @@
             "label": "Anlamlı sapma yok"
           },
           "injuries": [
+            {
+              "name": "Tajon Buchanan",
+              "status": "Kesin Yok",
+              "detail": "Hamstring"
+            },
             {
               "name": "Jean Ives Valou",
               "status": "Kesin Yok",
@@ -7701,6 +7447,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Unai Lopez",
+              "status": "Kesin Yok",
+              "detail": "Yellow cards"
+            },
+            {
               "name": "Luiz Felipe",
               "status": "Kesin Yok",
               "detail": "Cruciate ligame"
@@ -7741,15 +7492,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.69,
-        "X": 4.09,
-        "2": 4.63
+        "1": 1.71,
+        "X": 4.14,
+        "2": 4.71
       },
-      "overround_pct": 5.22,
+      "overround_pct": 3.87,
       "prob_sharp": {
-        "1": 56.2,
-        "X": 23.2,
-        "2": 20.5
+        "1": 56.3,
+        "X": 23.3,
+        "2": 20.4
       },
       "opening_prob": {
         "1": 51.6,
@@ -7757,16 +7508,16 @@
         "2": 24.5
       },
       "delta_pp": {
-        "1": 4.6,
-        "X": -0.7,
-        "2": -4.0
+        "1": 4.7,
+        "X": -0.6,
+        "2": -4.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
+        "temp_c": 7,
         "rain_prob": 0,
-        "wind_kmh": 13,
+        "wind_kmh": 15,
         "flag": "Normal"
       },
       "tactical": {
@@ -7971,15 +7722,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.91,
-        "X": 3.23,
-        "2": 2.55
+        "1": 3.0,
+        "X": 3.26,
+        "2": 2.53
       },
-      "overround_pct": 4.54,
+      "overround_pct": 3.53,
       "prob_sharp": {
-        "1": 32.9,
+        "1": 32.2,
         "X": 29.6,
-        "2": 37.5
+        "2": 38.2
       },
       "opening_prob": {
         "1": 33.1,
@@ -7987,16 +7738,16 @@
         "2": 37.6
       },
       "delta_pp": {
-        "1": -0.2,
+        "1": -0.9,
         "X": 0.3,
-        "2": -0.1
+        "2": 0.6
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 14,
+        "temp_c": 13,
         "rain_prob": 0,
-        "wind_kmh": 6,
+        "wind_kmh": 7,
         "flag": "Normal"
       },
       "tactical": {
@@ -8202,12 +7953,12 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.44,
-        "X": 5.37,
-        "2": 6.52
+        "X": 5.36,
+        "2": 6.51
       },
-      "overround_pct": 3.4,
+      "overround_pct": 3.46,
       "prob_sharp": {
-        "1": 67.2,
+        "1": 67.1,
         "X": 18.0,
         "2": 14.8
       },
@@ -8217,7 +7968,7 @@
         "2": 15.5
       },
       "delta_pp": {
-        "1": 1.3,
+        "1": 1.2,
         "X": -0.6,
         "2": -0.7
       },
@@ -8225,8 +7976,8 @@
       "edge": null,
       "weather": {
         "temp_c": 6,
-        "rain_prob": 15,
-        "wind_kmh": 7,
+        "rain_prob": 13,
+        "wind_kmh": 8,
         "flag": "Normal"
       },
       "tactical": {
@@ -8413,15 +8164,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.65,
-        "X": 3.52,
-        "2": 2.71
+        "1": 2.72,
+        "X": 3.49,
+        "2": 2.66
       },
-      "overround_pct": 3.05,
+      "overround_pct": 3.01,
       "prob_sharp": {
-        "1": 36.6,
-        "X": 27.6,
-        "2": 35.8
+        "1": 35.7,
+        "X": 27.8,
+        "2": 36.5
       },
       "opening_prob": {
         "1": 35.9,
@@ -8429,16 +8180,16 @@
         "2": 37.4
       },
       "delta_pp": {
-        "1": 0.7,
-        "X": 0.9,
-        "2": -1.6
+        "1": -0.2,
+        "X": 1.1,
+        "2": -0.9
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 2,
+        "temp_c": 4,
         "rain_prob": 0,
-        "wind_kmh": 4,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -8515,19 +8266,19 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Tiago Gabriel",
+              "name": "Omri Gandelman",
               "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Medon Berisha",
-              "status": "Kesin Yok",
-              "detail": "Other"
+              "detail": "Low back"
             },
             {
               "name": "Mohamed Kaba",
               "status": "Kesin Yok",
               "detail": "Thigh"
+            },
+            {
+              "name": "Tiago Gabriel",
+              "status": "Kesin Yok",
+              "detail": "Other"
             }
           ]
         },
@@ -8648,15 +8399,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 18.13,
-        "X": 12.2,
-        "2": 1.11
+        "1": 16.38,
+        "X": 11.46,
+        "2": 1.13
       },
-      "overround_pct": 3.8,
+      "overround_pct": 3.33,
       "prob_sharp": {
-        "1": 5.3,
-        "X": 7.9,
-        "2": 86.8
+        "1": 5.9,
+        "X": 8.4,
+        "2": 85.6
       },
       "opening_prob": {
         "1": 7.4,
@@ -8664,9 +8415,9 @@
         "2": 83.0
       },
       "delta_pp": {
-        "1": -2.1,
-        "X": -1.7,
-        "2": 3.8
+        "1": -1.5,
+        "X": -1.2,
+        "2": 2.6
       },
       "public_pct": null,
       "edge": null,
@@ -8862,15 +8613,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.0,
-        "X": 3.99,
-        "2": 2.24
+        "1": 3.06,
+        "X": 3.97,
+        "2": 2.21
       },
-      "overround_pct": 3.04,
+      "overround_pct": 3.12,
       "prob_sharp": {
-        "1": 32.4,
-        "X": 24.3,
-        "2": 43.3
+        "1": 31.7,
+        "X": 24.4,
+        "2": 43.9
       },
       "opening_prob": {
         "1": 34.7,
@@ -8878,16 +8629,16 @@
         "2": 40.0
       },
       "delta_pp": {
-        "1": -2.3,
-        "X": -1.0,
-        "2": 3.3
+        "1": -3.0,
+        "X": -0.9,
+        "2": 3.9
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
-        "rain_prob": 9,
-        "wind_kmh": 17,
+        "temp_c": 5,
+        "rain_prob": 7,
+        "wind_kmh": 18,
         "flag": "Normal"
       },
       "tactical": {
@@ -9021,6 +8772,11 @@
               "detail": "Red card (direct)"
             },
             {
+              "name": "Ritsu Doan",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
+            },
+            {
               "name": "Fares Chaibi",
               "status": "Kesin Yok",
               "detail": "Thigh"
@@ -9034,11 +8790,6 @@
               "name": "Oscar Hoejlund",
               "status": "Kesin Yok",
               "detail": "Knee"
-            },
-            {
-              "name": "Ritsu Doan",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
             }
           ]
         }
@@ -9094,9 +8845,9 @@
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 6,
+        "temp_c": 5,
         "rain_prob": 0,
-        "wind_kmh": 16,
+        "wind_kmh": 17,
         "flag": "Normal"
       },
       "tactical": {
@@ -9260,15 +9011,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.05,
-        "X": 3.45,
-        "2": 3.69
+        "1": 2.01,
+        "X": 3.48,
+        "2": 3.8
       },
-      "overround_pct": 4.87,
+      "overround_pct": 4.8,
       "prob_sharp": {
-        "1": 46.5,
-        "X": 27.6,
-        "2": 25.8
+        "1": 47.5,
+        "X": 27.4,
+        "2": 25.1
       },
       "opening_prob": {
         "1": 43.6,
@@ -9276,16 +9027,16 @@
         "2": 28.0
       },
       "delta_pp": {
-        "1": 2.9,
-        "X": -0.8,
-        "2": -2.2
+        "1": 3.9,
+        "X": -1.0,
+        "2": -2.9
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 12,
+        "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 3,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -9481,13 +9232,13 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.62,
-        "X": 4.04,
-        "2": 5.9
+        "X": 4.03,
+        "2": 5.89
       },
-      "overround_pct": 3.43,
+      "overround_pct": 3.52,
       "prob_sharp": {
-        "1": 59.7,
-        "X": 23.9,
+        "1": 59.6,
+        "X": 24.0,
         "2": 16.4
       },
       "opening_prob": {
@@ -9496,8 +9247,8 @@
         "2": 16.0
       },
       "delta_pp": {
-        "1": -1.6,
-        "X": 1.2,
+        "1": -1.7,
+        "X": 1.3,
         "2": 0.4
       },
       "public_pct": null,
@@ -9505,7 +9256,7 @@
       "weather": {
         "temp_c": 2,
         "rain_prob": 0,
-        "wind_kmh": 4,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -9650,6 +9401,11 @@
           },
           "injuries": [
             {
+              "name": "Martin Vitik",
+              "status": "Kesin Yok",
+              "detail": "Lower leg"
+            },
+            {
               "name": "Oussama El Azzouzi",
               "status": "Kesin Yok",
               "detail": "Thigh"
@@ -9700,15 +9456,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.91,
-        "X": 3.81,
-        "2": 1.94
+        "1": 3.88,
+        "X": 3.77,
+        "2": 1.96
       },
-      "overround_pct": 3.37,
+      "overround_pct": 3.32,
       "prob_sharp": {
-        "1": 24.7,
-        "X": 25.4,
-        "2": 49.9
+        "1": 24.9,
+        "X": 25.7,
+        "2": 49.4
       },
       "opening_prob": {
         "1": 22.6,
@@ -9716,16 +9472,16 @@
         "2": 52.7
       },
       "delta_pp": {
-        "1": 2.1,
-        "X": 0.7,
-        "2": -2.8
+        "1": 2.3,
+        "X": 1.0,
+        "2": -3.3
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 7,
-        "rain_prob": 35,
-        "wind_kmh": 7,
+        "rain_prob": 25,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -9926,14 +9682,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.78,
-        "X": 3.97,
-        "2": 4.6
+        "X": 3.95,
+        "2": 4.61
       },
-      "overround_pct": 3.11,
+      "overround_pct": 3.19,
       "prob_sharp": {
-        "1": 54.5,
-        "X": 24.4,
-        "2": 21.1
+        "1": 54.4,
+        "X": 24.5,
+        "2": 21.0
       },
       "opening_prob": {
         "1": 52.1,
@@ -9941,16 +9697,16 @@
         "2": 22.7
       },
       "delta_pp": {
-        "1": 2.4,
-        "X": -0.8,
-        "2": -1.6
+        "1": 2.3,
+        "X": -0.7,
+        "2": -1.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 7,
-        "rain_prob": 35,
-        "wind_kmh": 7,
+        "rain_prob": 25,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -10135,15 +9891,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.89,
-        "X": 3.42,
-        "2": 2.56
+        "1": 2.91,
+        "X": 3.34,
+        "2": 2.58
       },
-      "overround_pct": 2.9,
+      "overround_pct": 3.06,
       "prob_sharp": {
-        "1": 33.6,
-        "X": 28.4,
-        "2": 38.0
+        "1": 33.3,
+        "X": 29.1,
+        "2": 37.6
       },
       "opening_prob": {
         "1": 35.9,
@@ -10151,16 +9907,16 @@
         "2": 36.9
       },
       "delta_pp": {
-        "1": -2.3,
-        "X": 1.2,
-        "2": 1.1
+        "1": -2.6,
+        "X": 1.9,
+        "2": 0.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 7,
-        "rain_prob": 35,
-        "wind_kmh": 7,
+        "rain_prob": 25,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -10339,15 +10095,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.33,
-        "X": 3.73,
-        "2": 3.01
+        "1": 2.39,
+        "X": 3.72,
+        "2": 2.92
       },
-      "overround_pct": 2.95,
+      "overround_pct": 2.97,
       "prob_sharp": {
-        "1": 41.7,
-        "X": 26.0,
-        "2": 32.3
+        "1": 40.6,
+        "X": 26.1,
+        "2": 33.3
       },
       "opening_prob": {
         "1": 39.5,
@@ -10355,16 +10111,16 @@
         "2": 33.5
       },
       "delta_pp": {
-        "1": 2.2,
-        "X": -1.0,
-        "2": -1.2
+        "1": 1.1,
+        "X": -0.9,
+        "2": -0.2
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 7,
-        "rain_prob": 35,
-        "wind_kmh": 7,
+        "rain_prob": 25,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -10559,15 +10315,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.41,
-        "X": 5.69,
-        "2": 6.64
+        "1": 1.49,
+        "X": 5.25,
+        "2": 5.85
       },
-      "overround_pct": 3.56,
+      "overround_pct": 3.26,
       "prob_sharp": {
-        "1": 68.5,
-        "X": 17.0,
-        "2": 14.5
+        "1": 65.0,
+        "X": 18.4,
+        "2": 16.6
       },
       "opening_prob": {
         "1": 67.9,
@@ -10575,16 +10331,16 @@
         "2": 14.7
       },
       "delta_pp": {
-        "1": 0.6,
-        "X": -0.4,
-        "2": -0.2
+        "1": -2.9,
+        "X": 1.0,
+        "2": 1.9
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 7,
         "rain_prob": 0,
-        "wind_kmh": 3,
+        "wind_kmh": 4,
         "flag": "Normal"
       },
       "tactical": {
@@ -10656,9 +10412,24 @@
               "detail": "Red card (direct)"
             },
             {
-              "name": "Giovani Lo Celso",
+              "name": "Hector Bellerin",
               "status": "Kesin Yok",
-              "detail": "Knee"
+              "detail": "Groin"
+            },
+            {
+              "name": "Pablo Fornals",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Natan",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Antony",
+              "status": "Kesin Yok",
+              "detail": "Other"
             }
           ]
         },
@@ -10681,15 +10452,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.4,
-        "X": 3.49,
-        "2": 2.91
+        "1": 2.23,
+        "X": 3.57,
+        "2": 3.14
       },
-      "overround_pct": 4.68,
+      "overround_pct": 4.7,
       "prob_sharp": {
-        "1": 39.8,
-        "X": 27.4,
-        "2": 32.8
+        "1": 42.8,
+        "X": 26.8,
+        "2": 30.4
       },
       "opening_prob": {
         "1": 38.3,
@@ -10697,15 +10468,15 @@
         "2": 35.4
       },
       "delta_pp": {
-        "1": 1.5,
-        "X": 1.1,
-        "2": -2.6
+        "1": 4.5,
+        "X": 0.5,
+        "2": -5.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 4,
-        "rain_prob": 15,
+        "temp_c": 5,
+        "rain_prob": 21,
         "wind_kmh": 16,
         "flag": "Normal"
       },
@@ -10886,15 +10657,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.55,
-        "X": 4.17,
-        "2": 1.69
+        "1": 4.51,
+        "X": 4.15,
+        "2": 1.7
       },
-      "overround_pct": 5.13,
+      "overround_pct": 5.09,
       "prob_sharp": {
-        "1": 20.9,
-        "X": 22.8,
-        "2": 56.3
+        "1": 21.1,
+        "X": 22.9,
+        "2": 56.0
       },
       "opening_prob": {
         "1": 15.4,
@@ -10902,16 +10673,16 @@
         "2": 61.5
       },
       "delta_pp": {
-        "1": 5.5,
-        "X": -0.4,
-        "2": -5.2
+        "1": 5.7,
+        "X": -0.3,
+        "2": -5.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 10,
+        "temp_c": 9,
         "rain_prob": 0,
-        "wind_kmh": 4,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -11083,14 +10854,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.1,
-        "X": 11.01,
-        "2": 15.72
+        "X": 11.31,
+        "2": 16.42
       },
-      "overround_pct": 6.35,
+      "overround_pct": 5.84,
       "prob_sharp": {
-        "1": 85.5,
-        "X": 8.5,
-        "2": 6.0
+        "1": 85.9,
+        "X": 8.4,
+        "2": 5.8
       },
       "opening_prob": {
         "1": 85.5,
@@ -11098,16 +10869,16 @@
         "2": 5.1
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": -0.9,
-        "2": 0.9
+        "1": 0.4,
+        "X": -1.0,
+        "2": 0.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 10,
-        "rain_prob": 32,
-        "wind_kmh": 27,
+        "rain_prob": 23,
+        "wind_kmh": 25,
         "flag": "Rüzgar"
       },
       "tactical": {
@@ -11302,15 +11073,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.34,
-        "X": 5.59,
-        "2": 9.2
+        "1": 1.33,
+        "X": 5.62,
+        "2": 9.29
       },
-      "overround_pct": 3.39,
+      "overround_pct": 3.75,
       "prob_sharp": {
-        "1": 72.2,
-        "X": 17.3,
-        "2": 10.5
+        "1": 72.5,
+        "X": 17.2,
+        "2": 10.4
       },
       "opening_prob": {
         "1": 71.8,
@@ -11318,16 +11089,16 @@
         "2": 10.9
       },
       "delta_pp": {
-        "1": 0.4,
-        "X": 0.0,
-        "2": -0.4
+        "1": 0.7,
+        "X": -0.1,
+        "2": -0.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 11,
         "rain_prob": 0,
-        "wind_kmh": 1,
+        "wind_kmh": 2,
         "flag": "Normal"
       },
       "tactical": {
@@ -11397,6 +11168,16 @@
               "name": "Robin Le Normand",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
+            },
+            {
+              "name": "Cristian Romero",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Alejandro Baena",
+              "status": "Kesin Yok",
+              "detail": "Groin"
             },
             {
               "name": "Alexander Soerloth",
@@ -11527,15 +11308,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.82,
-        "X": 3.6,
-        "2": 2.41
+        "1": 2.69,
+        "X": 3.59,
+        "2": 2.52
       },
-      "overround_pct": 4.73,
+      "overround_pct": 4.71,
       "prob_sharp": {
-        "1": 33.9,
-        "X": 26.5,
-        "2": 39.6
+        "1": 35.5,
+        "X": 26.6,
+        "2": 37.9
       },
       "opening_prob": {
         "1": 30.5,
@@ -11543,17 +11324,17 @@
         "2": 43.9
       },
       "delta_pp": {
-        "1": 3.4,
-        "X": 0.9,
-        "2": -4.3
+        "1": 5.0,
+        "X": 1.0,
+        "2": -6.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 10,
-        "rain_prob": 33,
-        "wind_kmh": 26,
-        "flag": "Rüzgar"
+        "rain_prob": 30,
+        "wind_kmh": 24,
+        "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
@@ -11744,9 +11525,9 @@
       "edge": null,
       "weather": {
         "temp_c": 10,
-        "rain_prob": 33,
-        "wind_kmh": 26,
-        "flag": "Rüzgar"
+        "rain_prob": 30,
+        "wind_kmh": 24,
+        "flag": "Normal"
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG Vekili",
@@ -11946,14 +11727,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.62,
-        "X": 4.19,
-        "2": 5.66
+        "X": 4.17,
+        "2": 5.62
       },
-      "overround_pct": 3.26,
+      "overround_pct": 3.5,
       "prob_sharp": {
-        "1": 59.8,
-        "X": 23.1,
-        "2": 17.1
+        "1": 59.6,
+        "X": 23.2,
+        "2": 17.2
       },
       "opening_prob": {
         "1": 59.8,
@@ -11961,16 +11742,16 @@
         "2": 17.6
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.5,
-        "2": -0.5
+        "1": -0.2,
+        "X": 0.6,
+        "2": -0.4
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
+        "temp_c": 9,
         "rain_prob": 0,
-        "wind_kmh": 12,
+        "wind_kmh": 14,
         "flag": "Normal"
       },
       "tactical": {
@@ -12037,12 +11818,12 @@
           },
           "injuries": [
             {
-              "name": "Martin Zubimendi",
+              "name": "Bukayo Saka",
               "status": "Kesin Yok",
               "detail": "Thigh"
             },
             {
-              "name": "Bukayo Saka",
+              "name": "Martin Zubimendi",
               "status": "Kesin Yok",
               "detail": "Thigh"
             }
@@ -12180,15 +11961,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.71,
-        "X": 4.11,
-        "2": 4.85
+        "1": 1.7,
+        "X": 4.13,
+        "2": 4.9
       },
-      "overround_pct": 3.43,
+      "overround_pct": 3.44,
       "prob_sharp": {
-        "1": 56.5,
-        "X": 23.5,
-        "2": 19.9
+        "1": 56.9,
+        "X": 23.4,
+        "2": 19.7
       },
       "opening_prob": {
         "1": 59.0,
@@ -12196,16 +11977,16 @@
         "2": 18.2
       },
       "delta_pp": {
-        "1": -2.5,
-        "X": 0.7,
-        "2": 1.7
+        "1": -2.1,
+        "X": 0.6,
+        "2": 1.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
+        "temp_c": 9,
         "rain_prob": 0,
-        "wind_kmh": 12,
+        "wind_kmh": 14,
         "flag": "Normal"
       },
       "tactical": {
@@ -12277,6 +12058,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Stefanos Tzimas",
+              "status": "Kesin Yok",
+              "detail": "Cruciate ligame"
+            },
+            {
               "name": "Lewis Dunk",
               "status": "Kesin Yok",
               "detail": "Groin"
@@ -12285,11 +12071,6 @@
               "name": "Kaoru Mitoma",
               "status": "Kesin Yok",
               "detail": "Hamstring"
-            },
-            {
-              "name": "Stefanos Tzimas",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
             },
             {
               "name": "M. Junior Yalcouye",
@@ -12415,14 +12196,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.82,
-        "X": 3.24,
+        "1": 3.89,
+        "X": 3.2,
         "2": 2.17
       },
-      "overround_pct": 3.13,
+      "overround_pct": 3.04,
       "prob_sharp": {
-        "1": 25.4,
-        "X": 29.9,
+        "1": 24.9,
+        "X": 30.3,
         "2": 44.7
       },
       "opening_prob": {
@@ -12431,16 +12212,16 @@
         "2": 40.2
       },
       "delta_pp": {
-        "1": -5.2,
-        "X": 0.7,
+        "1": -5.7,
+        "X": 1.1,
         "2": 4.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
+        "temp_c": 9,
         "rain_prob": 0,
-        "wind_kmh": 12,
+        "wind_kmh": 14,
         "flag": "Normal"
       },
       "tactical": {
@@ -12737,6 +12518,11 @@
           },
           "injuries": [
             {
+              "name": "Marcus Thuram",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
               "name": "Ebenezer Akinsanmiro",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -12860,15 +12646,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.03,
-        "X": 3.29,
-        "2": 2.53
+        "1": 3.04,
+        "X": 3.25,
+        "2": 2.54
       },
-      "overround_pct": 2.92,
+      "overround_pct": 3.03,
       "prob_sharp": {
-        "1": 32.1,
-        "X": 29.5,
-        "2": 38.4
+        "1": 31.9,
+        "X": 29.9,
+        "2": 38.2
       },
       "opening_prob": {
         "1": 29.4,
@@ -12876,16 +12662,16 @@
         "2": 41.0
       },
       "delta_pp": {
-        "1": 2.7,
-        "X": -0.1,
-        "2": -2.6
+        "1": 2.5,
+        "X": 0.3,
+        "2": -2.8
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 11,
-        "rain_prob": 2,
-        "wind_kmh": 13,
+        "rain_prob": 3,
+        "wind_kmh": 11,
         "flag": "Normal"
       },
       "tactical": {
@@ -13080,15 +12866,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.4,
-        "X": 3.65,
-        "2": 2.94
+        "1": 2.43,
+        "X": 3.64,
+        "2": 2.9
       },
-      "overround_pct": 3.08,
+      "overround_pct": 3.11,
       "prob_sharp": {
-        "1": 40.4,
+        "1": 39.9,
         "X": 26.6,
-        "2": 33.0
+        "2": 33.4
       },
       "opening_prob": {
         "1": 37.2,
@@ -13096,16 +12882,16 @@
         "2": 37.0
       },
       "delta_pp": {
-        "1": 3.2,
+        "1": 2.7,
         "X": 0.8,
-        "2": -4.0
+        "2": -3.6
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 77,
-        "wind_kmh": 21,
+        "rain_prob": 71,
+        "wind_kmh": 22,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -13217,15 +13003,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.5,
-        "X": 3.52,
-        "2": 2.17
+        "1": 3.41,
+        "X": 3.51,
+        "2": 2.21
       },
       "overround_pct": 3.06,
       "prob_sharp": {
-        "1": 27.7,
+        "1": 28.5,
         "X": 27.6,
-        "2": 44.7
+        "2": 43.9
       },
       "opening_prob": {
         "1": 29.9,
@@ -13233,14 +13019,14 @@
         "2": 42.5
       },
       "delta_pp": {
-        "1": -2.2,
+        "1": -1.4,
         "X": -0.1,
-        "2": 2.2
+        "2": 1.4
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 13,
+        "temp_c": 12,
         "rain_prob": 0,
         "wind_kmh": 2,
         "flag": "Normal"
@@ -13302,6 +13088,11 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
+              "name": "Benat Gerenabarrena",
+              "status": "Kesin Yok",
+              "detail": "Yellow cards"
+            },
+            {
               "name": "Yuri Berchiche",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
@@ -13320,11 +13111,6 @@
               "name": "Gorka Guruzeta",
               "status": "Kesin Yok",
               "detail": "Cruciate ligame"
-            },
-            {
-              "name": "Unai Eguiluz",
-              "status": "Kesin Yok",
-              "detail": "Knee"
             }
           ]
         }
@@ -13346,15 +13132,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.34,
-        "X": 3.07,
-        "2": 3.41
+        "1": 2.32,
+        "X": 3.08,
+        "2": 3.44
       },
-      "overround_pct": 4.63,
+      "overround_pct": 4.64,
       "prob_sharp": {
-        "1": 40.8,
-        "X": 31.1,
-        "2": 28.0
+        "1": 41.2,
+        "X": 31.0,
+        "2": 27.8
       },
       "opening_prob": {
         "1": 39.6,
@@ -13362,9 +13148,9 @@
         "2": 30.9
       },
       "delta_pp": {
-        "1": 1.2,
-        "X": 1.6,
-        "2": -2.9
+        "1": 1.6,
+        "X": 1.5,
+        "2": -3.1
       },
       "public_pct": null,
       "edge": null,
@@ -13556,15 +13342,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.41,
-        "X": 3.28,
-        "2": 2.22
+        "1": 3.38,
+        "X": 3.04,
+        "2": 2.37
       },
-      "overround_pct": 4.86,
+      "overround_pct": 4.67,
       "prob_sharp": {
-        "1": 28.0,
-        "X": 29.1,
-        "2": 43.0
+        "1": 28.3,
+        "X": 31.4,
+        "2": 40.3
       },
       "opening_prob": {
         "1": 28.0,
@@ -13572,9 +13358,9 @@
         "2": 42.6
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": -0.3,
-        "2": 0.4
+        "1": 0.3,
+        "X": 2.0,
+        "2": -2.3
       },
       "public_pct": null,
       "edge": null,
@@ -13795,7 +13581,7 @@
       "edge": null,
       "weather": {
         "temp_c": 10,
-        "rain_prob": 27,
+        "rain_prob": 29,
         "wind_kmh": 24,
         "flag": "Normal"
       },
@@ -14007,10 +13793,10 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 2.39,
-        "X": 3.77,
+        "X": 3.78,
         "2": 2.88
       },
-      "overround_pct": 3.09,
+      "overround_pct": 3.02,
       "prob_sharp": {
         "1": 40.6,
         "X": 25.7,
@@ -14030,7 +13816,7 @@
       "edge": null,
       "weather": {
         "temp_c": 10,
-        "rain_prob": 2,
+        "rain_prob": 5,
         "wind_kmh": 8,
         "flag": "Normal"
       },
@@ -14226,14 +14012,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.09,
-        "X": 3.44,
+        "1": 4.03,
+        "X": 3.49,
         "2": 2.01
       },
-      "overround_pct": 3.27,
+      "overround_pct": 3.22,
       "prob_sharp": {
-        "1": 23.7,
-        "X": 28.1,
+        "1": 24.0,
+        "X": 27.8,
         "2": 48.2
       },
       "opening_prob": {
@@ -14242,14 +14028,14 @@
         "2": 50.3
       },
       "delta_pp": {
-        "1": -1.3,
-        "X": 3.5,
+        "1": -1.0,
+        "X": 3.2,
         "2": -2.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
+        "temp_c": 9,
         "rain_prob": 0,
         "wind_kmh": 12,
         "flag": "Normal"
@@ -14435,15 +14221,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.28,
-        "X": 4.66,
-        "2": 1.71
+        "1": 3.88,
+        "X": 4.36,
+        "2": 1.83
       },
-      "overround_pct": 3.3,
+      "overround_pct": 3.35,
       "prob_sharp": {
-        "1": 22.6,
-        "X": 20.8,
-        "2": 56.6
+        "1": 24.9,
+        "X": 22.2,
+        "2": 52.9
       },
       "opening_prob": {
         "1": 18.1,
@@ -14451,16 +14237,16 @@
         "2": 63.7
       },
       "delta_pp": {
-        "1": 4.5,
-        "X": 2.6,
-        "2": -7.1
+        "1": 6.8,
+        "X": 4.0,
+        "2": -10.8
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 8,
-        "rain_prob": 71,
-        "wind_kmh": 21,
+        "rain_prob": 66,
+        "wind_kmh": 23,
         "flag": "Yağmur"
       },
       "tactical": {
@@ -14671,14 +14457,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 5.71,
-        "X": 4.3,
+        "X": 4.24,
         "2": 1.6
       },
-      "overround_pct": 3.27,
+      "overround_pct": 3.6,
       "prob_sharp": {
-        "1": 17.0,
-        "X": 22.5,
-        "2": 60.5
+        "1": 16.9,
+        "X": 22.8,
+        "2": 60.3
       },
       "opening_prob": {
         "1": 20.1,
@@ -14686,9 +14472,9 @@
         "2": 56.5
       },
       "delta_pp": {
-        "1": -3.1,
-        "X": -0.9,
-        "2": 4.0
+        "1": -3.2,
+        "X": -0.6,
+        "2": 3.8
       },
       "public_pct": null,
       "edge": null,
@@ -14891,12 +14677,12 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.56,
-        "X": 4.37,
+        "X": 4.36,
         "2": 6.02
       },
-      "overround_pct": 3.6,
+      "overround_pct": 3.65,
       "prob_sharp": {
-        "1": 61.9,
+        "1": 61.8,
         "X": 22.1,
         "2": 16.0
       },
@@ -14906,14 +14692,14 @@
         "2": 17.1
       },
       "delta_pp": {
-        "1": 2.2,
+        "1": 2.1,
         "X": -1.1,
         "2": -1.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 11,
+        "temp_c": 10,
         "rain_prob": 0,
         "wind_kmh": 2,
         "flag": "Normal"
@@ -15120,15 +14906,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.94,
-        "X": 3.58,
-        "2": 3.91
+        "1": 1.93,
+        "X": 3.55,
+        "2": 3.98
       },
-      "overround_pct": 5.05,
+      "overround_pct": 5.11,
       "prob_sharp": {
-        "1": 49.1,
-        "X": 26.6,
-        "2": 24.3
+        "1": 49.3,
+        "X": 26.8,
+        "2": 23.9
       },
       "opening_prob": {
         "1": 50.4,
@@ -15136,9 +14922,9 @@
         "2": 23.3
       },
       "delta_pp": {
-        "1": -1.3,
-        "X": 0.2,
-        "2": 1.0
+        "1": -1.1,
+        "X": 0.4,
+        "2": 0.6
       },
       "public_pct": null,
       "edge": null,
@@ -15249,13 +15035,13 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.15,
+        "1": 3.14,
         "X": 3.93,
         "2": 2.18
       },
-      "overround_pct": 3.06,
+      "overround_pct": 3.16,
       "prob_sharp": {
-        "1": 30.8,
+        "1": 30.9,
         "X": 24.7,
         "2": 44.5
       },
@@ -15265,7 +15051,7 @@
         "2": 44.8
       },
       "delta_pp": {
-        "1": 1.3,
+        "1": 1.4,
         "X": -1.0,
         "2": -0.3
       },
@@ -15340,6 +15126,11 @@
             "label": "Anlamlı sapma yok"
           },
           "injuries": [
+            {
+              "name": "Ben Chilwell",
+              "status": "Kesin Yok",
+              "detail": "Illness"
+            },
             {
               "name": "Tyrick Mitchell",
               "status": "Kesin Yok",
@@ -15491,13 +15282,13 @@
       "odds": {
         "1": 1.33,
         "X": 6.01,
-        "2": 7.04
+        "2": 6.95
       },
-      "overround_pct": 6.03,
+      "overround_pct": 6.22,
       "prob_sharp": {
-        "1": 70.9,
+        "1": 70.8,
         "X": 15.7,
-        "2": 13.4
+        "2": 13.5
       },
       "opening_prob": {
         "1": 78.5,
@@ -15505,16 +15296,16 @@
         "2": 8.4
       },
       "delta_pp": {
-        "1": -7.6,
+        "1": -7.7,
         "X": 2.6,
-        "2": 5.0
+        "2": 5.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
-        "rain_prob": 28,
-        "wind_kmh": 16,
+        "temp_c": 10,
+        "rain_prob": 29,
+        "wind_kmh": 21,
         "flag": "Normal"
       },
       "tactical": {
@@ -15704,15 +15495,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.14,
-        "X": 10.08,
-        "2": 17.07
+        "1": 1.12,
+        "X": 10.77,
+        "2": 19.12
       },
-      "overround_pct": 3.5,
+      "overround_pct": 3.8,
       "prob_sharp": {
-        "1": 84.8,
-        "X": 9.6,
-        "2": 5.7
+        "1": 86.0,
+        "X": 8.9,
+        "2": 5.0
       },
       "opening_prob": {
         "1": 82.2,
@@ -15720,14 +15511,14 @@
         "2": 7.1
       },
       "delta_pp": {
-        "1": 2.6,
-        "X": -1.1,
-        "2": -1.4
+        "1": 3.8,
+        "X": -1.8,
+        "2": -2.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 7,
+        "temp_c": 6,
         "rain_prob": 0,
         "wind_kmh": 3,
         "flag": "Normal"
@@ -15799,6 +15590,11 @@
               "name": "Aurelien Tchouameni",
               "status": "Kesin Yok",
               "detail": "Red card (direct)"
+            },
+            {
+              "name": "Federico Valverde",
+              "status": "Kesin Yok",
+              "detail": "Foot"
             },
             {
               "name": "Rodrygo",
@@ -15930,14 +15726,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.15,
-        "X": 8.37,
-        "2": 14.94
+        "X": 8.51,
+        "2": 15.5
       },
-      "overround_pct": 5.6,
+      "overround_pct": 5.16,
       "prob_sharp": {
-        "1": 82.3,
-        "X": 11.3,
-        "2": 6.3
+        "1": 82.7,
+        "X": 11.2,
+        "2": 6.1
       },
       "opening_prob": {
         "1": 79.3,
@@ -15945,16 +15741,16 @@
         "2": 7.6
       },
       "delta_pp": {
-        "1": 3.0,
-        "X": -1.8,
-        "2": -1.3
+        "1": 3.4,
+        "X": -1.9,
+        "2": -1.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 10,
         "rain_prob": 0,
-        "wind_kmh": 4,
+        "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
@@ -16154,15 +15950,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.83,
-        "X": 3.97,
-        "2": 4.27
+        "1": 1.88,
+        "X": 3.89,
+        "2": 4.09
       },
-      "overround_pct": 3.25,
+      "overround_pct": 3.35,
       "prob_sharp": {
-        "1": 52.9,
-        "X": 24.4,
-        "2": 22.7
+        "1": 51.5,
+        "X": 24.9,
+        "2": 23.7
       },
       "opening_prob": {
         "1": 52.0,
@@ -16170,14 +15966,14 @@
         "2": 22.8
       },
       "delta_pp": {
-        "1": 0.9,
-        "X": -0.8,
-        "2": -0.1
+        "1": -0.5,
+        "X": -0.3,
+        "2": 0.9
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 8,
+        "temp_c": 7,
         "rain_prob": 0,
         "wind_kmh": 7,
         "flag": "Normal"
@@ -16329,6 +16125,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Tommaso Baldanzi",
+              "status": "Kesin Yok",
+              "detail": "Calf"
+            },
+            {
               "name": "Joi Xheto Nuredini",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -16337,11 +16138,6 @@
               "name": "Leo Oestigard",
               "status": "Kesin Yok",
               "detail": "Illness"
-            },
-            {
-              "name": "Tommaso Baldanzi",
-              "status": "Kesin Yok",
-              "detail": "Calf"
             },
             {
               "name": "Lorenzo Colombo",
@@ -16404,7 +16200,7 @@
       "weather": {
         "temp_c": 6,
         "rain_prob": 0,
-        "wind_kmh": 2,
+        "wind_kmh": 6,
         "flag": "Normal"
       },
       "tactical": {
@@ -16481,6 +16277,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Kenan Yildiz",
+              "status": "Kesin Yok",
+              "detail": "Foot"
+            },
+            {
               "name": "Juan Cabal",
               "status": "Kesin Yok",
               "detail": "Groin"
@@ -16489,11 +16290,6 @@
               "name": "Ikoma Lois Openda",
               "status": "Kesin Yok",
               "detail": "Other"
-            },
-            {
-              "name": "Manuel Locatelli",
-              "status": "Kesin Yok",
-              "detail": "Knee"
             }
           ]
         },
@@ -16559,6 +16355,11 @@
           },
           "injuries": [
             {
+              "name": "Samuele Birindelli",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
+            },
+            {
               "name": "Patrick Ciurria",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -16594,15 +16395,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.73,
-        "X": 3.82,
-        "2": 1.79
+        "1": 4.81,
+        "X": 3.84,
+        "2": 1.77
       },
-      "overround_pct": 3.19,
+      "overround_pct": 3.33,
       "prob_sharp": {
-        "1": 20.5,
-        "X": 25.4,
-        "2": 54.1
+        "1": 20.1,
+        "X": 25.2,
+        "2": 54.7
       },
       "opening_prob": {
         "1": 19.9,
@@ -16610,15 +16411,15 @@
         "2": 55.8
       },
       "delta_pp": {
-        "1": 0.6,
-        "X": 1.2,
-        "2": -1.7
+        "1": 0.2,
+        "X": 1.0,
+        "2": -1.1
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 12,
-        "rain_prob": 3,
+        "rain_prob": 4,
         "wind_kmh": 15,
         "flag": "Normal"
       },
@@ -16805,14 +16606,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.63,
-        "X": 3.19,
+        "1": 2.64,
+        "X": 3.18,
         "2": 2.97
       },
-      "overround_pct": 3.04,
+      "overround_pct": 3.0,
       "prob_sharp": {
-        "1": 36.9,
-        "X": 30.4,
+        "1": 36.8,
+        "X": 30.5,
         "2": 32.7
       },
       "opening_prob": {
@@ -16821,14 +16622,14 @@
         "2": 33.7
       },
       "delta_pp": {
-        "1": 0.7,
-        "X": 0.3,
+        "1": 0.6,
+        "X": 0.4,
         "2": -1.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_prob": 0,
         "wind_kmh": 2,
         "flag": "Normal"
@@ -16977,6 +16778,21 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
+              "name": "Iago Aspas",
+              "status": "Kesin Yok",
+              "detail": "Hamstring"
+            },
+            {
+              "name": "Alvaro Nunez",
+              "status": "Kesin Yok",
+              "detail": "Illness"
+            },
+            {
+              "name": "Sebastian Caceres",
+              "status": "Kesin Yok",
+              "detail": "Hamstring"
+            },
+            {
               "name": "Carlos Dotor",
               "status": "Kesin Yok",
               "detail": "Hamstring"
@@ -16985,16 +16801,6 @@
               "name": "Hugo Gonzalez",
               "status": "Kesin Yok",
               "detail": "Other"
-            },
-            {
-              "name": "Manuel Sanchez",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
-            },
-            {
-              "name": "Miguel Roman",
-              "status": "Kesin Yok",
-              "detail": "Knee"
             }
           ]
         }
@@ -17255,7 +17061,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -17343,13 +17149,13 @@
       "sharp_book": "EU Medyan (8 büro)",
       "odds": {
         "1": 1.02,
-        "X": 15.0,
+        "X": 16.0,
         "2": 48.0
       },
-      "overround_pct": 6.79,
+      "overround_pct": 6.37,
       "prob_sharp": {
-        "1": 91.8,
-        "X": 6.2,
+        "1": 92.2,
+        "X": 5.9,
         "2": 2.0
       },
       "opening_prob": {
@@ -17358,15 +17164,15 @@
         "2": 2.0
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
+        "1": 0.4,
+        "X": -0.3,
         "2": 0.0
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -17530,15 +17336,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
       "sharp_book": "EU Medyan (8 büro)",
       "odds": {
-        "1": 1.68,
+        "1": 1.7,
         "X": 3.95,
-        "2": 4.65
+        "2": 4.6
       },
-      "overround_pct": 6.35,
+      "overround_pct": 5.88,
       "prob_sharp": {
-        "1": 56.0,
-        "X": 23.8,
-        "2": 20.2
+        "1": 55.6,
+        "X": 23.9,
+        "2": 20.5
       },
       "opening_prob": {
         "1": 56.0,
@@ -17546,15 +17352,15 @@
         "2": 20.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.4,
+        "X": 0.1,
+        "2": 0.3
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -17754,15 +17560,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
       "sharp_book": "EU Medyan (8 büro)",
       "odds": {
-        "1": 1.2,
-        "X": 6.4,
-        "2": 13.0
+        "1": 1.18,
+        "X": 6.75,
+        "2": 14.0
       },
-      "overround_pct": 6.65,
+      "overround_pct": 6.7,
       "prob_sharp": {
-        "1": 78.1,
-        "X": 14.7,
-        "2": 7.2
+        "1": 79.4,
+        "X": 13.9,
+        "2": 6.7
       },
       "opening_prob": {
         "1": 78.1,
@@ -17770,15 +17576,15 @@
         "2": 7.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.3,
+        "X": -0.8,
+        "2": -0.5
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -17966,7 +17772,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -18101,6 +17907,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Stefanos Tzimas",
+              "status": "Kesin Yok",
+              "detail": "Cruciate ligame"
+            },
+            {
               "name": "Lewis Dunk",
               "status": "Kesin Yok",
               "detail": "Groin"
@@ -18109,11 +17920,6 @@
               "name": "Kaoru Mitoma",
               "status": "Kesin Yok",
               "detail": "Hamstring"
-            },
-            {
-              "name": "Stefanos Tzimas",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
             },
             {
               "name": "M. Junior Yalcouye",
@@ -18164,7 +17970,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -18275,7 +18081,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -18447,7 +18253,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -18469,15 +18275,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
       "sharp_book": "EU Medyan (8 büro)",
       "odds": {
-        "1": 2.18,
+        "1": 2.17,
         "X": 3.4,
-        "2": 3.1
+        "2": 3.2
       },
-      "overround_pct": 7.54,
+      "overround_pct": 6.74,
       "prob_sharp": {
-        "1": 42.7,
-        "X": 27.3,
-        "2": 30.0
+        "1": 43.2,
+        "X": 27.6,
+        "2": 29.3
       },
       "opening_prob": {
         "1": 42.7,
@@ -18485,15 +18291,15 @@
         "2": 30.0
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.5,
+        "X": 0.3,
+        "2": -0.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -18676,7 +18482,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -18848,7 +18654,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -18997,14 +18803,14 @@
       "sharp_book": "EU Medyan (8 büro)",
       "odds": {
         "1": 1.9,
-        "X": 3.5,
-        "2": 3.8
+        "X": 3.65,
+        "2": 3.7
       },
-      "overround_pct": 7.52,
+      "overround_pct": 7.06,
       "prob_sharp": {
-        "1": 49.0,
-        "X": 26.6,
-        "2": 24.5
+        "1": 49.2,
+        "X": 25.6,
+        "2": 25.2
       },
       "opening_prob": {
         "1": 49.0,
@@ -19012,15 +18818,15 @@
         "2": 24.5
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.2,
+        "X": -1.0,
+        "2": 0.7
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -19168,15 +18974,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
       "sharp_book": "EU Medyan (2 büro)",
       "odds": {
-        "1": 2.1,
+        "1": 2.08,
         "X": 3.55,
         "2": 3.35
       },
-      "overround_pct": 5.64,
+      "overround_pct": 6.1,
       "prob_sharp": {
-        "1": 45.1,
-        "X": 26.7,
-        "2": 28.3
+        "1": 45.3,
+        "X": 26.6,
+        "2": 28.1
       },
       "opening_prob": {
         "1": 45.1,
@@ -19184,15 +18990,15 @@
         "2": 28.3
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.2,
+        "X": -0.1,
+        "2": -0.2
       },
       "public_pct": null,
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -19364,7 +19170,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -19562,7 +19368,7 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
@@ -19699,11 +19505,76 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
-      "tactical": null,
+      "tactical": {
+        "xg_source": "ESPN 28-Metrik (5m)",
+        "home": {
+          "rank": 5,
+          "pts": 4,
+          "form_all": "MBMMG",
+          "form_venue": "BM",
+          "last5_home": {
+            "form": "BM",
+            "pts": 1,
+            "gf": 1,
+            "ga": 3,
+            "n": 2
+          },
+          "last5_away": {
+            "form": "MMG",
+            "pts": 3,
+            "gf": 3,
+            "ga": 6,
+            "n": 3
+          },
+          "npxg_pg": 1.06,
+          "npxga_pg": 1.82,
+          "luck_goals": -1.31,
+          "concede_luck": 0.11,
+          "archetype": "Alçak Blok & Geçiş",
+          "styles": {
+            "pres": 35.1,
+            "kontrol": 42.1,
+            "direkt": 68.5,
+            "gecis": 60.1,
+            "blok": 35.5,
+            "durantop": 54.9
+          },
+          "rest_days": 7,
+          "matches_14d": 1,
+          "stakes_label": "UECL Son Şans (29.)",
+          "stakes_score": 86,
+          "uefa_context": {
+            "comp": "UECL",
+            "rank": 29,
+            "pts": 4,
+            "gp": 5,
+            "gf": 4,
+            "ga": 9,
+            "zone": "Eleme Altı (25+)"
+          },
+          "residual_vs_opp_style": null,
+          "goals_ou": {
+            "mp": 5,
+            "avg_total": 2.6,
+            "avg_gf": 0.8,
+            "avg_ga": 1.8,
+            "o15_pct": 80.0,
+            "o25_pct": 40.0,
+            "o25_h_pct": 0.0,
+            "o25_a_pct": 66.7,
+            "o35_pct": 40.0,
+            "btts_pct": 60.0,
+            "o25_venue_pct": 0.0
+          },
+          "goal_rel_vs_opp_style": null,
+          "injuries": []
+        },
+        "away": null
+      },
       "h2h": null,
       "notes": ""
     },
@@ -19745,12 +19616,12 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
+        "xg_source": "Şut-Kalite xG Vekili + ESPN 28-Metrik (5m)",
         "home": {
           "rank": 7,
           "pts": 21,
@@ -19787,7 +19658,15 @@
           "matches_14d": 2,
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
-          "uefa_context": null,
+          "uefa_context": {
+            "comp": "UECL",
+            "rank": 19,
+            "pts": 7,
+            "gp": 5,
+            "gf": 6,
+            "ga": 4,
+            "zone": "Play-off Hattı (9–24)"
+          },
           "residual_vs_opp_style": null,
           "goals_ou": {
             "mp": 13,
@@ -19831,7 +19710,68 @@
             }
           ]
         },
-        "away": null
+        "away": {
+          "rank": 5,
+          "pts": 8,
+          "form_all": "BBMGG",
+          "form_venue": "BM",
+          "last5_home": {
+            "form": "BGG",
+            "pts": 7,
+            "gf": 6,
+            "ga": 3,
+            "n": 3
+          },
+          "last5_away": {
+            "form": "BM",
+            "pts": 1,
+            "gf": 1,
+            "ga": 3,
+            "n": 2
+          },
+          "npxg_pg": 1.45,
+          "npxga_pg": 1.12,
+          "luck_goals": -0.26,
+          "concede_luck": -0.38,
+          "archetype": "Direkt & Fiziksel",
+          "styles": {
+            "pres": 52.0,
+            "kontrol": 61.4,
+            "direkt": 67.0,
+            "gecis": 54.9,
+            "blok": 51.6,
+            "durantop": 81.5
+          },
+          "rest_days": 7,
+          "matches_14d": 1,
+          "stakes_label": "UECL Play-off (17.)",
+          "stakes_score": 82,
+          "uefa_context": {
+            "comp": "UECL",
+            "rank": 17,
+            "pts": 8,
+            "gp": 5,
+            "gf": 7,
+            "ga": 6,
+            "zone": "Play-off Hattı (9–24)"
+          },
+          "residual_vs_opp_style": null,
+          "goals_ou": {
+            "mp": 5,
+            "avg_total": 2.6,
+            "avg_gf": 1.4,
+            "avg_ga": 1.2,
+            "o15_pct": 100.0,
+            "o25_pct": 40.0,
+            "o25_h_pct": 66.7,
+            "o25_a_pct": 0.0,
+            "o35_pct": 20.0,
+            "btts_pct": 80.0,
+            "o25_venue_pct": 0.0
+          },
+          "goal_rel_vs_opp_style": null,
+          "injuries": []
+        }
       },
       "h2h": null,
       "notes": ""
@@ -19874,13 +19814,74 @@
       "edge": null,
       "weather": {
         "temp_c": 4,
-        "rain_prob": 5,
+        "rain_prob": 9,
         "wind_kmh": 5,
         "flag": "Normal"
       },
       "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": null,
+        "xg_source": "Şut-Kalite xG Vekili + ESPN 28-Metrik (5m)",
+        "home": {
+          "rank": 5,
+          "pts": 8,
+          "form_all": "MBGBG",
+          "form_venue": "BG",
+          "last5_home": {
+            "form": "BG",
+            "pts": 4,
+            "gf": 4,
+            "ga": 3,
+            "n": 2
+          },
+          "last5_away": {
+            "form": "MBG",
+            "pts": 4,
+            "gf": 4,
+            "ga": 4,
+            "n": 3
+          },
+          "npxg_pg": 1.84,
+          "npxga_pg": 0.77,
+          "luck_goals": -1.2,
+          "concede_luck": -3.14,
+          "archetype": "Dengeli Hibrit",
+          "styles": {
+            "pres": 44.6,
+            "kontrol": 65.7,
+            "direkt": 49.9,
+            "gecis": 41.4,
+            "blok": 67.0,
+            "durantop": 78.0
+          },
+          "rest_days": 7,
+          "matches_14d": 1,
+          "stakes_label": "UECL Play-off (16.)",
+          "stakes_score": 82,
+          "uefa_context": {
+            "comp": "UECL",
+            "rank": 16,
+            "pts": 8,
+            "gp": 5,
+            "gf": 8,
+            "ga": 7,
+            "zone": "Play-off Hattı (9–24)"
+          },
+          "residual_vs_opp_style": null,
+          "goals_ou": {
+            "mp": 5,
+            "avg_total": 3.0,
+            "avg_gf": 1.6,
+            "avg_ga": 1.4,
+            "o15_pct": 80.0,
+            "o25_pct": 60.0,
+            "o25_h_pct": 100.0,
+            "o25_a_pct": 33.3,
+            "o35_pct": 40.0,
+            "btts_pct": 80.0,
+            "o25_venue_pct": 100.0
+          },
+          "goal_rel_vs_opp_style": null,
+          "injuries": []
+        },
         "away": {
           "rank": 2,
           "pts": 34,
@@ -19917,7 +19918,15 @@
           "matches_14d": 2,
           "stakes_label": "Şampiyonluk Yarışı",
           "stakes_score": 90,
-          "uefa_context": null,
+          "uefa_context": {
+            "comp": "UECL",
+            "rank": 3,
+            "pts": 12,
+            "gp": 5,
+            "gf": 10,
+            "ga": 4,
+            "zone": "İlk 8 (Doğrudan Son 16)"
+          },
           "residual_vs_opp_style": null,
           "goals_ou": {
             "mp": 14,
@@ -19967,17 +19976,17 @@
       "away": "Goztepe",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-      "sharp_book": "EU Medyan (10 büro)",
+      "sharp_book": "EU Medyan (14 büro)",
       "odds": {
-        "1": 2.1,
-        "X": 3.45,
-        "2": 2.88
+        "1": 2.0,
+        "X": 3.5,
+        "2": 3.1
       },
-      "overround_pct": 11.33,
+      "overround_pct": 10.83,
       "prob_sharp": {
-        "1": 42.8,
-        "X": 26.0,
-        "2": 31.2
+        "1": 45.1,
+        "X": 25.8,
+        "2": 29.1
       },
       "opening_prob": {
         "1": 42.8,
@@ -19985,9 +19994,9 @@
         "2": 31.2
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.3,
+        "X": -0.2,
+        "2": -2.1
       },
       "public_pct": null,
       "edge": null,
@@ -19998,8 +20007,61 @@
         "flag": "Normal"
       },
       "tactical": {
-        "xg_source": "Şut-Kalite xG Vekili",
-        "home": null,
+        "xg_source": "Şut-Kalite xG Vekili + ESPN 28-Metrik (6m)",
+        "home": {
+          "rank": 4,
+          "pts": 27,
+          "form_all": "GMMGB",
+          "form_venue": "GGGMB",
+          "last5_home": {
+            "form": "GGGMB",
+            "pts": 10,
+            "gf": 10,
+            "ga": 6,
+            "n": 5
+          },
+          "last5_away": {
+            "form": "BBGMG",
+            "pts": 8,
+            "gf": 11,
+            "ga": 10,
+            "n": 5
+          },
+          "npxg_pg": 1.49,
+          "npxga_pg": 1.17,
+          "luck_goals": 4.09,
+          "concede_luck": -2.96,
+          "archetype": "Dengeli Hibrit",
+          "styles": {
+            "pres": 35.1,
+            "kontrol": 55.0,
+            "direkt": 32.0,
+            "gecis": 52.4,
+            "blok": 78.9,
+            "durantop": 50.2
+          },
+          "rest_days": 13,
+          "matches_14d": 1,
+          "stakes_label": "Avrupa Potası",
+          "stakes_score": 75,
+          "uefa_context": null,
+          "residual_vs_opp_style": null,
+          "goals_ou": {
+            "mp": 14,
+            "avg_total": 3.57,
+            "avg_gf": 2.21,
+            "avg_ga": 1.36,
+            "o15_pct": 92.9,
+            "o25_pct": 71.4,
+            "o25_h_pct": 62.5,
+            "o25_a_pct": 83.3,
+            "o35_pct": 42.9,
+            "btts_pct": 64.3,
+            "o25_venue_pct": 62.5
+          },
+          "goal_rel_vs_opp_style": null,
+          "injuries": []
+        },
         "away": {
           "rank": 10,
           "pts": 19,
@@ -20091,17 +20153,17 @@
       "away": "Fenerbahce",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-      "sharp_book": "EU Medyan (10 büro)",
+      "sharp_book": "EU Medyan (14 büro)",
       "odds": {
-        "1": 5.25,
-        "X": 4.4,
-        "2": 1.47
+        "1": 5.0,
+        "X": 4.2,
+        "2": 1.53
       },
-      "overround_pct": 9.8,
+      "overround_pct": 9.17,
       "prob_sharp": {
-        "1": 17.3,
-        "X": 20.7,
-        "2": 62.0
+        "1": 18.3,
+        "X": 21.8,
+        "2": 59.9
       },
       "opening_prob": {
         "1": 17.3,
@@ -20109,9 +20171,9 @@
         "2": 62.0
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.0,
+        "X": 1.1,
+        "2": -2.1
       },
       "public_pct": null,
       "edge": null,
@@ -20377,13 +20439,7 @@
             "significant": false,
             "label": "Anlamlı sapma yok"
           },
-          "injuries": [
-            {
-              "name": "Giorgi Kvernadze",
-              "status": "Kesin Yok",
-              "detail": "Lower leg"
-            }
-          ]
+          "injuries": []
         },
         "away": {
           "rank": 1,
@@ -20503,13 +20559,13 @@
       "sharp_book": "EU Medyan (14 büro)",
       "odds": {
         "1": 1.7,
-        "X": 3.83,
+        "X": 3.8,
         "2": 4.2
       },
-      "overround_pct": 8.74,
+      "overround_pct": 8.95,
       "prob_sharp": {
-        "1": 54.1,
-        "X": 24.0,
+        "1": 54.0,
+        "X": 24.2,
         "2": 21.9
       },
       "opening_prob": {
@@ -20518,8 +20574,8 @@
         "2": 21.9
       },
       "delta_pp": {
-        "1": 0.1,
-        "X": -0.2,
+        "1": 0.0,
+        "X": 0.0,
         "2": 0.0
       },
       "public_pct": null,
@@ -20706,15 +20762,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.24,
-        "X": 7.54,
-        "2": 8.44
+        "1": 1.28,
+        "X": 6.58,
+        "2": 7.83
       },
-      "overround_pct": 5.76,
+      "overround_pct": 6.09,
       "prob_sharp": {
-        "1": 76.3,
-        "X": 12.5,
-        "2": 11.2
+        "1": 73.6,
+        "X": 14.3,
+        "2": 12.0
       },
       "opening_prob": {
         "1": 78.0,
@@ -20722,9 +20778,9 @@
         "2": 10.1
       },
       "delta_pp": {
-        "1": -1.7,
-        "X": 0.6,
-        "2": 1.1
+        "1": -4.4,
+        "X": 2.4,
+        "2": 1.9
       },
       "public_pct": null,
       "edge": null,
@@ -20886,6 +20942,21 @@
           },
           "injuries": [
             {
+              "name": "Markus Kolke",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Justin Njinmah",
+              "status": "Kesin Yok",
+              "detail": "Muscle"
+            },
+            {
+              "name": "Olivier Deman",
+              "status": "Kesin Yok",
+              "detail": "Foot"
+            },
+            {
               "name": "Mitchell Weiser",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -20894,21 +20965,6 @@
               "name": "Niklas Stark",
               "status": "Kesin Yok",
               "detail": "Illness"
-            },
-            {
-              "name": "Felix Agu",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            },
-            {
-              "name": "Justin Njinmah",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
-            },
-            {
-              "name": "Markus Kolke",
-              "status": "Kesin Yok",
-              "detail": "Other"
             }
           ]
         }
@@ -21043,19 +21099,19 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Tiago Gabriel",
+              "name": "Omri Gandelman",
               "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Medon Berisha",
-              "status": "Kesin Yok",
-              "detail": "Other"
+              "detail": "Low back"
             },
             {
               "name": "Mohamed Kaba",
               "status": "Kesin Yok",
               "detail": "Thigh"
+            },
+            {
+              "name": "Tiago Gabriel",
+              "status": "Kesin Yok",
+              "detail": "Other"
             }
           ]
         },
@@ -21121,6 +21177,11 @@
           },
           "injuries": [
             {
+              "name": "Marcus Thuram",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
               "name": "Ebenezer Akinsanmiro",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -21166,14 +21227,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.81,
-        "X": 4.11,
+        "1": 1.82,
+        "X": 4.09,
         "2": 3.92
       },
-      "overround_pct": 5.09,
+      "overround_pct": 4.91,
       "prob_sharp": {
-        "1": 52.6,
-        "X": 23.2,
+        "1": 52.4,
+        "X": 23.3,
         "2": 24.3
       },
       "opening_prob": {
@@ -21182,8 +21243,8 @@
         "2": 24.3
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
+        "1": -0.2,
+        "X": 0.1,
         "2": 0.0
       },
       "public_pct": null,
@@ -21258,12 +21319,12 @@
           },
           "injuries": [
             {
-              "name": "Jayden Meghoma",
+              "name": "Jannik Schuster",
               "status": "Kesin Yok",
-              "detail": "Ankle"
+              "detail": "Knock"
             },
             {
-              "name": "Antoni Milambo",
+              "name": "Nathan Collins",
               "status": "Kesin Yok",
               "detail": "Knee"
             },
@@ -21273,14 +21334,14 @@
               "detail": "Foot"
             },
             {
+              "name": "Aaron Hickey",
+              "status": "Kesin Yok",
+              "detail": "Thigh"
+            },
+            {
               "name": "Rico Henry",
               "status": "Kesin Yok",
               "detail": "Groin"
-            },
-            {
-              "name": "Nathan Collins",
-              "status": "Kesin Yok",
-              "detail": "Knee"
             }
           ]
         },
@@ -21850,6 +21911,11 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
+              "name": "Rav van den Berg",
+              "status": "Kesin Yok",
+              "detail": "Muscle"
+            },
+            {
               "name": "Joel Schmied",
               "status": "Kesin Yok",
               "detail": "Muscle"
@@ -21858,11 +21924,6 @@
               "name": "A. Castro-Montes",
               "status": "Kesin Yok",
               "detail": "Calf"
-            },
-            {
-              "name": "Rav van den Berg",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
             },
             {
               "name": "Ellyes Skhiri",
@@ -21991,6 +22052,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Chrislain Matsima",
+              "status": "Kesin Yok",
+              "detail": "Muscle"
+            },
+            {
               "name": "Jeffrey Gouweleeuw",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -21999,11 +22065,6 @@
               "name": "Kristijan Jakic",
               "status": "Kesin Yok",
               "detail": "Knee"
-            },
-            {
-              "name": "Chrislain Matsima",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
             },
             {
               "name": "Noahkai Banks",
@@ -22074,12 +22135,7 @@
           },
           "injuries": [
             {
-              "name": "Raphael Obermair",
-              "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Laurin Curda",
+              "name": "Gabriel Vidovic",
               "status": "Kesin Yok",
               "detail": "Other"
             },
@@ -22089,7 +22145,12 @@
               "detail": "Other"
             },
             {
-              "name": "Gabriel Vidovic",
+              "name": "Raphael Obermair",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Laurin Curda",
               "status": "Kesin Yok",
               "detail": "Other"
             },
@@ -22215,6 +22276,11 @@
               "detail": "Red card (direct)"
             },
             {
+              "name": "Martin Terrier",
+              "status": "Kesin Yok",
+              "detail": "Hamstring"
+            },
+            {
               "name": "Arthur",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -22228,11 +22294,6 @@
               "name": "Luca Erlein",
               "status": "Kesin Yok",
               "detail": "Other"
-            },
-            {
-              "name": "Martin Terrier",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
             }
           ]
         },
@@ -22303,6 +22364,11 @@
               "detail": "Red card (direct)"
             },
             {
+              "name": "Ritsu Doan",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
+            },
+            {
               "name": "Fares Chaibi",
               "status": "Kesin Yok",
               "detail": "Thigh"
@@ -22316,11 +22382,6 @@
               "name": "Oscar Hoejlund",
               "status": "Kesin Yok",
               "detail": "Knee"
-            },
-            {
-              "name": "Ritsu Doan",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
             }
           ]
         }
@@ -22445,14 +22506,14 @@
           },
           "injuries": [
             {
-              "name": "Cole Campbell",
-              "status": "Kesin Yok",
-              "detail": "Ankle"
-            },
-            {
               "name": "Luis Seifert",
               "status": "Kesin Yok",
               "detail": "Foot"
+            },
+            {
+              "name": "Cole Campbell",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
             }
           ]
         },
@@ -22518,9 +22579,14 @@
           },
           "injuries": [
             {
-              "name": "Fabio Vieira",
+              "name": "Warmed Omari",
               "status": "Kesin Yok",
-              "detail": "Other"
+              "detail": "Ankle"
+            },
+            {
+              "name": "Immanuel Pherai",
+              "status": "Kesin Yok",
+              "detail": "Illness"
             },
             {
               "name": "Miro Muheim",
@@ -22536,11 +22602,6 @@
               "name": "Nicolai Remberg",
               "status": "Kesin Yok",
               "detail": "Knee"
-            },
-            {
-              "name": "Bilal Nadir",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
             }
           ]
         }
@@ -22786,15 +22847,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.89,
-        "X": 3.67,
-        "2": 4.02
+        "1": 1.88,
+        "X": 3.68,
+        "2": 4.05
       },
-      "overround_pct": 5.03,
+      "overround_pct": 5.06,
       "prob_sharp": {
-        "1": 50.4,
+        "1": 50.6,
         "X": 25.9,
-        "2": 23.7
+        "2": 23.5
       },
       "opening_prob": {
         "1": 50.4,
@@ -22802,9 +22863,9 @@
         "2": 23.7
       },
       "delta_pp": {
-        "1": 0.0,
+        "1": 0.2,
         "X": 0.0,
-        "2": 0.0
+        "2": -0.2
       },
       "public_pct": null,
       "edge": null,
@@ -23027,14 +23088,14 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 1.17,
-        "X": 8.07,
-        "2": 12.55
+        "X": 8.14,
+        "2": 12.73
       },
-      "overround_pct": 5.83,
+      "overround_pct": 5.61,
       "prob_sharp": {
-        "1": 80.8,
-        "X": 11.7,
-        "2": 7.5
+        "1": 80.9,
+        "X": 11.6,
+        "2": 7.4
       },
       "opening_prob": {
         "1": 81.1,
@@ -23042,9 +23103,9 @@
         "2": 7.4
       },
       "delta_pp": {
-        "1": -0.3,
-        "X": 0.2,
-        "2": 0.1
+        "1": -0.2,
+        "X": 0.1,
+        "2": 0.0
       },
       "public_pct": null,
       "edge": null,
@@ -23471,14 +23532,14 @@
       "sharp_book": "EU Medyan (14 büro)",
       "odds": {
         "1": 4.6,
-        "X": 4.0,
-        "2": 1.61
+        "X": 4.05,
+        "2": 1.6
       },
-      "overround_pct": 8.85,
+      "overround_pct": 8.93,
       "prob_sharp": {
         "1": 20.0,
-        "X": 23.0,
-        "2": 57.1
+        "X": 22.7,
+        "2": 57.4
       },
       "opening_prob": {
         "1": 20.0,
@@ -23487,8 +23548,8 @@
       },
       "delta_pp": {
         "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "X": -0.3,
+        "2": 0.3
       },
       "public_pct": null,
       "edge": null,
@@ -24332,6 +24393,11 @@
           },
           "injuries": [
             {
+              "name": "Tajon Buchanan",
+              "status": "Kesin Yok",
+              "detail": "Hamstring"
+            },
+            {
               "name": "Jean Ives Valou",
               "status": "Kesin Yok",
               "detail": "Knee"
@@ -24382,15 +24448,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.21,
-        "X": 3.93,
-        "2": 2.94
+        "1": 2.08,
+        "X": 4.02,
+        "2": 3.13
       },
-      "overround_pct": 4.71,
+      "overround_pct": 4.9,
       "prob_sharp": {
-        "1": 43.2,
-        "X": 24.3,
-        "2": 32.5
+        "1": 45.8,
+        "X": 23.7,
+        "2": 30.5
       },
       "opening_prob": {
         "1": 43.2,
@@ -24398,9 +24464,9 @@
         "2": 32.5
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.6,
+        "X": -0.6,
+        "2": -2.0
       },
       "public_pct": null,
       "edge": null,
@@ -24479,14 +24545,14 @@
               "detail": "Yellow cards"
             },
             {
-              "name": "Nicolas Seiwald",
-              "status": "Kesin Yok",
-              "detail": "Calf"
-            },
-            {
               "name": "Maxime Esteve",
               "status": "Kesin Yok",
               "detail": "Other"
+            },
+            {
+              "name": "Nicolas Seiwald",
+              "status": "Kesin Yok",
+              "detail": "Calf"
             },
             {
               "name": "Viggo Gebel",
@@ -24494,9 +24560,9 @@
               "detail": "Other"
             },
             {
-              "name": "Benno Kaltefleiter",
+              "name": "F. Assan Ouedraogo",
               "status": "Kesin Yok",
-              "detail": "Knock"
+              "detail": "Shoulder"
             }
           ]
         },
@@ -24567,24 +24633,24 @@
               "detail": "Other"
             },
             {
-              "name": "Luca Reggiani",
-              "status": "Kesin Yok",
-              "detail": "Foot"
-            },
-            {
               "name": "Daniel Svensson",
               "status": "Kesin Yok",
               "detail": "Hip"
             },
             {
-              "name": "K. Karetsas",
-              "status": "Kesin Yok",
-              "detail": "Knock"
-            },
-            {
-              "name": "Samuele Inacio",
+              "name": "Gregor Kobel",
               "status": "Kesin Yok",
               "detail": "Knee"
+            },
+            {
+              "name": "Mussa Kaba",
+              "status": "Kesin Yok",
+              "detail": "Shoulder"
+            },
+            {
+              "name": "Luca Reggiani",
+              "status": "Kesin Yok",
+              "detail": "Foot"
             }
           ]
         }
@@ -24939,9 +25005,9 @@
               "detail": "Red card (direct)"
             },
             {
-              "name": "Anass Salah-Eddine",
+              "name": "Gianluca Mancini",
               "status": "Kesin Yok",
-              "detail": "Other"
+              "detail": "Ankle"
             },
             {
               "name": "Wesley",
@@ -24949,14 +25015,14 @@
               "detail": "Other"
             },
             {
-              "name": "Robinio Vaz",
+              "name": "Anass Salah-Eddine",
               "status": "Kesin Yok",
               "detail": "Other"
             },
             {
-              "name": "Devyne Rensch",
+              "name": "Robinio Vaz",
               "status": "Kesin Yok",
-              "detail": "Thigh"
+              "detail": "Other"
             }
           ]
         },
@@ -25032,6 +25098,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Kenan Yildiz",
+              "status": "Kesin Yok",
+              "detail": "Foot"
+            },
+            {
               "name": "Juan Cabal",
               "status": "Kesin Yok",
               "detail": "Groin"
@@ -25040,11 +25111,6 @@
               "name": "Ikoma Lois Openda",
               "status": "Kesin Yok",
               "detail": "Other"
-            },
-            {
-              "name": "Manuel Locatelli",
-              "status": "Kesin Yok",
-              "detail": "Knee"
             }
           ]
         }
@@ -25900,6 +25966,11 @@
           },
           "injuries": [
             {
+              "name": "Martin Vitik",
+              "status": "Kesin Yok",
+              "detail": "Lower leg"
+            },
+            {
               "name": "Oussama El Azzouzi",
               "status": "Kesin Yok",
               "detail": "Thigh"
@@ -26041,6 +26112,11 @@
             "label": "Anlamlı sapma yok"
           },
           "injuries": [
+            {
+              "name": "Unai Lopez",
+              "status": "Kesin Yok",
+              "detail": "Yellow cards"
+            },
             {
               "name": "Unai Lopez",
               "status": "Kesin Yok",
@@ -26283,15 +26359,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
       "sharp_book": "EU Medyan (14 büro)",
       "odds": {
-        "1": 2.85,
+        "1": 2.6,
         "X": 3.6,
-        "2": 2.16
+        "2": 2.25
       },
-      "overround_pct": 9.16,
+      "overround_pct": 10.68,
       "prob_sharp": {
-        "1": 32.1,
-        "X": 25.4,
-        "2": 42.4
+        "1": 34.7,
+        "X": 25.1,
+        "2": 40.2
       },
       "opening_prob": {
         "1": 32.1,
@@ -26299,9 +26375,9 @@
         "2": 42.4
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.6,
+        "X": -0.3,
+        "2": -2.2
       },
       "public_pct": null,
       "edge": null,
@@ -26577,6 +26653,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Stefanos Tzimas",
+              "status": "Kesin Yok",
+              "detail": "Cruciate ligame"
+            },
+            {
               "name": "Lewis Dunk",
               "status": "Kesin Yok",
               "detail": "Groin"
@@ -26585,11 +26666,6 @@
               "name": "Kaoru Mitoma",
               "status": "Kesin Yok",
               "detail": "Hamstring"
-            },
-            {
-              "name": "Stefanos Tzimas",
-              "status": "Kesin Yok",
-              "detail": "Cruciate ligame"
             },
             {
               "name": "M. Junior Yalcouye",
@@ -26796,6 +26872,11 @@
             "label": "Anlamlı sapma yok"
           },
           "injuries": [
+            {
+              "name": "Ben Chilwell",
+              "status": "Kesin Yok",
+              "detail": "Illness"
+            },
             {
               "name": "Tyrick Mitchell",
               "status": "Kesin Yok",
@@ -27477,6 +27558,11 @@
           },
           "injuries": [
             {
+              "name": "Samuele Birindelli",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
+            },
+            {
               "name": "Patrick Ciurria",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -27692,6 +27778,11 @@
           },
           "injuries": [
             {
+              "name": "Ramon Hendriks",
+              "status": "Kesin Yok",
+              "detail": "Foot"
+            },
+            {
               "name": "M. Mittelstaedt",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -27825,6 +27916,16 @@
               "name": "Robin Le Normand",
               "status": "Kesin Yok",
               "detail": "Yellow cards"
+            },
+            {
+              "name": "Cristian Romero",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
+              "name": "Alejandro Baena",
+              "status": "Kesin Yok",
+              "detail": "Groin"
             },
             {
               "name": "Alexander Soerloth",
@@ -28065,15 +28166,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.45,
-        "X": 4.78,
-        "2": 6.51
+        "1": 1.46,
+        "X": 4.74,
+        "2": 6.41
       },
-      "overround_pct": 5.25,
+      "overround_pct": 5.19,
       "prob_sharp": {
-        "1": 65.5,
-        "X": 19.9,
-        "2": 14.6
+        "1": 65.1,
+        "X": 20.1,
+        "2": 14.8
       },
       "opening_prob": {
         "1": 65.5,
@@ -28081,9 +28182,9 @@
         "2": 14.6
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": -0.4,
+        "X": 0.2,
+        "2": 0.2
       },
       "public_pct": null,
       "edge": null,
@@ -28157,12 +28258,12 @@
           },
           "injuries": [
             {
-              "name": "Martin Zubimendi",
+              "name": "Bukayo Saka",
               "status": "Kesin Yok",
               "detail": "Thigh"
             },
             {
-              "name": "Bukayo Saka",
+              "name": "Martin Zubimendi",
               "status": "Kesin Yok",
               "detail": "Thigh"
             }
@@ -28397,6 +28498,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Felix Uduokhai",
+              "status": "Kesin Yok",
+              "detail": "Thigh"
+            },
+            {
               "name": "Rani Khedira",
               "status": "Kesin Yok",
               "detail": "Physical discom"
@@ -28405,11 +28511,6 @@
               "name": "Josip Juranovic",
               "status": "Kesin Yok",
               "detail": "Illness"
-            },
-            {
-              "name": "Felix Uduokhai",
-              "status": "Kesin Yok",
-              "detail": "Thigh"
             },
             {
               "name": "Stanley N'Soki",
@@ -28632,6 +28733,11 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Tommaso Baldanzi",
+              "status": "Kesin Yok",
+              "detail": "Calf"
+            },
+            {
               "name": "Joi Xheto Nuredini",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -28640,11 +28746,6 @@
               "name": "Leo Oestigard",
               "status": "Kesin Yok",
               "detail": "Illness"
-            },
-            {
-              "name": "Tommaso Baldanzi",
-              "status": "Kesin Yok",
-              "detail": "Calf"
             },
             {
               "name": "Lorenzo Colombo",
@@ -28730,14 +28831,14 @@
               "detail": "Yellow cards"
             },
             {
+              "name": "Keinan Davis",
+              "status": "Kesin Yok",
+              "detail": "Other"
+            },
+            {
               "name": "Alessandro Zanoli",
               "status": "Kesin Yok",
               "detail": "Thigh"
-            },
-            {
-              "name": "Jakub Piotrowski",
-              "status": "Kesin Yok",
-              "detail": "Other"
             }
           ]
         }
@@ -29297,11 +29398,6 @@
           },
           "injuries": [
             {
-              "name": "Satoshi Tanaka",
-              "status": "Kesin Yok",
-              "detail": "Illness"
-            },
-            {
               "name": "Eric Ebimbe",
               "status": "Kesin Yok",
               "detail": "Other"
@@ -29320,6 +29416,11 @@
               "name": "Maximilian Woeber",
               "status": "Kesin Yok",
               "detail": "Thigh"
+            },
+            {
+              "name": "Ron Schallenberg",
+              "status": "Kesin Yok",
+              "detail": "Lower leg"
             }
           ]
         },
@@ -29415,14 +29516,14 @@
       "sharp_book": "EU Medyan (12 büro)",
       "odds": {
         "1": 1.07,
-        "X": 9.9,
-        "2": 17.0
+        "X": 10.5,
+        "2": 18.5
       },
-      "overround_pct": 9.44,
+      "overround_pct": 8.39,
       "prob_sharp": {
-        "1": 85.4,
-        "X": 9.2,
-        "2": 5.4
+        "1": 86.2,
+        "X": 8.8,
+        "2": 5.0
       },
       "opening_prob": {
         "1": 85.4,
@@ -29430,9 +29531,9 @@
         "2": 5.4
       },
       "delta_pp": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 0.8,
+        "X": -0.4,
+        "2": -0.4
       },
       "public_pct": null,
       "edge": null,
@@ -29804,19 +29905,9 @@
           },
           "injuries": [
             {
-              "name": "Cyril Ngonge",
+              "name": "A. Buongiorno",
               "status": "Kesin Yok",
-              "detail": "Other"
-            },
-            {
-              "name": "Jesper Lindstroem",
-              "status": "Kesin Yok",
-              "detail": "Hamstring"
-            },
-            {
-              "name": "Antonio Vergara",
-              "status": "Kesin Yok",
-              "detail": "Muscle"
+              "detail": "Knee"
             },
             {
               "name": "Alisson Santos",
@@ -29827,6 +29918,16 @@
               "name": "Alex Meret",
               "status": "Kesin Yok",
               "detail": "Low back"
+            },
+            {
+              "name": "Stanislav Lobotka",
+              "status": "Kesin Yok",
+              "detail": "Ankle"
+            },
+            {
+              "name": "Pasquale Mazzocchi",
+              "status": "Kesin Yok",
+              "detail": "Hand"
             }
           ]
         }
@@ -29947,6 +30048,11 @@
               "name": "Aurelien Tchouameni",
               "status": "Kesin Yok",
               "detail": "Red card (direct)"
+            },
+            {
+              "name": "Federico Valverde",
+              "status": "Kesin Yok",
+              "detail": "Foot"
             },
             {
               "name": "Rodrygo",
