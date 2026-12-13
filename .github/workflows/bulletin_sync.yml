@@ -1,0 +1,40 @@
+name: Spor Toto Hızlı Bülten Senkronizasyonu (0 Kredi)
+
+on:
+  schedule:
+    # 2 saatte bir 0 Odds API kredisiyle yeni açılan Spor Toto bültenini, Hedef15 yüzdelerini,
+    # ESPN dinlenme / son-10 / sakatlık ve 80-160-320 Rehberi anında günceller!
+    - cron: "20 1,3,5,7,11,13,15,17,19,21,23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: totoradar-data-sync
+  cancel-in-progress: false
+
+jobs:
+  sync_bulletin:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Regresyon testlerini çalıştır
+        run: python scripts/test_engines.py
+      - name: 0-kredili bülten ve analiz tazeleme
+        run: python scripts/fetch_and_analyze.py --refresh-free --skip-tests
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "TotoRadar Bot"
+          git config user.email "bot@totoradar.local"
+          git add docs/data/latest.json docs/data/history_odds.json docs/data/sportoto_bulletin.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Spor Toto hızlı bülten tazeleme (0 kredi)"
+            git pull --rebase
+            git push
+          fi

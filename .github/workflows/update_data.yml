@@ -1,13 +1,27 @@
-name: TotoRadar Veri Güncelleme
+name: TotoRadar Veri Güncelleme (Odds API)
 
 on:
   schedule:
+    # Günde 1 kez (12:00 TSİ) + Cuma/Cumartesi akşamı (19:00 TSİ): ~440 kredi/ay (500 limitine sadık)
     - cron: "0 9 * * *"
-    - cron: "0 16 * * 5,6,0"
+    - cron: "0 16 * * 5,6"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Çalışma modu (free = 0 kredi hızlı bülten, full = Odds API dahil tam güncelleme)"
+        required: false
+        default: "full"
+        type: choice
+        options:
+          - full
+          - free
 
 permissions:
   contents: write
+
+concurrency:
+  group: totoradar-data-sync
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -19,14 +33,24 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Regresyon testlerini çalıştır (kredi harcamadan önce)
+        run: python scripts/test_engines.py
       - name: Verileri çek ve analiz et
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-        run: python scripts/fetch_and_analyze.py
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "free" ]; then
+            python scripts/fetch_and_analyze.py --refresh-free --skip-tests
+          else
+            python scripts/fetch_and_analyze.py --skip-tests
+          fi
       - name: Güncel veriyi kaydet
         run: |
           git config user.name "TotoRadar Bot"
           git config user.email "bot@totoradar.local"
-          git add docs/data/latest.json docs/data/history_odds.json
-          git diff --staged --quiet || git commit -m "Veri güncellemesi"
-          git push
+          git add docs/data/latest.json docs/data/history_odds.json docs/data/sportoto_bulletin.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Veri güncellemesi (v5.1)"
+            git pull --rebase
+            git push
+          fi

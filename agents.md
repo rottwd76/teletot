@@ -1,14 +1,14 @@
-# AGENTS.md — TotoRadar v5.0 Devir & Mimari Dokümanı
+# AGENTS.md — TotoRadar v5.1 Devir & Mimari Dokümanı
 
 ---
 
 ## 1. Proje Özeti ve Hedef
 
 - **Uygulama Adı:** TotoRadar
-- **Güncel Sürüm:** `v5.0` (Aralık 2026)
+- **Güncel Sürüm:** `v5.1` (Aralık 2026)
 - **Canlı URL:** `https://rottwd76.github.io/teletot/`
 - **GitHub Deposu:** `rottwd76/teletot` (Public repo, GitHub Pages `/docs` klasöründen yayın yapıyor)
-- **Hedef Cihaz:** Samsung Galaxy S25 (Android, Chrome PWA — *Another Green World* paleti)
+- **Hedef Cihaz:** Samsung Galaxy S25 (Android, Chrome PWA — *Quiet Porcelain* düşük parlaklıklı açık palet)
 - **Bütçe Kısıtı:** **0 TL** (sunucu yok, ücretli API yok; GitHub Pages + GitHub Actions + 500 kredi/ay The Odds API ücretsiz katmanı)
 
 ---

@@ -591,7 +591,7 @@ def run_refresh_free():
 
     payload = {
         "meta": {
-            "version": "5.0",
+            "version": "5.1",
             "updated_at": datetime.now(TSI).isoformat(timespec="seconds"),
             "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
             "odds_credits_remaining": prev_meta.get("odds_credits_remaining"),
@@ -609,7 +609,7 @@ def run_refresh_free():
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v5.0 (--refresh-free): {len(matches_out)} aktif maç ({len(toto_matches)} Spor Toto), 0 kredi harcandı.")
+    print(f"OK v5.1 (--refresh-free): {len(matches_out)} aktif maç ({len(toto_matches)} Spor Toto), 0 kredi harcandı.")
     return 0
 
 
@@ -825,7 +825,7 @@ def main():
 
     payload = {
         "meta": {
-            "version": "5.0",
+            "version": "5.1",
             "updated_at": datetime.now(TSI).isoformat(timespec="seconds"),
             "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
             "odds_credits_remaining": int(credits_rem) if credits_rem is not None else prev_meta.get("odds_credits_remaining"),
@@ -843,7 +843,7 @@ def main():
     }
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"OK v5.0: {len(matches_out)} aktif maç ({len(toto_matches)} Spor Toto) kaydedildi. Kalan kredi: {credits_rem}")
+    print(f"OK v5.1: {len(matches_out)} aktif maç ({len(toto_matches)} Spor Toto) kaydedildi. Kalan kredi: {credits_rem}")
     return 0
 
 
