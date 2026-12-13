@@ -93,7 +93,7 @@ TEAM_ALIASES = {
     "stade rennais": "rennes", "rennes": "rennes",
     "stade brestois": "brest", "brest": "brest",
     "stade de reims": "reims", "reims": "reims",
-    "sporting": "sportingcp", "sporting cp": "sportingcp", "sporting lisbon": "sportingcp", "s lizbon": "sportingcp",
+    "sporting": "sportingcp", "sporting cp": "sportingcp", "sporting lisbon": "sportingcp", "sporting lizbon": "sportingcp", "s lizbon": "sportingcp",
     "sporting gijon": "sportinggijon",
     "sheffield united": "sheffieldunited", "sheffield utd": "sheffieldunited",
     "sheffield wednesday": "sheffieldwednesday", "sheffield wed": "sheffieldwednesday",
@@ -103,11 +103,24 @@ TEAM_ALIASES = {
     "us cremonese": "cremonese", "cremonese": "cremonese",
     "genoa cfc": "genoa", "genoa": "genoa",
     "basaksehir": "basaksehir", "istanbul basaksehir": "basaksehir", "rams basaksehir": "basaksehir", "medipol basaksehir": "basaksehir", "buyuksehyr": "basaksehir",
-    "torku konyaspor": "konyaspor", "konyaspor": "konyaspor",
-    "gazisehir gaziantep": "gaziantep", "gaziantep": "gaziantep",
-    "caykur rizespor": "rizespor", "rizespor": "rizespor",
-    "amed sfk": "amed", "amed": "amed",
-    "erzurum bb": "erzurumspor", "erzurum": "erzurumspor", "erzurumspor": "erzurumspor",
+    "torku konyaspor": "konyaspor", "tumosan konyaspor": "konyaspor", "konyaspor": "konyaspor", "konya": "konyaspor",
+    "gazisehir gaziantep": "gaziantep", "gaziantep": "gaziantep", "gaziantep fk": "gaziantep",
+    "caykur rizespor": "rizespor", "rizespor": "rizespor", "caykur rize": "rizespor",
+    "amed sfk": "amed", "amed sk": "amed", "amedspor": "amed", "amed sportif faaliyetler": "amed", "amed s f": "amed", "amed": "amed",
+    "erzurum bb": "erzurumspor", "erzurumspor fk": "erzurumspor", "erzurum": "erzurumspor", "erzurumspor": "erzurumspor",
+    "corum": "corum", "corum fk": "corum", "arca corum fk": "corum", "arca corum": "corum", "ahl corum fk": "corum",
+    "genclerbirligi": "genclerbirligi", "natura dunyasi genclerbirligi": "genclerbirligi",
+    "eyupspor": "eyupspor", "ikas eyupspor": "eyupspor", "eyup": "eyupspor",
+    "alanyaspor": "alanyaspor", "corendon alanyaspor": "alanyaspor", "alanya": "alanyaspor",
+    "kocaelispor": "kocaelispor", "kocaeli": "kocaelispor",
+    "samsunspor": "samsunspor", "reeder samsunspor": "samsunspor", "samsun": "samsunspor",
+    "goztepe": "goztepe", "kasimpasa": "kasimpasa",
+    "galatasaray": "galatasaray", "fenerbahce": "fenerbahce", "besiktas": "besiktas", "trabzonspor": "trabzonspor", "trabzon": "trabzonspor",
+    "antalyaspor": "antalyaspor", "onvo antalyaspor": "antalyaspor",
+    "kayserispor": "kayserispor", "bellona kayserispor": "kayserispor",
+    "sivasspor": "sivasspor", "net global sivasspor": "sivasspor",
+    "hatayspor": "hatayspor", "atakas hatayspor": "hatayspor",
+    "bodrum": "bodrumspor", "bodrumspor": "bodrumspor", "sipay bodrum fk": "bodrumspor",
     "psv": "psveindhoven", "psv eindhoven": "psveindhoven",
     "club brugge": "clubbrugge", "club brugge kv": "clubbrugge",
     "cercle brugge": "cerclebrugge", "cercle brugge ksv": "cerclebrugge",
@@ -118,8 +131,11 @@ TEAM_ALIASES = {
     "rc lens": "lens", "lens": "lens",
     "vfb stuttgart": "stuttgart", "stuttgart": "stuttgart",
     "lille": "lille", "losc lille": "lille",
-    "sporting lisbon": "sportingcp", "sporting lizbon": "sportingcp",
 }
+
+TR_SPONSOR_RE = re.compile(
+    r"^(?:tumosan|ikas|rams|corendon|natura dunyasi|arca|caykur|atakas|net global|sipay|bellona|reeder|onvo|torku|medipol|gazisehir|mke|emre gokdemir insaat|solwie energy|trendyol|zecorner|ozbelsan|ahl|yukatel|vavacars|bitexen|mondihome|ems yapi|siltaş yapi|siltas yapi)\s+"
+)
 
 FORBIDDEN_PAIRS = {
     frozenset({"inter", "acmilan"}),
@@ -138,12 +154,15 @@ FORBIDDEN_PAIRS = {
 
 def _norm(name):
     s = name.lower().strip()
-    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ç","c"),("ı","i"),("İ","i"),("é","e"),("á","a"),("ñ","n"),("'"," "),("’"," "),("."," "),("&"," "),("-"," ")]:
+    for a, b in [("ş","s"),("ğ","g"),("ü","u"),("ö","o"),("ø","o"),("ç","c"),("ı","i"),("İ","i"),("é","e"),("á","a"),("ñ","n"),("'"," "),("’"," "),("."," "),("&"," "),("-"," ")]:
         s = s.replace(a, b)
     s = re.sub(r"\s+", " ", s).strip()
     if s in TEAM_ALIASES:
         return TEAM_ALIASES[s]
-    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|us|ss|cfc|rcd|a s|sportif|faaliyetler|spor|de|and)\b", "", s)
+    s = TR_SPONSOR_RE.sub("", s).strip()
+    if s in TEAM_ALIASES:
+        return TEAM_ALIASES[s]
+    s = re.sub(r"\b(fc|fk|sk|sfk|ac|as|cf|sc|sv|rb|afc|bsc|us|ss|cfc|rcd|a s|s f|sportif|faaliyetler|spor|de|and)\b", "", s)
     s = re.sub(r"\s+", " ", s).strip()
     if s in TEAM_ALIASES:
         return TEAM_ALIASES[s]
@@ -197,6 +216,8 @@ def fetch_understat_league(league_slug, season="2026"):
                 n = len(hist)
                 npxg = sum(float(h.get("npxG", 0)) for h in hist)
                 npxga = sum(float(h.get("npxGA", 0)) for h in hist)
+                xg_tot = sum(float(h.get("xG", h.get("npxG", 0))) for h in hist)
+                xga_tot = sum(float(h.get("xGA", h.get("npxGA", 0))) for h in hist)
                 scored = sum(int(h.get("scored", 0)) for h in hist)
                 missed = sum(int(h.get("missed", 0)) for h in hist)
                 xpts = sum(float(h.get("xpts", 0)) for h in hist)
@@ -208,12 +229,18 @@ def fetch_understat_league(league_slug, season="2026"):
                 ppda = sum(ppda_vals) / max(len(ppda_vals), 1)
                 deep = sum(int(h.get("deep", 0)) for h in hist) / n
                 deep_a = sum(int(h.get("deep_allowed", 0)) for h in hist) / n
+                att_diff = round(scored - xg_tot, 2)
+                def_diff = round(xga_tot - missed, 2)
                 out[title] = {
                     "matches": n,
                     "npxg_pg": round(npxg / n, 2),
                     "npxga_pg": round(npxga / n, 2),
-                    "luck_goals": round(scored - npxg, 2),
-                    "concede_luck": round(npxga - missed, 2),
+                    "xg_pg": round(xg_tot / n, 2),
+                    "xga_pg": round(xga_tot / n, 2),
+                    "gf_pg": round(scored / n, 2),
+                    "ga_pg": round(missed / n, 2),
+                    "luck_goals": att_diff,
+                    "concede_luck": def_diff,
                     "luck_pts": round(pts - xpts, 1),
                     "ppda": round(ppda, 2),
                     "deep_pg": round(deep, 1),
@@ -276,6 +303,7 @@ def build_league_profiles(sport_key, now_utc):
                 "results_vs": [],  # (opp, pts_earned, is_home, tot_goals, btts)
                 "goals_all": [], "goals_h": [], "goals_a": [], "btts_cnt": 0,
                 "home_matches": [], "away_matches": [],
+                "all_matches": [],  # {dt, opp, ha, gf, ga, pts, res}
             }
         return teams[t]
 
@@ -309,6 +337,9 @@ def build_league_profiles(sport_key, now_utc):
         a["results_vs"].append((ht, ap, False, tot_g, btts))
         h["home_matches"].append((hg, ag, hp, hr))
         a["away_matches"].append((ag, hg, ap, ar))
+        dt_str = dt.strftime("%Y-%m-%d") if dt else ""
+        h["all_matches"].append({"dt": dt_str, "opp": at, "ha": "E", "gf": hg, "ga": ag, "pts": hp, "res": hr})
+        a["all_matches"].append({"dt": dt_str, "opp": ht, "ha": "D", "gf": ag, "ga": hg, "pts": ap, "res": ar})
         if dt:
             h["dates"].append(dt); a["dates"].append(dt)
         # Shot / corner / foul stats (for style & xG proxy)
@@ -342,12 +373,27 @@ def build_league_profiles(sport_key, now_utc):
         u_key = match_team_key(t, ustat.keys()) if ustat else None
         u = ustat[u_key] if u_key else None
 
-        # xG & luck (Understat real or shot-quality proxy)
+        # xG & luck (Understat real or shot-quality proxy — elma-elma kıyas)
         if u:
             npxg_pg, npxga_pg = u["npxg_pg"], u["npxga_pg"]
             luck_goals = u["luck_goals"]
             concede_luck = u["concede_luck"]
             xg_src = u["source"]
+            u_n = max(u["matches"], 1)
+            xg_compare = {
+                "n": u_n,
+                "source": xg_src,
+                "xg_pg": u["xg_pg"],
+                "npxg_pg": npxg_pg,
+                "gf_pg": u["gf_pg"],
+                "att_diff_total": luck_goals,
+                "att_diff_pg": round(luck_goals / u_n, 2),
+                "xga_pg": u["xga_pg"],
+                "npxga_pg": npxga_pg,
+                "ga_pg": u["ga_pg"],
+                "def_diff_total": concede_luck,
+                "def_diff_pg": round(concede_luck / u_n, 2),
+            }
         else:
             # Understat-kalibreli şut-kalite xG vekili (~0.045 isabetsiz + ~0.19 isabetli şut)
             xg_tot = (st["shots"] - st["sot"]) * 0.045 + st["sot"] * 0.19
@@ -356,7 +402,21 @@ def build_league_profiles(sport_key, now_utc):
             npxga_pg = round(xga_tot / mp, 2)
             luck_goals = round(st["gf"] - xg_tot, 2)
             concede_luck = round(xga_tot - st["ga"], 2)
-            xg_src = "Şut-Kalite xG Vekili"
+            xg_src = f"Şut-Kalite xG ({mp}m)"
+            xg_compare = {
+                "n": mp,
+                "source": xg_src,
+                "xg_pg": npxg_pg,
+                "npxg_pg": npxg_pg,
+                "gf_pg": round(st["gf"] / mp, 2),
+                "att_diff_total": luck_goals,
+                "att_diff_pg": round(luck_goals / mp, 2),
+                "xga_pg": npxga_pg,
+                "npxga_pg": npxga_pg,
+                "ga_pg": round(st["ga"] / mp, 2),
+                "def_diff_total": concede_luck,
+                "def_diff_pg": round(concede_luck / mp, 2),
+            }
 
         # 6 Concrete Style Metrics (0-100 scale)
         shot_share = st["shots"] / max(st["shots"] + st["shots_a"], 1)
@@ -402,6 +462,23 @@ def build_league_profiles(sport_key, now_utc):
         else:
             stakes = ("Orta Sıra", 52)
 
+        m10 = st["all_matches"][-10:]
+        n10 = len(m10)
+        last10 = {
+            "form": "".join(x["res"] for x in m10),
+            "n": n10,
+            "w": sum(1 for x in m10 if x["res"] == "G"),
+            "d": sum(1 for x in m10 if x["res"] == "B"),
+            "l": sum(1 for x in m10 if x["res"] == "M"),
+            "pts": sum(x["pts"] for x in m10),
+            "ppg": round(sum(x["pts"] for x in m10) / max(n10, 1), 2),
+            "gf": sum(x["gf"] for x in m10),
+            "ga": sum(x["ga"] for x in m10),
+            "clean_sheets": sum(1 for x in m10 if x["ga"] == 0),
+            "btts": sum(1 for x in m10 if x["gf"] > 0 and x["ga"] > 0),
+            "matches": [{"dt": x["dt"], "opp": x["opp"], "ha": x["ha"], "gf": x["gf"], "ga": x["ga"], "res": x["res"]} for x in m10],
+        }
+
         h5 = st["home_matches"][-5:]
         a5 = st["away_matches"][-5:]
         last5_home = {
@@ -423,15 +500,17 @@ def build_league_profiles(sport_key, now_utc):
             "rank": rk,
             "pts": st["pts"],
             "ppg": round(st["pts"] / mp, 2),
-            "form_all": "".join(st["form_all"][-5:]),
+            "form_all": last10["form"],
             "form_h": "".join(st["form_h"][-5:]),
             "form_a": "".join(st["form_a"][-5:]),
+            "last10": last10,
             "last5_home": last5_home,
             "last5_away": last5_away,
             "npxg_pg": npxg_pg,
             "npxga_pg": npxga_pg,
             "luck_goals": luck_goals,
             "concede_luck": concede_luck,
+            "xg_compare": xg_compare,
             "xg_source": xg_src,
             "archetype": archetype,
             "styles": {

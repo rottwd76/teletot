@@ -30,15 +30,25 @@ TR_MONTHS = {
 
 TR_ALIASES = {
     "fenerbahce": "fenerbahce", "galatasaray": "galatasaray", "besiktas": "besiktas",
-    "trabzon": "trabzonspor", "trabzonspor": "trabzonspor", "basaksehir": "basaksehir",
-    "kasimpasa": "kasimpasa", "caykur rize": "rizespor", "rizespor": "rizespor",
-    "goztepe": "goztepe", "alanya": "alanyaspor", "konya": "konyaspor",
-    "samsun": "samsunspor", "genclerbirligi": "genclerbirligi", "gaziantep": "gaziantep",
-    "amed": "amed", "corum": "corum", "kocaeli": "kocaelispor", "eyup": "eyupspor",
-    "erzurum": "erzurumspor", "manc city": "manchestercity", "manc utd": "manchesterunited",
+    "trabzon": "trabzonspor", "trabzonspor": "trabzonspor",
+    "basaksehir": "basaksehir", "rams basaksehir": "basaksehir", "istanbul basaksehir": "basaksehir",
+    "kasimpasa": "kasimpasa",
+    "caykur rize": "rizespor", "caykur rizespor": "rizespor", "rizespor": "rizespor",
+    "goztepe": "goztepe",
+    "alanya": "alanyaspor", "alanyaspor": "alanyaspor", "corendon alanyaspor": "alanyaspor",
+    "konya": "konyaspor", "konyaspor": "konyaspor", "tumosan konyaspor": "konyaspor",
+    "samsun": "samsunspor", "samsunspor": "samsunspor", "reeder samsunspor": "samsunspor",
+    "genclerbirligi": "genclerbirligi", "natura dunyasi genclerbirligi": "genclerbirligi",
+    "gaziantep": "gaziantep", "gaziantep fk": "gaziantep",
+    "amed": "amed", "amedspor": "amed", "amed sfk": "amed", "amed sk": "amed", "amed s f": "amed", "amed sportif faaliyetler": "amed",
+    "corum": "corum", "corum fk": "corum", "arca corum fk": "corum", "arca corum": "corum",
+    "kocaeli": "kocaelispor", "kocaelispor": "kocaelispor",
+    "eyup": "eyupspor", "eyupspor": "eyupspor", "ikas eyupspor": "eyupspor",
+    "erzurum": "erzurumspor", "erzurumspor": "erzurumspor", "erzurumspor fk": "erzurumspor", "erzurum bb": "erzurumspor",
+    "manc city": "manchestercity", "manc utd": "manchesterunited",
     "r madrid": "realmadrid", "a madrid": "atleticomadrid", "b dortmund": "borussiadortmund",
     "b leverkusen": "bayerleverkusen", "r sociedad": "realsociedad", "psg": "parissaintgermain",
-    "as roma": "roma", "s lizbon": "sporting", "ca sofya": "cskasofia",
+    "as roma": "roma", "roma": "roma", "s lizbon": "sporting", "ca sofya": "cskasofia",
     "bayern munih": "bayernmunich", "bayern munich": "bayernmunich",
     "psv": "psveindhoven", "psv eindhoven": "psveindhoven",
     "sporting lizbon": "sporting", "sporting lisbon": "sporting", "sporting cp": "sporting",
@@ -52,10 +62,16 @@ TR_ALIASES = {
     "newcastle united": "newcastleunited", "manchester united": "manchesterunited",
     "manchester city": "manchestercity", "aston villa": "astonvilla",
     "eintracht frankfurt": "eintrachtfrankfurt", "borussia dortmund": "borussiadortmund",
-    "bayer leverkusen": "bayerleverkusen", "rb leipzig": "rbleipzig",
+    "bayer leverkusen": "bayerleverkusen", "rb leipzig": "rbleipzig", "leipzig": "rbleipzig",
     "real sociedad": "realsociedad", "real madrid": "realmadrid",
     "atletico madrid": "atleticomadrid", "inter": "inter", "inter milan": "inter", "ac milan": "acmilan", "milan": "acmilan",
+    "como 1907": "como", "como": "como",
+    "tottenham hotspur": "tottenham", "tottenham": "tottenham",
 }
+
+TR_SPONSOR_CLEAN_RE = re.compile(
+    r"^(?:tumosan|ikas|rams|corendon|natura dunyasi|arca|caykur|atakas|net global|sipay|bellona|reeder|onvo|torku|medipol|gazisehir|mke|emre gokdemir insaat|solwie energy|trendyol|zecorner|ozbelsan|ahl|yukatel|vavacars|bitexen|mondihome)\s+"
+)
 
 def _norm_tr(s):
     s = s.lower().strip()
@@ -69,7 +85,10 @@ def _clean_team(name):
     s = re.sub(r"\s+", " ", s).strip()
     if s in TR_ALIASES:
         return TR_ALIASES[s]
-    s = re.sub(r"\b(fc|fk|sk|ac|as|cf|sc|sv|rb|afc|bsc|a s|s f|sportif|faaliyetler|spor|olympique|and|de)\b", "", s)
+    s = TR_SPONSOR_CLEAN_RE.sub("", s).strip()
+    if s in TR_ALIASES:
+        return TR_ALIASES[s]
+    s = re.sub(r"\b(fc|fk|sk|sfk|ac|as|cf|sc|sv|rb|afc|bsc|a s|s f|sportif|faaliyetler|spor|olympique|and|de)\b", "", s)
     s = re.sub(r"\s+", " ", s).strip()
     if s in TR_ALIASES:
         return TR_ALIASES[s]
@@ -154,8 +173,21 @@ def parse_masteranaliz_html(html, now_utc=None):
         ("bundesliga", "Bundesliga"), ("ligue 1", "Ligue 1"), ("super lig", "Süper Lig"),
         ("süper lig", "Süper Lig"), ("eredivisie", "Eredivisie"), ("primeira", "Primeira Liga"),
         ("coppa italia", "Coppa Italia"), ("dfb", "DFB-Pokal"), ("3. tur", "DFB-Pokal"),
-        ("tur 1/8", "Coppa Italia"), ("şampiyonlar", "UCL"), ("avrupa ligi", "UEL"),
+        ("tur 1/8", "Coppa Italia"), ("sampiyonlar", "UCL"), ("avrupa ligi", "UEL"),
+        ("konferans", "UECL"), ("fa cup", "FA Cup"), ("carabao", "Carabao Cup"),
+        ("efl cup", "Carabao Cup"), ("copa del rey", "Copa del Rey"),
+        ("coupe de france", "Coupe de France"), ("turkiye kupasi", "Türkiye Kupası"),
+        ("championship", "Championship"),
     ]
+    week_title = None
+    for ln in lines[:40]:
+        mw = re.search(r"(\d{1,2})\.\s*(?:Hafta|Oyun\s+Program[ıi])", ln, re.I)
+        if mw:
+            week_title = f"{mw.group(1)}. Hafta"
+            md_span = re.search(r"(\d{1,2}\s*[–-]\s*\d{1,2}\s+[A-Za-zçğıöşüÇĞİÖŞÜ]+(?:\s+\d{4})?)", ln)
+            if md_span:
+                week_title = f"{week_title} · {md_span.group(1).strip()}"
+            break
     current_league = None
     matches = []
     seen = set()
@@ -204,6 +236,7 @@ def parse_masteranaliz_html(html, now_utc=None):
                         "no": no, "home": teams[0], "away": teams[1],
                         "commence_time": commence_iso,
                         "league_hint": current_league,
+                        "week_title": week_title,
                         "1": None, "X": None, "2": None
                     })
                     i = j
@@ -236,6 +269,7 @@ def fetch_hedef15_pcts():
     txt = html_lib.unescape(txt)
     lines = [ln.strip() for ln in txt.splitlines() if ln.strip()]
 
+    tsi = timezone(timedelta(hours=3))
     results = []
     i = 0
     while i < len(lines):
@@ -243,6 +277,13 @@ def fetch_hedef15_pcts():
         if m_no:
             no = int(m_no.group(1))
             if 1 <= no <= 15:
+                commence_iso = None
+                m_dt = re.search(r"(\d{2}\.\d{2}\.\d{4})\s+(\d{2}:\d{2})", lines[i])
+                if m_dt:
+                    try:
+                        commence_iso = datetime.strptime(f"{m_dt.group(1)} {m_dt.group(2)}", "%d.%m.%Y %H:%M").replace(tzinfo=tsi).isoformat()
+                    except Exception:
+                        pass
                 block = lines[i + 1 : i + 30]
                 b_idx = next((idx for idx, v in enumerate(block) if v.lower().startswith("beraber")), None)
                 if b_idx is not None:
@@ -267,7 +308,11 @@ def fetch_hedef15_pcts():
                             tot = p1 + px + p2
                             if tot > 0:
                                 p1, px, p2 = round(p1/tot*100, 1), round(px/tot*100, 1), round(p2/tot*100, 1)
-                            results.append({"no": no, "home": h_name, "away": a_name, "1": p1, "X": px, "2": p2})
+                            results.append({
+                                "no": no, "home": h_name, "away": a_name,
+                                "commence_time": commence_iso,
+                                "1": p1, "X": px, "2": p2
+                            })
         i += 1
     dedup = {}
     for item in results:
@@ -339,7 +384,16 @@ def fetch_sportoto_bulletin(cache_path=None):
         elif err2:
             errs.append(f"masteranaliz: {err2}")
 
-    # 3. Yerel yedek (YALNIZCA ilk maçı henüz başlamamışsa geçerlidir; ilk maç başladıysa boşalt!)
+    # 3. Canlı 3. kaynak: Hedef15 (ilk maçı gelecekte olan açık bültense)
+    h15_prefetched = None
+    if not bulletin:
+        h15_prefetched = fetch_hedef15_pcts()
+        if _is_playable_bulletin(h15_prefetched, now_utc):
+            bulletin = sorted(h15_prefetched, key=lambda x: x["no"])
+            source_used = f"sportotohedef15.com ({len(bulletin)} maç · açık bülten)"
+            should_save_cache = True
+
+    # 4. Yerel yedek (YALNIZCA ilk maçı henüz başlamamışsa geçerlidir; ilk maç başladıysa boşalt!)
     if not bulletin and cache_path and os.path.exists(cache_path):
         try:
             cached = json.load(open(cache_path, encoding="utf-8"))
@@ -357,18 +411,25 @@ def fetch_sportoto_bulletin(cache_path=None):
         except Exception:
             pass
 
-    # Hedef15 halk yüzdelerini YALNIZCA açık bültenle örtüşüyorsa (>=5 maç) eşleştir; kapalı bülteni asla geri getirme!
+    # Hedef15 halk yüzdelerini YALNIZCA açık bültenle örtüşüyorsa (>=5 maç ve tarihler uyumluysa) eşleştir; kapalı bülteni asla geri getirme!
     if bulletin:
-        h15 = fetch_hedef15_pcts()
+        h15 = h15_prefetched if h15_prefetched is not None else fetch_hedef15_pcts()
         if h15:
             matched_pct = 0
             for om in bulletin:
-                m = match_sportoto_entry(om["home"], om["away"], h15)
+                ct_om = None
+                if om.get("commence_time"):
+                    try:
+                        ct_om = datetime.fromisoformat(om["commence_time"]).astimezone(timezone.utc)
+                    except Exception:
+                        pass
+                m = match_sportoto_entry(om["home"], om["away"], h15, commence_utc=ct_om)
                 if m and all(m.get(k) is not None for k in ("1", "X", "2")):
                     om["1"], om["X"], om["2"] = m["1"], m["X"], m["2"]
                     matched_pct += 1
             if matched_pct >= 5:
-                source_used += f" + Hedef15 ({matched_pct} maç yüzdesi)"
+                if "Hedef15" not in (source_used or ""):
+                    source_used += f" + Hedef15 ({matched_pct} maç yüzdesi)"
             else:
                 for om in bulletin:
                     om["1"] = om["X"] = om["2"] = None
