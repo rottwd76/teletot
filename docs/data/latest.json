@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-13T23:28:21+03:00",
+    "updated_at": "2026-12-14T01:30:15+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 247,
     "odds_credits_used": 253,
-    "week_label": "85 Aktif Maç",
+    "week_label": "84 Aktif Maç",
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-18T20:00:00+03:00",
-    "engine_status": "ESPN: 469 logo / 1327 maç · Spor Toto profil: 15/15 · Sakatlık: 181 takım",
+    "engine_status": "ESPN: 469 logo / 1334 maç · Spor Toto profil: 15/15 · Sakatlık: 181 takım",
     "rps_signals": {
       "n_matches": 3508,
       "signals": [
@@ -723,7 +723,7 @@
       },
       "62a071dd8ec7c330800083b0cec9f74c": {
         "ai_probs": {
-          "1": 56.8,
+          "1": 56.7,
           "X": 22.3,
           "2": 21.0
         },
@@ -734,8 +734,8 @@
         },
         "bands": {
           "1": [
-            49.0,
-            64.6
+            48.9,
+            64.5
           ],
           "X": [
             17.0,
@@ -751,7 +751,7 @@
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Arsenal savunma şansı (+4.9)",
-          "Piyasa-model ayrışması (-8.3p)"
+          "Piyasa-model ayrışması (-8.4p)"
         ],
         "draw_affinity": 40.0,
         "draw_reasons": [
@@ -771,9 +771,9 @@
       },
       "63ec986b44f57f7b3ac8236fcb1f5436": {
         "ai_probs": {
-          "1": 33.9,
+          "1": 33.8,
           "X": 26.5,
-          "2": 39.6
+          "2": 39.8
         },
         "sigma_pp": {
           "1": 8.9,
@@ -782,16 +782,16 @@
         },
         "bands": {
           "1": [
-            25.0,
-            42.8
+            24.9,
+            42.7
           ],
           "X": [
             18.9,
             34.1
           ],
           "2": [
-            30.6,
-            48.6
+            30.8,
+            48.8
           ]
         },
         "avg_sigma": 8.5,
@@ -1512,7 +1512,7 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 56.8,
+            "1": 56.7,
             "X": 22.3,
             "2": 21.0
           },
@@ -1523,8 +1523,8 @@
           },
           "bands": {
             "1": [
-              49.0,
-              64.6
+              48.9,
+              64.5
             ],
             "X": [
               17.0,
@@ -1539,9 +1539,9 @@
           "uncertainty_score": 55,
           "draw_affinity": 40.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %56.8 (±7.8 sapma · bant %49–%65, piyasa %65.1) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Arsenal 1.57 xG / 1.14 xGA, Manchester United 1.98 xG / 1.66 xGA üretiyor. Son 10 maç: Arsenal 4G-5B-1M (1.70p), Manchester United 2G-3B-5M (0.90p).",
-            "variant": "Manchester United oyun gücüne göre -9.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Arsenal verdiği xGA'ya göre +4.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Arsenal savunma şansı (+4.9), Piyasa-model ayrışması (-8.3p).",
-            "budget_role": "Tek omurga (%56.8 ±7.8)",
+            "summary": "Model Arsenal ihtimalini %56.7 (±7.8 sapma · bant %49–%64, piyasa %65.1) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Arsenal 1.57 xG / 1.14 xGA, Manchester United 1.98 xG / 1.66 xGA üretiyor. Son 10 maç: Arsenal 4G-5B-1M (1.70p), Manchester United 2G-3B-5M (0.90p).",
+            "variant": "Manchester United oyun gücüne göre -9.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Arsenal verdiği xGA'ya göre +4.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Arsenal savunma şansı (+4.9), Piyasa-model ayrışması (-8.4p).",
+            "budget_role": "Tek omurga (%56.7 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Bukayo Saka (Kesin Yok)",
             "injuries_away": "Leny Yoro (Kesin Yok), Lisandro Martinez (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok)",
@@ -1563,9 +1563,9 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 33.9,
+            "1": 33.8,
             "X": 26.5,
-            "2": 39.6
+            "2": 39.8
           },
           "sigma_pp": {
             "1": 8.9,
@@ -1574,30 +1574,30 @@
           },
           "bands": {
             "1": [
-              25.0,
-              42.8
+              24.9,
+              42.7
             ],
             "X": [
               18.9,
               34.1
             ],
             "2": [
-              30.6,
-              48.6
+              30.8,
+              48.8
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 76,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.1 ±7.7 · bant %58–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 8G-0B-2M (2.40p), Como 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.7 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
             "variant": "AC Milan ürettiğinden +9.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Como oyun gücüne göre -4.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: AC Milan hücum xG sapması (+9.4), AC Milan savunma şansı (+3.8), Como savunma şansı (+4.0).",
             "budget_role": "15/15 katkısı 1.67×",
             "gain_15x": 1.67,
             "injuries_home": "Samuel Chukwueze (Kesin Yok), Alexis Saelemaekers (Kesin Yok), Matteo Gabbia (Kesin Yok), Santiago Gimenez (Cezalı), Adrien Rabiot (Şüpheli)",
             "injuries_away": "Jesus Rodriguez (Kesin Yok), Edoardo Goldaniga (Cezalı), Luis Milla (Şüpheli)",
             "metrics": {
-              "last10": "8G-0B-2M · 7G-1B-2M",
+              "last10": "7G-1B-2M · 7G-1B-2M",
               "xg_luck": "Hüc +9.4/-4.5 · Sav +3.8/+4.0",
               "styles": "Direkt / Direkt",
               "inj_rest": "Eksik 4/2 · Dinl 5.9g / 6.9g"
@@ -1674,7 +1674,7 @@
       "p14_range": [
         0.12,
         0.19,
-        0.31
+        0.32
       ],
       "p13_range": [
         0.9,
@@ -2304,7 +2304,7 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 56.8,
+            "1": 56.7,
             "X": 22.3,
             "2": 21.0
           },
@@ -2315,8 +2315,8 @@
           },
           "bands": {
             "1": [
-              49.0,
-              64.6
+              48.9,
+              64.5
             ],
             "X": [
               17.0,
@@ -2331,9 +2331,9 @@
           "uncertainty_score": 55,
           "draw_affinity": 40.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %56.8 (±7.8 sapma · bant %49–%65, piyasa %65.1) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Arsenal 1.57 xG / 1.14 xGA, Manchester United 1.98 xG / 1.66 xGA üretiyor. Son 10 maç: Arsenal 4G-5B-1M (1.70p), Manchester United 2G-3B-5M (0.90p).",
-            "variant": "Manchester United oyun gücüne göre -9.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Arsenal verdiği xGA'ya göre +4.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Arsenal savunma şansı (+4.9), Piyasa-model ayrışması (-8.3p).",
-            "budget_role": "Tek omurga (%56.8 ±7.8)",
+            "summary": "Model Arsenal ihtimalini %56.7 (±7.8 sapma · bant %49–%64, piyasa %65.1) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Arsenal 1.57 xG / 1.14 xGA, Manchester United 1.98 xG / 1.66 xGA üretiyor. Son 10 maç: Arsenal 4G-5B-1M (1.70p), Manchester United 2G-3B-5M (0.90p).",
+            "variant": "Manchester United oyun gücüne göre -9.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Arsenal verdiği xGA'ya göre +4.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Arsenal savunma şansı (+4.9), Piyasa-model ayrışması (-8.4p).",
+            "budget_role": "Tek omurga (%56.7 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Bukayo Saka (Kesin Yok)",
             "injuries_away": "Leny Yoro (Kesin Yok), Lisandro Martinez (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok)",
@@ -2355,9 +2355,9 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 33.9,
+            "1": 33.8,
             "X": 26.5,
-            "2": 39.6
+            "2": 39.8
           },
           "sigma_pp": {
             "1": 8.9,
@@ -2366,30 +2366,30 @@
           },
           "bands": {
             "1": [
-              25.0,
-              42.8
+              24.9,
+              42.7
             ],
             "X": [
               18.9,
               34.1
             ],
             "2": [
-              30.6,
-              48.6
+              30.8,
+              48.8
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 76,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.1 ±7.7 · bant %58–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 8G-0B-2M (2.40p), Como 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.7 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
             "variant": "AC Milan ürettiğinden +9.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Como oyun gücüne göre -4.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: AC Milan hücum xG sapması (+9.4), AC Milan savunma şansı (+3.8), Como savunma şansı (+4.0).",
             "budget_role": "15/15 katkısı 1.67×",
             "gain_15x": 1.67,
             "injuries_home": "Samuel Chukwueze (Kesin Yok), Alexis Saelemaekers (Kesin Yok), Matteo Gabbia (Kesin Yok), Santiago Gimenez (Cezalı), Adrien Rabiot (Şüpheli)",
             "injuries_away": "Jesus Rodriguez (Kesin Yok), Edoardo Goldaniga (Cezalı), Luis Milla (Şüpheli)",
             "metrics": {
-              "last10": "8G-0B-2M · 7G-1B-2M",
+              "last10": "7G-1B-2M · 7G-1B-2M",
               "xg_luck": "Hüc +9.4/-4.5 · Sav +3.8/+4.0",
               "styles": "Direkt / Direkt",
               "inj_rest": "Eksik 4/2 · Dinl 5.9g / 6.9g"
@@ -2455,7 +2455,7 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0227,
+      "p15_pct": 0.0228,
       "p14_plus_pct": 0.298,
       "p13_plus_pct": 1.81,
       "p15_range": [
@@ -2466,12 +2466,12 @@
       "p14_range": [
         0.18,
         0.29,
-        0.44
+        0.45
       ],
       "p13_range": [
         1.2,
         1.8,
-        2.5
+        2.6
       ],
       "expected_hits": {
         "mean": 8.8,
@@ -3097,7 +3097,7 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 56.8,
+            "1": 56.7,
             "X": 22.3,
             "2": 21.0
           },
@@ -3108,8 +3108,8 @@
           },
           "bands": {
             "1": [
-              49.0,
-              64.6
+              48.9,
+              64.5
             ],
             "X": [
               17.0,
@@ -3124,9 +3124,9 @@
           "uncertainty_score": 55,
           "draw_affinity": 40.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %56.8 (±7.8 sapma · bant %49–%65, piyasa %65.1) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Arsenal 1.57 xG / 1.14 xGA, Manchester United 1.98 xG / 1.66 xGA üretiyor. Son 10 maç: Arsenal 4G-5B-1M (1.70p), Manchester United 2G-3B-5M (0.90p).",
-            "variant": "Manchester United oyun gücüne göre -9.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Arsenal verdiği xGA'ya göre +4.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Arsenal savunma şansı (+4.9), Piyasa-model ayrışması (-8.3p).",
-            "budget_role": "Tek omurga (%56.8 ±7.8)",
+            "summary": "Model Arsenal ihtimalini %56.7 (±7.8 sapma · bant %49–%64, piyasa %65.1) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Arsenal 1.57 xG / 1.14 xGA, Manchester United 1.98 xG / 1.66 xGA üretiyor. Son 10 maç: Arsenal 4G-5B-1M (1.70p), Manchester United 2G-3B-5M (0.90p).",
+            "variant": "Manchester United oyun gücüne göre -9.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Arsenal verdiği xGA'ya göre +4.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Arsenal savunma şansı (+4.9), Piyasa-model ayrışması (-8.4p).",
+            "budget_role": "Tek omurga (%56.7 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Bukayo Saka (Kesin Yok)",
             "injuries_away": "Leny Yoro (Kesin Yok), Lisandro Martinez (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok)",
@@ -3148,9 +3148,9 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 33.9,
+            "1": 33.8,
             "X": 26.5,
-            "2": 39.6
+            "2": 39.8
           },
           "sigma_pp": {
             "1": 8.9,
@@ -3159,30 +3159,30 @@
           },
           "bands": {
             "1": [
-              25.0,
-              42.8
+              24.9,
+              42.7
             ],
             "X": [
               18.9,
               34.1
             ],
             "2": [
-              30.6,
-              48.6
+              30.8,
+              48.8
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 76,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.1 ±7.7 · bant %58–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 8G-0B-2M (2.40p), Como 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.7 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
             "variant": "AC Milan ürettiğinden +9.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Como oyun gücüne göre -4.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: AC Milan hücum xG sapması (+9.4), AC Milan savunma şansı (+3.8), Como savunma şansı (+4.0).",
             "budget_role": "15/15 katkısı 1.67×",
             "gain_15x": 1.67,
             "injuries_home": "Samuel Chukwueze (Kesin Yok), Alexis Saelemaekers (Kesin Yok), Matteo Gabbia (Kesin Yok), Santiago Gimenez (Cezalı), Adrien Rabiot (Şüpheli)",
             "injuries_away": "Jesus Rodriguez (Kesin Yok), Edoardo Goldaniga (Cezalı), Luis Milla (Şüpheli)",
             "metrics": {
-              "last10": "8G-0B-2M · 7G-1B-2M",
+              "last10": "7G-1B-2M · 7G-1B-2M",
               "xg_luck": "Hüc +9.4/-4.5 · Sav +3.8/+4.0",
               "styles": "Direkt / Direkt",
               "inj_rest": "Eksik 4/2 · Dinl 5.9g / 6.9g"
@@ -7538,30 +7538,21 @@
         "home": {
           "rank": 3,
           "pts": 25,
-          "form_all": "GMMMGGGGGG",
+          "form_all": "MMMGGGGGGG",
           "form_venue": "GGMGG",
           "last10": {
-            "form": "GMMMGGGGGG",
+            "form": "MMMGGGGGGG",
             "n": 10,
             "w": 7,
             "d": 0,
             "l": 3,
             "pts": 21,
             "ppg": 2.1,
-            "gf": 21,
+            "gf": 22,
             "ga": 11,
             "clean_sheets": 4,
             "btts": 4,
             "matches": [
-              {
-                "dt": "22.10",
-                "opp": "OFI Crete",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G",
-                "comp": "UEL"
-              },
               {
                 "dt": "25.10",
                 "opp": "TSG Hoffenheim",
@@ -7642,6 +7633,15 @@
                 "ga": 0,
                 "res": "G",
                 "comp": "UEL"
+              },
+              {
+                "dt": "13.12",
+                "opp": "Werder Bremen",
+                "ha": "D",
+                "gf": 3,
+                "ga": 0,
+                "res": "G",
+                "comp": "Bund"
               }
             ]
           },
@@ -7653,9 +7653,9 @@
             "n": 5
           },
           "last5_away": {
-            "form": "GMGGG",
+            "form": "MGGGG",
             "pts": 12,
-            "gf": 8,
+            "gf": 9,
             "ga": 5,
             "n": 5
           },
@@ -9272,30 +9272,21 @@
         "away": {
           "rank": 19,
           "pts": 11,
-          "form_all": "MMGBMBMMGB",
+          "form_all": "MGBMBMMGBM",
           "form_venue": "BBMMM",
           "last10": {
-            "form": "MMGBMBMMGB",
+            "form": "MGBMBMMGBM",
             "n": 10,
             "w": 2,
             "d": 3,
             "l": 5,
             "pts": 9,
             "ppg": 0.9,
-            "gf": 14,
-            "ga": 25,
+            "gf": 15,
+            "ga": 24,
             "clean_sheets": 0,
-            "btts": 6,
+            "btts": 7,
             "matches": [
-              {
-                "dt": "25.10",
-                "opp": "AFC Bournemouth",
-                "ha": "E",
-                "gf": 0,
-                "ga": 3,
-                "res": "M",
-                "comp": "EPL"
-              },
               {
                 "dt": "31.10",
                 "opp": "Chelsea",
@@ -9376,6 +9367,15 @@
                 "ga": 1,
                 "res": "B",
                 "comp": "UCL"
+              },
+              {
+                "dt": "13.12",
+                "opp": "Crystal Palace",
+                "ha": "D",
+                "gf": 1,
+                "ga": 2,
+                "res": "M",
+                "comp": "EPL"
               }
             ]
           },
@@ -9387,10 +9387,10 @@
             "n": 5
           },
           "last5_away": {
-            "form": "MMMBM",
+            "form": "MMBMM",
             "pts": 1,
             "gf": 4,
-            "ga": 14,
+            "ga": 12,
             "n": 5
           },
           "npxg_pg": 1.98,
@@ -9429,7 +9429,7 @@
             "prev_date": "13.12 22:00",
             "prev_opp": "Crystal Palace",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Küme Düşme Hattı",
@@ -9497,7 +9497,7 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 56.8,
+          "1": 56.7,
           "X": 22.3,
           "2": 21.0
         },
@@ -9508,8 +9508,8 @@
         },
         "bands": {
           "1": [
-            49.0,
-            64.6
+            48.9,
+            64.5
           ],
           "X": [
             17.0,
@@ -9525,7 +9525,7 @@
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Arsenal savunma şansı (+4.9)",
-          "Piyasa-model ayrışması (-8.3p)"
+          "Piyasa-model ayrışması (-8.4p)"
         ],
         "draw_affinity": 40.0,
         "draw_reasons": [
@@ -9585,30 +9585,21 @@
         "home": {
           "rank": 4,
           "pts": 33,
-          "form_all": "GMGMGGGGGG",
+          "form_all": "MGMGGGGGGB",
           "form_venue": "GMGGG",
           "last10": {
-            "form": "GMGMGGGGGG",
+            "form": "MGMGGGGGGB",
             "n": 10,
-            "w": 8,
-            "d": 0,
+            "w": 7,
+            "d": 1,
             "l": 2,
-            "pts": 24,
-            "ppg": 2.4,
-            "gf": 23,
-            "ga": 11,
-            "clean_sheets": 4,
-            "btts": 5,
+            "pts": 22,
+            "ppg": 2.2,
+            "gf": 22,
+            "ga": 12,
+            "clean_sheets": 3,
+            "btts": 6,
             "matches": [
-              {
-                "dt": "25.10",
-                "opp": "Udinese",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G",
-                "comp": "SerieA"
-              },
               {
                 "dt": "28.10",
                 "opp": "Bologna",
@@ -9689,6 +9680,15 @@
                 "ga": 0,
                 "res": "G",
                 "comp": "UEL"
+              },
+              {
+                "dt": "13.12",
+                "opp": "Napoli",
+                "ha": "D",
+                "gf": 1,
+                "ga": 1,
+                "res": "B",
+                "comp": "SerieA"
               }
             ]
           },
@@ -9700,10 +9700,10 @@
             "n": 5
           },
           "last5_away": {
-            "form": "MGGGG",
-            "pts": 12,
-            "gf": 9,
-            "ga": 6,
+            "form": "GGGGB",
+            "pts": 13,
+            "gf": 10,
+            "ga": 4,
             "n": 5
           },
           "npxg_pg": 1.47,
@@ -9742,7 +9742,7 @@
             "prev_date": "13.12 22:45",
             "prev_opp": "Napoli",
             "prev_comp": "SerieA",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Şampiyonluk Yarışı",
@@ -10025,9 +10025,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 33.9,
+          "1": 33.8,
           "X": 26.5,
-          "2": 39.6
+          "2": 39.8
         },
         "sigma_pp": {
           "1": 8.9,
@@ -10036,16 +10036,16 @@
         },
         "bands": {
           "1": [
-            25.0,
-            42.8
+            24.9,
+            42.7
           ],
           "X": [
             18.9,
             34.1
           ],
           "2": [
-            30.6,
-            48.6
+            30.8,
+            48.8
           ]
         },
         "avg_sigma": 8.5,
@@ -10624,470 +10624,6 @@
           "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
           "AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
           "AS Roma kadrosunda 3 sakat/cezalı (Wesley, Gianluca Mancini, Lorenzo Pellegrini) hücum/denge gücünü törpülüyor"
-        ]
-      }
-    },
-    {
-      "id": "42c4e357e6ddcbfa0323f47bdd473cc4",
-      "league_key": "soccer_portugal_primeira_liga",
-      "league_name": "Primeira Liga",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-13T23:30:00+03:00",
-      "home": "FC Porto",
-      "away": "CF Estrela",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.13,
-        "X": 9.89,
-        "2": 19.68
-      },
-      "overround_pct": 3.69,
-      "prob_sharp": {
-        "1": 85.3,
-        "X": 9.8,
-        "2": 4.9
-      },
-      "opening_prob": {
-        "1": 79.3,
-        "X": 13.1,
-        "2": 7.6
-      },
-      "delta_pp": {
-        "1": 6.0,
-        "X": -3.3,
-        "2": -2.7
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (13m)",
-        "home": {
-          "rank": 1,
-          "pts": 37,
-          "form_all": "GGGGGGGGGB",
-          "form_venue": "GGGGG",
-          "last10": {
-            "form": "GGGGGGGGGB",
-            "n": 10,
-            "w": 9,
-            "d": 1,
-            "l": 0,
-            "pts": 28,
-            "ppg": 2.8,
-            "gf": 25,
-            "ga": 7,
-            "clean_sheets": 4,
-            "btts": 6,
-            "matches": [
-              {
-                "dt": "2026-08-29",
-                "opp": "Academico Viseu",
-                "ha": "D",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-04",
-                "opp": "Moreirense",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-12",
-                "opp": "Casa Pia",
-                "ha": "D",
-                "gf": 4,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-20",
-                "opp": "Benfica",
-                "ha": "E",
-                "gf": 3,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Maritimo",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-24",
-                "opp": "Gil Vicente",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Estoril",
-                "ha": "E",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Guimaraes",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-29",
-                "opp": "Sp Lisbon",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-05",
-                "opp": "Santa Clara",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GGGGG",
-            "pts": 15,
-            "gf": 13,
-            "ga": 2,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGGGB",
-            "pts": 13,
-            "gf": 11,
-            "ga": 5,
-            "n": 5
-          },
-          "npxg_pg": 1.99,
-          "npxga_pg": 1.04,
-          "luck_goals": 5.09,
-          "concede_luck": 6.46,
-          "xg_compare": {
-            "n": 13,
-            "source": "Şut-Kalite xG (13m)",
-            "xg_pg": 1.99,
-            "npxg_pg": 1.99,
-            "gf_pg": 2.38,
-            "att_diff_total": 5.09,
-            "att_diff_pg": 0.39,
-            "xga_pg": 1.04,
-            "npxga_pg": 1.04,
-            "ga_pg": 0.54,
-            "def_diff_total": 6.46,
-            "def_diff_pg": 0.5
-          },
-          "archetype": "Yüksek Pres & Set",
-          "styles": {
-            "pres": 65.8,
-            "kontrol": 63.8,
-            "direkt": 70.0,
-            "gecis": 58.9,
-            "blok": 63.1,
-            "durantop": 91.3
-          },
-          "rest_days": 4.0,
-          "matches_14d": 3,
-          "rest_detail": {
-            "days": 4.0,
-            "hours": 96.5,
-            "matches_14d": 3,
-            "prev_date": "09.12 23:00",
-            "prev_opp": "Liverpool",
-            "prev_comp": "UCL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.43,
-          "injuries": [
-            {
-              "name": "Nehuen Perez",
-              "status": "Cezalı",
-              "detail": "Çift sarı (Kırmızı)",
-              "pos": "DF",
-              "apps": 7,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Dominik Prpic",
-              "status": "Cezalı",
-              "detail": "Çift sarı (Kırmızı)",
-              "pos": "DF",
-              "apps": 1,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Chris Smalling",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Vasco Sousa",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 11,
-          "pts": 14,
-          "form_all": "BGBMMMMMBG",
-          "form_venue": "GBMMB",
-          "last10": {
-            "form": "BGBMMMMMBG",
-            "n": 10,
-            "w": 2,
-            "d": 3,
-            "l": 5,
-            "pts": 9,
-            "ppg": 0.9,
-            "gf": 12,
-            "ga": 17,
-            "clean_sheets": 1,
-            "btts": 6,
-            "matches": [
-              {
-                "dt": "2026-09-05",
-                "opp": "Famalicao",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-09-10",
-                "opp": "Sp Braga",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-14",
-                "opp": "Rio Ave",
-                "ha": "D",
-                "gf": 3,
-                "ga": 3,
-                "res": "B"
-              },
-              {
-                "dt": "2026-09-20",
-                "opp": "Academico Viseu",
-                "ha": "E",
-                "gf": 0,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-11",
-                "opp": "Arouca",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-24",
-                "opp": "Casa Pia",
-                "ha": "E",
-                "gf": 0,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Moreirense",
-                "ha": "D",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Benfica",
-                "ha": "E",
-                "gf": 2,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Guimaraes",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Gil Vicente",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GMMMG",
-            "pts": 6,
-            "gf": 5,
-            "ga": 8,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GBMMB",
-            "pts": 5,
-            "gf": 8,
-            "ga": 9,
-            "n": 5
-          },
-          "npxg_pg": 1.26,
-          "npxga_pg": 1.49,
-          "luck_goals": 2.66,
-          "concede_luck": -3.62,
-          "xg_compare": {
-            "n": 13,
-            "source": "Şut-Kalite xG (13m)",
-            "xg_pg": 1.26,
-            "npxg_pg": 1.26,
-            "gf_pg": 1.46,
-            "att_diff_total": 2.66,
-            "att_diff_pg": 0.2,
-            "xga_pg": 1.49,
-            "npxga_pg": 1.49,
-            "ga_pg": 1.77,
-            "def_diff_total": -3.62,
-            "def_diff_pg": -0.28
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 52.9,
-            "kontrol": 51.0,
-            "direkt": 70.1,
-            "gecis": 63.7,
-            "blok": 45.9,
-            "durantop": 50.3
-          },
-          "rest_days": 7.2,
-          "matches_14d": 1,
-          "rest_detail": {
-            "days": 7.2,
-            "hours": 173.0,
-            "matches_14d": 1,
-            "prev_date": "06.12 18:30",
-            "prev_opp": "Gil Vicente",
-            "prev_comp": "LP",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.77,
-          "injuries": [
-            {
-              "name": "Abraham Marcus",
-              "status": "Şüpheli",
-              "detail": "Kasık",
-              "pos": "FV",
-              "apps": 12,
-              "goals": 4,
-              "return": ""
-            },
-            {
-              "name": "Max Scholze",
-              "status": "Şüpheli",
-              "detail": "Arka adale",
-              "pos": "DF",
-              "apps": 12,
-              "goals": 1,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 72.4,
-          "X": 15.6,
-          "2": 12.0
-        },
-        "sigma_pp": {
-          "1": 10.8,
-          "X": 7.3,
-          "2": 8.6
-        },
-        "bands": {
-          "1": [
-            61.6,
-            83.2
-          ],
-          "X": [
-            8.3,
-            22.9
-          ],
-          "2": [
-            3.4,
-            20.6
-          ]
-        },
-        "avg_sigma": 8.9,
-        "uncertainty_score": 81,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "FC Porto hücum xG sapması (+5.1)",
-          "CF Estrela hücum xG sapması (+2.7)",
-          "FC Porto savunma şansı (+6.5)"
-        ],
-        "draw_affinity": 54.0,
-        "draw_reasons": [
-          "FC Porto xG üstü şanslı dönemden geliyor",
-          "Stil kilitlenmesi (Yüksek Pres & Set vs Alçak Blok & Geçiş)",
-          "Favori FC Porto eksiklerle çıkıyor"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": false,
-        "deviations": [
-          "FC Porto ürettiğinden +5.1 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
-          "CF Estrela xG beklentisinin +2.7 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "FC Porto verdiği xGA'ya göre +6.5 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
         ]
       }
     },
@@ -32795,7 +32331,7 @@
             "prev_date": "13.12 22:00",
             "prev_opp": "Ajax Amsterdam",
             "prev_comp": "Ered",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
