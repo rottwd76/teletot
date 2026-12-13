@@ -131,6 +131,9 @@ TEAM_ALIASES = {
     "rc lens": "lens", "lens": "lens",
     "vfb stuttgart": "stuttgart", "stuttgart": "stuttgart",
     "lille": "lille", "losc lille": "lille",
+    "fc twente": "twente", "fc twente enschede": "twente", "twente": "twente",
+    "fsv mainz 05": "mainz", "mainz 05": "mainz", "mainz": "mainz",
+    "1 fc koln": "koln", "fc koln": "koln", "koln": "koln", "cologne": "koln",
 }
 
 TR_SPONSOR_RE = re.compile(
@@ -395,9 +398,9 @@ def build_league_profiles(sport_key, now_utc):
                 "def_diff_pg": round(concede_luck / u_n, 2),
             }
         else:
-            # Understat-kalibreli şut-kalite xG vekili (~0.045 isabetsiz + ~0.19 isabetli şut)
-            xg_tot = (st["shots"] - st["sot"]) * 0.045 + st["sot"] * 0.19
-            xga_tot = (st["shots_a"] - st["sot_a"]) * 0.045 + st["sot_a"] * 0.19
+            # Lig ortalamasına kalibreli şut-kalite xG vekili (0.050 isabetsiz + 0.235 isabetli şut)
+            xg_tot = (st["shots"] - st["sot"]) * 0.050 + st["sot"] * 0.235
+            xga_tot = (st["shots_a"] - st["sot_a"]) * 0.050 + st["sot_a"] * 0.235
             npxg_pg = round(xg_tot / mp, 2)
             npxga_pg = round(xga_tot / mp, 2)
             luck_goals = round(st["gf"] - xg_tot, 2)

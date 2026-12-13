@@ -688,13 +688,13 @@ def build_espn_deep_profile(team_name, espn_data, now_utc, max_boxscores=8):
         pen_g = me_bs.get("penaltyKickGoals", 0.0)
         off_sh = max(0.0, sh - sot)
         np_sot = max(0.0, sot - pen_sh)
-        npxg_sum += off_sh * 0.045 + np_sot * 0.19
+        npxg_sum += off_sh * 0.050 + np_sot * 0.235
         gf_np += max(0.0, ev["gf"] - pen_g)
 
         osot = opp_bs.get("shotsOnTarget", 0.0)
         open_sh = max(0.0, osh - osot)
         onp_sot = max(0.0, osot - opp_bs.get("penaltyKickShots", 0.0))
-        npxga_sum += open_sh * 0.045 + onp_sot * 0.19
+        npxga_sum += open_sh * 0.050 + onp_sot * 0.235
         ga_np += max(0.0, ev["ga"] - opp_bs.get("penaltyKickGoals", 0.0))
 
         poss = me_bs.get("possessionPct", 50.0)

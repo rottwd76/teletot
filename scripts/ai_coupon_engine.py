@@ -695,11 +695,18 @@ def _format_match_analysis(post, signs, role, tier, gain_15x):
         f"{(h.get('archetype') or 'Hibrit').split('&')[0].strip()} / {(a.get('archetype') or 'Hibrit').split('&')[0].strip()}"
         if (h and a) else "Veri sınırlı"
     )
-    h_inj_n = len([x for x in (h.get("injuries") or []) if x.get("status") in ("Kesin Yok", "Cezalı")])
-    a_inj_n = len([x for x in (a.get("injuries") or []) if x.get("status") in ("Kesin Yok", "Cezalı")])
+    h_inj_list = h.get("injuries") or []
+    a_inj_list = a.get("injuries") or []
+    h_def_list = [x for x in h_inj_list if x.get("status") in ("Kesin Yok", "Cezalı")]
+    a_def_list = [x for x in a_inj_list if x.get("status") in ("Kesin Yok", "Cezalı")]
     hrd, ard = h.get("rest_days"), a.get("rest_days")
     rest_s = f"{f'{hrd:.1f}g' if hrd is not None else '—'} / {f'{ard:.1f}g' if ard is not None else '—'}"
-    inj_rest = f"Eksik {h_inj_n}/{a_inj_n} · Dinl {rest_s}"
+    inj_rest = f"Eksik {len(h_def_list)}/{len(a_def_list)} · Dinl {rest_s}"
+
+    def _fmt_inj_names(lst):
+        if not lst:
+            return "Kayıtlı eksik yok"
+        return ", ".join(f"{x['name']} ({x['status']})" for x in lst[:5])
 
     return {
         "summary": " ".join(parts),
@@ -709,6 +716,8 @@ def _format_match_analysis(post, signs, role, tier, gain_15x):
             else ("Akıllı Tek X" if signs == ["X"] else f"Tek omurga (%{p_ai[signs[0]]*100:.1f} ±{sig[signs[0]]:.1f})")
         ),
         "gain_15x": round(gain_15x, 2),
+        "injuries_home": _fmt_inj_names(h_inj_list),
+        "injuries_away": _fmt_inj_names(a_inj_list),
         "metrics": {
             "last10": last10_txt,
             "xg_luck": xg_luck,

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#E8ECE7">
 <meta name="mobile-web-app-capable" content="yes">
-<title>TotoRadar v5.1</title>
+<title>TotoRadar v5.2</title>
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -195,6 +195,7 @@ html, body {
 .team-side { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .team-side.away { justify-content: flex-end; text-align: right; }
 .crest { width: 22px; height: 22px; border-radius: 3px; object-fit: contain; flex-shrink: 0; }
+.crest-sm { width: 17px; height: 17px; border-radius: 3px; object-fit: contain; flex-shrink: 0; }
 .tname {
   font-size: 14px; font-weight: 500; color: var(--ink); line-height: 1.24; letter-spacing: -0.012em;
   overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
@@ -324,21 +325,39 @@ html, body {
 .tbox-v { font-family: 'IBM Plex Mono', monospace; font-size: 14px; font-weight: 600; color: var(--ink); margin-top: 4px; }
 .tbox-sub { font-size: 11px; color: var(--ink-2); margin-top: 4px; line-height: 1.4; }
 
-.inj-list { display: flex; flex-direction: column; gap: 5px; margin-top: 7px; }
+.inj-stack { display: flex; flex-direction: column; gap: 8px; }
+.inj-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.inj-team-row { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.inj-team-lbl { font-size: 12.5px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.inj-counts { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--mute); flex-shrink: 0; }
+.inj-list { display: flex; flex-direction: column; gap: 6px; }
 .inj-item {
-  display: flex; justify-content: space-between; align-items: flex-start; gap: 6px;
-  font-size: 11.5px; padding-bottom: 5px; border-bottom: 1px solid var(--line);
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  font-size: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line);
 }
 .inj-item:last-child { border-bottom: none; padding-bottom: 0; }
-.inj-name { color: var(--ink); font-weight: 500; line-height: 1.25; }
-.inj-det { font-size: 10px; color: var(--mute); margin-top: 1px; }
+.inj-left { min-width: 0; flex: 1; }
+.inj-name { color: var(--ink); font-weight: 600; line-height: 1.28; }
+.inj-det { font-size: 10.5px; color: var(--ink-2); margin-top: 2px; }
 .inj-tag {
-  font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600;
-  padding: 2px 5px; border-radius: var(--r-sm); flex-shrink: 0;
+  font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; font-weight: 600;
+  padding: 2px 6px; border-radius: var(--r-sm); flex-shrink: 0;
 }
 .inj-out { background: var(--coral-bg); color: var(--coral); }
 .inj-ban { background: var(--amber-bg); color: var(--amber); }
 .inj-dbt { background: rgba(24, 38, 30, 0.08); color: var(--ink-2); }
+
+.sheet-inj-box {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--r-md);
+  padding: 9px 10px; margin: 10px 0; font-size: 11.8px; line-height: 1.5; color: var(--ink-2);
+}
+.sheet-inj-title {
+  font-size: 9.5px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase;
+  color: var(--coral); margin-bottom: 5px;
+}
+.sheet-inj-line { margin-bottom: 4px; }
+.sheet-inj-line:last-child { margin-bottom: 0; }
+.sheet-inj-line strong { color: var(--ink); }
 
 /* PROBABILITY GAP BARS */
 .gbar { margin-bottom: 10px; }
@@ -380,19 +399,22 @@ html, body {
 }
 
 .toto-row {
-  display: grid; grid-template-columns: 24px 1fr auto; align-items: center; gap: 8px;
-  padding: 10px 9px; margin-top: 6px;
+  display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 8px;
+  padding: 9px 9px; margin-top: 6px;
   background: var(--card); border: 1px solid var(--line); border-radius: var(--r-md);
   box-shadow: var(--sheen);
 }
 .toto-no { font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 600; color: var(--mute); }
 .toto-mid { min-width: 0; cursor: pointer; }
-.toto-match {
-  font-size: 13px; font-weight: 500; color: var(--ink);
-  display: flex; align-items: center; gap: 5px; flex-wrap: nowrap;
+.toto-stack { display: flex; flex-direction: column; gap: 3px; }
+.toto-team-line {
+  display: flex; align-items: center; gap: 6px; min-width: 0;
 }
-.toto-match-txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.toto-sub { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--mute); margin-top: 2px; }
+.toto-tname {
+  font-size: 13px; font-weight: 500; color: var(--ink); line-height: 1.2;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.toto-sub { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; color: var(--mute); margin-top: 4px; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
 .toto-picks { display: flex; gap: 4px; flex-shrink: 0; }
 .tpbtn {
   width: 34px; height: 34px; border-radius: var(--r-sm);
@@ -606,7 +628,7 @@ html, body {
   <div class="drawer-head">
     <div>
       <div class="drawer-title">TotoRadar</div>
-      <div class="drawer-ver">v5.1 · Quiet Porcelain</div>
+      <div class="drawer-ver">v5.2 · Quiet Porcelain</div>
     </div>
     <button class="drawer-close" id="drawer-close" aria-label="Kapat">✕</button>
   </div>
@@ -627,7 +649,7 @@ html, body {
           <div class="brand-sub" id="hdr-sub">Oran ve 5-sütun analiz için maça dokun</div>
         </div>
       </div>
-      <div class="hdr-meta" id="hdr-meta">v5.1</div>
+      <div class="hdr-meta" id="hdr-meta">v5.2</div>
     </header>
     <div class="list-wrap">
       <div class="active-bar" id="active-bar" style="display:none;">
@@ -650,7 +672,7 @@ html, body {
           <div class="brand-sub" id="toto-sub">Seçeneklerini işaretle, motor sapmalı analiz etsin</div>
         </div>
       </div>
-      <div class="hdr-meta" id="hdr-meta-toto">v5.1</div>
+      <div class="hdr-meta" id="hdr-meta-toto">v5.2</div>
     </header>
     <div class="toto-wrap" id="toto-content"></div>
   </div>
@@ -667,7 +689,7 @@ html, body {
           <div class="brand-sub" id="guide-sub">80 · 160 · 320 TL sapmalı dizilimler</div>
         </div>
       </div>
-      <div class="hdr-meta" id="hdr-meta-guide">v5.1</div>
+      <div class="hdr-meta" id="hdr-meta-guide">v5.2</div>
     </header>
     <div class="guide-wrap" id="guide-content"></div>
   </div>
@@ -690,10 +712,10 @@ html, body {
         </button>
         <div class="brand-wrap">
           <div class="brand">Sistem &amp; Motorlar</div>
-          <div class="brand-sub">Quiet Porcelain · v5.1</div>
+          <div class="brand-sub">Quiet Porcelain · v5.2</div>
         </div>
       </div>
-      <div class="hdr-meta">v5.1</div>
+      <div class="hdr-meta">v5.2</div>
     </header>
     <div class="kpi-strip">
       <div class="kpi-box"><div class="kpi-l">KALAN API KREDİSİ</div><div class="kpi-v" id="s-cred" style="color:var(--emerald);">—</div></div>
@@ -705,7 +727,7 @@ html, body {
         <div id="st-src-box" style="font-size:13px; color:var(--ink-2); line-height:1.55;">Kontrol ediliyor...</div>
       </div>
       <div class="dcard">
-        <div class="dsec-title">Aktif 5 Veri Sütunu (v5.1)</div>
+        <div class="dsec-title">Aktif 5 Veri Sütunu (v5.2)</div>
         <ul class="insight-list">
           <li class="imp-green"><strong>Son 10 Maç Karnesi:</strong> ESPN canlı takvimi + Football-Data tüm resmi maç skorları ve iç/dış saha ayrımı.</li>
           <li class="imp-green"><strong>Sakatlıklar &amp; Cezalılar:</strong> SportsGambler ilk 11 maç sayısına göre sıralı sakat/cezalı/şüpheli listesi.</li>
@@ -750,11 +772,11 @@ html, body {
 </nav>
 
 <script>
-const APP_VERSION = "v5.1";
+const APP_VERSION = "v5.2";
 const TZ = "Europe/Istanbul";
 
 let state = {
-  data: { meta: { version: "5.1" }, matches: [], ai_coupons: null },
+  data: { meta: { version: "5.2" }, matches: [], ai_coupons: null },
   filterType: "all",   // "all" | "day" | "league"
   filterValue: null,
   filterLabel: "Tüm Maçlar",
@@ -782,6 +804,53 @@ const LEAGUE_DEFS = [
 
 function escHtml(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+const SHORT_TEAM_MAP = {
+  "amed sportif faaliyetler": "Amedspor", "amed sk": "Amedspor", "amed sfk": "Amedspor", "amedspor": "Amedspor",
+  "kasimpasa sk": "Kasımpaşa", "kasimpasa": "Kasımpaşa",
+  "fenerbahce": "Fenerbahçe", "galatasaray": "Galatasaray",
+  "besiktas jk": "Beşiktaş", "besiktas": "Beşiktaş",
+  "trabzonspor": "Trabzonspor", "goztepe": "Göztepe", "samsunspor": "Samsunspor",
+  "torku konyaspor": "Konyaspor", "tumosan konyaspor": "Konyaspor", "konyaspor": "Konyaspor",
+  "ikas eyupspor": "Eyüpspor", "eyupspor": "Eyüpspor",
+  "basaksehir": "Başakşehir", "rams basaksehir": "Başakşehir", "istanbul basaksehir": "Başakşehir",
+  "erzurum bb": "Erzurumspor", "erzurumspor fk": "Erzurumspor",
+  "corendon alanyaspor": "Alanyaspor", "alanyaspor": "Alanyaspor",
+  "genclerbirligi sk": "Gençlerbirliği", "natura dunyasi genclerbirligi": "Gençlerbirliği", "genclerbirligi": "Gençlerbirliği",
+  "arca corum fk": "Çorum FK", "corum fk": "Çorum FK",
+  "gazisehir gaziantep": "Gaziantep FK", "gaziantep fk": "Gaziantep FK",
+  "caykur rizespor": "Rizespor", "rizespor": "Rizespor", "kocaelispor": "Kocaelispor",
+  "bayer leverkusen": "B. Leverkusen", "b leverkusen": "B. Leverkusen",
+  "eintracht frankfurt": "E. Frankfurt", "borussia dortmund": "B. Dortmund", "b dortmund": "B. Dortmund",
+  "borussia monchengladbach": "M'gladbach", "rb leipzig": "Leipzig", "bayern munich": "Bayern",
+  "fsv mainz 05": "Mainz", "1 fc koln": "Köln", "vfb stuttgart": "Stuttgart",
+  "tottenham hotspur": "Tottenham", "manchester united": "Man. Utd", "manchester city": "Man. City",
+  "newcastle united": "Newcastle", "nottingham forest": "Nott. Forest",
+  "wolverhampton wanderers": "Wolves", "brighton and hove albion": "Brighton",
+  "brighton hove albion": "Brighton", "west ham united": "West Ham", "crystal palace": "C. Palace",
+  "afc bournemouth": "Bournemouth", "leeds united": "Leeds",
+  "atletico madrid": "Atl. Madrid", "athletic bilbao": "Ath. Bilbao", "athletic club": "Ath. Bilbao",
+  "real sociedad": "R. Sociedad", "real betis": "Betis", "deportivo la coruna": "Deportivo",
+  "real racing club de santander": "Racing",
+  "paris saint germain": "PSG", "olympique marseille": "Marsilya", "olympique lyon": "Lyon",
+  "olympique lyonnais": "Lyon", "stade rennais": "Rennes", "stade brestois": "Brest",
+  "ac milan": "Milan", "inter milan": "Inter", "as roma": "Roma", "como 1907": "Como", "hellas verona": "Verona",
+  "sporting lisbon": "Sporting", "sporting cp": "Sporting", "psv eindhoven": "PSV",
+  "fc twente enschede": "Twente", "vitoria sc": "Vitória SC"
+};
+
+function shortTeam(name) {
+  if (!name) return "";
+  const key = String(name).toLowerCase()
+    .replace(/ş/g,"s").replace(/ğ/g,"g").replace(/ü/g,"u").replace(/ö/g,"o").replace(/ç/g,"c").replace(/ı/g,"i").replace(/İ/g,"i")
+    .replace(/é/g,"e").replace(/á/g,"a").replace(/ñ/g,"n").replace(/ó/g,"o").replace(/ú/g,"u")
+    .replace(/[.&\-']/g, " ").replace(/\s+/g, " ").trim();
+  if (SHORT_TEAM_MAP[key]) return SHORT_TEAM_MAP[key];
+  return String(name)
+    .replace(/^(Tümosan|Torku|ikas|Rams|Corendon|Natura Dünyası|Arca|Çaykur|Gazişehir|Reeder|Onvo|Bellona|Atakaş|Net Global)\s+/i, "")
+    .replace(/\s+(SK|JK|A\.Ş\.|Hotspur|Wanderers)$/i, "")
+    .trim();
 }
 
 function dayKeyTR(iso) {
@@ -1062,9 +1131,9 @@ function renderMatches() {
             <div class="sig-row">${listDataBadges(m)}</div>
           </div>
           <div class="teams-row">
-            <div class="team-side">${crestImg(m.home, "crest", m.home_logo)}<span class="tname">${escHtml(m.home)}</span></div>
+            <div class="team-side">${crestImg(m.home, "crest", m.home_logo)}<span class="tname">${escHtml(shortTeam(m.home))}</span></div>
             <span class="vs-dot">—</span>
-            <div class="team-side away"><span class="tname">${escHtml(m.away)}</span>${crestImg(m.away, "crest", m.away_logo)}</div>
+            <div class="team-side away"><span class="tname">${escHtml(shortTeam(m.away))}</span>${crestImg(m.away, "crest", m.away_logo)}</div>
             <span class="chev">›</span>
           </div>
         </div>`;
@@ -1398,9 +1467,9 @@ function renderToto() {
       <div class="toto-row">
         <span class="toto-no">#${m.toto_no || "—"}</span>
         <div class="toto-mid" data-open="${m.id}">
-          <div class="toto-match">
-            ${crestImg(m.home, "crest", m.home_logo)}
-            <span class="toto-match-txt">${escHtml(m.home)} — ${escHtml(m.away)}</span>
+          <div class="toto-stack">
+            <div class="toto-team-line">${crestImg(m.home, "crest-sm", m.home_logo)}<span class="toto-tname">${escHtml(shortTeam(m.home))}</span></div>
+            <div class="toto-team-line">${crestImg(m.away, "crest-sm", m.away_logo)}<span class="toto-tname">${escHtml(shortTeam(m.away))}</span></div>
           </div>
           <div class="toto-sub">${fmtTime(m.commence_time)} · ${escHtml(m.league_name)}</div>
         </div>
@@ -1585,8 +1654,11 @@ function renderGuide() {
       <div class="slip-row" data-ai-row="${m.id}">
         <span class="slip-no">#${m.toto_no || "—"}</span>
         <div class="slip-teams">
-          <div class="slip-match">${escHtml(m.home)} — ${escHtml(m.away)}</div>
-          <div class="slip-sub"><span>${fmtTime(m.commence_time)} · ${escHtml(m.league_name)}</span>${xRoleTag}${uncPill}</div>
+          <div class="toto-stack">
+            <div class="toto-team-line">${crestImg(m.home, "crest-sm", m.home_logo)}<span class="toto-tname">${escHtml(shortTeam(m.home))}</span></div>
+            <div class="toto-team-line">${crestImg(m.away, "crest-sm", m.away_logo)}<span class="toto-tname">${escHtml(shortTeam(m.away))}</span></div>
+          </div>
+          <div class="toto-sub"><span>${fmtTime(m.commence_time)} · ${escHtml(m.league_name)}</span>${xRoleTag}${uncPill}</div>
         </div>
         <div class="slip-boxes">${boxes}</div>
       </div>`;
@@ -1648,10 +1720,18 @@ function openAiSheet(matchId) {
     </div>`;
   }).join("");
 
+  const fmtSheetInjs = (side) => {
+    const lst = (side && side.injuries) || [];
+    if (!lst.length) return "Kayıtlı eksik yok";
+    return lst.slice(0, 6).map(p => `${p.name} (${p.status}${p.detail ? " · " + p.detail : ""})`).join(", ");
+  };
+  const hInjsTxt = fmtSheetInjs(m.tactical && m.tactical.home);
+  const aInjsTxt = fmtSheetInjs(m.tactical && m.tactical.away);
+
   document.getElementById("ai-sheet-body").innerHTML = `
     <div class="sheet-head">
       <div>
-        <div class="sheet-title">#${m.toto_no || ""} ${escHtml(m.home)} — ${escHtml(m.away)}</div>
+        <div class="sheet-title">#${m.toto_no || ""} ${escHtml(shortTeam(m.home))} — ${escHtml(shortTeam(m.away))}</div>
         <div class="sheet-sub">${escHtml(m.league_name)} · ${fmtTime(m.commence_time)} · ${escHtml(row.uncertainty_level || "")} · X Puanı ${Math.round(row.draw_affinity || 0)}/100</div>
       </div>
       <span class="sheet-pick ${isSingleX ? "x-pick" : ""}">${tier} TL: ${row.signs.join("")}</span>
@@ -1662,6 +1742,11 @@ function openAiSheet(matchId) {
       <div class="sm-cell"><div class="sm-k">xG vs Gol Sapması</div><div class="sm-v">${escHtml(met.xg_luck || "—")}</div></div>
       <div class="sm-cell"><div class="sm-k">Oyun Stilleri</div><div class="sm-v">${escHtml(met.styles || "—")}</div></div>
       <div class="sm-cell"><div class="sm-k">Eksik &amp; Dinlenme</div><div class="sm-v">${escHtml(met.inj_rest || "—")}</div></div>
+    </div>
+    <div class="sheet-inj-box">
+      <div class="sheet-inj-title">Sakat &amp; Cezalı Oyuncular</div>
+      <div class="sheet-inj-line"><strong>${escHtml(shortTeam(m.home))}:</strong> ${escHtml(hInjsTxt)}</div>
+      <div class="sheet-inj-line"><strong>${escHtml(shortTeam(m.away))}:</strong> ${escHtml(aInjsTxt)}</div>
     </div>
     <div class="sheet-body"><p>${escHtml(an.summary || "")}</p></div>
     <div class="sheet-variant">
@@ -1764,23 +1849,46 @@ function renderXgCompareBox(teamName, side) {
     </div>`;
 }
 
-function renderInjuryBox(teamName, injuries) {
+function renderInjuryBox(teamName, injuries, logoUrl = null) {
   const list = injuries || [];
+  const disp = shortTeam(teamName);
+  const banCnt = list.filter(x => x.status === "Cezalı").length;
+  const outCnt = list.filter(x => x.status === "Kesin Yok").length;
+  const dbtCnt = list.filter(x => x.status === "Şüpheli").length;
+  const cntParts = [];
+  if (banCnt) cntParts.push(`${banCnt} Cezalı`);
+  if (outCnt) cntParts.push(`${outCnt} Sakat`);
+  if (dbtCnt) cntParts.push(`${dbtCnt} Şüpheli`);
+  const cntTxt = cntParts.length ? cntParts.join(" · ") : "Tam kadro";
+
   if (!list.length) {
-    return `<div class="tbox"><div class="tbox-k">${escHtml(teamName)}</div><div class="tbox-sub" style="color:var(--mute); margin-top:6px;">Kayıtlı sakat / cezalı yok</div></div>`;
-  }
-  const items = list.slice(0, 8).map(p => {
-    const tagCls = p.status === "Cezalı" ? "inj-ban" : (p.status === "Kesin Yok" ? "inj-out" : "inj-dbt");
-    const metaParts = [p.pos, p.apps ? `${p.apps}m` : "", p.detail].filter(Boolean).join(" · ");
-    return `<div class="inj-item">
-      <div>
-        <div class="inj-name">${escHtml(p.name)}</div>
-        <div class="inj-det">${escHtml(metaParts)}</div>
+    return `<div class="tbox">
+      <div class="inj-head">
+        <div class="inj-team-row">${crestImg(teamName, "crest-sm", logoUrl)}<span class="inj-team-lbl">${escHtml(disp)}</span></div>
+        <span class="inj-counts">Tam kadro</span>
       </div>
-      <span class="inj-tag ${tagCls}">${escHtml(p.status)}</span>
+      <div class="tbox-sub" style="color:var(--mute); margin-top:2px;">Kayıtlı sakat veya cezalı oyuncu yok.</div>
+    </div>`;
+  }
+  const items = list.slice(0, 10).map(p => {
+    const tagCls = p.status === "Cezalı" ? "inj-ban" : (p.status === "Kesin Yok" ? "inj-out" : "inj-dbt");
+    const statusLbl = p.status === "Kesin Yok" ? "Sakat" : p.status;
+    const metaParts = [p.pos, p.apps ? `${p.apps} maç` : "", p.goals ? `${p.goals} gol` : "", p.detail, p.return ? `Dönüş: ${p.return}` : ""].filter(Boolean).join(" · ");
+    return `<div class="inj-item">
+      <div class="inj-left">
+        <div class="inj-name">${escHtml(p.name)}</div>
+        <div class="inj-det">${escHtml(metaParts || "Detay belirtilmedi")}</div>
+      </div>
+      <span class="inj-tag ${tagCls}">${escHtml(statusLbl)}</span>
     </div>`;
   }).join("");
-  return `<div class="tbox"><div class="tbox-k">${escHtml(teamName)} (${list.length})</div><div class="inj-list">${items}</div></div>`;
+  return `<div class="tbox">
+    <div class="inj-head">
+      <div class="inj-team-row">${crestImg(teamName, "crest-sm", logoUrl)}<span class="inj-team-lbl">${escHtml(disp)}</span></div>
+      <span class="inj-counts">${escHtml(cntTxt)}</span>
+    </div>
+    <div class="inj-list">${items}</div>
+  </div>`;
 }
 
 function openDetail(id) {
@@ -1818,8 +1926,17 @@ function openDetail(id) {
       ${m.in_sportoto ? `<span class="mpill good">Spor Toto #${m.toto_no} (Seçim için 1/X/2 dokun)</span>` : ""}
     </div>`;
 
-  // Kısa Sapma & Veri Özeti
+  // Kısa Sapma & Veri Özeti (isimli sakat/cezalı özeti dahil!)
   const sumBullets = [];
+  if (m.tactical && m.tactical.home && m.tactical.away) {
+    const hDef = (m.tactical.home.injuries || []).filter(x => x.status === "Kesin Yok" || x.status === "Cezalı");
+    const aDef = (m.tactical.away.injuries || []).filter(x => x.status === "Kesin Yok" || x.status === "Cezalı");
+    if (hDef.length || aDef.length) {
+      const hStr = hDef.length ? hDef.slice(0, 4).map(x => `${x.name} (${x.status === "Kesin Yok" ? "Sakat" : "Cezalı"})`).join(", ") : "kesin eksik yok";
+      const aStr = aDef.length ? aDef.slice(0, 4).map(x => `${x.name} (${x.status === "Kesin Yok" ? "Sakat" : "Cezalı"})`).join(", ") : "kesin eksik yok";
+      sumBullets.push(`<li class="imp-coral"><strong>Kesin Eksikler:</strong> ${escHtml(shortTeam(m.home))}: ${escHtml(hStr)} · ${escHtml(shortTeam(m.away))}: ${escHtml(aStr)}.</li>`);
+    }
+  }
   if (ev.deviations && ev.deviations.length) {
     ev.deviations.forEach(d => sumBullets.push(`<li class="imp-amber">${escHtml(d)}</li>`));
   }
@@ -1916,13 +2033,13 @@ function openDetail(id) {
         </div>
       </div>`;
 
-    // 5. Sakatlıklar & Cezalılar
+    // 5. Sakatlıklar & Cezalılar (Tam genişlikte alt alta — her oyuncunun adı ve detayı net görünür!)
     const injHtml = `
       <div class="dcard">
         <div class="dsec-title">5 · Sakatlıklar &amp; Cezalılar <span class="dsec-sub">İlk 11 maç sayısına göre sıralı</span></div>
-        <div class="tgrid">
-          ${renderInjuryBox(m.home, h.injuries)}
-          ${renderInjuryBox(m.away, a.injuries)}
+        <div class="inj-stack">
+          ${renderInjuryBox(m.home, h.injuries, m.home_logo)}
+          ${renderInjuryBox(m.away, a.injuries, m.away_logo)}
         </div>
       </div>`;
 

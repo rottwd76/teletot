@@ -34,11 +34,16 @@ _HEADER_NOISE = {"name", "player", "oyuncu", "pos", "position", "status", "injur
 _POS_MAP = {"G": "KL", "D": "DF", "M": "OS", "F": "FV"}
 
 _REASON_TR = [
+    ("2nd yellow", "Çift sarı (Kırmızı)"),
+    ("second yellow", "Çift sarı (Kırmızı)"),
+    ("red card (direct)", "Direkt kırmızı kart"),
     ("yellow cards", "Sarı kart cezası"),
     ("yellow card", "Sarı kart cezası"),
     ("red card", "Kırmızı kart cezası"),
     ("suspended", "Cezalı"),
     ("suspension", "Cezalı"),
+    ("not registered", "Listede yok"),
+    ("ineligible", "Oynayamaz"),
     ("hamstring", "Arka adale"),
     ("acl", "Çapraz bağ"),
     ("cruciate", "Çapraz bağ"),
@@ -58,7 +63,9 @@ _REASON_TR = [
     ("concussion", "Beyin sarsıntısı"),
     ("fitness", "Kondisyon"),
     ("international", "Milli takım"),
-    ("other", "Kadro dışı / Diğer"),
+    ("personal", "Kişisel neden"),
+    ("surgery", "Ameliyat"),
+    ("other", "Kadro dışı / Belirsiz"),
 ]
 
 
