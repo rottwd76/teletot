@@ -26,7 +26,7 @@ def _dixon_coles_probs(lam_h, lam_a, rho=-0.095):
     max_g = 7
     fact = [math.factorial(i) for i in range(max_g + 1)]
     ph_arr = [math.exp(-lam_h) * (lam_h ** i) / fact[i] for i in range(max_g + 1)]
-    pa_arr = [math.exp(-lam_a) * (lam_a ** j) / fact[j] for i in range(max_g + 1)]
+    pa_arr = [math.exp(-lam_a) * (lam_a ** j) / fact[j] for j in range(max_g + 1)]
     for gh in range(max_g + 1):
         for ga in range(max_g + 1):
             tau = 1.0
