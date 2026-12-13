@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-13T20:43:20+03:00",
+    "updated_at": "2026-12-13T21:17:02+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 247,
     "odds_credits_used": 253,
-    "week_label": "92 Aktif Maç",
+    "week_label": "91 Aktif Maç",
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-18T20:00:00+03:00",
-    "engine_status": "ESPN: 469 logo / 1302 maç · Spor Toto profil: 15/15 · Sakatlık: 181 takım",
+    "engine_status": "ESPN: 469 logo / 1314 maç · Spor Toto profil: 15/15 · Sakatlık: 181 takım",
     "rps_signals": {
       "n_matches": 3508,
       "signals": [
@@ -217,41 +217,40 @@
       },
       "f29d1de5158ec45a01d328bf59624bf1": {
         "ai_probs": {
-          "1": 25.5,
-          "X": 22.7,
-          "2": 51.7
+          "1": 25.4,
+          "X": 22.5,
+          "2": 52.1
         },
         "sigma_pp": {
           "1": 7.2,
           "X": 4.9,
-          "2": 7.7
+          "2": 7.5
         },
         "bands": {
           "1": [
-            18.3,
-            32.7
+            18.2,
+            32.6
           ],
           "X": [
-            17.8,
-            27.6
+            17.6,
+            27.4
           ],
           "2": [
-            44.0,
-            59.4
+            44.6,
+            59.6
           ]
         },
-        "avg_sigma": 6.6,
-        "uncertainty_score": 54,
+        "avg_sigma": 6.5,
+        "uncertainty_score": 53,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Kasimpasa SK hücum xG sapması (+2.0)",
           "Fenerbahce hücum xG sapması (+5.2)",
           "Kasimpasa SK savunma şansı (+4.8)"
         ],
-        "draw_affinity": 48.0,
+        "draw_affinity": 40.0,
         "draw_reasons": [
-          "Fenerbahce xG üstü şanslı dönemden geliyor",
-          "Son 10 maçta yüksek beraberlik alışkanlığı (3B + 4B)"
+          "Fenerbahce xG üstü şanslı dönemden geliyor"
         ],
         "best_pair": "X2",
         "best_x_pair": "X2",
@@ -534,9 +533,9 @@
       },
       "st_official_9_trabzons_kocaelis": {
         "ai_probs": {
-          "1": 45.5,
-          "X": 23.1,
-          "2": 31.4
+          "1": 44.8,
+          "X": 23.2,
+          "2": 32.1
         },
         "sigma_pp": {
           "1": 9.6,
@@ -545,16 +544,16 @@
         },
         "bands": {
           "1": [
-            35.9,
-            55.1
+            35.2,
+            54.4
           ],
           "X": [
-            14.7,
-            31.5
+            14.8,
+            31.6
           ],
           "2": [
-            21.7,
-            41.1
+            22.4,
+            41.8
           ]
         },
         "avg_sigma": 9.2,
@@ -873,13 +872,13 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0132,
-      "p14_plus_pct": 0.182,
+      "p15_pct": 0.0131,
+      "p14_plus_pct": 0.181,
       "p13_plus_pct": 1.17,
       "p15_range": [
         0.007,
-        0.013,
-        0.024
+        0.012,
+        0.023
       ],
       "p14_range": [
         0.1,
@@ -962,41 +961,41 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 25.5,
-            "X": 22.7,
-            "2": 51.7
+            "1": 25.4,
+            "X": 22.5,
+            "2": 52.1
           },
           "sigma_pp": {
             "1": 7.2,
             "X": 4.9,
-            "2": 7.7
+            "2": 7.5
           },
           "bands": {
             "1": [
-              18.3,
-              32.7
+              18.2,
+              32.6
             ],
             "X": [
-              17.8,
-              27.6
+              17.6,
+              27.4
             ],
             "2": [
-              44.0,
-              59.4
+              44.6,
+              59.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 54,
-          "draw_affinity": 48.0,
+          "uncertainty_score": 53,
+          "draw_affinity": 40.0,
           "analysis": {
-            "summary": "Model Fenerbahce ihtimalini %51.7 (±7.7 sapma · bant %44–%59, piyasa %60.6) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Kasimpasa SK 1.43 xG / 1.48 xGA, Fenerbahce 2.20 xG / 1.58 xGA üretiyor. Son 10 maç: Kasimpasa SK 5G-3B-2M (1.80p), Fenerbahce 4G-4B-2M (1.60p).",
+            "summary": "Model Fenerbahce ihtimalini %52.1 (±7.5 sapma · bant %45–%60, piyasa %60.6) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Kasimpasa SK 1.43 xG / 1.48 xGA, Fenerbahce 2.20 xG / 1.58 xGA üretiyor. Son 10 maç: Kasimpasa SK 5G-3B-2M (1.80p), Fenerbahce 5G-3B-2M (1.80p).",
             "variant": "Kasimpasa SK ürettiğinden +2.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Fenerbahce xG beklentisinin +5.2 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Kasimpasa SK hücum xG sapması (+2.0), Fenerbahce hücum xG sapması (+5.2), Kasimpasa SK savunma şansı (+4.8).",
-            "budget_role": "Tek omurga (%51.7 ±7.7)",
+            "budget_role": "Tek omurga (%52.1 ±7.5)",
             "gain_15x": 1.0,
             "injuries_home": "Claudio Winck (Cezalı), Kevin Mouanga (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "5G-3B-2M · 4G-4B-2M",
+              "last10": "5G-3B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +2.0/+5.2 · Sav +4.8/+8.1",
               "styles": "Alçak Blok / Direkt",
               "inj_rest": "Eksik 1/0 · Dinl 6.3g / 5.0g"
@@ -1313,9 +1312,9 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 45.5,
-            "X": 23.1,
-            "2": 31.4
+            "1": 44.8,
+            "X": 23.2,
+            "2": 32.1
           },
           "sigma_pp": {
             "1": 9.6,
@@ -1324,30 +1323,30 @@
           },
           "bands": {
             "1": [
-              35.9,
-              55.1
+              35.2,
+              54.4
             ],
             "X": [
-              14.7,
-              31.5
+              14.8,
+              31.6
             ],
             "2": [
-              21.7,
-              41.1
+              22.4,
+              41.8
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 85,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Trabzonspor ihtimalini %45.5 (±9.6 sapma · bant %36–%55, piyasa %47.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Trabzonspor 1.99 xG / 1.62 xGA, Kocaelispor 1.51 xG / 1.42 xGA üretiyor. Son 10 maç: Trabzonspor 9G-0B-1M (2.70p), Kocaelispor 5G-3B-2M (1.80p).",
+            "summary": "Model Trabzonspor ihtimalini %44.8 (±9.6 sapma · bant %35–%54, piyasa %47.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Trabzonspor 1.99 xG / 1.62 xGA, Kocaelispor 1.51 xG / 1.42 xGA üretiyor. Son 10 maç: Trabzonspor 8G-0B-2M (2.40p), Kocaelispor 5G-3B-2M (1.80p).",
             "variant": "Trabzonspor ürettiğinden +3.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Kocaelispor oyun gücüne göre -3.1 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Trabzonspor hücum xG sapması (+3.2), Trabzonspor savunma şansı (+14.6), Kocaelispor savunma şansı (+6.9).",
-            "budget_role": "Tek omurga (%45.5 ±9.6)",
+            "budget_role": "Tek omurga (%44.8 ±9.6)",
             "gain_15x": 1.0,
             "injuries_home": "Batista Mendy (Cezalı), Muhammed Cham (Cezalı), Okay Yokuslu (Şüpheli)",
             "injuries_away": "Dan Agyei (Kesin Yok), Tayfur Bingol (Cezalı), Show (Şüpheli), Aleksandar Jovanovic (Şüpheli)",
             "metrics": {
-              "last10": "9G-0B-1M · 5G-3B-2M",
+              "last10": "8G-0B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +3.2/-3.1 · Sav +14.6/+6.9",
               "styles": "Direkt / Alçak Blok",
               "inj_rest": "Eksik 2/2 · Dinl 3.9g / 8.3g"
@@ -1664,8 +1663,8 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0151,
-      "p14_plus_pct": 0.209,
+      "p15_pct": 0.015,
+      "p14_plus_pct": 0.208,
       "p13_plus_pct": 1.34,
       "p15_range": [
         0.008,
@@ -1674,8 +1673,8 @@
       ],
       "p14_range": [
         0.12,
-        0.2,
-        0.32
+        0.19,
+        0.31
       ],
       "p13_range": [
         0.9,
@@ -1754,41 +1753,41 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 25.5,
-            "X": 22.7,
-            "2": 51.7
+            "1": 25.4,
+            "X": 22.5,
+            "2": 52.1
           },
           "sigma_pp": {
             "1": 7.2,
             "X": 4.9,
-            "2": 7.7
+            "2": 7.5
           },
           "bands": {
             "1": [
-              18.3,
-              32.7
+              18.2,
+              32.6
             ],
             "X": [
-              17.8,
-              27.6
+              17.6,
+              27.4
             ],
             "2": [
-              44.0,
-              59.4
+              44.6,
+              59.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 54,
-          "draw_affinity": 48.0,
+          "uncertainty_score": 53,
+          "draw_affinity": 40.0,
           "analysis": {
-            "summary": "Model Fenerbahce ihtimalini %51.7 (±7.7 sapma · bant %44–%59, piyasa %60.6) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Kasimpasa SK 1.43 xG / 1.48 xGA, Fenerbahce 2.20 xG / 1.58 xGA üretiyor. Son 10 maç: Kasimpasa SK 5G-3B-2M (1.80p), Fenerbahce 4G-4B-2M (1.60p).",
+            "summary": "Model Fenerbahce ihtimalini %52.1 (±7.5 sapma · bant %45–%60, piyasa %60.6) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Kasimpasa SK 1.43 xG / 1.48 xGA, Fenerbahce 2.20 xG / 1.58 xGA üretiyor. Son 10 maç: Kasimpasa SK 5G-3B-2M (1.80p), Fenerbahce 5G-3B-2M (1.80p).",
             "variant": "Kasimpasa SK ürettiğinden +2.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Fenerbahce xG beklentisinin +5.2 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Kasimpasa SK hücum xG sapması (+2.0), Fenerbahce hücum xG sapması (+5.2), Kasimpasa SK savunma şansı (+4.8).",
-            "budget_role": "Tek omurga (%51.7 ±7.7)",
+            "budget_role": "Tek omurga (%52.1 ±7.5)",
             "gain_15x": 1.0,
             "injuries_home": "Claudio Winck (Cezalı), Kevin Mouanga (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "5G-3B-2M · 4G-4B-2M",
+              "last10": "5G-3B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +2.0/+5.2 · Sav +4.8/+8.1",
               "styles": "Alçak Blok / Direkt",
               "inj_rest": "Eksik 1/0 · Dinl 6.3g / 5.0g"
@@ -2105,9 +2104,9 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 45.5,
-            "X": 23.1,
-            "2": 31.4
+            "1": 44.8,
+            "X": 23.2,
+            "2": 32.1
           },
           "sigma_pp": {
             "1": 9.6,
@@ -2116,30 +2115,30 @@
           },
           "bands": {
             "1": [
-              35.9,
-              55.1
+              35.2,
+              54.4
             ],
             "X": [
-              14.7,
-              31.5
+              14.8,
+              31.6
             ],
             "2": [
-              21.7,
-              41.1
+              22.4,
+              41.8
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 85,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Trabzonspor ihtimalini %45.5 (±9.6 sapma · bant %36–%55, piyasa %47.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Trabzonspor 1.99 xG / 1.62 xGA, Kocaelispor 1.51 xG / 1.42 xGA üretiyor. Son 10 maç: Trabzonspor 9G-0B-1M (2.70p), Kocaelispor 5G-3B-2M (1.80p).",
+            "summary": "Model Trabzonspor ihtimalini %44.8 (±9.6 sapma · bant %35–%54, piyasa %47.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Trabzonspor 1.99 xG / 1.62 xGA, Kocaelispor 1.51 xG / 1.42 xGA üretiyor. Son 10 maç: Trabzonspor 8G-0B-2M (2.40p), Kocaelispor 5G-3B-2M (1.80p).",
             "variant": "Trabzonspor ürettiğinden +3.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Kocaelispor oyun gücüne göre -3.1 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Trabzonspor hücum xG sapması (+3.2), Trabzonspor savunma şansı (+14.6), Kocaelispor savunma şansı (+6.9).",
-            "budget_role": "Tek omurga (%45.5 ±9.6)",
+            "budget_role": "Tek omurga (%44.8 ±9.6)",
             "gain_15x": 1.0,
             "injuries_home": "Batista Mendy (Cezalı), Muhammed Cham (Cezalı), Okay Yokuslu (Şüpheli)",
             "injuries_away": "Dan Agyei (Kesin Yok), Tayfur Bingol (Cezalı), Show (Şüpheli), Aleksandar Jovanovic (Şüpheli)",
             "metrics": {
-              "last10": "9G-0B-1M · 5G-3B-2M",
+              "last10": "8G-0B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +3.2/-3.1 · Sav +14.6/+6.9",
               "styles": "Direkt / Alçak Blok",
               "inj_rest": "Eksik 2/2 · Dinl 3.9g / 8.3g"
@@ -2456,8 +2455,8 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0228,
-      "p14_plus_pct": 0.299,
+      "p15_pct": 0.0227,
+      "p14_plus_pct": 0.298,
       "p13_plus_pct": 1.81,
       "p15_range": [
         0.012,
@@ -2467,12 +2466,12 @@
       "p14_range": [
         0.18,
         0.29,
-        0.45
+        0.44
       ],
       "p13_range": [
         1.2,
         1.8,
-        2.6
+        2.5
       ],
       "expected_hits": {
         "mean": 8.8,
@@ -2546,41 +2545,41 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 25.5,
-            "X": 22.7,
-            "2": 51.7
+            "1": 25.4,
+            "X": 22.5,
+            "2": 52.1
           },
           "sigma_pp": {
             "1": 7.2,
             "X": 4.9,
-            "2": 7.7
+            "2": 7.5
           },
           "bands": {
             "1": [
-              18.3,
-              32.7
+              18.2,
+              32.6
             ],
             "X": [
-              17.8,
-              27.6
+              17.6,
+              27.4
             ],
             "2": [
-              44.0,
-              59.4
+              44.6,
+              59.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 54,
-          "draw_affinity": 48.0,
+          "uncertainty_score": 53,
+          "draw_affinity": 40.0,
           "analysis": {
-            "summary": "Model Fenerbahce ihtimalini %51.7 (±7.7 sapma · bant %44–%59, piyasa %60.6) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Kasimpasa SK 1.43 xG / 1.48 xGA, Fenerbahce 2.20 xG / 1.58 xGA üretiyor. Son 10 maç: Kasimpasa SK 5G-3B-2M (1.80p), Fenerbahce 4G-4B-2M (1.60p).",
+            "summary": "Model Fenerbahce ihtimalini %52.1 (±7.5 sapma · bant %45–%60, piyasa %60.6) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Kasimpasa SK 1.43 xG / 1.48 xGA, Fenerbahce 2.20 xG / 1.58 xGA üretiyor. Son 10 maç: Kasimpasa SK 5G-3B-2M (1.80p), Fenerbahce 5G-3B-2M (1.80p).",
             "variant": "Kasimpasa SK ürettiğinden +2.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Fenerbahce xG beklentisinin +5.2 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Kasimpasa SK hücum xG sapması (+2.0), Fenerbahce hücum xG sapması (+5.2), Kasimpasa SK savunma şansı (+4.8).",
-            "budget_role": "Tek omurga (%51.7 ±7.7)",
+            "budget_role": "Tek omurga (%52.1 ±7.5)",
             "gain_15x": 1.0,
             "injuries_home": "Claudio Winck (Cezalı), Kevin Mouanga (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "5G-3B-2M · 4G-4B-2M",
+              "last10": "5G-3B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +2.0/+5.2 · Sav +4.8/+8.1",
               "styles": "Alçak Blok / Direkt",
               "inj_rest": "Eksik 1/0 · Dinl 6.3g / 5.0g"
@@ -2898,9 +2897,9 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 45.5,
-            "X": 23.1,
-            "2": 31.4
+            "1": 44.8,
+            "X": 23.2,
+            "2": 32.1
           },
           "sigma_pp": {
             "1": 9.6,
@@ -2909,30 +2908,30 @@
           },
           "bands": {
             "1": [
-              35.9,
-              55.1
+              35.2,
+              54.4
             ],
             "X": [
-              14.7,
-              31.5
+              14.8,
+              31.6
             ],
             "2": [
-              21.7,
-              41.1
+              22.4,
+              41.8
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 85,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.51× güçlendiriyor (kapsama %68.6 ±8.3 · bant %60–%77 · Yüksek Sapma). Beraberlik koruması (1X): Kocaelispor deplasmanda dirençli (2.0p); Favori Trabzonspor kısa dinlenmeyle çıkıyor (3.9g) nedeniyle beraberlik (%23.1 ±8.4) kilit sigorta görevi görüyor. Trabzonspor 1.99 xG / 1.62 xGA, Kocaelispor 1.51 xG / 1.42 xGA üretiyor. Son 10 maç: Trabzonspor 9G-0B-1M (2.70p), Kocaelispor 5G-3B-2M (1.80p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.52× güçlendiriyor (kapsama %67.9 ±8.3 · bant %60–%76 · Yüksek Sapma). Beraberlik koruması (1X): Kocaelispor deplasmanda dirençli (2.0p); Favori Trabzonspor kısa dinlenmeyle çıkıyor (3.9g) nedeniyle beraberlik (%23.2 ±8.4) kilit sigorta görevi görüyor. Trabzonspor 1.99 xG / 1.62 xGA, Kocaelispor 1.51 xG / 1.42 xGA üretiyor. Son 10 maç: Trabzonspor 8G-0B-2M (2.40p), Kocaelispor 5G-3B-2M (1.80p).",
             "variant": "Trabzonspor ürettiğinden +3.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Kocaelispor oyun gücüne göre -3.1 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Trabzonspor hücum xG sapması (+3.2), Trabzonspor savunma şansı (+14.6), Kocaelispor savunma şansı (+6.9).",
-            "budget_role": "15/15 katkısı 1.51×",
-            "gain_15x": 1.51,
+            "budget_role": "15/15 katkısı 1.52×",
+            "gain_15x": 1.52,
             "injuries_home": "Batista Mendy (Cezalı), Muhammed Cham (Cezalı), Okay Yokuslu (Şüpheli)",
             "injuries_away": "Dan Agyei (Kesin Yok), Tayfur Bingol (Cezalı), Show (Şüpheli), Aleksandar Jovanovic (Şüpheli)",
             "metrics": {
-              "last10": "9G-0B-1M · 5G-3B-2M",
+              "last10": "8G-0B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +3.2/-3.1 · Sav +14.6/+6.9",
               "styles": "Direkt / Alçak Blok",
               "inj_rest": "Eksik 2/2 · Dinl 3.9g / 8.3g"
@@ -3956,30 +3955,21 @@
         "away": {
           "rank": 5,
           "pts": 24,
-          "form_all": "BMMGGBGGBB",
+          "form_all": "MMGGBGGBBG",
           "form_venue": "GMGBB",
           "last10": {
-            "form": "BMMGGBGGBB",
+            "form": "MMGGBGGBBG",
             "n": 10,
-            "w": 4,
-            "d": 4,
+            "w": 5,
+            "d": 3,
             "l": 2,
-            "pts": 16,
-            "ppg": 1.6,
-            "gf": 22,
-            "ga": 14,
+            "pts": 18,
+            "ppg": 1.8,
+            "gf": 23,
+            "ga": 13,
             "clean_sheets": 3,
             "btts": 7,
             "matches": [
-              {
-                "dt": "20.10",
-                "opp": "Slavia Prague",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B",
-                "comp": "UCL"
-              },
               {
                 "dt": "26.10",
                 "opp": "Galatasaray",
@@ -4060,14 +4050,23 @@
                 "ga": 2,
                 "res": "B",
                 "comp": "UCL"
+              },
+              {
+                "dt": "13.12",
+                "opp": "Trabzonspor",
+                "ha": "E",
+                "gf": 3,
+                "ga": 1,
+                "res": "G",
+                "comp": "SL"
               }
             ]
           },
           "last5_home": {
-            "form": "GBMGG",
+            "form": "BMGGG",
             "pts": 10,
             "gf": 12,
-            "ga": 6,
+            "ga": 7,
             "n": 5
           },
           "last5_away": {
@@ -4113,7 +4112,7 @@
             "prev_date": "13.12 19:00",
             "prev_opp": "Trabzonspor",
             "prev_comp": "SL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -4126,41 +4125,40 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 25.5,
-          "X": 22.7,
-          "2": 51.7
+          "1": 25.4,
+          "X": 22.5,
+          "2": 52.1
         },
         "sigma_pp": {
           "1": 7.2,
           "X": 4.9,
-          "2": 7.7
+          "2": 7.5
         },
         "bands": {
           "1": [
-            18.3,
-            32.7
+            18.2,
+            32.6
           ],
           "X": [
-            17.8,
-            27.6
+            17.6,
+            27.4
           ],
           "2": [
-            44.0,
-            59.4
+            44.6,
+            59.6
           ]
         },
-        "avg_sigma": 6.6,
-        "uncertainty_score": 54,
+        "avg_sigma": 6.5,
+        "uncertainty_score": 53,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Kasimpasa SK hücum xG sapması (+2.0)",
           "Fenerbahce hücum xG sapması (+5.2)",
           "Kasimpasa SK savunma şansı (+4.8)"
         ],
-        "draw_affinity": 48.0,
+        "draw_affinity": 40.0,
         "draw_reasons": [
-          "Fenerbahce xG üstü şanslı dönemden geliyor",
-          "Son 10 maçta yüksek beraberlik alışkanlığı (3B + 4B)"
+          "Fenerbahce xG üstü şanslı dönemden geliyor"
         ],
         "best_pair": "X2",
         "best_x_pair": "X2",
@@ -7048,30 +7046,21 @@
         "home": {
           "rank": 2,
           "pts": 34,
-          "form_all": "GGGMGGGGGG",
+          "form_all": "GGMGGGGGGM",
           "form_venue": "GGGGG",
           "last10": {
-            "form": "GGGMGGGGGG",
+            "form": "GGMGGGGGGM",
             "n": 10,
-            "w": 9,
+            "w": 8,
             "d": 0,
-            "l": 1,
-            "pts": 27,
-            "ppg": 2.7,
-            "gf": 19,
-            "ga": 5,
-            "clean_sheets": 7,
-            "btts": 2,
+            "l": 2,
+            "pts": 24,
+            "ppg": 2.4,
+            "gf": 18,
+            "ga": 8,
+            "clean_sheets": 6,
+            "btts": 3,
             "matches": [
-              {
-                "dt": "22.10",
-                "opp": "Heart of Midlothia",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G",
-                "comp": "UECL"
-              },
               {
                 "dt": "26.10",
                 "opp": "Caykur Rizespor",
@@ -7152,6 +7141,15 @@
                 "ga": 0,
                 "res": "G",
                 "comp": "UECL"
+              },
+              {
+                "dt": "13.12",
+                "opp": "Fenerbahce",
+                "ha": "D",
+                "gf": 1,
+                "ga": 3,
+                "res": "M",
+                "comp": "SL"
               }
             ]
           },
@@ -7163,10 +7161,10 @@
             "n": 5
           },
           "last5_away": {
-            "form": "GGGGG",
-            "pts": 15,
-            "gf": 13,
-            "ga": 6,
+            "form": "GGGGM",
+            "pts": 12,
+            "gf": 10,
+            "ga": 7,
             "n": 5
           },
           "npxg_pg": 1.99,
@@ -7452,9 +7450,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 45.5,
-          "X": 23.1,
-          "2": 31.4
+          "1": 44.8,
+          "X": 23.2,
+          "2": 32.1
         },
         "sigma_pp": {
           "1": 9.6,
@@ -7463,16 +7461,16 @@
         },
         "bands": {
           "1": [
-            35.9,
-            55.1
+            35.2,
+            54.4
           ],
           "X": [
-            14.7,
-            31.5
+            14.8,
+            31.6
           ],
           "2": [
-            21.7,
-            41.1
+            22.4,
+            41.8
           ]
         },
         "avg_sigma": 9.2,
@@ -10627,274 +10625,6 @@
           "AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
           "AS Roma kadrosunda 3 sakat/cezalı (Wesley, Gianluca Mancini, Lorenzo Pellegrini) hücum/denge gücünü törpülüyor"
         ]
-      }
-    },
-    {
-      "id": "c66e1762c11433729f3ab6339595e945",
-      "league_key": "soccer_portugal_primeira_liga",
-      "league_name": "Primeira Liga",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-13T21:00:00+03:00",
-      "home": "Vitória SC",
-      "away": "Alverca",
-      "home_logo": null,
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.99,
-        "X": 3.52,
-        "2": 4.08
-      },
-      "overround_pct": 3.17,
-      "prob_sharp": {
-        "1": 48.7,
-        "X": 27.5,
-        "2": 23.8
-      },
-      "opening_prob": {
-        "1": 50.4,
-        "X": 26.4,
-        "2": 23.3
-      },
-      "delta_pp": {
-        "1": -1.7,
-        "X": 1.1,
-        "2": 0.5
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (13m)",
-        "home": null,
-        "away": {
-          "rank": 9,
-          "pts": 18,
-          "form_all": "BMGGGMMBGG",
-          "form_venue": "MGGMG",
-          "last10": {
-            "form": "BMGGGMMBGG",
-            "n": 10,
-            "w": 5,
-            "d": 2,
-            "l": 3,
-            "pts": 17,
-            "ppg": 1.7,
-            "gf": 17,
-            "ga": 11,
-            "clean_sheets": 1,
-            "btts": 7,
-            "matches": [
-              {
-                "dt": "2026-08-29",
-                "opp": "Santa Clara",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-09-05",
-                "opp": "Sp Braga",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-09-12",
-                "opp": "Nacional",
-                "ha": "D",
-                "gf": 3,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-19",
-                "opp": "Rio Ave",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-12",
-                "opp": "Famalicao",
-                "ha": "D",
-                "gf": 4,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-24",
-                "opp": "Arouca",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-02",
-                "opp": "Benfica",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-07",
-                "opp": "Casa Pia",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Academico Viseu",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-07",
-                "opp": "Moreirense",
-                "ha": "E",
-                "gf": 4,
-                "ga": 2,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "MGMBG",
-            "pts": 7,
-            "gf": 7,
-            "ga": 6,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MGGMG",
-            "pts": 9,
-            "gf": 10,
-            "ga": 7,
-            "n": 5
-          },
-          "npxg_pg": 1.36,
-          "npxga_pg": 1.46,
-          "luck_goals": 2.3,
-          "concede_luck": 0.96,
-          "xg_compare": {
-            "n": 13,
-            "source": "Şut-Kalite xG (13m)",
-            "xg_pg": 1.36,
-            "npxg_pg": 1.36,
-            "gf_pg": 1.54,
-            "att_diff_total": 2.3,
-            "att_diff_pg": 0.18,
-            "xga_pg": 1.46,
-            "npxga_pg": 1.46,
-            "ga_pg": 1.38,
-            "def_diff_total": 0.96,
-            "def_diff_pg": 0.07
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 60.3,
-            "kontrol": 50.3,
-            "direkt": 72.8,
-            "gecis": 66.1,
-            "blok": 48.9,
-            "durantop": 59.5
-          },
-          "rest_days": 5.9,
-          "matches_14d": 1,
-          "rest_detail": {
-            "days": 5.9,
-            "hours": 141.8,
-            "matches_14d": 1,
-            "prev_date": "07.12 23:15",
-            "prev_opp": "Moreirense",
-            "prev_comp": "LP",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Sabit Abdulai",
-              "status": "Kesin Yok",
-              "detail": "Diz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Nabili Touaizi",
-              "status": "Şüpheli",
-              "detail": "Baldır",
-              "pos": "FV",
-              "apps": 6,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Ze Rafael",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 4,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 48.1,
-          "X": 27.9,
-          "2": 24.0
-        },
-        "sigma_pp": {
-          "1": 5.4,
-          "X": 4.7,
-          "2": 5.4
-        },
-        "bands": {
-          "1": [
-            42.7,
-            53.5
-          ],
-          "X": [
-            23.2,
-            32.6
-          ],
-          "2": [
-            18.6,
-            29.4
-          ]
-        },
-        "avg_sigma": 5.2,
-        "uncertainty_score": 37,
-        "uncertainty_level": "Orta Sapma",
-        "uncertainty_reasons": [
-          "Takım xG/stil profili eksik"
-        ],
-        "draw_affinity": 35.0,
-        "draw_reasons": [],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": false,
-        "deviations": []
       }
     },
     {
@@ -17730,7 +17460,7 @@
             "prev_date": "13.12 19:15",
             "prev_opp": "Stade Rennais",
             "prev_comp": "L1",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -22842,7 +22572,7 @@
             "prev_date": "13.12 19:00",
             "prev_opp": "Aalesund",
             "prev_comp": "NOR",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "last10": {
@@ -23993,7 +23723,7 @@
             "prev_date": "13.12 19:00",
             "prev_opp": "Fenerbahce",
             "prev_comp": "SL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Şampiyonluk Yarışı",
