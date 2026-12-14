@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-14T23:43:06+03:00",
+    "updated_at": "2026-12-15T01:35:35+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 236,
     "odds_credits_used": 264,
@@ -9,7 +9,7 @@
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-18T20:00:00+03:00",
-    "engine_status": "ESPN: 469 logo / 1337 maç · Spor Toto profil: 15/15 · Sakatlık: 186 takım",
+    "engine_status": "ESPN: 469 logo / 1343 maç · Spor Toto profil: 15/15 · Sakatlık: 186 takım",
     "rps_signals": {
       "n_matches": 3508,
       "signals": [
@@ -394,7 +394,7 @@
         "deviations": [
           "Alanyaspor oyun gücüne göre -4.0 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Alanyaspor cephesinde 3 sakat/cezalı (Nuno Lima, Meschack Elia, Fatih Aksoy) var",
-          "Halk 1 tarafına %90 yığılmış (piyasa %77.7); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %89 yığılmış (piyasa %77.7); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "6fdd4538821eefca9fd66cd4626e5a69": {
@@ -678,27 +678,27 @@
       },
       "6a21bda9a4928a268d1cf1c325cc4c2e": {
         "ai_probs": {
-          "1": 41.8,
-          "X": 25.2,
-          "2": 32.9
+          "1": 42.0,
+          "X": 25.3,
+          "2": 32.7
         },
         "sigma_pp": {
-          "1": 9.0,
+          "1": 8.9,
           "X": 6.9,
           "2": 8.8
         },
         "bands": {
           "1": [
-            32.8,
-            50.8
+            33.1,
+            50.9
           ],
           "X": [
-            18.3,
-            32.1
+            18.4,
+            32.2
           ],
           "2": [
-            24.1,
-            41.7
+            23.9,
+            41.5
           ]
         },
         "avg_sigma": 8.2,
@@ -707,7 +707,7 @@
         "uncertainty_reasons": [
           "Liverpool savunma şansı (+4.3)",
           "Tottenham Hotspur savunma şansı (+3.4)",
-          "Piyasa-model ayrışması (-7.4p)"
+          "Piyasa-model ayrışması (-7.2p)"
         ],
         "draw_affinity": 45.0,
         "draw_reasons": [
@@ -822,31 +822,31 @@
       },
       "609b2e14389497dc5d19d823b8afba64": {
         "ai_probs": {
-          "1": 42.4,
+          "1": 42.7,
           "X": 27.7,
-          "2": 29.9
+          "2": 29.6
         },
         "sigma_pp": {
-          "1": 7.9,
+          "1": 7.8,
           "X": 6.6,
-          "2": 8.0
+          "2": 7.9
         },
         "bands": {
           "1": [
-            34.5,
-            50.3
+            34.9,
+            50.5
           ],
           "X": [
             21.1,
             34.3
           ],
           "2": [
-            21.9,
-            37.9
+            21.7,
+            37.5
           ]
         },
-        "avg_sigma": 7.5,
-        "uncertainty_score": 65,
+        "avg_sigma": 7.4,
+        "uncertainty_score": 64,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "AS Roma hücum xG sapması (+9.2)",
@@ -875,17 +875,17 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0094,
-      "p14_plus_pct": 0.144,
+      "p15_pct": 0.0095,
+      "p14_plus_pct": 0.145,
       "p13_plus_pct": 1.01,
       "p15_range": [
         0.004,
-        0.008,
+        0.009,
         0.016
       ],
       "p14_range": [
         0.08,
-        0.13,
+        0.14,
         0.23
       ],
       "p13_range": [
@@ -1465,36 +1465,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 41.8,
-            "X": 25.2,
-            "2": 32.9
+            "1": 42.0,
+            "X": 25.3,
+            "2": 32.7
           },
           "sigma_pp": {
-            "1": 9.0,
+            "1": 8.9,
             "X": 6.9,
             "2": 8.8
           },
           "bands": {
             "1": [
-              32.8,
-              50.8
+              33.1,
+              50.9
             ],
             "X": [
-              18.3,
-              32.1
+              18.4,
+              32.2
             ],
             "2": [
-              24.1,
-              41.7
+              23.9,
+              41.5
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %41.8 (±9.0 sapma · bant %33–%51, piyasa %49.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.4p).",
-            "budget_role": "Tek omurga (%41.8 ±9.0)",
+            "summary": "Model Liverpool ihtimalini %42.0 (±8.9 sapma · bant %33–%51, piyasa %49.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.2p).",
+            "budget_role": "Tek omurga (%42.0 ±8.9)",
             "gain_15x": 1.0,
             "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
             "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
@@ -1617,41 +1617,41 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 42.4,
+            "1": 42.7,
             "X": 27.7,
-            "2": 29.9
+            "2": 29.6
           },
           "sigma_pp": {
-            "1": 7.9,
+            "1": 7.8,
             "X": 6.6,
-            "2": 8.0
+            "2": 7.9
           },
           "bands": {
             "1": [
-              34.5,
-              50.3
+              34.9,
+              50.5
             ],
             "X": [
               21.1,
               34.3
             ],
             "2": [
-              21.9,
-              37.9
+              21.7,
+              37.5
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 65,
+          "uncertainty_score": 64,
           "draw_affinity": 50.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %70.1 ±6.7 · bant %63–%77 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.7 ±6.6) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %70.4 ±6.6 · bant %64–%77 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.7 ±6.6) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 6G-1B-3M (1.90p).",
             "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 4 şüpheli oyuncu durumu net değil.",
             "budget_role": "15/15 katkısı 1.65×",
             "gain_15x": 1.65,
             "injuries_home": "Wesley (Cezalı), Gianluca Mancini (Kesin Yok), Lorenzo Pellegrini (Kesin Yok), Gian Piero Gasperini (Cezalı), Devyne Rensch (Şüpheli)",
             "injuries_away": "Gleison Bremer (Cezalı), Randal Kolo Muani (Cezalı), Juan Cabal (Kesin Yok), Manuel Locatelli (Kesin Yok), Kenan Yildiz (Kesin Yok)",
             "metrics": {
-              "last10": "5G-2B-3M · 7G-1B-2M",
+              "last10": "5G-2B-3M · 6G-1B-3M",
               "xg_luck": "Hüc +9.2/-1.0 · Sav +8.4/-0.1",
               "styles": "Direkt / Direkt",
               "inj_rest": "Eksik 4/6 · Dinl 6.3g / 5.0g"
@@ -1666,9 +1666,9 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0238,
-      "p14_plus_pct": 0.31,
-      "p13_plus_pct": 1.87,
+      "p15_pct": 0.0241,
+      "p14_plus_pct": 0.312,
+      "p13_plus_pct": 1.88,
       "p15_range": [
         0.012,
         0.022,
@@ -1677,7 +1677,7 @@
       "p14_range": [
         0.18,
         0.29,
-        0.47
+        0.48
       ],
       "p13_range": [
         1.2,
@@ -2257,36 +2257,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 41.8,
-            "X": 25.2,
-            "2": 32.9
+            "1": 42.0,
+            "X": 25.3,
+            "2": 32.7
           },
           "sigma_pp": {
-            "1": 9.0,
+            "1": 8.9,
             "X": 6.9,
             "2": 8.8
           },
           "bands": {
             "1": [
-              32.8,
-              50.8
+              33.1,
+              50.9
             ],
             "X": [
-              18.3,
-              32.1
+              18.4,
+              32.2
             ],
             "2": [
-              24.1,
-              41.7
+              23.9,
+              41.5
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %41.8 (±9.0 sapma · bant %33–%51, piyasa %49.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.4p).",
-            "budget_role": "Tek omurga (%41.8 ±9.0)",
+            "summary": "Model Liverpool ihtimalini %42.0 (±8.9 sapma · bant %33–%51, piyasa %49.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.2p).",
+            "budget_role": "Tek omurga (%42.0 ±8.9)",
             "gain_15x": 1.0,
             "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
             "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
@@ -2409,41 +2409,41 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 42.4,
+            "1": 42.7,
             "X": 27.7,
-            "2": 29.9
+            "2": 29.6
           },
           "sigma_pp": {
-            "1": 7.9,
+            "1": 7.8,
             "X": 6.6,
-            "2": 8.0
+            "2": 7.9
           },
           "bands": {
             "1": [
-              34.5,
-              50.3
+              34.9,
+              50.5
             ],
             "X": [
               21.1,
               34.3
             ],
             "2": [
-              21.9,
-              37.9
+              21.7,
+              37.5
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 65,
+          "uncertainty_score": 64,
           "draw_affinity": 50.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %70.1 ±6.7 · bant %63–%77 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.7 ±6.6) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %70.4 ±6.6 · bant %64–%77 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.7 ±6.6) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 6G-1B-3M (1.90p).",
             "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 4 şüpheli oyuncu durumu net değil.",
             "budget_role": "15/15 katkısı 1.65×",
             "gain_15x": 1.65,
             "injuries_home": "Wesley (Cezalı), Gianluca Mancini (Kesin Yok), Lorenzo Pellegrini (Kesin Yok), Gian Piero Gasperini (Cezalı), Devyne Rensch (Şüpheli)",
             "injuries_away": "Gleison Bremer (Cezalı), Randal Kolo Muani (Cezalı), Juan Cabal (Kesin Yok), Manuel Locatelli (Kesin Yok), Kenan Yildiz (Kesin Yok)",
             "metrics": {
-              "last10": "5G-2B-3M · 7G-1B-2M",
+              "last10": "5G-2B-3M · 6G-1B-3M",
               "xg_luck": "Hüc +9.2/-1.0 · Sav +8.4/-0.1",
               "styles": "Direkt / Direkt",
               "inj_rest": "Eksik 4/6 · Dinl 6.3g / 5.0g"
@@ -2458,9 +2458,9 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0544,
-      "p14_plus_pct": 0.605,
-      "p13_plus_pct": 3.17,
+      "p15_pct": 0.0549,
+      "p14_plus_pct": 0.609,
+      "p13_plus_pct": 3.18,
       "p15_range": [
         0.028,
         0.053,
@@ -2472,8 +2472,8 @@
         0.93
       ],
       "p13_range": [
-        2.0,
-        3.1,
+        2.1,
+        3.2,
         4.5
       ],
       "expected_hits": {
@@ -3050,36 +3050,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 41.8,
-            "X": 25.2,
-            "2": 32.9
+            "1": 42.0,
+            "X": 25.3,
+            "2": 32.7
           },
           "sigma_pp": {
-            "1": 9.0,
+            "1": 8.9,
             "X": 6.9,
             "2": 8.8
           },
           "bands": {
             "1": [
-              32.8,
-              50.8
+              33.1,
+              50.9
             ],
             "X": [
-              18.3,
-              32.1
+              18.4,
+              32.2
             ],
             "2": [
-              24.1,
-              41.7
+              23.9,
+              41.5
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %41.8 (±9.0 sapma · bant %33–%51, piyasa %49.2) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.4p).",
-            "budget_role": "Tek omurga (%41.8 ±9.0)",
+            "summary": "Model Liverpool ihtimalini %42.0 (±8.9 sapma · bant %33–%51, piyasa %49.2) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.2p).",
+            "budget_role": "Tek omurga (%42.0 ±8.9)",
             "gain_15x": 1.0,
             "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
             "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
@@ -3202,41 +3202,41 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 42.4,
+            "1": 42.7,
             "X": 27.7,
-            "2": 29.9
+            "2": 29.6
           },
           "sigma_pp": {
-            "1": 7.9,
+            "1": 7.8,
             "X": 6.6,
-            "2": 8.0
+            "2": 7.9
           },
           "bands": {
             "1": [
-              34.5,
-              50.3
+              34.9,
+              50.5
             ],
             "X": [
               21.1,
               34.3
             ],
             "2": [
-              21.9,
-              37.9
+              21.7,
+              37.5
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 65,
+          "uncertainty_score": 64,
           "draw_affinity": 50.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %70.1 ±6.7 · bant %63–%77 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.7 ±6.6) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %70.4 ±6.6 · bant %64–%77 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.7 ±6.6) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 6G-1B-3M (1.90p).",
             "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 4 şüpheli oyuncu durumu net değil.",
             "budget_role": "15/15 katkısı 1.65×",
             "gain_15x": 1.65,
             "injuries_home": "Wesley (Cezalı), Gianluca Mancini (Kesin Yok), Lorenzo Pellegrini (Kesin Yok), Gian Piero Gasperini (Cezalı), Devyne Rensch (Şüpheli)",
             "injuries_away": "Gleison Bremer (Cezalı), Randal Kolo Muani (Cezalı), Juan Cabal (Kesin Yok), Manuel Locatelli (Kesin Yok), Kenan Yildiz (Kesin Yok)",
             "metrics": {
-              "last10": "5G-2B-3M · 7G-1B-2M",
+              "last10": "5G-2B-3M · 6G-1B-3M",
               "xg_luck": "Hüc +9.2/-1.0 · Sav +8.4/-0.1",
               "styles": "Direkt / Direkt",
               "inj_rest": "Eksik 4/6 · Dinl 6.3g / 5.0g"
@@ -3282,14 +3282,14 @@
         "2": -0.1
       },
       "public_pct": {
-        "1": 55.0,
-        "X": 26.2,
-        "2": 18.8
+        "1": 53.9,
+        "X": 26.6,
+        "2": 19.4
       },
       "edge": {
-        "1": 0.78,
-        "X": 1.0,
-        "2": 1.65
+        "1": 0.79,
+        "X": 0.98,
+        "2": 1.6
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -3781,14 +3781,14 @@
         "2": 1.8
       },
       "public_pct": {
-        "1": 9.4,
-        "X": 20.7,
-        "2": 69.9
+        "1": 9.2,
+        "X": 20.0,
+        "2": 70.9
       },
       "edge": {
-        "1": 1.68,
-        "X": 0.99,
-        "2": 0.91
+        "1": 1.72,
+        "X": 1.02,
+        "2": 0.9
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -4243,14 +4243,14 @@
         "2": -5.4
       },
       "public_pct": {
-        "1": 79.3,
-        "X": 16.2,
-        "2": 4.5
+        "1": 80.1,
+        "X": 14.9,
+        "2": 5.0
       },
       "edge": {
-        "1": 0.91,
-        "X": 1.12,
-        "2": 2.18
+        "1": 0.9,
+        "X": 1.22,
+        "2": 1.96
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -4733,14 +4733,14 @@
         "2": -4.8
       },
       "public_pct": {
-        "1": 79.5,
-        "X": 16.0,
-        "2": 4.5
+        "1": 80.0,
+        "X": 15.0,
+        "2": 5.0
       },
       "edge": {
         "1": 0.76,
-        "X": 1.39,
-        "2": 3.87
+        "X": 1.48,
+        "2": 3.48
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -5232,14 +5232,14 @@
         "2": 1.2
       },
       "public_pct": {
-        "1": 89.5,
+        "1": 89.0,
         "X": 7.0,
-        "2": 3.5
+        "2": 4.0
       },
       "edge": {
         "1": 0.87,
         "X": 1.91,
-        "2": 2.54
+        "2": 2.23
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -5668,7 +5668,7 @@
         "deviations": [
           "Alanyaspor oyun gücüne göre -4.0 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Alanyaspor cephesinde 3 sakat/cezalı (Nuno Lima, Meschack Elia, Fatih Aksoy) var",
-          "Halk 1 tarafına %90 yığılmış (piyasa %77.7); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %89 yığılmış (piyasa %77.7); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -5707,14 +5707,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 44.8,
-        "X": 27.2,
-        "2": 28.0
+        "1": 43.7,
+        "X": 27.9,
+        "2": 28.4
       },
       "edge": {
-        "1": 0.76,
-        "X": 1.05,
-        "2": 1.34
+        "1": 0.78,
+        "X": 1.03,
+        "2": 1.32
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -6224,14 +6224,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 64.6,
-        "X": 23.0,
-        "2": 12.4
+        "1": 64.5,
+        "X": 23.2,
+        "2": 12.3
       },
       "edge": {
         "1": 0.68,
-        "X": 1.14,
-        "2": 2.39
+        "X": 1.13,
+        "2": 2.41
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -6671,13 +6671,13 @@
         "2": -3.1
       },
       "public_pct": {
-        "1": 70.2,
-        "X": 20.5,
+        "1": 70.6,
+        "X": 20.0,
         "2": 9.4
       },
       "edge": {
-        "1": 1.02,
-        "X": 0.84,
+        "1": 1.01,
+        "X": 0.86,
         "2": 1.21
       },
       "tactical": {
@@ -7162,13 +7162,13 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 73.0,
-        "X": 20.8,
+        "1": 72.8,
+        "X": 21.0,
         "2": 6.2
       },
       "edge": {
-        "1": 0.88,
-        "X": 0.96,
+        "1": 0.89,
+        "X": 0.95,
         "2": 2.48
       },
       "tactical": {
@@ -7690,14 +7690,14 @@
         "2": -1.5
       },
       "public_pct": {
-        "1": 67.9,
-        "X": 23.7,
-        "2": 8.4
+        "1": 68.1,
+        "X": 23.0,
+        "2": 8.9
       },
       "edge": {
         "1": 0.97,
-        "X": 0.73,
-        "2": 2.01
+        "X": 0.75,
+        "2": 1.9
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (12m)",
@@ -8188,14 +8188,14 @@
         "2": 1.4
       },
       "public_pct": {
-        "1": 26.4,
-        "X": 24.7,
-        "2": 48.9
+        "1": 25.7,
+        "X": 25.7,
+        "2": 48.5
       },
       "edge": {
-        "1": 1.63,
-        "X": 0.93,
-        "2": 0.69
+        "1": 1.68,
+        "X": 0.89,
+        "2": 0.7
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (12m)",
@@ -8733,14 +8733,14 @@
         "2": 2.3
       },
       "public_pct": {
-        "1": 58.3,
+        "1": 57.8,
         "X": 28.7,
-        "2": 13.0
+        "2": 13.5
       },
       "edge": {
-        "1": 0.84,
+        "1": 0.85,
         "X": 0.86,
-        "2": 2.0
+        "2": 1.93
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -8971,30 +8971,21 @@
         "away": {
           "rank": 10,
           "pts": 20,
-          "form_all": "MBGGGMGGBB",
+          "form_all": "BGGGMGGBBM",
           "form_venue": "BBGMG",
           "last10": {
-            "form": "MBGGGMGGBB",
+            "form": "BGGGMGGBBM",
             "n": 10,
             "w": 5,
             "d": 3,
             "l": 2,
             "pts": 18,
             "ppg": 1.8,
-            "gf": 16,
-            "ga": 8,
+            "gf": 14,
+            "ga": 7,
             "clean_sheets": 4,
-            "btts": 5,
+            "btts": 4,
             "matches": [
-              {
-                "dt": "19.09",
-                "opp": "Aston Villa",
-                "ha": "E",
-                "gf": 2,
-                "ga": 3,
-                "res": "M",
-                "comp": "EPL"
-              },
               {
                 "dt": "10.10",
                 "opp": "Manchester United",
@@ -9075,6 +9066,15 @@
                 "ga": 1,
                 "res": "B",
                 "comp": "EPL"
+              },
+              {
+                "dt": "14.12",
+                "opp": "Hull City",
+                "ha": "D",
+                "gf": 0,
+                "ga": 2,
+                "res": "M",
+                "comp": "EPL"
               }
             ]
           },
@@ -9086,10 +9086,10 @@
             "n": 5
           },
           "last5_away": {
-            "form": "BBGMG",
-            "pts": 8,
+            "form": "BGMGM",
+            "pts": 7,
             "gf": 5,
-            "ga": 2,
+            "ga": 4,
             "n": 5
           },
           "npxg_pg": 1.56,
@@ -9128,7 +9128,7 @@
             "prev_date": "14.12 23:00",
             "prev_opp": "Hull City",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -9169,27 +9169,27 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 41.8,
-          "X": 25.2,
-          "2": 32.9
+          "1": 42.0,
+          "X": 25.3,
+          "2": 32.7
         },
         "sigma_pp": {
-          "1": 9.0,
+          "1": 8.9,
           "X": 6.9,
           "2": 8.8
         },
         "bands": {
           "1": [
-            32.8,
-            50.8
+            33.1,
+            50.9
           ],
           "X": [
-            18.3,
-            32.1
+            18.4,
+            32.2
           ],
           "2": [
-            24.1,
-            41.7
+            23.9,
+            41.5
           ]
         },
         "avg_sigma": 8.2,
@@ -9198,7 +9198,7 @@
         "uncertainty_reasons": [
           "Liverpool savunma şansı (+4.3)",
           "Tottenham Hotspur savunma şansı (+3.4)",
-          "Piyasa-model ayrışması (-7.4p)"
+          "Piyasa-model ayrışması (-7.2p)"
         ],
         "draw_affinity": 45.0,
         "draw_reasons": [
@@ -9251,14 +9251,14 @@
         "2": -2.6
       },
       "public_pct": {
-        "1": 72.3,
-        "X": 19.2,
-        "2": 8.6
+        "1": 71.2,
+        "X": 19.8,
+        "2": 9.0
       },
       "edge": {
-        "1": 0.98,
-        "X": 0.91,
-        "2": 1.4
+        "1": 0.99,
+        "X": 0.88,
+        "2": 1.33
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -9751,8 +9751,8 @@
         "2": -0.7
       },
       "public_pct": {
-        "1": 51.4,
-        "X": 31.3,
+        "1": 51.2,
+        "X": 31.4,
         "2": 17.3
       },
       "edge": {
@@ -10278,14 +10278,14 @@
         "2": 1.5
       },
       "public_pct": {
-        "1": 46.1,
-        "X": 34.3,
-        "2": 19.6
+        "1": 45.8,
+        "X": 34.2,
+        "2": 20.0
       },
       "edge": {
-        "1": 1.01,
+        "1": 1.02,
         "X": 0.82,
-        "2": 1.29
+        "2": 1.26
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (14m)",
@@ -10525,30 +10525,21 @@
         "away": {
           "rank": 7,
           "pts": 24,
-          "form_all": "GMGGBGGMGG",
+          "form_all": "MGGBGGMGGM",
           "form_venue": "BGMBM",
           "last10": {
-            "form": "GMGGBGGMGG",
+            "form": "MGGBGGMGGM",
             "n": 10,
-            "w": 7,
+            "w": 6,
             "d": 1,
-            "l": 2,
-            "pts": 22,
-            "ppg": 2.2,
-            "gf": 25,
-            "ga": 10,
-            "clean_sheets": 4,
-            "btts": 4,
+            "l": 3,
+            "pts": 19,
+            "ppg": 1.9,
+            "gf": 24,
+            "ga": 12,
+            "clean_sheets": 3,
+            "btts": 5,
             "matches": [
-              {
-                "dt": "25.10",
-                "opp": "Lecce",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G",
-                "comp": "SerieA"
-              },
               {
                 "dt": "28.10",
                 "opp": "Genoa",
@@ -10629,13 +10620,22 @@
                 "ga": 1,
                 "res": "G",
                 "comp": "UEL"
+              },
+              {
+                "dt": "14.12",
+                "opp": "Monza",
+                "ha": "E",
+                "gf": 1,
+                "ga": 2,
+                "res": "M",
+                "comp": "SerieA"
               }
             ]
           },
           "last5_home": {
-            "form": "BGGGG",
-            "pts": 13,
-            "gf": 16,
+            "form": "GGGGM",
+            "pts": 12,
+            "gf": 15,
             "ga": 3,
             "n": 5
           },
@@ -10682,7 +10682,7 @@
             "prev_date": "14.12 22:45",
             "prev_opp": "Monza",
             "prev_comp": "SerieA",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -10759,31 +10759,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 42.4,
+          "1": 42.7,
           "X": 27.7,
-          "2": 29.9
+          "2": 29.6
         },
         "sigma_pp": {
-          "1": 7.9,
+          "1": 7.8,
           "X": 6.6,
-          "2": 8.0
+          "2": 7.9
         },
         "bands": {
           "1": [
-            34.5,
-            50.3
+            34.9,
+            50.5
           ],
           "X": [
             21.1,
             34.3
           ],
           "2": [
-            21.9,
-            37.9
+            21.7,
+            37.5
           ]
         },
-        "avg_sigma": 7.5,
-        "uncertainty_score": 65,
+        "avg_sigma": 7.4,
+        "uncertainty_score": 64,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "AS Roma hücum xG sapması (+9.2)",
@@ -16915,7 +16915,7 @@
             "prev_date": "14.12 23:15",
             "prev_opp": "Benfica",
             "prev_comp": "LP",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -23521,7 +23521,7 @@
             "prev_date": "14.12 23:00",
             "prev_opp": "Tottenham Hotspur",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -24011,7 +24011,7 @@
             "prev_date": "14.12 23:00",
             "prev_opp": "Celta Vigo",
             "prev_comp": "LaLiga",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -32102,7 +32102,7 @@
             "prev_date": "14.12 22:45",
             "prev_opp": "Juventus",
             "prev_comp": "SerieA",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -32690,31 +32690,22 @@
         "xg_source": "Şut-Kalite xG (16m) + ESPN 28-Metrik (8m)",
         "home": {
           "rank": 5,
-          "pts": 13,
-          "form_all": "GBMMBMMMMB",
+          "pts": 14,
+          "form_all": "BMMBMMMMBB",
           "form_venue": "BMBMM",
           "last10": {
-            "form": "GBMMBMMMMB",
+            "form": "BMMBMMMMBB",
             "n": 10,
-            "w": 1,
-            "d": 3,
+            "w": 0,
+            "d": 4,
             "l": 6,
-            "pts": 6,
-            "ppg": 0.6,
-            "gf": 8,
+            "pts": 4,
+            "ppg": 0.4,
+            "gf": 7,
             "ga": 17,
             "clean_sheets": 2,
             "btts": 7,
             "matches": [
-              {
-                "dt": "22.10",
-                "opp": "Celtic",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G",
-                "comp": "UEL"
-              },
               {
                 "dt": "25.10",
                 "opp": "Real Betis",
@@ -32795,6 +32786,15 @@
                 "ga": 1,
                 "res": "B",
                 "comp": "UEL"
+              },
+              {
+                "dt": "14.12",
+                "opp": "Espanyol",
+                "ha": "D",
+                "gf": 1,
+                "ga": 1,
+                "res": "B",
+                "comp": "LaLiga"
               }
             ]
           },
@@ -32806,38 +32806,38 @@
             "n": 5
           },
           "last5_away": {
-            "form": "GMMMB",
-            "pts": 4,
-            "gf": 5,
+            "form": "MMMBB",
+            "pts": 2,
+            "gf": 4,
             "ga": 11,
             "n": 5
           },
-          "npxg_pg": 1.4,
-          "npxga_pg": 1.41,
-          "luck_goals": -5.21,
-          "concede_luck": -4.7,
+          "npxg_pg": 1.51,
+          "npxga_pg": 1.38,
+          "luck_goals": -5.04,
+          "concede_luck": -2.95,
           "xg_compare": {
             "n": 8,
             "source": "ESPN 28-Metrik (8m)",
-            "xg_pg": 1.4,
-            "npxg_pg": 1.4,
-            "gf_pg": 0.75,
-            "att_diff_total": -5.21,
-            "att_diff_pg": -0.65,
-            "xga_pg": 1.41,
-            "npxga_pg": 1.41,
-            "ga_pg": 2.0,
-            "def_diff_total": -4.7,
-            "def_diff_pg": -0.59
+            "xg_pg": 1.51,
+            "npxg_pg": 1.51,
+            "gf_pg": 0.88,
+            "att_diff_total": -5.04,
+            "att_diff_pg": -0.63,
+            "xga_pg": 1.38,
+            "npxga_pg": 1.38,
+            "ga_pg": 1.75,
+            "def_diff_total": -2.95,
+            "def_diff_pg": -0.37
           },
           "archetype": "Dengeli Hibrit",
           "styles": {
-            "pres": 32.5,
+            "pres": 30.4,
             "kontrol": 52.2,
-            "direkt": 54.8,
-            "gecis": 54.0,
+            "direkt": 55.8,
+            "gecis": 56.9,
             "blok": 52.8,
-            "durantop": 59.9
+            "durantop": 64.3
           },
           "rest_days": 5.8,
           "matches_14d": 2,
@@ -32848,7 +32848,7 @@
             "prev_date": "14.12 23:00",
             "prev_opp": "Espanyol",
             "prev_comp": "LaLiga",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -32856,16 +32856,16 @@
           "uefa_context": null,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 15,
-            "avg_total": 2.07,
-            "avg_gf": 0.87,
-            "avg_ga": 1.2,
-            "o15_pct": 66.7,
-            "o25_pct": 46.7,
+            "mp": 16,
+            "avg_total": 2.06,
+            "avg_gf": 0.88,
+            "avg_ga": 1.19,
+            "o15_pct": 68.8,
+            "o25_pct": 43.8,
             "o25_h_pct": 50.0,
-            "o25_a_pct": 42.9,
-            "o35_pct": 13.3,
-            "btts_pct": 46.7,
+            "o25_a_pct": 37.5,
+            "o35_pct": 12.5,
+            "btts_pct": 50.0,
             "o25_venue_pct": 50.0
           },
           "goal_rel_vs_opp_style": null,
@@ -33135,36 +33135,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 28.4,
-          "X": 27.0,
-          "2": 44.7
+          "1": 28.2,
+          "X": 26.8,
+          "2": 45.0
         },
         "sigma_pp": {
-          "1": 7.1,
-          "X": 5.5,
-          "2": 7.1
+          "1": 6.7,
+          "X": 5.2,
+          "2": 6.6
         },
         "bands": {
           "1": [
-            21.3,
-            35.5
+            21.5,
+            34.9
           ],
           "X": [
-            21.5,
-            32.5
+            21.6,
+            32.0
           ],
           "2": [
-            37.6,
-            51.8
+            38.4,
+            51.6
           ]
         },
-        "avg_sigma": 6.6,
-        "uncertainty_score": 54,
+        "avg_sigma": 6.2,
+        "uncertainty_score": 49,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Atlético Madrid hücum xG sapması (+4.1)",
           "9 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-5.5p)"
+          "Piyasa-model ayrışması (+5.2p)"
         ],
         "draw_affinity": 52.0,
         "draw_reasons": [
@@ -33176,9 +33176,9 @@
         "single_pick": "2",
         "x_single_eligible": false,
         "deviations": [
-          "Celta Vigo xG'sinin -5.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
+          "Celta Vigo xG'sinin -5.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Atlético Madrid xG beklentisinin +4.1 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "Celta Vigo verdiği pozisyondan 4.7 gol fazla yemiş; savunması tabeladan sağlam"
+          "Celta Vigo verdiği pozisyondan 3.0 gol fazla yemiş; savunması tabeladan sağlam"
         ]
       }
     },
