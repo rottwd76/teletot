@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-14T13:46:20+03:00",
+    "updated_at": "2026-12-14T16:03:35+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 236,
     "odds_credits_used": 264,
@@ -9,7 +9,7 @@
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-18T20:00:00+03:00",
-    "engine_status": "ESPN: 469 logo / 1334 maç · xG/Stil: 234 takım · Spor Toto: 15/15 · Sakatlık: 182 takım",
+    "engine_status": "ESPN: 469 logo / 1334 maç · Spor Toto profil: 15/15 · Sakatlık: 182 takım",
     "rps_signals": {
       "n_matches": 3508,
       "signals": [
