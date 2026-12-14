@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-14T03:18:42+03:00",
+    "updated_at": "2026-12-14T06:03:11+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 247,
     "odds_credits_used": 253,
@@ -609,7 +609,7 @@
         "uncertainty_level": "Düşük Sapma",
         "uncertainty_reasons": [
           "Bayer Leverkusen hücum xG sapması (+2.2)",
-          "7 şüpheli oyuncu durumu net değil"
+          "6 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 35.0,
         "draw_reasons": [
@@ -675,36 +675,36 @@
       },
       "6a21bda9a4928a268d1cf1c325cc4c2e": {
         "ai_probs": {
-          "1": 42.6,
-          "X": 24.9,
-          "2": 32.6
+          "1": 42.0,
+          "X": 24.8,
+          "2": 33.2
         },
         "sigma_pp": {
-          "1": 9.1,
-          "X": 7.1,
-          "2": 8.9
+          "1": 9.0,
+          "X": 6.9,
+          "2": 8.8
         },
         "bands": {
           "1": [
-            33.5,
-            51.7
+            33.0,
+            51.0
           ],
           "X": [
-            17.8,
-            32.0
+            17.9,
+            31.7
           ],
           "2": [
-            23.7,
-            41.5
+            24.4,
+            42.0
           ]
         },
-        "avg_sigma": 8.4,
-        "uncertainty_score": 75,
+        "avg_sigma": 8.2,
+        "uncertainty_score": 73,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Liverpool savunma şansı (+4.3)",
           "Tottenham Hotspur savunma şansı (+3.4)",
-          "Piyasa-model ayrışması (-6.8p)"
+          "Piyasa-model ayrışması (-7.4p)"
         ],
         "draw_affinity": 45.0,
         "draw_reasons": [
@@ -776,26 +776,26 @@
           "2": 39.8
         },
         "sigma_pp": {
-          "1": 8.9,
-          "X": 7.6,
-          "2": 9.0
+          "1": 8.7,
+          "X": 7.4,
+          "2": 8.8
         },
         "bands": {
           "1": [
-            24.9,
-            42.7
+            25.1,
+            42.5
           ],
           "X": [
-            18.9,
-            34.1
+            19.1,
+            33.9
           ],
           "2": [
-            30.8,
-            48.8
+            31.0,
+            48.6
           ]
         },
-        "avg_sigma": 8.5,
-        "uncertainty_score": 76,
+        "avg_sigma": 8.3,
+        "uncertainty_score": 74,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "AC Milan hücum xG sapması (+9.4)",
@@ -824,18 +824,18 @@
           "2": 28.1
         },
         "sigma_pp": {
-          "1": 7.7,
-          "X": 6.5,
+          "1": 7.6,
+          "X": 6.4,
           "2": 7.8
         },
         "bands": {
           "1": [
-            36.4,
-            51.8
+            36.5,
+            51.7
           ],
           "X": [
-            21.3,
-            34.3
+            21.4,
+            34.2
           ],
           "2": [
             20.3,
@@ -843,12 +843,12 @@
           ]
         },
         "avg_sigma": 7.3,
-        "uncertainty_score": 63,
+        "uncertainty_score": 62,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "AS Roma hücum xG sapması (+9.2)",
           "AS Roma savunma şansı (+8.4)",
-          "5 şüpheli oyuncu durumu net değil"
+          "4 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 41.0,
         "draw_reasons": [
@@ -872,9 +872,9 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0131,
-      "p14_plus_pct": 0.181,
-      "p13_plus_pct": 1.17,
+      "p15_pct": 0.013,
+      "p14_plus_pct": 0.179,
+      "p13_plus_pct": 1.16,
       "p15_range": [
         0.007,
         0.012,
@@ -882,12 +882,12 @@
       ],
       "p14_range": [
         0.1,
-        0.18,
+        0.17,
         0.3
       ],
       "p13_range": [
         0.7,
-        1.2,
+        1.1,
         1.8
       ],
       "expected_hits": {
@@ -1390,10 +1390,10 @@
           "draw_affinity": 35.0,
           "analysis": {
             "summary": "Model Bayer Leverkusen ihtimalini %59.1 (±4.3 sapma · bant %55–%63, piyasa %61.4) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Bayer Leverkusen 2.24 xG / 1.39 xGA, Eintracht Frankfurt 1.86 xG / 1.82 xGA üretiyor. Son 10 maç: Bayer Leverkusen 7G-0B-3M (2.10p), Eintracht Frankfurt 4G-4B-2M (1.60p).",
-            "variant": "Bayer Leverkusen ürettiğinden +2.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Eintracht Frankfurt oyun gücüne göre -2.3 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Bayer Leverkusen hücum xG sapması (+2.2), 7 şüpheli oyuncu durumu net değil.",
+            "variant": "Bayer Leverkusen ürettiğinden +2.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Eintracht Frankfurt oyun gücüne göre -2.3 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Bayer Leverkusen hücum xG sapması (+2.2), 6 şüpheli oyuncu durumu net değil.",
             "budget_role": "Tek omurga (%59.1 ±4.3)",
             "gain_15x": 1.0,
-            "injuries_home": "Facundo Medina (Cezalı), Arthur (Şüpheli), Robert Andrich (Şüpheli), Kennet Eichhorn (Şüpheli), Luca Erlein (Şüpheli)",
+            "injuries_home": "Facundo Medina (Cezalı), Robert Andrich (Şüpheli), Kennet Eichhorn (Şüpheli), Luca Erlein (Şüpheli)",
             "injuries_away": "Robin Koch (Şüpheli), Oscar Hoejlund (Şüpheli), Jessic Ngankam (Şüpheli)",
             "metrics": {
               "last10": "7G-0B-3M · 4G-4B-2M",
@@ -1462,44 +1462,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 42.6,
-            "X": 24.9,
-            "2": 32.6
+            "1": 42.0,
+            "X": 24.8,
+            "2": 33.2
           },
           "sigma_pp": {
-            "1": 9.1,
-            "X": 7.1,
-            "2": 8.9
+            "1": 9.0,
+            "X": 6.9,
+            "2": 8.8
           },
           "bands": {
             "1": [
-              33.5,
-              51.7
+              33.0,
+              51.0
             ],
             "X": [
-              17.8,
-              32.0
+              17.9,
+              31.7
             ],
             "2": [
-              23.7,
-              41.5
+              24.4,
+              42.0
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 75,
+          "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %42.6 (±9.1 sapma · bant %34–%52, piyasa %49.4) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-6.8p).",
-            "budget_role": "Tek omurga (%42.6 ±9.1)",
+            "summary": "Model Liverpool ihtimalini %42.0 (±9.0 sapma · bant %33–%51, piyasa %49.4) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.4p).",
+            "budget_role": "Tek omurga (%42.0 ±9.0)",
             "gain_15x": 1.0,
             "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
-            "injuries_away": "Mathys Tel (Kesin Yok), Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
+            "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "metrics": {
               "last10": "4G-2B-4M · 5G-3B-2M",
               "xg_luck": "Hüc -4.2/-5.9 · Sav +4.3/+3.4",
               "styles": "Direkt / Yüksek Pres",
-              "inj_rest": "Eksik 6/4 · Dinl 2.9g / 4.9g"
+              "inj_rest": "Eksik 6/3 · Dinl 2.9g / 4.9g"
             }
           }
         },
@@ -1568,29 +1568,29 @@
             "2": 39.8
           },
           "sigma_pp": {
-            "1": 8.9,
-            "X": 7.6,
-            "2": 9.0
+            "1": 8.7,
+            "X": 7.4,
+            "2": 8.8
           },
           "bands": {
             "1": [
-              24.9,
-              42.7
+              25.1,
+              42.5
             ],
             "X": [
-              18.9,
-              34.1
+              19.1,
+              33.9
             ],
             "2": [
-              30.8,
-              48.8
+              31.0,
+              48.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 76,
+          "uncertainty_score": 74,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.7 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.5 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.4) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
             "variant": "AC Milan ürettiğinden +9.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Como oyun gücüne göre -4.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: AC Milan hücum xG sapması (+9.4), AC Milan savunma şansı (+3.8), Como savunma şansı (+4.0).",
             "budget_role": "15/15 katkısı 1.67×",
             "gain_15x": 1.67,
@@ -1619,18 +1619,18 @@
             "2": 28.1
           },
           "sigma_pp": {
-            "1": 7.7,
-            "X": 6.5,
+            "1": 7.6,
+            "X": 6.4,
             "2": 7.8
           },
           "bands": {
             "1": [
-              36.4,
-              51.8
+              36.5,
+              51.7
             ],
             "X": [
-              21.3,
-              34.3
+              21.4,
+              34.2
             ],
             "2": [
               20.3,
@@ -1638,11 +1638,11 @@
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 63,
+          "uncertainty_score": 62,
           "draw_affinity": 41.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.63× güçlendiriyor (kapsama %71.9 ±6.5 · bant %65–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.8 ±6.5) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
-            "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 5 şüpheli oyuncu durumu net değil.",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.63× güçlendiriyor (kapsama %71.9 ±6.5 · bant %65–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.8 ±6.4) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
+            "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 4 şüpheli oyuncu durumu net değil.",
             "budget_role": "15/15 katkısı 1.63×",
             "gain_15x": 1.63,
             "injuries_home": "Wesley (Cezalı), Gianluca Mancini (Kesin Yok), Lorenzo Pellegrini (Kesin Yok), Devyne Rensch (Şüpheli), Devis Vasquez (Şüpheli)",
@@ -1663,18 +1663,18 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.015,
-      "p14_plus_pct": 0.208,
-      "p13_plus_pct": 1.34,
+      "p15_pct": 0.0148,
+      "p14_plus_pct": 0.206,
+      "p13_plus_pct": 1.33,
       "p15_range": [
         0.008,
-        0.014,
+        0.013,
         0.024
       ],
       "p14_range": [
         0.12,
         0.19,
-        0.32
+        0.31
       ],
       "p13_range": [
         0.9,
@@ -2182,10 +2182,10 @@
           "draw_affinity": 35.0,
           "analysis": {
             "summary": "Model Bayer Leverkusen ihtimalini %59.1 (±4.3 sapma · bant %55–%63, piyasa %61.4) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Bayer Leverkusen 2.24 xG / 1.39 xGA, Eintracht Frankfurt 1.86 xG / 1.82 xGA üretiyor. Son 10 maç: Bayer Leverkusen 7G-0B-3M (2.10p), Eintracht Frankfurt 4G-4B-2M (1.60p).",
-            "variant": "Bayer Leverkusen ürettiğinden +2.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Eintracht Frankfurt oyun gücüne göre -2.3 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Bayer Leverkusen hücum xG sapması (+2.2), 7 şüpheli oyuncu durumu net değil.",
+            "variant": "Bayer Leverkusen ürettiğinden +2.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Eintracht Frankfurt oyun gücüne göre -2.3 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Bayer Leverkusen hücum xG sapması (+2.2), 6 şüpheli oyuncu durumu net değil.",
             "budget_role": "Tek omurga (%59.1 ±4.3)",
             "gain_15x": 1.0,
-            "injuries_home": "Facundo Medina (Cezalı), Arthur (Şüpheli), Robert Andrich (Şüpheli), Kennet Eichhorn (Şüpheli), Luca Erlein (Şüpheli)",
+            "injuries_home": "Facundo Medina (Cezalı), Robert Andrich (Şüpheli), Kennet Eichhorn (Şüpheli), Luca Erlein (Şüpheli)",
             "injuries_away": "Robin Koch (Şüpheli), Oscar Hoejlund (Şüpheli), Jessic Ngankam (Şüpheli)",
             "metrics": {
               "last10": "7G-0B-3M · 4G-4B-2M",
@@ -2254,44 +2254,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 42.6,
-            "X": 24.9,
-            "2": 32.6
+            "1": 42.0,
+            "X": 24.8,
+            "2": 33.2
           },
           "sigma_pp": {
-            "1": 9.1,
-            "X": 7.1,
-            "2": 8.9
+            "1": 9.0,
+            "X": 6.9,
+            "2": 8.8
           },
           "bands": {
             "1": [
-              33.5,
-              51.7
+              33.0,
+              51.0
             ],
             "X": [
-              17.8,
-              32.0
+              17.9,
+              31.7
             ],
             "2": [
-              23.7,
-              41.5
+              24.4,
+              42.0
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 75,
+          "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %42.6 (±9.1 sapma · bant %34–%52, piyasa %49.4) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-6.8p).",
-            "budget_role": "Tek omurga (%42.6 ±9.1)",
+            "summary": "Model Liverpool ihtimalini %42.0 (±9.0 sapma · bant %33–%51, piyasa %49.4) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.4p).",
+            "budget_role": "Tek omurga (%42.0 ±9.0)",
             "gain_15x": 1.0,
             "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
-            "injuries_away": "Mathys Tel (Kesin Yok), Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
+            "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "metrics": {
               "last10": "4G-2B-4M · 5G-3B-2M",
               "xg_luck": "Hüc -4.2/-5.9 · Sav +4.3/+3.4",
               "styles": "Direkt / Yüksek Pres",
-              "inj_rest": "Eksik 6/4 · Dinl 2.9g / 4.9g"
+              "inj_rest": "Eksik 6/3 · Dinl 2.9g / 4.9g"
             }
           }
         },
@@ -2360,29 +2360,29 @@
             "2": 39.8
           },
           "sigma_pp": {
-            "1": 8.9,
-            "X": 7.6,
-            "2": 9.0
+            "1": 8.7,
+            "X": 7.4,
+            "2": 8.8
           },
           "bands": {
             "1": [
-              24.9,
-              42.7
+              25.1,
+              42.5
             ],
             "X": [
-              18.9,
-              34.1
+              19.1,
+              33.9
             ],
             "2": [
-              30.8,
-              48.8
+              31.0,
+              48.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 76,
+          "uncertainty_score": 74,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.7 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.5 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.4) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
             "variant": "AC Milan ürettiğinden +9.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Como oyun gücüne göre -4.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: AC Milan hücum xG sapması (+9.4), AC Milan savunma şansı (+3.8), Como savunma şansı (+4.0).",
             "budget_role": "15/15 katkısı 1.67×",
             "gain_15x": 1.67,
@@ -2411,18 +2411,18 @@
             "2": 28.1
           },
           "sigma_pp": {
-            "1": 7.7,
-            "X": 6.5,
+            "1": 7.6,
+            "X": 6.4,
             "2": 7.8
           },
           "bands": {
             "1": [
-              36.4,
-              51.8
+              36.5,
+              51.7
             ],
             "X": [
-              21.3,
-              34.3
+              21.4,
+              34.2
             ],
             "2": [
               20.3,
@@ -2430,11 +2430,11 @@
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 63,
+          "uncertainty_score": 62,
           "draw_affinity": 41.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.63× güçlendiriyor (kapsama %71.9 ±6.5 · bant %65–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.8 ±6.5) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
-            "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 5 şüpheli oyuncu durumu net değil.",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.63× güçlendiriyor (kapsama %71.9 ±6.5 · bant %65–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.8 ±6.4) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
+            "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 4 şüpheli oyuncu durumu net değil.",
             "budget_role": "15/15 katkısı 1.63×",
             "gain_15x": 1.63,
             "injuries_home": "Wesley (Cezalı), Gianluca Mancini (Kesin Yok), Lorenzo Pellegrini (Kesin Yok), Devyne Rensch (Şüpheli), Devis Vasquez (Şüpheli)",
@@ -2455,23 +2455,23 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0228,
-      "p14_plus_pct": 0.298,
-      "p13_plus_pct": 1.81,
+      "p15_pct": 0.0225,
+      "p14_plus_pct": 0.295,
+      "p13_plus_pct": 1.8,
       "p15_range": [
         0.012,
         0.021,
-        0.036
+        0.035
       ],
       "p14_range": [
         0.18,
-        0.29,
-        0.45
+        0.28,
+        0.44
       ],
       "p13_range": [
         1.2,
-        1.8,
-        2.6
+        1.7,
+        2.5
       ],
       "expected_hits": {
         "mean": 8.8,
@@ -2975,10 +2975,10 @@
           "draw_affinity": 35.0,
           "analysis": {
             "summary": "Model Bayer Leverkusen ihtimalini %59.1 (±4.3 sapma · bant %55–%63, piyasa %61.4) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Bayer Leverkusen 2.24 xG / 1.39 xGA, Eintracht Frankfurt 1.86 xG / 1.82 xGA üretiyor. Son 10 maç: Bayer Leverkusen 7G-0B-3M (2.10p), Eintracht Frankfurt 4G-4B-2M (1.60p).",
-            "variant": "Bayer Leverkusen ürettiğinden +2.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Eintracht Frankfurt oyun gücüne göre -2.3 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Bayer Leverkusen hücum xG sapması (+2.2), 7 şüpheli oyuncu durumu net değil.",
+            "variant": "Bayer Leverkusen ürettiğinden +2.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Eintracht Frankfurt oyun gücüne göre -2.3 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Bayer Leverkusen hücum xG sapması (+2.2), 6 şüpheli oyuncu durumu net değil.",
             "budget_role": "Tek omurga (%59.1 ±4.3)",
             "gain_15x": 1.0,
-            "injuries_home": "Facundo Medina (Cezalı), Arthur (Şüpheli), Robert Andrich (Şüpheli), Kennet Eichhorn (Şüpheli), Luca Erlein (Şüpheli)",
+            "injuries_home": "Facundo Medina (Cezalı), Robert Andrich (Şüpheli), Kennet Eichhorn (Şüpheli), Luca Erlein (Şüpheli)",
             "injuries_away": "Robin Koch (Şüpheli), Oscar Hoejlund (Şüpheli), Jessic Ngankam (Şüpheli)",
             "metrics": {
               "last10": "7G-0B-3M · 4G-4B-2M",
@@ -3047,44 +3047,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 42.6,
-            "X": 24.9,
-            "2": 32.6
+            "1": 42.0,
+            "X": 24.8,
+            "2": 33.2
           },
           "sigma_pp": {
-            "1": 9.1,
-            "X": 7.1,
-            "2": 8.9
+            "1": 9.0,
+            "X": 6.9,
+            "2": 8.8
           },
           "bands": {
             "1": [
-              33.5,
-              51.7
+              33.0,
+              51.0
             ],
             "X": [
-              17.8,
-              32.0
+              17.9,
+              31.7
             ],
             "2": [
-              23.7,
-              41.5
+              24.4,
+              42.0
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 75,
+          "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %42.6 (±9.1 sapma · bant %34–%52, piyasa %49.4) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-6.8p).",
-            "budget_role": "Tek omurga (%42.6 ±9.1)",
+            "summary": "Model Liverpool ihtimalini %42.0 (±9.0 sapma · bant %33–%51, piyasa %49.4) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Liverpool 1.80 xG / 1.38 xGA, Tottenham Hotspur 1.56 xG / 1.17 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -4.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -5.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+4.3), Tottenham Hotspur savunma şansı (+3.4), Piyasa-model ayrışması (-7.4p).",
+            "budget_role": "Tek omurga (%42.0 ±9.0)",
             "gain_15x": 1.0,
             "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
-            "injuries_away": "Mathys Tel (Kesin Yok), Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
+            "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "metrics": {
               "last10": "4G-2B-4M · 5G-3B-2M",
               "xg_luck": "Hüc -4.2/-5.9 · Sav +4.3/+3.4",
               "styles": "Direkt / Yüksek Pres",
-              "inj_rest": "Eksik 6/4 · Dinl 2.9g / 4.9g"
+              "inj_rest": "Eksik 6/3 · Dinl 2.9g / 4.9g"
             }
           }
         },
@@ -3153,29 +3153,29 @@
             "2": 39.8
           },
           "sigma_pp": {
-            "1": 8.9,
-            "X": 7.6,
-            "2": 9.0
+            "1": 8.7,
+            "X": 7.4,
+            "2": 8.8
           },
           "bands": {
             "1": [
-              24.9,
-              42.7
+              25.1,
+              42.5
             ],
             "X": [
-              18.9,
-              34.1
+              19.1,
+              33.9
             ],
             "2": [
-              30.8,
-              48.8
+              31.0,
+              48.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 76,
+          "uncertainty_score": 74,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.7 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.6) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %66.2 ±7.5 · bant %59–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.4) kilit sigorta görevi görüyor. AC Milan 1.47 xG / 1.27 xGA, Como 1.96 xG / 1.14 xGA üretiyor. Son 10 maç: AC Milan 7G-1B-2M (2.20p), Como 7G-1B-2M (2.20p).",
             "variant": "AC Milan ürettiğinden +9.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Como oyun gücüne göre -4.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: AC Milan hücum xG sapması (+9.4), AC Milan savunma şansı (+3.8), Como savunma şansı (+4.0).",
             "budget_role": "15/15 katkısı 1.67×",
             "gain_15x": 1.67,
@@ -3204,18 +3204,18 @@
             "2": 28.1
           },
           "sigma_pp": {
-            "1": 7.7,
-            "X": 6.5,
+            "1": 7.6,
+            "X": 6.4,
             "2": 7.8
           },
           "bands": {
             "1": [
-              36.4,
-              51.8
+              36.5,
+              51.7
             ],
             "X": [
-              21.3,
-              34.3
+              21.4,
+              34.2
             ],
             "2": [
               20.3,
@@ -3223,11 +3223,11 @@
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 63,
+          "uncertainty_score": 62,
           "draw_affinity": 41.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.63× güçlendiriyor (kapsama %71.9 ±6.5 · bant %65–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.8 ±6.5) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
-            "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 5 şüpheli oyuncu durumu net değil.",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.63× güçlendiriyor (kapsama %71.9 ±6.5 · bant %65–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori AS Roma eksiklerle çıkıyor nedeniyle beraberlik (%27.8 ±6.4) kilit sigorta görevi görüyor. AS Roma 2.20 xG / 1.45 xGA, Juventus 1.72 xG / 1.07 xGA üretiyor. Son 10 maç: AS Roma 5G-2B-3M (1.70p), Juventus 7G-1B-2M (2.20p).",
+            "variant": "AS Roma ürettiğinden +9.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. AS Roma verdiği xGA'ya göre +8.4 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: AS Roma hücum xG sapması (+9.2), AS Roma savunma şansı (+8.4), 4 şüpheli oyuncu durumu net değil.",
             "budget_role": "15/15 katkısı 1.63×",
             "gain_15x": 1.63,
             "injuries_home": "Wesley (Cezalı), Gianluca Mancini (Kesin Yok), Lorenzo Pellegrini (Kesin Yok), Devyne Rensch (Şüpheli), Devis Vasquez (Şüpheli)",
@@ -7713,15 +7713,6 @@
               "return": "2027-01-10"
             },
             {
-              "name": "Arthur",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 10,
-              "goals": 0,
-              "return": ""
-            },
-            {
               "name": "Robert Andrich",
               "status": "Şüpheli",
               "detail": "Baldır",
@@ -7979,7 +7970,7 @@
         "uncertainty_level": "Düşük Sapma",
         "uncertainty_reasons": [
           "Bayer Leverkusen hücum xG sapması (+2.2)",
-          "7 şüpheli oyuncu durumu net değil"
+          "6 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 35.0,
         "draw_reasons": [
@@ -8964,15 +8955,6 @@
           "residual_vs_opp_style": -0.01,
           "injuries": [
             {
-              "name": "Mathys Tel",
-              "status": "Kesin Yok",
-              "detail": "Ayak bileği",
-              "pos": "FV",
-              "apps": 8,
-              "goals": 1,
-              "return": "2026-12-14"
-            },
-            {
               "name": "Savio",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -9005,36 +8987,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 42.6,
-          "X": 24.9,
-          "2": 32.6
+          "1": 42.0,
+          "X": 24.8,
+          "2": 33.2
         },
         "sigma_pp": {
-          "1": 9.1,
-          "X": 7.1,
-          "2": 8.9
+          "1": 9.0,
+          "X": 6.9,
+          "2": 8.8
         },
         "bands": {
           "1": [
-            33.5,
-            51.7
+            33.0,
+            51.0
           ],
           "X": [
-            17.8,
-            32.0
+            17.9,
+            31.7
           ],
           "2": [
-            23.7,
-            41.5
+            24.4,
+            42.0
           ]
         },
-        "avg_sigma": 8.4,
-        "uncertainty_score": 75,
+        "avg_sigma": 8.2,
+        "uncertainty_score": 73,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Liverpool savunma şansı (+4.3)",
           "Tottenham Hotspur savunma şansı (+3.4)",
-          "Piyasa-model ayrışması (-6.8p)"
+          "Piyasa-model ayrışması (-7.4p)"
         ],
         "draw_affinity": 45.0,
         "draw_reasons": [
@@ -9796,15 +9778,6 @@
               "return": ""
             },
             {
-              "name": "Mario Gila",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "DF",
-              "apps": 11,
-              "goals": 1,
-              "return": ""
-            },
-            {
               "name": "Pietro Terracciano",
               "status": "Şüpheli",
               "detail": "Omuz",
@@ -10030,26 +10003,26 @@
           "2": 39.8
         },
         "sigma_pp": {
-          "1": 8.9,
-          "X": 7.6,
-          "2": 9.0
+          "1": 8.7,
+          "X": 7.4,
+          "2": 8.8
         },
         "bands": {
           "1": [
-            24.9,
-            42.7
+            25.1,
+            42.5
           ],
           "X": [
-            18.9,
-            34.1
+            19.1,
+            33.9
           ],
           "2": [
-            30.8,
-            48.8
+            31.0,
+            48.6
           ]
         },
-        "avg_sigma": 8.5,
-        "uncertainty_score": 76,
+        "avg_sigma": 8.3,
+        "uncertainty_score": 74,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "AC Milan hücum xG sapması (+9.4)",
@@ -10324,15 +10297,6 @@
               "return": ""
             },
             {
-              "name": "Anass Salah-Eddine",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            },
-            {
               "name": "Robinio Vaz",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -10585,18 +10549,18 @@
           "2": 28.1
         },
         "sigma_pp": {
-          "1": 7.7,
-          "X": 6.5,
+          "1": 7.6,
+          "X": 6.4,
           "2": 7.8
         },
         "bands": {
           "1": [
-            36.4,
-            51.8
+            36.5,
+            51.7
           ],
           "X": [
-            21.3,
-            34.3
+            21.4,
+            34.2
           ],
           "2": [
             20.3,
@@ -10604,12 +10568,12 @@
           ]
         },
         "avg_sigma": 7.3,
-        "uncertainty_score": 63,
+        "uncertainty_score": 62,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "AS Roma hücum xG sapması (+9.2)",
           "AS Roma savunma şansı (+8.4)",
-          "5 şüpheli oyuncu durumu net değil"
+          "4 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 41.0,
         "draw_reasons": [
@@ -11509,15 +11473,6 @@
               "apps": 12,
               "goals": 0,
               "return": ""
-            },
-            {
-              "name": "Tommaso Baldanzi",
-              "status": "Şüpheli",
-              "detail": "Baldır",
-              "pos": "OS",
-              "apps": 8,
-              "goals": 1,
-              "return": "2026-12-14"
             }
           ]
         }
@@ -11530,29 +11485,29 @@
           "2": 26.2
         },
         "sigma_pp": {
-          "1": 5.8,
-          "X": 4.5,
-          "2": 5.6
+          "1": 5.5,
+          "X": 4.1,
+          "2": 5.2
         },
         "bands": {
           "1": [
-            42.5,
-            54.1
+            42.8,
+            53.8
           ],
           "X": [
-            21.0,
-            30.0
+            21.4,
+            29.6
           ],
           "2": [
-            20.6,
-            31.8
+            21.0,
+            31.4
           ]
         },
-        "avg_sigma": 5.3,
-        "uncertainty_score": 39,
+        "avg_sigma": 4.9,
+        "uncertainty_score": 35,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
-          "3 şüpheli oyuncu durumu net değil",
+          "2 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-4.9p)"
         ],
         "draw_affinity": 80.0,
@@ -12258,15 +12213,6 @@
           "residual_vs_opp_style": null,
           "injuries": [
             {
-              "name": "Oli McBurnie",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "FV",
-              "apps": 13,
-              "goals": 6,
-              "return": "2026-12-14"
-            },
-            {
               "name": "Elliot Stroud",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -12283,15 +12229,6 @@
               "apps": 9,
               "goals": 1,
               "return": "2027-02-20"
-            },
-            {
-              "name": "Joe Gelhardt",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "FV",
-              "apps": 6,
-              "goals": 1,
-              "return": "2026-12-14"
             },
             {
               "name": "Hidemasa Morita",
@@ -12319,15 +12256,6 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-02-20"
-            },
-            {
-              "name": "Darko Gyabi",
-              "status": "Şüpheli",
-              "detail": "Uyluk",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": "2026-12-14"
             }
           ]
         },
@@ -12490,15 +12418,6 @@
           "residual_vs_opp_style": -0.04,
           "injuries": [
             {
-              "name": "Mathys Tel",
-              "status": "Kesin Yok",
-              "detail": "Ayak bileği",
-              "pos": "FV",
-              "apps": 8,
-              "goals": 1,
-              "return": "2026-12-14"
-            },
-            {
               "name": "Savio",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -12531,31 +12450,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 21.5,
-          "X": 26.1,
-          "2": 52.3
+          "1": 21.2,
+          "X": 25.9,
+          "2": 52.9
         },
         "sigma_pp": {
-          "1": 7.1,
-          "X": 6.2,
-          "2": 7.1
+          "1": 6.7,
+          "X": 5.9,
+          "2": 6.7
         },
         "bands": {
           "1": [
-            14.4,
-            28.6
+            14.5,
+            27.9
           ],
           "X": [
-            19.9,
-            32.3
+            20.0,
+            31.8
           ],
           "2": [
-            45.2,
-            59.4
+            46.2,
+            59.6
           ]
         },
-        "avg_sigma": 6.8,
-        "uncertainty_score": 56,
+        "avg_sigma": 6.4,
+        "uncertainty_score": 52,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Hull City hücum xG sapması (+2.2)",
@@ -13530,15 +13449,6 @@
               "return": ""
             },
             {
-              "name": "Diogo Travassos",
-              "status": "Cezalı",
-              "detail": "Çift sarı (Kırmızı)",
-              "pos": "DF",
-              "apps": 8,
-              "goals": 0,
-              "return": "2026-12-14"
-            },
-            {
               "name": "Gustaf Lagerbielke",
               "status": "Şüpheli",
               "detail": "Kas",
@@ -13562,36 +13472,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 58.7,
+          "1": 58.3,
           "X": 23.3,
-          "2": 18.0
+          "2": 18.4
         },
         "sigma_pp": {
-          "1": 6.9,
-          "X": 5.5,
-          "2": 6.2
+          "1": 6.8,
+          "X": 5.3,
+          "2": 6.0
         },
         "bands": {
           "1": [
-            51.8,
-            65.6
+            51.5,
+            65.1
           ],
           "X": [
-            17.8,
-            28.8
+            18.0,
+            28.6
           ],
           "2": [
-            11.8,
-            24.2
+            12.4,
+            24.4
           ]
         },
-        "avg_sigma": 6.2,
-        "uncertainty_score": 49,
+        "avg_sigma": 6.0,
+        "uncertainty_score": 47,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Benfica hücum xG sapması (+10.6)",
           "2 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-5.9p)"
+          "Piyasa-model ayrışması (-6.4p)"
         ],
         "draw_affinity": 26.0,
         "draw_reasons": [
@@ -14434,7 +14344,7 @@
               "status": "Cezalı",
               "detail": "Sarı kart cezası",
               "pos": "DF",
-              "apps": 5,
+              "apps": 6,
               "goals": 0,
               "return": ""
             },
@@ -14453,15 +14363,6 @@
               "detail": "Diz",
               "pos": "DF",
               "apps": 9,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Caio Henrique",
-              "status": "Şüpheli",
-              "detail": "Uyluk",
-              "pos": "DF",
-              "apps": 7,
               "goals": 0,
               "return": ""
             },
@@ -14678,15 +14579,6 @@
               "apps": 9,
               "goals": 0,
               "return": ""
-            },
-            {
-              "name": "Abdelkabir Abqar",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 4,
-              "goals": 0,
-              "return": ""
             }
           ]
         }
@@ -14723,7 +14615,7 @@
         "uncertainty_reasons": [
           "Ajax hücum xG sapması (+5.5)",
           "Ajax savunma şansı (+3.4)",
-          "6 şüpheli oyuncu durumu net değil"
+          "4 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 22.0,
         "draw_reasons": [
@@ -19745,15 +19637,6 @@
               "return": ""
             },
             {
-              "name": "Diogo Travassos",
-              "status": "Cezalı",
-              "detail": "Çift sarı (Kırmızı)",
-              "pos": "DF",
-              "apps": 8,
-              "goals": 0,
-              "return": "2026-12-14"
-            },
-            {
               "name": "Gustaf Lagerbielke",
               "status": "Şüpheli",
               "detail": "Kas",
@@ -19915,35 +19798,35 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 65.4,
+          "1": 66.0,
           "X": 18.1,
-          "2": 16.4
+          "2": 15.9
         },
         "sigma_pp": {
-          "1": 10.2,
-          "X": 5.4,
-          "2": 8.3
+          "1": 9.8,
+          "X": 5.2,
+          "2": 7.9
         },
         "bands": {
           "1": [
-            55.2,
-            75.6
+            56.2,
+            75.8
           ],
           "X": [
-            12.7,
-            23.5
+            12.9,
+            23.3
           ],
           "2": [
-            8.1,
-            24.7
+            8.0,
+            23.8
           ]
         },
-        "avg_sigma": 8.0,
-        "uncertainty_score": 70,
+        "avg_sigma": 7.6,
+        "uncertainty_score": 66,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "2 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-14.2p)"
+          "Piyasa-model ayrışması (-13.7p)"
         ],
         "draw_affinity": 37.0,
         "draw_reasons": [
@@ -21748,15 +21631,6 @@
               "apps": 3,
               "goals": 0,
               "return": ""
-            },
-            {
-              "name": "Niklas Stark",
-              "status": "Şüpheli",
-              "detail": "Hastalık",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
             }
           ]
         }
@@ -21769,30 +21643,30 @@
           "2": 16.6
         },
         "sigma_pp": {
-          "1": 7.4,
+          "1": 7.3,
           "X": 5.2,
-          "2": 6.2
+          "2": 6.1
         },
         "bands": {
           "1": [
-            58.3,
-            73.1
+            58.4,
+            73.0
           ],
           "X": [
             12.5,
             22.9
           ],
           "2": [
-            10.4,
-            22.8
+            10.5,
+            22.7
           ]
         },
-        "avg_sigma": 6.3,
-        "uncertainty_score": 50,
+        "avg_sigma": 6.2,
+        "uncertainty_score": 49,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Bayern Munich savunma şansı (+3.5)",
-          "8 şüpheli oyuncu durumu net değil",
+          "7 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-8.0p)"
         ],
         "draw_affinity": 36.0,
@@ -26294,15 +26168,6 @@
           "residual_vs_opp_style": 0.7,
           "injuries": [
             {
-              "name": "Oli McBurnie",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "FV",
-              "apps": 13,
-              "goals": 6,
-              "return": "2026-12-14"
-            },
-            {
               "name": "Elliot Stroud",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -26319,15 +26184,6 @@
               "apps": 9,
               "goals": 1,
               "return": "2027-02-20"
-            },
-            {
-              "name": "Joe Gelhardt",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "FV",
-              "apps": 6,
-              "goals": 1,
-              "return": "2026-12-14"
             },
             {
               "name": "Hidemasa Morita",
@@ -26355,15 +26211,6 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-02-20"
-            },
-            {
-              "name": "Darko Gyabi",
-              "status": "Şüpheli",
-              "detail": "Uyluk",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": "2026-12-14"
             }
           ]
         }
@@ -26371,31 +26218,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 74.0,
+          "1": 73.9,
           "X": 15.9,
-          "2": 10.1
+          "2": 10.2
         },
         "sigma_pp": {
-          "1": 5.9,
-          "X": 4.7,
-          "2": 5.1
+          "1": 5.8,
+          "X": 4.6,
+          "2": 5.0
         },
         "bands": {
           "1": [
             68.1,
-            79.9
+            79.7
           ],
           "X": [
-            11.2,
-            20.6
+            11.3,
+            20.5
           ],
           "2": [
-            5.0,
+            5.2,
             15.2
           ]
         },
-        "avg_sigma": 5.2,
-        "uncertainty_score": 38,
+        "avg_sigma": 5.1,
+        "uncertainty_score": 37,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Manchester City hücum xG sapması (+3.3)",
@@ -27637,15 +27484,6 @@
               "apps": 6,
               "goals": 0,
               "return": ""
-            },
-            {
-              "name": "Rockson Yeboah",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "DF",
-              "apps": 3,
-              "goals": 0,
-              "return": ""
             }
           ]
         },
@@ -27826,15 +27664,6 @@
               "return": ""
             },
             {
-              "name": "Jean Ives Valou",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "DF",
-              "apps": 5,
-              "goals": 0,
-              "return": ""
-            },
-            {
               "name": "Alassane Diatta",
               "status": "Şüpheli",
               "detail": "Arka adale",
@@ -27876,7 +27705,7 @@
         "uncertainty_score": 35,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
-          "8 şüpheli oyuncu durumu net değil"
+          "6 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 53.0,
         "draw_reasons": [
@@ -29236,15 +29065,6 @@
               "apps": 11,
               "goals": 2,
               "return": ""
-            },
-            {
-              "name": "Yangel Herrera",
-              "status": "Şüpheli",
-              "detail": "Ayak",
-              "pos": "OS",
-              "apps": 9,
-              "goals": 1,
-              "return": ""
             }
           ]
         }
@@ -29280,7 +29100,7 @@
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Barcelona hücum xG sapması (+22.1)",
-          "7 şüpheli oyuncu durumu net değil",
+          "6 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-11.2p)"
         ],
         "draw_affinity": 36.0,
@@ -31818,7 +31638,7 @@
               "status": "Cezalı",
               "detail": "Direkt kırmızı kart",
               "pos": "OS",
-              "apps": 15,
+              "apps": 16,
               "goals": 6,
               "return": ""
             },
@@ -32513,7 +32333,7 @@
               "status": "Cezalı",
               "detail": "Sarı kart cezası",
               "pos": "KL",
-              "apps": 14,
+              "apps": 15,
               "goals": 0,
               "return": ""
             },
@@ -36739,7 +36559,7 @@
               "status": "Cezalı",
               "detail": "Sarı kart cezası",
               "pos": "DF",
-              "apps": 5,
+              "apps": 6,
               "goals": 0,
               "return": ""
             },
@@ -36758,15 +36578,6 @@
               "detail": "Diz",
               "pos": "DF",
               "apps": 9,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Caio Henrique",
-              "status": "Şüpheli",
-              "detail": "Uyluk",
-              "pos": "DF",
-              "apps": 7,
               "goals": 0,
               "return": ""
             },
@@ -36790,31 +36601,31 @@
           "2": 48.7
         },
         "sigma_pp": {
-          "1": 7.9,
-          "X": 5.8,
-          "2": 8.5
+          "1": 7.6,
+          "X": 5.5,
+          "2": 8.3
         },
         "bands": {
           "1": [
-            20.4,
-            36.2
+            20.7,
+            35.9
           ],
           "X": [
-            17.3,
-            28.9
+            17.6,
+            28.6
           ],
           "2": [
-            40.2,
-            57.2
+            40.4,
+            57.0
           ]
         },
-        "avg_sigma": 7.4,
-        "uncertainty_score": 64,
+        "avg_sigma": 7.1,
+        "uncertainty_score": 60,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Ajax hücum xG sapması (+5.5)",
           "Ajax savunma şansı (+3.4)",
-          "4 şüpheli oyuncu durumu net değil"
+          "3 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 58.0,
         "draw_reasons": [
@@ -37569,15 +37380,6 @@
               "apps": 12,
               "goals": 0,
               "return": ""
-            },
-            {
-              "name": "Tommaso Baldanzi",
-              "status": "Şüpheli",
-              "detail": "Baldır",
-              "pos": "OS",
-              "apps": 8,
-              "goals": 1,
-              "return": "2026-12-14"
             }
           ]
         },
@@ -37822,29 +37624,29 @@
           "2": 27.9
         },
         "sigma_pp": {
-          "1": 7.3,
-          "X": 6.4,
-          "2": 7.3
+          "1": 6.8,
+          "X": 6.0,
+          "2": 6.8
         },
         "bands": {
           "1": [
-            34.9,
-            49.5
+            35.4,
+            49.0
           ],
           "X": [
-            23.5,
-            36.3
+            23.9,
+            35.9
           ],
           "2": [
-            20.6,
-            35.2
+            21.1,
+            34.7
           ]
         },
-        "avg_sigma": 7.0,
-        "uncertainty_score": 59,
+        "avg_sigma": 6.5,
+        "uncertainty_score": 53,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "3 şüpheli oyuncu durumu net değil"
+          "2 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 62.0,
         "draw_reasons": [
@@ -38555,15 +38357,6 @@
               "apps": 9,
               "goals": 0,
               "return": ""
-            },
-            {
-              "name": "Abdelkabir Abqar",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 4,
-              "goals": 0,
-              "return": ""
             }
           ]
         },
@@ -38745,29 +38538,29 @@
           "2": 32.3
         },
         "sigma_pp": {
-          "1": 6.5,
-          "X": 5.5,
-          "2": 6.1
+          "1": 6.2,
+          "X": 5.2,
+          "2": 5.8
         },
         "bands": {
           "1": [
-            29.5,
-            42.5
+            29.8,
+            42.2
           ],
           "X": [
-            26.2,
-            37.2
+            26.5,
+            36.9
           ],
           "2": [
-            26.2,
-            38.4
+            26.5,
+            38.1
           ]
         },
-        "avg_sigma": 6.0,
-        "uncertainty_score": 47,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 5.7,
+        "uncertainty_score": 44,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
-          "3 şüpheli oyuncu durumu net değil",
+          "2 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-4.0p)"
         ],
         "draw_affinity": 77.0,
@@ -40130,15 +39923,6 @@
               "return": "2027-01-30"
             },
             {
-              "name": "Cyril Ngonge",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 4,
-              "goals": 0,
-              "return": "2026-12-14"
-            },
-            {
               "name": "Jesper Lindstroem",
               "status": "Şüpheli",
               "detail": "Arka adale",
@@ -40158,30 +39942,30 @@
           "2": 41.9
         },
         "sigma_pp": {
-          "1": 6.8,
-          "X": 5.9,
-          "2": 6.8
+          "1": 6.4,
+          "X": 5.6,
+          "2": 6.4
         },
         "bands": {
           "1": [
-            26.4,
-            40.0
+            26.8,
+            39.6
           ],
           "X": [
-            19.0,
-            30.8
+            19.3,
+            30.5
           ],
           "2": [
-            35.1,
-            48.7
+            35.5,
+            48.3
           ]
         },
-        "avg_sigma": 6.5,
-        "uncertainty_score": 53,
+        "avg_sigma": 6.1,
+        "uncertainty_score": 49,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Napoli savunma şansı (+4.9)",
-          "3 şüpheli oyuncu durumu net değil"
+          "2 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 63.0,
         "draw_reasons": [
@@ -40414,15 +40198,6 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-01-09"
-            },
-            {
-              "name": "Federico Valverde",
-              "status": "Şüpheli",
-              "detail": "Ayak",
-              "pos": "OS",
-              "apps": 15,
-              "goals": 1,
-              "return": ""
             }
           ]
         }
