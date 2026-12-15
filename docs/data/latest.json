@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-15T23:38:36+03:00",
+    "updated_at": "2026-12-16T01:38:39+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 225,
     "odds_credits_used": 275,
@@ -9,7 +9,7 @@
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-18T20:00:00+03:00",
-    "engine_status": "ESPN: 469 logo / 1345 maç · Spor Toto profil: 15/15 · Sakatlık: 190 takım",
+    "engine_status": "ESPN: 469 logo / 1348 maç · Spor Toto profil: 15/15 · Sakatlık: 190 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -3789,13 +3789,13 @@
       },
       "public_pct": {
         "1": 8.3,
-        "X": 21.8,
-        "2": 69.8
+        "X": 21.4,
+        "2": 70.3
       },
       "edge": {
         "1": 1.82,
-        "X": 0.91,
-        "2": 0.93
+        "X": 0.93,
+        "2": 0.92
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -4260,13 +4260,13 @@
         "2": -5.4
       },
       "public_pct": {
-        "1": 82.6,
-        "X": 13.9,
+        "1": 83.0,
+        "X": 13.5,
         "2": 3.5
       },
       "edge": {
         "1": 0.87,
-        "X": 1.31,
+        "X": 1.35,
         "2": 2.8
       },
       "tactical": {
@@ -4750,14 +4750,14 @@
         "2": -4.9
       },
       "public_pct": {
-        "1": 79.9,
-        "X": 15.0,
-        "2": 5.0
+        "1": 80.2,
+        "X": 15.3,
+        "2": 4.5
       },
       "edge": {
-        "1": 0.76,
-        "X": 1.48,
-        "2": 3.46
+        "1": 0.75,
+        "X": 1.45,
+        "2": 3.84
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -5250,14 +5250,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 87.6,
-        "X": 9.4,
-        "2": 3.0
+        "1": 86.7,
+        "X": 9.7,
+        "2": 3.5
       },
       "edge": {
-        "1": 0.91,
-        "X": 1.33,
-        "2": 2.57
+        "1": 0.92,
+        "X": 1.29,
+        "2": 2.2
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -7182,14 +7182,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 68.6,
+        "1": 68.1,
         "X": 24.8,
-        "2": 6.6
+        "2": 7.1
       },
       "edge": {
-        "1": 0.96,
+        "1": 0.97,
         "X": 0.79,
-        "2": 2.21
+        "2": 2.06
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -7710,14 +7710,14 @@
         "2": -1.5
       },
       "public_pct": {
-        "1": 68.4,
-        "X": 22.6,
-        "2": 9.0
+        "1": 68.2,
+        "X": 22.8,
+        "2": 8.9
       },
       "edge": {
         "1": 0.96,
-        "X": 0.77,
-        "2": 1.88
+        "X": 0.76,
+        "2": 1.9
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (13m)",
@@ -9882,14 +9882,14 @@
         "2": -1.0
       },
       "public_pct": {
-        "1": 49.7,
-        "X": 31.6,
-        "2": 18.8
+        "1": 49.9,
+        "X": 31.7,
+        "2": 18.4
       },
       "edge": {
         "1": 0.77,
         "X": 0.85,
-        "2": 1.86
+        "2": 1.9
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -10436,14 +10436,14 @@
         "2": -0.8
       },
       "public_pct": {
-        "1": 46.3,
-        "X": 34.8,
-        "2": 18.9
+        "1": 46.5,
+        "X": 34.6,
+        "2": 18.8
       },
       "edge": {
-        "1": 1.09,
+        "1": 1.08,
         "X": 0.77,
-        "2": 1.21
+        "2": 1.22
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -23754,7 +23754,7 @@
             "prev_date": "15.12 23:00",
             "prev_opp": "Bradford City",
             "prev_comp": "EFL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Şampiyonluk Yarışı",
@@ -26626,7 +26626,7 @@
             "prev_date": "15.12 23:00",
             "prev_opp": "Real Zaragoza",
             "prev_comp": "Copa",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Şampiyonluk Yarışı",
@@ -28726,7 +28726,7 @@
             "prev_date": "15.12 23:00",
             "prev_opp": "Palermo",
             "prev_comp": "Coppa",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
