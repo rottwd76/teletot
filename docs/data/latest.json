@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-16T22:53:33+03:00",
+    "updated_at": "2026-12-17T00:56:51+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 214,
     "odds_credits_used": 286,
@@ -9,7 +9,7 @@
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-18T20:00:00+03:00",
-    "engine_status": "ESPN: 469 logo / 1354 maç · Spor Toto profil: 15/15 · Sakatlık: 190 takım",
+    "engine_status": "ESPN: 469 logo / 1362 maç · Spor Toto profil: 15/15 · Sakatlık: 190 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -3289,13 +3289,13 @@
         "2": -0.4
       },
       "public_pct": {
-        "1": 48.9,
-        "X": 28.3,
+        "1": 48.7,
+        "X": 28.4,
         "2": 22.8
       },
       "edge": {
         "1": 0.87,
-        "X": 0.95,
+        "X": 0.94,
         "2": 1.35
       },
       "tactical": {
@@ -4260,14 +4260,14 @@
         "2": -5.4
       },
       "public_pct": {
-        "1": 83.7,
-        "X": 12.8,
-        "2": 3.5
+        "1": 82.9,
+        "X": 13.1,
+        "2": 4.0
       },
       "edge": {
-        "1": 0.86,
-        "X": 1.42,
-        "2": 2.8
+        "1": 0.87,
+        "X": 1.39,
+        "2": 2.45
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -5250,13 +5250,13 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 85.7,
-        "X": 10.8,
+        "1": 85.8,
+        "X": 10.7,
         "2": 3.5
       },
       "edge": {
         "1": 0.93,
-        "X": 1.16,
+        "X": 1.17,
         "2": 2.2
       },
       "tactical": {
@@ -5727,13 +5727,13 @@
         "2": 0.3
       },
       "public_pct": {
-        "1": 40.0,
-        "X": 28.5,
-        "2": 31.5
+        "1": 39.9,
+        "X": 28.7,
+        "2": 31.4
       },
       "edge": {
         "1": 0.85,
-        "X": 1.0,
+        "X": 0.99,
         "2": 1.2
       },
       "tactical": {
@@ -6691,14 +6691,14 @@
         "2": -0.5
       },
       "public_pct": {
-        "1": 63.6,
-        "X": 24.2,
-        "2": 12.1
+        "1": 63.5,
+        "X": 23.9,
+        "2": 12.6
       },
       "edge": {
         "1": 1.08,
-        "X": 0.71,
-        "2": 1.16
+        "X": 0.72,
+        "2": 1.11
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -8970,7 +8970,7 @@
             "prev_date": "16.12 23:00",
             "prev_opp": "AFC Bournemouth",
             "prev_comp": "EFL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -9354,13 +9354,13 @@
         "2": -2.4
       },
       "public_pct": {
-        "1": 74.2,
-        "X": 17.3,
+        "1": 74.4,
+        "X": 17.0,
         "2": 8.5
       },
       "edge": {
-        "1": 0.95,
-        "X": 1.02,
+        "1": 0.94,
+        "X": 1.04,
         "2": 1.44
       },
       "tactical": {
@@ -9882,14 +9882,14 @@
         "2": 0.4
       },
       "public_pct": {
-        "1": 49.0,
-        "X": 31.3,
-        "2": 19.7
+        "1": 49.6,
+        "X": 31.1,
+        "2": 19.3
       },
       "edge": {
-        "1": 0.75,
+        "1": 0.74,
         "X": 0.86,
-        "2": 1.85
+        "2": 1.89
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -22776,7 +22776,7 @@
             "prev_date": "16.12 23:00",
             "prev_opp": "Liverpool",
             "prev_comp": "EFL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -24911,7 +24911,7 @@
             "prev_date": "16.12 22:00",
             "prev_opp": "HSV Hoek",
             "prev_comp": "KNVB",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -25231,7 +25231,7 @@
             "prev_date": "16.12 23:00",
             "prev_opp": "Rayo Majadahonda",
             "prev_comp": "Copa",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -26849,7 +26849,7 @@
             "prev_date": "16.12 21:00",
             "prev_opp": "Reus FC Reddis",
             "prev_comp": "Copa",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -31035,7 +31035,7 @@
             "prev_date": "16.12 22:30",
             "prev_opp": "Crystal Palace",
             "prev_comp": "EFL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Küme Düşme Hattı",
@@ -31285,7 +31285,7 @@
             "prev_date": "16.12 22:30",
             "prev_opp": "Sunderland",
             "prev_comp": "EFL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Küme Düşme Hattı",
@@ -33753,7 +33753,7 @@
             "prev_date": "16.12 23:00",
             "prev_opp": "Arosa",
             "prev_comp": "Copa",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -36045,7 +36045,7 @@
             "prev_date": "16.12 21:00",
             "prev_opp": "Girona",
             "prev_comp": "Copa",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
