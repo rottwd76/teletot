@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-16T06:59:49+03:00",
+    "updated_at": "2026-12-16T08:57:28+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 225,
     "odds_credits_used": 275,
@@ -4750,13 +4750,13 @@
         "2": -4.9
       },
       "public_pct": {
-        "1": 80.8,
-        "X": 14.7,
+        "1": 80.7,
+        "X": 14.8,
         "2": 4.5
       },
       "edge": {
         "1": 0.75,
-        "X": 1.51,
+        "X": 1.5,
         "2": 3.84
       },
       "tactical": {
@@ -6691,7 +6691,7 @@
         "2": -0.5
       },
       "public_pct": {
-        "1": 64.6,
+        "1": 64.8,
         "X": 24.2,
         "2": 11.1
       },
@@ -7182,14 +7182,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 66.9,
-        "X": 25.5,
-        "2": 7.6
+        "1": 67.1,
+        "X": 25.2,
+        "2": 7.7
       },
       "edge": {
         "1": 0.98,
-        "X": 0.77,
-        "2": 1.92
+        "X": 0.78,
+        "2": 1.9
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
