@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-17T20:52:49+03:00",
+    "updated_at": "2026-12-17T22:53:31+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 203,
     "odds_credits_used": 297,
@@ -9,7 +9,7 @@
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-18T20:00:00+03:00",
-    "engine_status": "ESPN: 469 logo / 1367 maç · Spor Toto profil: 15/15 · Sakatlık: 190 takım",
+    "engine_status": "ESPN: 469 logo / 1368 maç · Spor Toto profil: 15/15 · Sakatlık: 190 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -3289,14 +3289,14 @@
         "2": -0.4
       },
       "public_pct": {
-        "1": 47.5,
-        "X": 28.8,
-        "2": 23.6
+        "1": 47.6,
+        "X": 29.2,
+        "2": 23.2
       },
       "edge": {
         "1": 0.89,
-        "X": 0.93,
-        "2": 1.31
+        "X": 0.92,
+        "2": 1.33
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -3788,14 +3788,14 @@
         "2": 2.9
       },
       "public_pct": {
-        "1": 8.2,
-        "X": 22.8,
-        "2": 68.9
+        "1": 7.9,
+        "X": 22.5,
+        "2": 69.5
       },
       "edge": {
-        "1": 1.84,
-        "X": 0.88,
-        "2": 0.94
+        "1": 1.91,
+        "X": 0.89,
+        "2": 0.93
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -4260,13 +4260,13 @@
         "2": -5.6
       },
       "public_pct": {
-        "1": 82.2,
-        "X": 13.3,
+        "1": 82.5,
+        "X": 13.0,
         "2": 4.5
       },
       "edge": {
         "1": 0.88,
-        "X": 1.36,
+        "X": 1.39,
         "2": 2.13
       },
       "tactical": {
@@ -5250,14 +5250,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 85.7,
-        "X": 10.8,
-        "2": 3.5
+        "1": 85.6,
+        "X": 11.3,
+        "2": 3.0
       },
       "edge": {
-        "1": 0.93,
-        "X": 1.13,
-        "2": 2.2
+        "1": 0.94,
+        "X": 1.08,
+        "2": 2.57
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -5727,14 +5727,14 @@
         "2": -1.0
       },
       "public_pct": {
-        "1": 39.2,
-        "X": 29.4,
-        "2": 31.4
+        "1": 39.0,
+        "X": 29.2,
+        "2": 31.8
       },
       "edge": {
         "1": 0.9,
         "X": 0.97,
-        "2": 1.16
+        "2": 1.15
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -6244,14 +6244,14 @@
         "2": -2.2
       },
       "public_pct": {
-        "1": 59.5,
-        "X": 25.6,
-        "2": 14.9
+        "1": 59.7,
+        "X": 25.3,
+        "2": 15.0
       },
       "edge": {
         "1": 0.79,
-        "X": 1.0,
-        "2": 1.84
+        "X": 1.01,
+        "2": 1.83
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -6691,8 +6691,8 @@
         "2": -0.5
       },
       "public_pct": {
-        "1": 64.2,
-        "X": 24.2,
+        "1": 64.1,
+        "X": 24.3,
         "2": 11.6
       },
       "edge": {
@@ -8808,14 +8808,14 @@
         "2": -0.2
       },
       "public_pct": {
-        "1": 57.7,
+        "1": 57.8,
         "X": 28.6,
-        "2": 13.7
+        "2": 13.6
       },
       "edge": {
         "1": 0.91,
         "X": 0.83,
-        "2": 1.72
+        "2": 1.73
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -9363,14 +9363,14 @@
         "2": -2.4
       },
       "public_pct": {
-        "1": 75.7,
-        "X": 15.8,
-        "2": 8.5
+        "1": 75.1,
+        "X": 16.0,
+        "2": 9.0
       },
       "edge": {
         "1": 0.93,
-        "X": 1.12,
-        "2": 1.44
+        "X": 1.11,
+        "2": 1.36
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -10445,13 +10445,13 @@
         "2": 0.1
       },
       "public_pct": {
-        "1": 47.1,
-        "X": 34.8,
+        "1": 46.8,
+        "X": 35.1,
         "2": 18.1
       },
       "edge": {
-        "1": 1.04,
-        "X": 0.78,
+        "1": 1.05,
+        "X": 0.77,
         "2": 1.31
       },
       "tactical": {
@@ -28060,7 +28060,7 @@
             "prev_date": "17.12 20:45",
             "prev_opp": "Excelsior '31",
             "prev_comp": "KNVB",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
