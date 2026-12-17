@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-17T05:03:46+03:00",
+    "updated_at": "2026-12-17T06:59:09+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 214,
     "odds_credits_used": 286,
@@ -8227,13 +8227,13 @@
         "2": 0.9
       },
       "public_pct": {
-        "1": 27.1,
-        "X": 27.8,
+        "1": 26.8,
+        "X": 28.1,
         "2": 45.1
       },
       "edge": {
-        "1": 1.61,
-        "X": 0.82,
+        "1": 1.63,
+        "X": 0.81,
         "2": 0.74
       },
       "tactical": {
