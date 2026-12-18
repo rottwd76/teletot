@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-19T00:53:24+03:00",
+    "updated_at": "2026-12-19T02:48:37+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 183,
     "odds_credits_used": 317,
@@ -9,7 +9,7 @@
     "sportoto_week": "23. Hafta",
     "sportoto_status": "masteranaliz.com (13 maç · açık bülten) + Hedef15 (13 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-19T13:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1411 maç · Spor Toto profil: 13/13 · Sakatlık: 190 takım",
+    "engine_status": "ESPN: 470 logo / 1413 maç · Spor Toto profil: 13/13 · Sakatlık: 190 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -618,7 +618,7 @@
         "uncertainty_reasons": [
           "Liverpool savunma şansı (+5.1)",
           "Tottenham Hotspur savunma şansı (+2.9)",
-          "4 şüpheli oyuncu durumu net değil"
+          "5 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 55.0,
         "draw_reasons": [
@@ -789,8 +789,8 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 10 Tek",
-      "p15_pct": 0.078,
-      "p14_plus_pct": 0.88,
+      "p15_pct": 0.0781,
+      "p14_plus_pct": 0.881,
       "p13_plus_pct": 4.55,
       "p15_range": [
         0.042,
@@ -798,7 +798,7 @@
         0.131
       ],
       "p14_range": [
-        0.54,
+        0.55,
         0.89,
         1.36
       ],
@@ -1306,17 +1306,17 @@
           "uncertainty_score": 95,
           "draw_affinity": 55.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %69.2 ±9.0 · bant %60–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Liverpool eksiklerle çıkıyor nedeniyle beraberlik (%25.3 ±8.7) kilit sigorta görevi görüyor. Liverpool 1.83 xG / 1.34 xGA, Tottenham Hotspur 1.60 xG / 1.19 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -6.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -8.0 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+5.1), Tottenham Hotspur savunma şansı (+2.9), 4 şüpheli oyuncu durumu net değil.",
-            "budget_role": "15/15 katkısı 1.58×",
-            "gain_15x": 1.58,
-            "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.57× güçlendiriyor (kapsama %69.2 ±9.0 · bant %60–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Liverpool eksiklerle çıkıyor nedeniyle beraberlik (%25.3 ±8.7) kilit sigorta görevi görüyor. Liverpool 1.83 xG / 1.34 xGA, Tottenham Hotspur 1.60 xG / 1.19 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -6.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -8.0 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+5.1), Tottenham Hotspur savunma şansı (+2.9), 5 şüpheli oyuncu durumu net değil.",
+            "budget_role": "15/15 katkısı 1.57×",
+            "gain_15x": 1.57,
+            "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok)",
             "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok), Jan Paul van Hecke (Şüpheli), Sandro Tonali (Şüpheli)",
             "metrics": {
               "last10": "4G-2B-4M · 5G-3B-2M",
               "xg_luck": "Hüc -6.4/-8.0 · Sav +5.1/+2.9",
               "styles": "Direkt / Direkt",
-              "inj_rest": "Eksik 6/3 · Dinl 2.9g / 4.9g"
+              "inj_rest": "Eksik 5/3 · Dinl 2.9g / 4.9g"
             }
           }
         },
@@ -1480,7 +1480,7 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 9 Tek",
-      "p15_pct": 0.1754,
+      "p15_pct": 0.1755,
       "p14_plus_pct": 1.654,
       "p13_plus_pct": 7.33,
       "p15_range": [
@@ -1998,17 +1998,17 @@
           "uncertainty_score": 95,
           "draw_affinity": 55.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %69.2 ±9.0 · bant %60–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Liverpool eksiklerle çıkıyor nedeniyle beraberlik (%25.3 ±8.7) kilit sigorta görevi görüyor. Liverpool 1.83 xG / 1.34 xGA, Tottenham Hotspur 1.60 xG / 1.19 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -6.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -8.0 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+5.1), Tottenham Hotspur savunma şansı (+2.9), 4 şüpheli oyuncu durumu net değil.",
-            "budget_role": "15/15 katkısı 1.58×",
-            "gain_15x": 1.58,
-            "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.57× güçlendiriyor (kapsama %69.2 ±9.0 · bant %60–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Liverpool eksiklerle çıkıyor nedeniyle beraberlik (%25.3 ±8.7) kilit sigorta görevi görüyor. Liverpool 1.83 xG / 1.34 xGA, Tottenham Hotspur 1.60 xG / 1.19 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -6.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -8.0 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+5.1), Tottenham Hotspur savunma şansı (+2.9), 5 şüpheli oyuncu durumu net değil.",
+            "budget_role": "15/15 katkısı 1.57×",
+            "gain_15x": 1.57,
+            "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok)",
             "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok), Jan Paul van Hecke (Şüpheli), Sandro Tonali (Şüpheli)",
             "metrics": {
               "last10": "4G-2B-4M · 5G-3B-2M",
               "xg_luck": "Hüc -6.4/-8.0 · Sav +5.1/+2.9",
               "styles": "Direkt / Direkt",
-              "inj_rest": "Eksik 6/3 · Dinl 2.9g / 4.9g"
+              "inj_rest": "Eksik 5/3 · Dinl 2.9g / 4.9g"
             }
           }
         },
@@ -2172,7 +2172,7 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 8 Tek",
-      "p15_pct": 0.2787,
+      "p15_pct": 0.2788,
       "p14_plus_pct": 2.397,
       "p13_plus_pct": 9.75,
       "p15_range": [
@@ -2691,17 +2691,17 @@
           "uncertainty_score": 95,
           "draw_affinity": 55.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %69.2 ±9.0 · bant %60–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Liverpool eksiklerle çıkıyor nedeniyle beraberlik (%25.3 ±8.7) kilit sigorta görevi görüyor. Liverpool 1.83 xG / 1.34 xGA, Tottenham Hotspur 1.60 xG / 1.19 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
-            "variant": "Liverpool xG'sinin -6.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -8.0 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+5.1), Tottenham Hotspur savunma şansı (+2.9), 4 şüpheli oyuncu durumu net değil.",
-            "budget_role": "15/15 katkısı 1.58×",
-            "gain_15x": 1.58,
-            "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok)",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.57× güçlendiriyor (kapsama %69.2 ±9.0 · bant %60–%78 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Liverpool eksiklerle çıkıyor nedeniyle beraberlik (%25.3 ±8.7) kilit sigorta görevi görüyor. Liverpool 1.83 xG / 1.34 xGA, Tottenham Hotspur 1.60 xG / 1.19 xGA üretiyor. Son 10 maç: Liverpool 4G-2B-4M (1.40p), Tottenham Hotspur 5G-3B-2M (1.80p).",
+            "variant": "Liverpool xG'sinin -6.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur oyun gücüne göre -8.0 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Liverpool savunma şansı (+5.1), Tottenham Hotspur savunma şansı (+2.9), 5 şüpheli oyuncu durumu net değil.",
+            "budget_role": "15/15 katkısı 1.57×",
+            "gain_15x": 1.57,
+            "injuries_home": "Alexis Mac Allister (Cezalı), Bradley Barcola (Cezalı), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok)",
             "injuries_away": "Savio (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok), Jan Paul van Hecke (Şüpheli), Sandro Tonali (Şüpheli)",
             "metrics": {
               "last10": "4G-2B-4M · 5G-3B-2M",
               "xg_luck": "Hüc -6.4/-8.0 · Sav +5.1/+2.9",
               "styles": "Direkt / Direkt",
-              "inj_rest": "Eksik 6/3 · Dinl 2.9g / 4.9g"
+              "inj_rest": "Eksik 5/3 · Dinl 2.9g / 4.9g"
             }
           }
         },
@@ -7616,15 +7616,6 @@
               "return": "2026-12-19"
             },
             {
-              "name": "Ryan Gravenberch",
-              "status": "Kesin Yok",
-              "detail": "Baldır",
-              "pos": "OS",
-              "apps": 7,
-              "goals": 0,
-              "return": "2026-12-26"
-            },
-            {
               "name": "Conor Bradley",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -7659,6 +7650,15 @@
               "apps": 14,
               "goals": 0,
               "return": "2026-12-19"
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "OS",
+              "apps": 7,
+              "goals": 0,
+              "return": "2026-12-26"
             }
           ]
         },
@@ -7919,7 +7919,7 @@
         "uncertainty_reasons": [
           "Liverpool savunma şansı (+5.1)",
           "Tottenham Hotspur savunma şansı (+2.9)",
-          "4 şüpheli oyuncu durumu net değil"
+          "5 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 55.0,
         "draw_reasons": [
@@ -13301,15 +13301,6 @@
               "return": "2027-02-10"
             },
             {
-              "name": "Emile Smith Rowe",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 4,
-              "goals": 0,
-              "return": "2026-12-26"
-            },
-            {
               "name": "Benjamin Lecomte",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -13317,6 +13308,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Emile Smith Rowe",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 4,
+              "goals": 0,
+              "return": "2026-12-26"
             }
           ]
         }
@@ -33865,15 +33865,6 @@
               "return": "2027-02-10"
             },
             {
-              "name": "Emile Smith Rowe",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 4,
-              "goals": 0,
-              "return": "2026-12-26"
-            },
-            {
               "name": "Benjamin Lecomte",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -33881,6 +33872,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Emile Smith Rowe",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 4,
+              "goals": 0,
+              "return": "2026-12-26"
             }
           ]
         },
@@ -34116,29 +34116,30 @@
           "2": 41.5
         },
         "sigma_pp": {
-          "1": 7.1,
-          "X": 5.5,
-          "2": 7.5
+          "1": 7.6,
+          "X": 6.0,
+          "2": 8.0
         },
         "bands": {
           "1": [
-            23.6,
-            37.8
+            23.1,
+            38.3
           ],
           "X": [
-            22.3,
-            33.3
+            21.8,
+            33.8
           ],
           "2": [
-            34.0,
-            49.0
+            33.5,
+            49.5
           ]
         },
-        "avg_sigma": 6.7,
-        "uncertainty_score": 55,
+        "avg_sigma": 7.2,
+        "uncertainty_score": 61,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Brighton and Hove Albion savunma şansı (+6.6)",
+          "2 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-6.9p)"
         ],
         "draw_affinity": 64.0,
@@ -34154,7 +34155,7 @@
         "deviations": [
           "Fulham xG'sinin -7.5 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Brighton and Hove Albion kalesinde xGA'sından +6.6 gol az görmüş; savunma regresyonu riski var",
-          "Fulham kadrosunda 6 sakat/cezalı (Joshua King, Calvin Bassey, Oscar Bobb) hücum/denge gücünü törpülüyor"
+          "Fulham kadrosunda 5 sakat/cezalı (Joshua King, Calvin Bassey, Oscar Bobb) hücum/denge gücünü törpülüyor"
         ]
       }
     },
@@ -35102,15 +35103,6 @@
               "return": "2026-12-19"
             },
             {
-              "name": "Ryan Gravenberch",
-              "status": "Kesin Yok",
-              "detail": "Baldır",
-              "pos": "OS",
-              "apps": 7,
-              "goals": 0,
-              "return": "2026-12-26"
-            },
-            {
               "name": "Conor Bradley",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -35145,6 +35137,15 @@
               "apps": 14,
               "goals": 0,
               "return": "2026-12-19"
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "OS",
+              "apps": 7,
+              "goals": 0,
+              "return": "2026-12-26"
             }
           ]
         }
@@ -35157,26 +35158,26 @@
           "2": 59.4
         },
         "sigma_pp": {
-          "1": 9.1,
-          "X": 7.9,
-          "2": 9.1
+          "1": 9.4,
+          "X": 8.2,
+          "2": 9.4
         },
         "bands": {
           "1": [
-            10.0,
-            28.2
+            9.7,
+            28.5
           ],
           "X": [
-            13.6,
-            29.4
+            13.3,
+            29.7
           ],
           "2": [
-            50.3,
-            68.5
+            50.0,
+            68.8
           ]
         },
-        "avg_sigma": 8.7,
-        "uncertainty_score": 79,
+        "avg_sigma": 9.0,
+        "uncertainty_score": 82,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Hull City hücum xG sapması (+2.7)",
