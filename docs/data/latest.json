@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-19T12:28:04+03:00",
+    "updated_at": "2026-12-19T14:50:09+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 173,
     "odds_credits_used": 327,
-    "week_label": "70 Aktif Maç",
+    "week_label": "69 Aktif Maç",
     "sportoto_week": "23. Hafta",
-    "sportoto_status": "masteranaliz.com (13 maç · açık bülten) + Hedef15 (13 maç yüzdesi)",
-    "sportoto_first_kickoff": "2026-12-19T13:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1413 maç · xG/Stil: 234 takım · Spor Toto: 13/13 · Sakatlık: 189 takım",
+    "sportoto_status": "masteranaliz.com (12 maç · açık bülten) + Hedef15 (12 maç yüzdesi)",
+    "sportoto_first_kickoff": "2026-12-19T16:00:00+03:00",
+    "engine_status": "ESPN: 470 logo / 1413 maç · Spor Toto profil: 12/12 · Sakatlık: 189 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -165,56 +165,9 @@
       "style_matchup": 1.0,
       "low_goal_draw": 1.0
     },
-    "bulletin_expected_x": 2.9,
-    "bulletin_x_std": 1.5,
+    "bulletin_expected_x": 2.7,
+    "bulletin_x_std": 1.4,
     "match_evals": {
-      "409fc477840fe4437aac6b3bc58de234": {
-        "ai_probs": {
-          "1": 67.0,
-          "X": 20.2,
-          "2": 12.9
-        },
-        "sigma_pp": {
-          "1": 7.7,
-          "X": 5.3,
-          "2": 6.6
-        },
-        "bands": {
-          "1": [
-            59.3,
-            74.7
-          ],
-          "X": [
-            14.9,
-            25.5
-          ],
-          "2": [
-            6.3,
-            19.5
-          ]
-        },
-        "avg_sigma": 6.5,
-        "uncertainty_score": 53,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "2 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-8.5p)"
-        ],
-        "draw_affinity": 41.0,
-        "draw_reasons": [
-          "İki alçak blok takım: düşük tempolu kilitlenme",
-          "Favori Torku Konyaspor eksiklerle çıkıyor"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": false,
-        "deviations": [
-          "Torku Konyaspor xG'sinin -4.1 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "Eyüpspor oyun gücüne göre -11.4 gol eksik üretmiş; sürpriz gol potansiyeli var",
-          "Eyüpspor kalesinde xGA'sından 11.1 gol fazla yemiş; direnci sanılandan yüksek"
-        ]
-      },
       "8ac5b003b54f97671b2b630b57721a36": {
         "ai_probs": {
           "1": 57.5,
@@ -787,87 +740,37 @@
       "cols": 8,
       "cost": 80,
       "label": "8 Kolon · 80 TL",
-      "sub": "3 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0877,
-      "p14_plus_pct": 0.97,
-      "p13_plus_pct": 4.92,
+      "sub": "3 Tam Çifte · 9 Tek",
+      "p15_pct": 0.131,
+      "p14_plus_pct": 1.384,
+      "p13_plus_pct": 6.66,
       "p15_range": [
-        0.049,
-        0.087,
-        0.146
+        0.073,
+        0.126,
+        0.214
       ],
       "p14_range": [
-        0.61,
-        0.98,
-        1.49
+        0.88,
+        1.37,
+        2.07
       ],
       "p13_range": [
-        3.4,
-        5.0,
-        6.9
+        4.7,
+        6.7,
+        9.2
       ],
       "expected_hits": {
-        "mean": 7.8,
+        "mean": 7.1,
         "std": 1.7
       },
       "draw_stats": {
         "x_singles": 1,
         "x_doubles": 3,
         "x_total": 4,
-        "bulletin_expected_x": 2.9,
-        "bulletin_x_std": 1.5
+        "bulletin_expected_x": 2.7,
+        "bulletin_x_std": 1.4
       },
       "rows": [
-        {
-          "match_id": "409fc477840fe4437aac6b3bc58de234",
-          "toto_no": 3,
-          "signs": [
-            "1"
-          ],
-          "alt_sign": null,
-          "role": "single",
-          "ai_probs": {
-            "1": 67.0,
-            "X": 20.2,
-            "2": 12.9
-          },
-          "sigma_pp": {
-            "1": 7.7,
-            "X": 5.3,
-            "2": 6.6
-          },
-          "bands": {
-            "1": [
-              59.3,
-              74.7
-            ],
-            "X": [
-              14.9,
-              25.5
-            ],
-            "2": [
-              6.3,
-              19.5
-            ]
-          },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 53,
-          "draw_affinity": 41.0,
-          "analysis": {
-            "summary": "Model Torku Konyaspor ihtimalini %67.0 (±7.7 sapma · bant %59–%75, piyasa %75.5) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Torku Konyaspor 1.14 xG / 1.44 xGA, Eyüpspor 1.03 xG / 1.92 xGA üretiyor. Son 10 maç: Torku Konyaspor 3G-2B-5M (1.10p), Eyüpspor 0G-1B-9M (0.10p).",
-            "variant": "Torku Konyaspor xG'sinin -4.1 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Eyüpspor oyun gücüne göre -11.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-8.5p).",
-            "budget_role": "Tek omurga (%67.0 ±7.7)",
-            "gain_15x": 1.0,
-            "injuries_home": "Adil Demirbag (Kesin Yok), Arif Bosluk (Cezalı), Rayyan Baniya (Şüpheli)",
-            "injuries_away": "Konrad Michalak (Şüpheli)",
-            "metrics": {
-              "last10": "3G-2B-5M · 0G-1B-9M",
-              "xg_luck": "Hüc -4.1/-11.4 · Sav -0.4/-11.1",
-              "styles": "Alçak Blok / Alçak Blok",
-              "inj_rest": "Eksik 2/0 · Dinl 5.9g / 6.8g"
-            }
-          }
-        },
         {
           "match_id": "8ac5b003b54f97671b2b630b57721a36",
           "toto_no": 4,
@@ -1478,87 +1381,37 @@
       "cols": 16,
       "cost": 160,
       "label": "16 Kolon · 160 TL",
-      "sub": "4 Tam Çifte · 9 Tek",
-      "p15_pct": 0.1953,
-      "p14_plus_pct": 1.801,
-      "p13_plus_pct": 7.82,
+      "sub": "4 Tam Çifte · 8 Tek",
+      "p15_pct": 0.2917,
+      "p14_plus_pct": 2.546,
+      "p13_plus_pct": 10.42,
       "p15_range": [
-        0.116,
-        0.19,
-        0.311
+        0.168,
+        0.28,
+        0.449
       ],
       "p14_range": [
-        1.19,
-        1.78,
-        2.66
+        1.65,
+        2.5,
+        3.66
       ],
       "p13_range": [
-        5.7,
-        7.8,
-        10.8
+        7.5,
+        10.4,
+        13.8
       ],
       "expected_hits": {
-        "mean": 8.2,
+        "mean": 7.5,
         "std": 1.7
       },
       "draw_stats": {
         "x_singles": 0,
         "x_doubles": 4,
         "x_total": 4,
-        "bulletin_expected_x": 2.9,
-        "bulletin_x_std": 1.5
+        "bulletin_expected_x": 2.7,
+        "bulletin_x_std": 1.4
       },
       "rows": [
-        {
-          "match_id": "409fc477840fe4437aac6b3bc58de234",
-          "toto_no": 3,
-          "signs": [
-            "1"
-          ],
-          "alt_sign": null,
-          "role": "single",
-          "ai_probs": {
-            "1": 67.0,
-            "X": 20.2,
-            "2": 12.9
-          },
-          "sigma_pp": {
-            "1": 7.7,
-            "X": 5.3,
-            "2": 6.6
-          },
-          "bands": {
-            "1": [
-              59.3,
-              74.7
-            ],
-            "X": [
-              14.9,
-              25.5
-            ],
-            "2": [
-              6.3,
-              19.5
-            ]
-          },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 53,
-          "draw_affinity": 41.0,
-          "analysis": {
-            "summary": "Model Torku Konyaspor ihtimalini %67.0 (±7.7 sapma · bant %59–%75, piyasa %75.5) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Torku Konyaspor 1.14 xG / 1.44 xGA, Eyüpspor 1.03 xG / 1.92 xGA üretiyor. Son 10 maç: Torku Konyaspor 3G-2B-5M (1.10p), Eyüpspor 0G-1B-9M (0.10p).",
-            "variant": "Torku Konyaspor xG'sinin -4.1 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Eyüpspor oyun gücüne göre -11.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-8.5p).",
-            "budget_role": "Tek omurga (%67.0 ±7.7)",
-            "gain_15x": 1.0,
-            "injuries_home": "Adil Demirbag (Kesin Yok), Arif Bosluk (Cezalı), Rayyan Baniya (Şüpheli)",
-            "injuries_away": "Konrad Michalak (Şüpheli)",
-            "metrics": {
-              "last10": "3G-2B-5M · 0G-1B-9M",
-              "xg_luck": "Hüc -4.1/-11.4 · Sav -0.4/-11.1",
-              "styles": "Alçak Blok / Alçak Blok",
-              "inj_rest": "Eksik 2/0 · Dinl 5.9g / 6.8g"
-            }
-          }
-        },
         {
           "match_id": "8ac5b003b54f97671b2b630b57721a36",
           "toto_no": 4,
@@ -2170,87 +2023,37 @@
       "cols": 32,
       "cost": 320,
       "label": "32 Kolon · 320 TL",
-      "sub": "5 Tam Çifte · 8 Tek",
-      "p15_pct": 0.3103,
-      "p14_plus_pct": 2.604,
-      "p13_plus_pct": 10.37,
+      "sub": "5 Tam Çifte · 7 Tek",
+      "p15_pct": 0.4635,
+      "p14_plus_pct": 3.661,
+      "p13_plus_pct": 13.68,
       "p15_range": [
-        0.188,
-        0.302,
-        0.473
+        0.271,
+        0.445,
+        0.701
       ],
       "p14_range": [
-        1.76,
-        2.58,
-        3.68
+        2.41,
+        3.59,
+        5.13
       ],
       "p13_range": [
-        7.7,
-        10.4,
-        13.7
+        10.1,
+        13.6,
+        17.8
       ],
       "expected_hits": {
-        "mean": 8.4,
+        "mean": 7.7,
         "std": 1.7
       },
       "draw_stats": {
         "x_singles": 0,
         "x_doubles": 5,
         "x_total": 5,
-        "bulletin_expected_x": 2.9,
-        "bulletin_x_std": 1.5
+        "bulletin_expected_x": 2.7,
+        "bulletin_x_std": 1.4
       },
       "rows": [
-        {
-          "match_id": "409fc477840fe4437aac6b3bc58de234",
-          "toto_no": 3,
-          "signs": [
-            "1"
-          ],
-          "alt_sign": null,
-          "role": "single",
-          "ai_probs": {
-            "1": 67.0,
-            "X": 20.2,
-            "2": 12.9
-          },
-          "sigma_pp": {
-            "1": 7.7,
-            "X": 5.3,
-            "2": 6.6
-          },
-          "bands": {
-            "1": [
-              59.3,
-              74.7
-            ],
-            "X": [
-              14.9,
-              25.5
-            ],
-            "2": [
-              6.3,
-              19.5
-            ]
-          },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 53,
-          "draw_affinity": 41.0,
-          "analysis": {
-            "summary": "Model Torku Konyaspor ihtimalini %67.0 (±7.7 sapma · bant %59–%75, piyasa %75.5) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Torku Konyaspor 1.14 xG / 1.44 xGA, Eyüpspor 1.03 xG / 1.92 xGA üretiyor. Son 10 maç: Torku Konyaspor 3G-2B-5M (1.10p), Eyüpspor 0G-1B-9M (0.10p).",
-            "variant": "Torku Konyaspor xG'sinin -4.1 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Eyüpspor oyun gücüne göre -11.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-8.5p).",
-            "budget_role": "Tek omurga (%67.0 ±7.7)",
-            "gain_15x": 1.0,
-            "injuries_home": "Adil Demirbag (Kesin Yok), Arif Bosluk (Cezalı), Rayyan Baniya (Şüpheli)",
-            "injuries_away": "Konrad Michalak (Şüpheli)",
-            "metrics": {
-              "last10": "3G-2B-5M · 0G-1B-9M",
-              "xg_luck": "Hüc -4.1/-11.4 · Sav -0.4/-11.1",
-              "styles": "Alçak Blok / Alçak Blok",
-              "inj_rest": "Eksik 2/0 · Dinl 5.9g / 6.8g"
-            }
-          }
-        },
         {
           "match_id": "8ac5b003b54f97671b2b630b57721a36",
           "toto_no": 4,
@@ -2860,478 +2663,6 @@
     }
   },
   "matches": [
-    {
-      "id": "409fc477840fe4437aac6b3bc58de234",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": true,
-      "toto_no": 3,
-      "commence_time": "2026-12-19T13:30:00+03:00",
-      "home": "Torku Konyaspor",
-      "away": "Eyüpspor",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.28,
-        "X": 5.64,
-        "2": 13.09
-      },
-      "overround_pct": 3.49,
-      "prob_sharp": {
-        "1": 75.5,
-        "X": 17.1,
-        "2": 7.4
-      },
-      "opening_prob": {
-        "1": 63.2,
-        "X": 21.7,
-        "2": 15.2
-      },
-      "delta_pp": {
-        "1": 12.3,
-        "X": -4.6,
-        "2": -7.8
-      },
-      "public_pct": {
-        "1": 82.6,
-        "X": 13.4,
-        "2": 4.0
-      },
-      "edge": {
-        "1": 0.91,
-        "X": 1.28,
-        "2": 1.85
-      },
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (15m)",
-        "home": {
-          "rank": 14,
-          "pts": 14,
-          "form_all": "BBMGMMMGGM",
-          "form_venue": "BGMMG",
-          "last10": {
-            "form": "BBMGMMMGGM",
-            "n": 10,
-            "w": 3,
-            "d": 2,
-            "l": 5,
-            "pts": 11,
-            "ppg": 1.1,
-            "gf": 9,
-            "ga": 14,
-            "clean_sheets": 4,
-            "btts": 3,
-            "matches": [
-              {
-                "dt": "18.09",
-                "opp": "Kasimpasa",
-                "ha": "D",
-                "gf": 0,
-                "ga": 0,
-                "res": "B",
-                "comp": "SL"
-              },
-              {
-                "dt": "11.10",
-                "opp": "Istanbul Basaksehi",
-                "ha": "E",
-                "gf": 0,
-                "ga": 0,
-                "res": "B",
-                "comp": "SL"
-              },
-              {
-                "dt": "17.10",
-                "opp": "Amed SFK",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "25.10",
-                "opp": "Genclerbirligi",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G",
-                "comp": "SL"
-              },
-              {
-                "dt": "30.10",
-                "opp": "Galatasaray",
-                "ha": "E",
-                "gf": 0,
-                "ga": 4,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "07.11",
-                "opp": "Samsunspor",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "22.11",
-                "opp": "Besiktas",
-                "ha": "E",
-                "gf": 2,
-                "ga": 4,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "27.11",
-                "opp": "Alanyaspor",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G",
-                "comp": "SL"
-              },
-              {
-                "dt": "05.12",
-                "opp": "Gaziantep FK",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G",
-                "comp": "SL"
-              },
-              {
-                "dt": "13.12",
-                "opp": "Goztepe",
-                "ha": "D",
-                "gf": 1,
-                "ga": 3,
-                "res": "M",
-                "comp": "SL"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "BGMMG",
-            "pts": 7,
-            "gf": 6,
-            "ga": 8,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "BMMGM",
-            "pts": 4,
-            "gf": 3,
-            "ga": 6,
-            "n": 5
-          },
-          "npxg_pg": 1.14,
-          "npxga_pg": 1.44,
-          "luck_goals": -4.06,
-          "concede_luck": -0.39,
-          "xg_compare": {
-            "n": 15,
-            "source": "Şut-Kalite xG (15m)",
-            "xg_pg": 1.14,
-            "npxg_pg": 1.14,
-            "gf_pg": 0.87,
-            "att_diff_total": -4.06,
-            "att_diff_pg": -0.27,
-            "xga_pg": 1.44,
-            "npxga_pg": 1.44,
-            "ga_pg": 1.47,
-            "def_diff_total": -0.39,
-            "def_diff_pg": -0.03
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 48.8,
-            "kontrol": 46.8,
-            "direkt": 72.4,
-            "gecis": 67.0,
-            "blok": 41.2,
-            "durantop": 39.1
-          },
-          "rest_days": 5.9,
-          "matches_14d": 2,
-          "rest_detail": {
-            "days": 5.9,
-            "hours": 141.5,
-            "matches_14d": 2,
-            "prev_date": "13.12 16:00",
-            "prev_opp": "Goztepe",
-            "prev_comp": "SL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.04,
-          "injuries": [
-            {
-              "name": "Adil Demirbag",
-              "status": "Kesin Yok",
-              "detail": "Çapraz bağ",
-              "pos": "DF",
-              "apps": 7,
-              "goals": 0,
-              "return": "2027-06-30"
-            },
-            {
-              "name": "Arif Bosluk",
-              "status": "Cezalı",
-              "detail": "Direkt kırmızı kart",
-              "pos": "DF",
-              "apps": 4,
-              "goals": 0,
-              "return": "2027-01-16"
-            },
-            {
-              "name": "Rayyan Baniya",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 12,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 18,
-          "pts": 4,
-          "form_all": "MMMMMMMMBM",
-          "form_venue": "MMMMB",
-          "last10": {
-            "form": "MMMMMMMMBM",
-            "n": 10,
-            "w": 0,
-            "d": 1,
-            "l": 9,
-            "pts": 1,
-            "ppg": 0.1,
-            "gf": 2,
-            "ga": 32,
-            "clean_sheets": 1,
-            "btts": 2,
-            "matches": [
-              {
-                "dt": "20.09",
-                "opp": "Fenerbahce",
-                "ha": "D",
-                "gf": 0,
-                "ga": 8,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "12.10",
-                "opp": "Goztepe",
-                "ha": "E",
-                "gf": 0,
-                "ga": 4,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "17.10",
-                "opp": "Erzurum BB",
-                "ha": "D",
-                "gf": 0,
-                "ga": 2,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "24.10",
-                "opp": "Kasimpasa",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "01.11",
-                "opp": "Amed SFK",
-                "ha": "D",
-                "gf": 1,
-                "ga": 5,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "07.11",
-                "opp": "Kocaelispor",
-                "ha": "E",
-                "gf": 0,
-                "ga": 2,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "22.11",
-                "opp": "Trabzonspor",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "29.11",
-                "opp": "Istanbul Basaksehi",
-                "ha": "E",
-                "gf": 1,
-                "ga": 5,
-                "res": "M",
-                "comp": "SL"
-              },
-              {
-                "dt": "06.12",
-                "opp": "Genclerbirligi",
-                "ha": "D",
-                "gf": 0,
-                "ga": 0,
-                "res": "B",
-                "comp": "SL"
-              },
-              {
-                "dt": "12.12",
-                "opp": "Galatasaray",
-                "ha": "E",
-                "gf": 0,
-                "ga": 4,
-                "res": "M",
-                "comp": "SL"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "MMMMM",
-            "pts": 0,
-            "gf": 1,
-            "ga": 16,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MMMMB",
-            "pts": 1,
-            "gf": 1,
-            "ga": 16,
-            "n": 5
-          },
-          "npxg_pg": 1.03,
-          "npxga_pg": 1.92,
-          "luck_goals": -11.4,
-          "concede_luck": -11.13,
-          "xg_compare": {
-            "n": 15,
-            "source": "Şut-Kalite xG (15m)",
-            "xg_pg": 1.03,
-            "npxg_pg": 1.03,
-            "gf_pg": 0.27,
-            "att_diff_total": -11.4,
-            "att_diff_pg": -0.76,
-            "xga_pg": 1.92,
-            "npxga_pg": 1.92,
-            "ga_pg": 2.67,
-            "def_diff_total": -11.13,
-            "def_diff_pg": -0.74
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 38.1,
-            "kontrol": 40.5,
-            "direkt": 74.4,
-            "gecis": 70.9,
-            "blok": 39.1,
-            "durantop": 48.9
-          },
-          "rest_days": 6.8,
-          "matches_14d": 2,
-          "rest_detail": {
-            "days": 6.8,
-            "hours": 162.5,
-            "matches_14d": 2,
-            "prev_date": "12.12 19:00",
-            "prev_opp": "Galatasaray",
-            "prev_comp": "SL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Küme Düşme Hattı",
-          "stakes_score": 88,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.02,
-          "injuries": [
-            {
-              "name": "Konrad Michalak",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 12,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 67.0,
-          "X": 20.2,
-          "2": 12.9
-        },
-        "sigma_pp": {
-          "1": 7.7,
-          "X": 5.3,
-          "2": 6.6
-        },
-        "bands": {
-          "1": [
-            59.3,
-            74.7
-          ],
-          "X": [
-            14.9,
-            25.5
-          ],
-          "2": [
-            6.3,
-            19.5
-          ]
-        },
-        "avg_sigma": 6.5,
-        "uncertainty_score": 53,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "2 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-8.5p)"
-        ],
-        "draw_affinity": 41.0,
-        "draw_reasons": [
-          "İki alçak blok takım: düşük tempolu kilitlenme",
-          "Favori Torku Konyaspor eksiklerle çıkıyor"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": false,
-        "deviations": [
-          "Torku Konyaspor xG'sinin -4.1 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "Eyüpspor oyun gücüne göre -11.4 gol eksik üretmiş; sürpriz gol potansiyeli var",
-          "Eyüpspor kalesinde xGA'sından 11.1 gol fazla yemiş; direnci sanılandan yüksek"
-        ]
-      }
-    },
     {
       "id": "8ac5b003b54f97671b2b630b57721a36",
       "league_key": "soccer_turkey_super_league",
