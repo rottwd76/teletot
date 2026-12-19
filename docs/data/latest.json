@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-20T00:48:48+03:00",
+    "updated_at": "2026-12-20T02:45:06+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 163,
     "odds_credits_used": 337,
@@ -9,7 +9,7 @@
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1483 maç · Spor Toto profil: 14/15 · Sakatlık: 189 takım",
+    "engine_status": "ESPN: 470 logo / 1488 maç · Spor Toto profil: 14/15 · Sakatlık: 189 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -594,36 +594,36 @@
       },
       "66cb0f1b125af7ca4659af3183762b24": {
         "ai_probs": {
-          "1": 18.4,
+          "1": 19.1,
           "X": 22.5,
-          "2": 59.1
+          "2": 58.4
         },
         "sigma_pp": {
-          "1": 6.4,
-          "X": 5.4,
-          "2": 7.2
+          "1": 6.7,
+          "X": 5.5,
+          "2": 7.5
         },
         "bands": {
           "1": [
-            12.0,
-            24.8
+            12.4,
+            25.8
           ],
           "X": [
-            17.1,
-            27.9
+            17.0,
+            28.0
           ],
           "2": [
-            51.9,
-            66.3
+            50.9,
+            65.9
           ]
         },
-        "avg_sigma": 6.3,
-        "uncertainty_score": 51,
+        "avg_sigma": 6.6,
+        "uncertainty_score": 54,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Arsenal savunma şansı (+5.4)",
-          "2 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-6.8p)"
+          "3 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (-7.5p)"
         ],
         "draw_affinity": 46.0,
         "draw_reasons": [
@@ -873,7 +873,7 @@
       "sub": "3 Tam Çifte · 12 Tek",
       "p15_pct": 0.0031,
       "p14_plus_pct": 0.053,
-      "p13_plus_pct": 0.42,
+      "p13_plus_pct": 0.41,
       "p15_range": [
         0.001,
         0.003,
@@ -887,10 +887,10 @@
       "p13_range": [
         0.2,
         0.4,
-        0.7
+        0.6
       ],
       "expected_hits": {
-        "mean": 7.8,
+        "mean": 7.7,
         "std": 1.9
       },
       "draw_stats": {
@@ -1362,44 +1362,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 18.4,
+            "1": 19.1,
             "X": 22.5,
-            "2": 59.1
+            "2": 58.4
           },
           "sigma_pp": {
-            "1": 6.4,
-            "X": 5.4,
-            "2": 7.2
+            "1": 6.7,
+            "X": 5.5,
+            "2": 7.5
           },
           "bands": {
             "1": [
-              12.0,
-              24.8
+              12.4,
+              25.8
             ],
             "X": [
-              17.1,
-              27.9
+              17.0,
+              28.0
             ],
             "2": [
-              51.9,
-              66.3
+              50.9,
+              65.9
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 51,
+          "uncertainty_score": 54,
           "draw_affinity": 46.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %59.1 (±7.2 sapma · bant %52–%66, piyasa %65.9) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.22 xG / 2.16 xGA, Arsenal 1.60 xG / 1.16 xGA üretiyor. Son 10 maç: Crystal Palace 2G-3B-5M (0.90p), Arsenal 4G-5B-1M (1.70p).",
-            "variant": "Crystal Palace verdiği pozisyondan 3.6 gol fazla yemiş; savunması tabeladan sağlam. Arsenal kalesinde xGA'sından +5.4 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Arsenal savunma şansı (+5.4), 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.8p).",
-            "budget_role": "Tek omurga (%59.1 ±7.2)",
+            "summary": "Model Arsenal ihtimalini %58.4 (±7.5 sapma · bant %51–%66, piyasa %65.9) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.22 xG / 2.16 xGA, Arsenal 1.60 xG / 1.16 xGA üretiyor. Son 10 maç: Crystal Palace 2G-3B-5M (0.90p), Arsenal 4G-5B-1M (1.70p).",
+            "variant": "Crystal Palace verdiği pozisyondan 3.6 gol fazla yemiş; savunması tabeladan sağlam. Arsenal kalesinde xGA'sından +5.4 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Arsenal savunma şansı (+5.4), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-7.5p).",
+            "budget_role": "Tek omurga (%58.4 ±7.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Walter Benitez (Şüpheli)",
+            "injuries_home": "Quinten Timber (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Tyrick Mitchell (Şüpheli), Walter Benitez (Şüpheli)",
             "injuries_away": "Bukayo Saka (Kesin Yok), Martin Zubimendi (Kesin Yok)",
             "metrics": {
               "last10": "2G-3B-5M · 4G-5B-1M",
               "xg_luck": "Hüc +1.7/+0.9 · Sav -3.6/+5.4",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/2 · Dinl 7.2g / 7.1g"
+              "inj_rest": "Eksik 3/2 · Dinl 7.2g / 7.1g"
             }
           }
         },
@@ -1662,9 +1662,9 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0073,
-      "p14_plus_pct": 0.109,
-      "p13_plus_pct": 0.76,
+      "p15_pct": 0.0072,
+      "p14_plus_pct": 0.108,
+      "p13_plus_pct": 0.75,
       "p15_range": [
         0.003,
         0.007,
@@ -1678,7 +1678,7 @@
       "p13_range": [
         0.5,
         0.7,
-        1.2
+        1.1
       ],
       "expected_hits": {
         "mean": 8.1,
@@ -2153,44 +2153,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 18.4,
+            "1": 19.1,
             "X": 22.5,
-            "2": 59.1
+            "2": 58.4
           },
           "sigma_pp": {
-            "1": 6.4,
-            "X": 5.4,
-            "2": 7.2
+            "1": 6.7,
+            "X": 5.5,
+            "2": 7.5
           },
           "bands": {
             "1": [
-              12.0,
-              24.8
+              12.4,
+              25.8
             ],
             "X": [
-              17.1,
-              27.9
+              17.0,
+              28.0
             ],
             "2": [
-              51.9,
-              66.3
+              50.9,
+              65.9
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 51,
+          "uncertainty_score": 54,
           "draw_affinity": 46.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %59.1 (±7.2 sapma · bant %52–%66, piyasa %65.9) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.22 xG / 2.16 xGA, Arsenal 1.60 xG / 1.16 xGA üretiyor. Son 10 maç: Crystal Palace 2G-3B-5M (0.90p), Arsenal 4G-5B-1M (1.70p).",
-            "variant": "Crystal Palace verdiği pozisyondan 3.6 gol fazla yemiş; savunması tabeladan sağlam. Arsenal kalesinde xGA'sından +5.4 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Arsenal savunma şansı (+5.4), 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.8p).",
-            "budget_role": "Tek omurga (%59.1 ±7.2)",
+            "summary": "Model Arsenal ihtimalini %58.4 (±7.5 sapma · bant %51–%66, piyasa %65.9) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.22 xG / 2.16 xGA, Arsenal 1.60 xG / 1.16 xGA üretiyor. Son 10 maç: Crystal Palace 2G-3B-5M (0.90p), Arsenal 4G-5B-1M (1.70p).",
+            "variant": "Crystal Palace verdiği pozisyondan 3.6 gol fazla yemiş; savunması tabeladan sağlam. Arsenal kalesinde xGA'sından +5.4 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Arsenal savunma şansı (+5.4), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-7.5p).",
+            "budget_role": "Tek omurga (%58.4 ±7.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Walter Benitez (Şüpheli)",
+            "injuries_home": "Quinten Timber (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Tyrick Mitchell (Şüpheli), Walter Benitez (Şüpheli)",
             "injuries_away": "Bukayo Saka (Kesin Yok), Martin Zubimendi (Kesin Yok)",
             "metrics": {
               "last10": "2G-3B-5M · 4G-5B-1M",
               "xg_luck": "Hüc +1.7/+0.9 · Sav -3.6/+5.4",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/2 · Dinl 7.2g / 7.1g"
+              "inj_rest": "Eksik 3/2 · Dinl 7.2g / 7.1g"
             }
           }
         },
@@ -2454,13 +2454,13 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0113,
-      "p14_plus_pct": 0.16,
-      "p13_plus_pct": 1.06,
+      "p15_pct": 0.0111,
+      "p14_plus_pct": 0.159,
+      "p13_plus_pct": 1.05,
       "p15_range": [
         0.006,
-        0.011,
-        0.019
+        0.01,
+        0.018
       ],
       "p14_range": [
         0.09,
@@ -2470,7 +2470,7 @@
       "p13_range": [
         0.7,
         1.0,
-        1.6
+        1.5
       ],
       "expected_hits": {
         "mean": 8.4,
@@ -2946,44 +2946,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 18.4,
+            "1": 19.1,
             "X": 22.5,
-            "2": 59.1
+            "2": 58.4
           },
           "sigma_pp": {
-            "1": 6.4,
-            "X": 5.4,
-            "2": 7.2
+            "1": 6.7,
+            "X": 5.5,
+            "2": 7.5
           },
           "bands": {
             "1": [
-              12.0,
-              24.8
+              12.4,
+              25.8
             ],
             "X": [
-              17.1,
-              27.9
+              17.0,
+              28.0
             ],
             "2": [
-              51.9,
-              66.3
+              50.9,
+              65.9
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 51,
+          "uncertainty_score": 54,
           "draw_affinity": 46.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %59.1 (±7.2 sapma · bant %52–%66, piyasa %65.9) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.22 xG / 2.16 xGA, Arsenal 1.60 xG / 1.16 xGA üretiyor. Son 10 maç: Crystal Palace 2G-3B-5M (0.90p), Arsenal 4G-5B-1M (1.70p).",
-            "variant": "Crystal Palace verdiği pozisyondan 3.6 gol fazla yemiş; savunması tabeladan sağlam. Arsenal kalesinde xGA'sından +5.4 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Arsenal savunma şansı (+5.4), 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.8p).",
-            "budget_role": "Tek omurga (%59.1 ±7.2)",
+            "summary": "Model Arsenal ihtimalini %58.4 (±7.5 sapma · bant %51–%66, piyasa %65.9) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.22 xG / 2.16 xGA, Arsenal 1.60 xG / 1.16 xGA üretiyor. Son 10 maç: Crystal Palace 2G-3B-5M (0.90p), Arsenal 4G-5B-1M (1.70p).",
+            "variant": "Crystal Palace verdiği pozisyondan 3.6 gol fazla yemiş; savunması tabeladan sağlam. Arsenal kalesinde xGA'sından +5.4 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Arsenal savunma şansı (+5.4), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-7.5p).",
+            "budget_role": "Tek omurga (%58.4 ±7.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Walter Benitez (Şüpheli)",
+            "injuries_home": "Quinten Timber (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Tyrick Mitchell (Şüpheli), Walter Benitez (Şüpheli)",
             "injuries_away": "Bukayo Saka (Kesin Yok), Martin Zubimendi (Kesin Yok)",
             "metrics": {
               "last10": "2G-3B-5M · 4G-5B-1M",
               "xg_luck": "Hüc +1.7/+0.9 · Sav -3.6/+5.4",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/2 · Dinl 7.2g / 7.1g"
+              "inj_rest": "Eksik 3/2 · Dinl 7.2g / 7.1g"
             }
           }
         },
@@ -8135,15 +8135,6 @@
           "residual_vs_opp_style": 0.07,
           "injuries": [
             {
-              "name": "Tyrick Mitchell",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 13,
-              "goals": 2,
-              "return": "2026-12-27"
-            },
-            {
               "name": "Quinten Timber",
               "status": "Kesin Yok",
               "detail": "Ayak bileği",
@@ -8169,6 +8160,15 @@
               "apps": 1,
               "goals": 0,
               "return": "2027-06-07"
+            },
+            {
+              "name": "Tyrick Mitchell",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 2,
+              "return": "2026-12-27"
             },
             {
               "name": "Walter Benitez",
@@ -8382,36 +8382,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 18.4,
+          "1": 19.1,
           "X": 22.5,
-          "2": 59.1
+          "2": 58.4
         },
         "sigma_pp": {
-          "1": 6.4,
-          "X": 5.4,
-          "2": 7.2
+          "1": 6.7,
+          "X": 5.5,
+          "2": 7.5
         },
         "bands": {
           "1": [
-            12.0,
-            24.8
+            12.4,
+            25.8
           ],
           "X": [
-            17.1,
-            27.9
+            17.0,
+            28.0
           ],
           "2": [
-            51.9,
-            66.3
+            50.9,
+            65.9
           ]
         },
-        "avg_sigma": 6.3,
-        "uncertainty_score": 51,
+        "avg_sigma": 6.6,
+        "uncertainty_score": 54,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Arsenal savunma şansı (+5.4)",
-          "2 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-6.8p)"
+          "3 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (-7.5p)"
         ],
         "draw_affinity": 46.0,
         "draw_reasons": [
@@ -15030,15 +15030,6 @@
           "residual_vs_opp_style": -0.99,
           "injuries": [
             {
-              "name": "Tyrick Mitchell",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 13,
-              "goals": 2,
-              "return": "2026-12-27"
-            },
-            {
               "name": "Quinten Timber",
               "status": "Kesin Yok",
               "detail": "Ayak bileği",
@@ -15066,6 +15057,15 @@
               "return": "2027-06-07"
             },
             {
+              "name": "Tyrick Mitchell",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 2,
+              "return": "2026-12-27"
+            },
+            {
               "name": "Walter Benitez",
               "status": "Şüpheli",
               "detail": "Kas",
@@ -15089,34 +15089,34 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 39.7,
+          "1": 39.1,
           "X": 31.1,
-          "2": 29.2
+          "2": 29.8
         },
         "sigma_pp": {
-          "1": 8.1,
-          "X": 7.2,
-          "2": 8.2
+          "1": 8.0,
+          "X": 7.1,
+          "2": 8.0
         },
         "bands": {
           "1": [
-            31.6,
-            47.8
+            31.1,
+            47.1
           ],
           "X": [
-            23.9,
-            38.3
+            24.0,
+            38.2
           ],
           "2": [
-            21.0,
-            37.4
+            21.8,
+            37.8
           ]
         },
-        "avg_sigma": 7.8,
-        "uncertainty_score": 69,
+        "avg_sigma": 7.7,
+        "uncertainty_score": 67,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "7 şüpheli oyuncu durumu net değil"
+          "8 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 71.0,
         "draw_reasons": [
