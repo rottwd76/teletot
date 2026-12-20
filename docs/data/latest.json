@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-20T11:00:35+03:00",
+    "updated_at": "2026-12-20T12:27:19+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
-    "odds_credits_remaining": 163,
-    "odds_credits_used": 337,
+    "odds_credits_remaining": 153,
+    "odds_credits_used": 347,
     "week_label": "50 Aktif Maç",
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1488 maç · Spor Toto profil: 14/15 · Sakatlık: 187 takım",
+    "engine_status": "ESPN: 470 logo / 1488 maç · xG/Stil: 234 takım · Spor Toto: 14/15 · Sakatlık: 187 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -270,8 +270,8 @@
         },
         "sigma_pp": {
           "1": 6.8,
-          "X": 5.3,
-          "2": 7.1
+          "X": 5.4,
+          "2": 7.2
         },
         "bands": {
           "1": [
@@ -279,16 +279,16 @@
             36.9
           ],
           "X": [
-            22.5,
-            33.1
+            22.4,
+            33.2
           ],
           "2": [
-            35.0,
-            49.2
+            34.9,
+            49.3
           ]
         },
-        "avg_sigma": 6.4,
-        "uncertainty_score": 52,
+        "avg_sigma": 6.5,
+        "uncertainty_score": 53,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Brighton and Hove Albion savunma şansı (+6.6)",
@@ -307,12 +307,12 @@
         "deviations": [
           "Fulham xG'sinin -7.5 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Brighton and Hove Albion kalesinde xGA'sından +6.6 gol az görmüş; savunma regresyonu riski var",
-          "Fulham kadrosunda 4 sakat/cezalı (Joshua King, Oscar Bobb, Ryan Sessegnon) hücum/denge gücünü törpülüyor"
+          "Fulham kadrosunda 5 sakat/cezalı (Antonee Robinson, Joshua King, Oscar Bobb) hücum/denge gücünü törpülüyor"
         ]
       },
       "a9308d139486c3c9767c76add61aada4": {
         "ai_probs": {
-          "1": 33.1,
+          "1": 33.2,
           "X": 24.5,
           "2": 42.3
         },
@@ -323,8 +323,8 @@
         },
         "bands": {
           "1": [
-            25.5,
-            40.7
+            25.6,
+            40.8
           ],
           "X": [
             19.8,
@@ -341,7 +341,7 @@
         "uncertainty_reasons": [
           "Brentford hücum xG sapması (+6.9)",
           "Brentford savunma şansı (+12.7)",
-          "Piyasa-model ayrışması (-10.2p)"
+          "Piyasa-model ayrışması (-10.3p)"
         ],
         "draw_affinity": 56.0,
         "draw_reasons": [
@@ -360,9 +360,9 @@
       },
       "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
         "ai_probs": {
-          "1": 40.7,
-          "X": 26.3,
-          "2": 33.0
+          "1": 42.1,
+          "X": 26.0,
+          "2": 31.9
         },
         "sigma_pp": {
           "1": 6.5,
@@ -371,16 +371,16 @@
         },
         "bands": {
           "1": [
-            34.2,
-            47.2
+            35.6,
+            48.6
           ],
           "X": [
-            20.9,
-            31.7
+            20.6,
+            31.4
           ],
           "2": [
-            26.5,
-            39.5
+            25.4,
+            38.4
           ]
         },
         "avg_sigma": 6.1,
@@ -388,16 +388,17 @@
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Tottenham Hotspur savunma şansı (+2.9)",
-          "Piyasa-model ayrışması (+3.7p)"
+          "Piyasa-model ayrışması (+3.8p)"
         ],
-        "draw_affinity": 44.0,
+        "draw_affinity": 50.0,
         "draw_reasons": [
-          "İki fiziksel/direkt takım: sert ve dengeli maç"
+          "İki fiziksel/direkt takım: sert ve dengeli maç",
+          "Favori Tottenham Hotspur eksiklerle çıkıyor"
         ],
         "best_pair": "1X",
         "best_x_pair": "1X",
         "single_pick": "1",
-        "x_single_eligible": true,
+        "x_single_eligible": false,
         "deviations": [
           "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var",
@@ -406,9 +407,9 @@
       },
       "680ffa7384c1137e4ff2049506e55af2": {
         "ai_probs": {
-          "1": 19.8,
-          "X": 21.8,
-          "2": 58.4
+          "1": 18.5,
+          "X": 21.6,
+          "2": 59.9
         },
         "sigma_pp": {
           "1": 7.7,
@@ -417,16 +418,16 @@
         },
         "bands": {
           "1": [
-            12.1,
-            27.5
+            10.8,
+            26.2
           ],
           "X": [
-            15.1,
-            28.5
+            14.9,
+            28.3
           ],
           "2": [
-            50.7,
-            66.1
+            52.2,
+            67.6
           ]
         },
         "avg_sigma": 7.4,
@@ -458,26 +459,26 @@
           "2": 50.9
         },
         "sigma_pp": {
-          "1": 4.8,
-          "X": 4.3,
-          "2": 4.9
+          "1": 5.0,
+          "X": 4.4,
+          "2": 5.1
         },
         "bands": {
           "1": [
-            19.8,
-            29.4
+            19.6,
+            29.6
           ],
           "X": [
-            20.2,
-            28.8
+            20.1,
+            28.9
           ],
           "2": [
-            46.0,
-            55.8
+            45.8,
+            56.0
           ]
         },
-        "avg_sigma": 4.7,
-        "uncertainty_score": 31,
+        "avg_sigma": 4.8,
+        "uncertainty_score": 33,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Newcastle United hücum xG sapması (+2.4)",
@@ -867,11 +868,11 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0032,
-      "p14_plus_pct": 0.054,
-      "p13_plus_pct": 0.42,
+      "p15_pct": 0.0033,
+      "p14_plus_pct": 0.056,
+      "p13_plus_pct": 0.44,
       "p15_range": [
-        0.001,
+        0.002,
         0.003,
         0.006
       ],
@@ -883,7 +884,7 @@
       "p13_range": [
         0.3,
         0.4,
-        0.6
+        0.7
       ],
       "expected_hits": {
         "mean": 7.8,
@@ -1013,8 +1014,8 @@
           },
           "sigma_pp": {
             "1": 6.8,
-            "X": 5.3,
-            "2": 7.1
+            "X": 5.4,
+            "2": 7.2
           },
           "bands": {
             "1": [
@@ -1022,29 +1023,29 @@
               36.9
             ],
             "X": [
-              22.5,
-              33.1
+              22.4,
+              33.2
             ],
             "2": [
-              35.0,
-              49.2
+              34.9,
+              49.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 52,
+          "uncertainty_score": 53,
           "draw_affinity": 64.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %69.9 ±5.8 · bant %64–%76 · Yüksek Sapma). Beraberlik koruması (X2): Brighton and Hove Albion xG üstü şanslı dönemden geliyor; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 4B) nedeniyle beraberlik (%27.8 ±5.3) kilit sigorta görevi görüyor. Fulham 1.50 xG / 1.42 xGA, Brighton and Hove Albion 1.83 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %69.9 ±5.9 · bant %64–%76 · Yüksek Sapma). Beraberlik koruması (X2): Brighton and Hove Albion xG üstü şanslı dönemden geliyor; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 4B) nedeniyle beraberlik (%27.8 ±5.4) kilit sigorta görevi görüyor. Fulham 1.50 xG / 1.42 xGA, Brighton and Hove Albion 1.83 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
             "variant": "Fulham xG'sinin -7.5 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brighton and Hove Albion kalesinde xGA'sından +6.6 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Brighton and Hove Albion savunma şansı (+6.6), Piyasa-model ayrışması (-6.3p).",
             "budget_role": "15/15 katkısı 1.66×",
             "gain_15x": 1.66,
-            "injuries_home": "Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok), Benjamin Lecomte (Kesin Yok)",
+            "injuries_home": "Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok), Benjamin Lecomte (Kesin Yok)",
             "injuries_away": "M. Junior Yalcouye (Kesin Yok), Zadok Yohanna (Kesin Yok), Evan Ferguson (Kesin Yok), Kaoru Mitoma (Kesin Yok), Stefanos Tzimas (Kesin Yok)",
             "metrics": {
               "last10": "2G-5B-3M · 4G-4B-2M",
               "xg_luck": "Hüc -7.5/+0.6 · Sav +1.3/+6.6",
               "styles": "Direkt / Direkt",
-              "inj_rest": "Eksik 4/5 · Dinl 7.0g / 6.0g"
+              "inj_rest": "Eksik 5/5 · Dinl 7.0g / 6.0g"
             }
           }
         },
@@ -1057,7 +1058,7 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 33.1,
+            "1": 33.2,
             "X": 24.5,
             "2": 42.3
           },
@@ -1068,8 +1069,8 @@
           },
           "bands": {
             "1": [
-              25.5,
-              40.7
+              25.6,
+              40.8
             ],
             "X": [
               19.8,
@@ -1085,16 +1086,16 @@
           "draw_affinity": 56.0,
           "analysis": {
             "summary": "Model Brentford ihtimalini %42.3 (±8.1 sapma · bant %34–%50, piyasa %52.5) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 1.01 xG / 1.76 xGA, Brentford 1.41 xG / 1.71 xGA üretiyor. Son 10 maç: Ipswich Town 1G-3B-6M (0.60p), Brentford 4G-3B-3M (1.50p).",
-            "variant": "Brentford xG beklentisinin +6.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Brentford hücum xG sapması (+6.9), Brentford savunma şansı (+12.7), Piyasa-model ayrışması (-10.2p).",
+            "variant": "Brentford xG beklentisinin +6.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Brentford hücum xG sapması (+6.9), Brentford savunma şansı (+12.7), Piyasa-model ayrışması (-10.3p).",
             "budget_role": "Tek omurga (%42.3 ±8.1)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
-            "injuries_away": "Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok), Rico Henry (Kesin Yok)",
+            "injuries_away": "Caoimhin Kelleher (Cezalı), Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-3B-3M",
               "xg_luck": "Hüc -1.1/+6.9 · Sav -1.9/+12.7",
               "styles": "Direkt / Alçak Blok",
-              "inj_rest": "Eksik 0/6 · Dinl 6.0g / 7.1g"
+              "inj_rest": "Eksik 0/7 · Dinl 6.0g / 7.1g"
             }
           }
         },
@@ -1108,9 +1109,9 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 40.7,
-            "X": 26.3,
-            "2": 33.0
+            "1": 42.1,
+            "X": 26.0,
+            "2": 31.9
           },
           "sigma_pp": {
             "1": 6.5,
@@ -1119,26 +1120,26 @@
           },
           "bands": {
             "1": [
-              34.2,
-              47.2
+              35.6,
+              48.6
             ],
             "X": [
-              20.9,
-              31.7
+              20.6,
+              31.4
             ],
             "2": [
-              26.5,
-              39.5
+              25.4,
+              38.4
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 49,
-          "draw_affinity": 44.0,
+          "draw_affinity": 50.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %67.0 ±5.5 · bant %61–%72 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.3 ±5.4) kilit sigorta görevi görüyor. Tottenham Hotspur 1.60 xG / 1.19 xGA, Bournemouth 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
-            "variant": "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+2.9), Piyasa-model ayrışması (+3.7p).",
-            "budget_role": "15/15 katkısı 1.65×",
-            "gain_15x": 1.65,
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.62× güçlendiriyor (kapsama %68.1 ±5.5 · bant %63–%74 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Tottenham Hotspur eksiklerle çıkıyor nedeniyle beraberlik (%26.0 ±5.4) kilit sigorta görevi görüyor. Tottenham Hotspur 1.60 xG / 1.19 xGA, Bournemouth 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
+            "variant": "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+2.9), Piyasa-model ayrışması (+3.8p).",
+            "budget_role": "15/15 katkısı 1.62×",
+            "gain_15x": 1.62,
             "injuries_home": "Savio (Kesin Yok), Tosin Adarabioyo (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
@@ -1158,9 +1159,9 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 19.8,
-            "X": 21.8,
-            "2": 58.4
+            "1": 18.5,
+            "X": 21.6,
+            "2": 59.9
           },
           "sigma_pp": {
             "1": 7.7,
@@ -1169,25 +1170,25 @@
           },
           "bands": {
             "1": [
-              12.1,
-              27.5
+              10.8,
+              26.2
             ],
             "X": [
-              15.1,
-              28.5
+              14.9,
+              28.3
             ],
             "2": [
-              50.7,
-              66.1
+              52.2,
+              67.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 63,
           "draw_affinity": 37.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %58.4 (±7.7 sapma · bant %51–%66, piyasa %60.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.22 xG / 1.80 xGA, Liverpool 1.83 xG / 1.34 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
+            "summary": "Model Liverpool ihtimalini %59.9 (±7.7 sapma · bant %52–%68, piyasa %61.7) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.22 xG / 1.80 xGA, Liverpool 1.83 xG / 1.34 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.7 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.7), Hull City savunma şansı (+13.0), Liverpool savunma şansı (+5.1).",
-            "budget_role": "Tek omurga (%58.4 ±7.7)",
+            "budget_role": "Tek omurga (%59.9 ±7.7)",
             "gain_15x": 1.0,
             "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
             "injuries_away": "Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
@@ -1213,33 +1214,33 @@
             "2": 50.9
           },
           "sigma_pp": {
-            "1": 4.8,
-            "X": 4.3,
-            "2": 4.9
+            "1": 5.0,
+            "X": 4.4,
+            "2": 5.1
           },
           "bands": {
             "1": [
-              19.8,
-              29.4
+              19.6,
+              29.6
             ],
             "X": [
-              20.2,
-              28.8
+              20.1,
+              28.9
             ],
             "2": [
-              46.0,
-              55.8
+              45.8,
+              56.0
             ]
           },
           "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 31,
+          "uncertainty_score": 33,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Manchester City ihtimalini %50.9 (±4.9 sapma · bant %46–%56, piyasa %52.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Newcastle United 1.24 xG / 1.66 xGA, Manchester City 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Manchester City 3G-5B-2M (1.40p).",
+            "summary": "Model Manchester City ihtimalini %50.9 (±5.1 sapma · bant %46–%56, piyasa %52.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Newcastle United 1.24 xG / 1.66 xGA, Manchester City 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Manchester City 3G-5B-2M (1.40p).",
             "variant": "Newcastle United ürettiğinden +2.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Manchester City xG beklentisinin +4.4 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Newcastle United hücum xG sapması (+2.4), Manchester City hücum xG sapması (+4.4), Newcastle United savunma şansı (+4.9).",
-            "budget_role": "Tek omurga (%50.9 ±4.9)",
+            "budget_role": "Tek omurga (%50.9 ±5.1)",
             "gain_15x": 1.0,
-            "injuries_home": "Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok)",
+            "injuries_home": "Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok), Daniel Burn (Şüpheli)",
             "injuries_away": "Mateo Kovacic (Cezalı)",
             "metrics": {
               "last10": "5G-2B-3M · 3G-5B-2M",
@@ -1658,13 +1659,13 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0073,
-      "p14_plus_pct": 0.11,
-      "p13_plus_pct": 0.77,
+      "p15_pct": 0.0076,
+      "p14_plus_pct": 0.114,
+      "p13_plus_pct": 0.79,
       "p15_range": [
         0.004,
         0.007,
-        0.012
+        0.013
       ],
       "p14_range": [
         0.06,
@@ -1673,11 +1674,11 @@
       ],
       "p13_range": [
         0.5,
-        0.7,
+        0.8,
         1.2
       ],
       "expected_hits": {
-        "mean": 8.1,
+        "mean": 8.2,
         "std": 1.9
       },
       "draw_stats": {
@@ -1804,8 +1805,8 @@
           },
           "sigma_pp": {
             "1": 6.8,
-            "X": 5.3,
-            "2": 7.1
+            "X": 5.4,
+            "2": 7.2
           },
           "bands": {
             "1": [
@@ -1813,29 +1814,29 @@
               36.9
             ],
             "X": [
-              22.5,
-              33.1
+              22.4,
+              33.2
             ],
             "2": [
-              35.0,
-              49.2
+              34.9,
+              49.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 52,
+          "uncertainty_score": 53,
           "draw_affinity": 64.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %69.9 ±5.8 · bant %64–%76 · Yüksek Sapma). Beraberlik koruması (X2): Brighton and Hove Albion xG üstü şanslı dönemden geliyor; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 4B) nedeniyle beraberlik (%27.8 ±5.3) kilit sigorta görevi görüyor. Fulham 1.50 xG / 1.42 xGA, Brighton and Hove Albion 1.83 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %69.9 ±5.9 · bant %64–%76 · Yüksek Sapma). Beraberlik koruması (X2): Brighton and Hove Albion xG üstü şanslı dönemden geliyor; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 4B) nedeniyle beraberlik (%27.8 ±5.4) kilit sigorta görevi görüyor. Fulham 1.50 xG / 1.42 xGA, Brighton and Hove Albion 1.83 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
             "variant": "Fulham xG'sinin -7.5 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brighton and Hove Albion kalesinde xGA'sından +6.6 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Brighton and Hove Albion savunma şansı (+6.6), Piyasa-model ayrışması (-6.3p).",
             "budget_role": "15/15 katkısı 1.66×",
             "gain_15x": 1.66,
-            "injuries_home": "Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok), Benjamin Lecomte (Kesin Yok)",
+            "injuries_home": "Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok), Benjamin Lecomte (Kesin Yok)",
             "injuries_away": "M. Junior Yalcouye (Kesin Yok), Zadok Yohanna (Kesin Yok), Evan Ferguson (Kesin Yok), Kaoru Mitoma (Kesin Yok), Stefanos Tzimas (Kesin Yok)",
             "metrics": {
               "last10": "2G-5B-3M · 4G-4B-2M",
               "xg_luck": "Hüc -7.5/+0.6 · Sav +1.3/+6.6",
               "styles": "Direkt / Direkt",
-              "inj_rest": "Eksik 4/5 · Dinl 7.0g / 6.0g"
+              "inj_rest": "Eksik 5/5 · Dinl 7.0g / 6.0g"
             }
           }
         },
@@ -1848,7 +1849,7 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 33.1,
+            "1": 33.2,
             "X": 24.5,
             "2": 42.3
           },
@@ -1859,8 +1860,8 @@
           },
           "bands": {
             "1": [
-              25.5,
-              40.7
+              25.6,
+              40.8
             ],
             "X": [
               19.8,
@@ -1876,16 +1877,16 @@
           "draw_affinity": 56.0,
           "analysis": {
             "summary": "Model Brentford ihtimalini %42.3 (±8.1 sapma · bant %34–%50, piyasa %52.5) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 1.01 xG / 1.76 xGA, Brentford 1.41 xG / 1.71 xGA üretiyor. Son 10 maç: Ipswich Town 1G-3B-6M (0.60p), Brentford 4G-3B-3M (1.50p).",
-            "variant": "Brentford xG beklentisinin +6.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Brentford hücum xG sapması (+6.9), Brentford savunma şansı (+12.7), Piyasa-model ayrışması (-10.2p).",
+            "variant": "Brentford xG beklentisinin +6.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Brentford hücum xG sapması (+6.9), Brentford savunma şansı (+12.7), Piyasa-model ayrışması (-10.3p).",
             "budget_role": "Tek omurga (%42.3 ±8.1)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
-            "injuries_away": "Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok), Rico Henry (Kesin Yok)",
+            "injuries_away": "Caoimhin Kelleher (Cezalı), Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-3B-3M",
               "xg_luck": "Hüc -1.1/+6.9 · Sav -1.9/+12.7",
               "styles": "Direkt / Alçak Blok",
-              "inj_rest": "Eksik 0/6 · Dinl 6.0g / 7.1g"
+              "inj_rest": "Eksik 0/7 · Dinl 6.0g / 7.1g"
             }
           }
         },
@@ -1899,9 +1900,9 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 40.7,
-            "X": 26.3,
-            "2": 33.0
+            "1": 42.1,
+            "X": 26.0,
+            "2": 31.9
           },
           "sigma_pp": {
             "1": 6.5,
@@ -1910,26 +1911,26 @@
           },
           "bands": {
             "1": [
-              34.2,
-              47.2
+              35.6,
+              48.6
             ],
             "X": [
-              20.9,
-              31.7
+              20.6,
+              31.4
             ],
             "2": [
-              26.5,
-              39.5
+              25.4,
+              38.4
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 49,
-          "draw_affinity": 44.0,
+          "draw_affinity": 50.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %67.0 ±5.5 · bant %61–%72 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.3 ±5.4) kilit sigorta görevi görüyor. Tottenham Hotspur 1.60 xG / 1.19 xGA, Bournemouth 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
-            "variant": "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+2.9), Piyasa-model ayrışması (+3.7p).",
-            "budget_role": "15/15 katkısı 1.65×",
-            "gain_15x": 1.65,
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.62× güçlendiriyor (kapsama %68.1 ±5.5 · bant %63–%74 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Tottenham Hotspur eksiklerle çıkıyor nedeniyle beraberlik (%26.0 ±5.4) kilit sigorta görevi görüyor. Tottenham Hotspur 1.60 xG / 1.19 xGA, Bournemouth 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
+            "variant": "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+2.9), Piyasa-model ayrışması (+3.8p).",
+            "budget_role": "15/15 katkısı 1.62×",
+            "gain_15x": 1.62,
             "injuries_home": "Savio (Kesin Yok), Tosin Adarabioyo (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
@@ -1949,9 +1950,9 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 19.8,
-            "X": 21.8,
-            "2": 58.4
+            "1": 18.5,
+            "X": 21.6,
+            "2": 59.9
           },
           "sigma_pp": {
             "1": 7.7,
@@ -1960,25 +1961,25 @@
           },
           "bands": {
             "1": [
-              12.1,
-              27.5
+              10.8,
+              26.2
             ],
             "X": [
-              15.1,
-              28.5
+              14.9,
+              28.3
             ],
             "2": [
-              50.7,
-              66.1
+              52.2,
+              67.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 63,
           "draw_affinity": 37.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %58.4 (±7.7 sapma · bant %51–%66, piyasa %60.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.22 xG / 1.80 xGA, Liverpool 1.83 xG / 1.34 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
+            "summary": "Model Liverpool ihtimalini %59.9 (±7.7 sapma · bant %52–%68, piyasa %61.7) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.22 xG / 1.80 xGA, Liverpool 1.83 xG / 1.34 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.7 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.7), Hull City savunma şansı (+13.0), Liverpool savunma şansı (+5.1).",
-            "budget_role": "Tek omurga (%58.4 ±7.7)",
+            "budget_role": "Tek omurga (%59.9 ±7.7)",
             "gain_15x": 1.0,
             "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
             "injuries_away": "Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
@@ -2004,33 +2005,33 @@
             "2": 50.9
           },
           "sigma_pp": {
-            "1": 4.8,
-            "X": 4.3,
-            "2": 4.9
+            "1": 5.0,
+            "X": 4.4,
+            "2": 5.1
           },
           "bands": {
             "1": [
-              19.8,
-              29.4
+              19.6,
+              29.6
             ],
             "X": [
-              20.2,
-              28.8
+              20.1,
+              28.9
             ],
             "2": [
-              46.0,
-              55.8
+              45.8,
+              56.0
             ]
           },
           "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 31,
+          "uncertainty_score": 33,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Manchester City ihtimalini %50.9 (±4.9 sapma · bant %46–%56, piyasa %52.3) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Newcastle United 1.24 xG / 1.66 xGA, Manchester City 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Manchester City 3G-5B-2M (1.40p).",
+            "summary": "Model Manchester City ihtimalini %50.9 (±5.1 sapma · bant %46–%56, piyasa %52.3) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Newcastle United 1.24 xG / 1.66 xGA, Manchester City 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Manchester City 3G-5B-2M (1.40p).",
             "variant": "Newcastle United ürettiğinden +2.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Manchester City xG beklentisinin +4.4 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Newcastle United hücum xG sapması (+2.4), Manchester City hücum xG sapması (+4.4), Newcastle United savunma şansı (+4.9).",
-            "budget_role": "Tek omurga (%50.9 ±4.9)",
+            "budget_role": "Tek omurga (%50.9 ±5.1)",
             "gain_15x": 1.0,
-            "injuries_home": "Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok)",
+            "injuries_home": "Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok), Daniel Burn (Şüpheli)",
             "injuries_away": "Mateo Kovacic (Cezalı)",
             "metrics": {
               "last10": "5G-2B-3M · 3G-5B-2M",
@@ -2450,23 +2451,23 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0116,
-      "p14_plus_pct": 0.163,
-      "p13_plus_pct": 1.07,
+      "p15_pct": 0.0121,
+      "p14_plus_pct": 0.169,
+      "p13_plus_pct": 1.11,
       "p15_range": [
         0.006,
         0.011,
         0.019
       ],
       "p14_range": [
-        0.09,
+        0.1,
         0.16,
-        0.25
+        0.26
       ],
       "p13_range": [
         0.7,
-        1.0,
-        1.5
+        1.1,
+        1.6
       ],
       "expected_hits": {
         "mean": 8.4,
@@ -2596,8 +2597,8 @@
           },
           "sigma_pp": {
             "1": 6.8,
-            "X": 5.3,
-            "2": 7.1
+            "X": 5.4,
+            "2": 7.2
           },
           "bands": {
             "1": [
@@ -2605,29 +2606,29 @@
               36.9
             ],
             "X": [
-              22.5,
-              33.1
+              22.4,
+              33.2
             ],
             "2": [
-              35.0,
-              49.2
+              34.9,
+              49.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 52,
+          "uncertainty_score": 53,
           "draw_affinity": 64.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %69.9 ±5.8 · bant %64–%76 · Yüksek Sapma). Beraberlik koruması (X2): Brighton and Hove Albion xG üstü şanslı dönemden geliyor; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 4B) nedeniyle beraberlik (%27.8 ±5.3) kilit sigorta görevi görüyor. Fulham 1.50 xG / 1.42 xGA, Brighton and Hove Albion 1.83 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %69.9 ±5.9 · bant %64–%76 · Yüksek Sapma). Beraberlik koruması (X2): Brighton and Hove Albion xG üstü şanslı dönemden geliyor; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 4B) nedeniyle beraberlik (%27.8 ±5.4) kilit sigorta görevi görüyor. Fulham 1.50 xG / 1.42 xGA, Brighton and Hove Albion 1.83 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
             "variant": "Fulham xG'sinin -7.5 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brighton and Hove Albion kalesinde xGA'sından +6.6 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Brighton and Hove Albion savunma şansı (+6.6), Piyasa-model ayrışması (-6.3p).",
             "budget_role": "15/15 katkısı 1.66×",
             "gain_15x": 1.66,
-            "injuries_home": "Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok), Benjamin Lecomte (Kesin Yok)",
+            "injuries_home": "Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok), Benjamin Lecomte (Kesin Yok)",
             "injuries_away": "M. Junior Yalcouye (Kesin Yok), Zadok Yohanna (Kesin Yok), Evan Ferguson (Kesin Yok), Kaoru Mitoma (Kesin Yok), Stefanos Tzimas (Kesin Yok)",
             "metrics": {
               "last10": "2G-5B-3M · 4G-4B-2M",
               "xg_luck": "Hüc -7.5/+0.6 · Sav +1.3/+6.6",
               "styles": "Direkt / Direkt",
-              "inj_rest": "Eksik 4/5 · Dinl 7.0g / 6.0g"
+              "inj_rest": "Eksik 5/5 · Dinl 7.0g / 6.0g"
             }
           }
         },
@@ -2641,7 +2642,7 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 33.1,
+            "1": 33.2,
             "X": 24.5,
             "2": 42.3
           },
@@ -2652,8 +2653,8 @@
           },
           "bands": {
             "1": [
-              25.5,
-              40.7
+              25.6,
+              40.8
             ],
             "X": [
               19.8,
@@ -2668,17 +2669,17 @@
           "uncertainty_score": 56,
           "draw_affinity": 56.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %66.9 ±6.1 · bant %61–%73 · Yüksek Sapma). Beraberlik koruması (X2): Brentford xG üstü şanslı dönemden geliyor; Favori Brentford eksiklerle çıkıyor nedeniyle beraberlik (%24.5 ±4.7) kilit sigorta görevi görüyor. Ipswich Town 1.01 xG / 1.76 xGA, Brentford 1.41 xG / 1.71 xGA üretiyor. Son 10 maç: Ipswich Town 1G-3B-6M (0.60p), Brentford 4G-3B-3M (1.50p).",
-            "variant": "Brentford xG beklentisinin +6.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Brentford hücum xG sapması (+6.9), Brentford savunma şansı (+12.7), Piyasa-model ayrışması (-10.2p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %66.8 ±6.1 · bant %61–%73 · Yüksek Sapma). Beraberlik koruması (X2): Brentford xG üstü şanslı dönemden geliyor; Favori Brentford eksiklerle çıkıyor nedeniyle beraberlik (%24.5 ±4.7) kilit sigorta görevi görüyor. Ipswich Town 1.01 xG / 1.76 xGA, Brentford 1.41 xG / 1.71 xGA üretiyor. Son 10 maç: Ipswich Town 1G-3B-6M (0.60p), Brentford 4G-3B-3M (1.50p).",
+            "variant": "Brentford xG beklentisinin +6.9 gol üzerinde skor bulmuş; regresyon riski taşıyor. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Brentford hücum xG sapması (+6.9), Brentford savunma şansı (+12.7), Piyasa-model ayrışması (-10.3p).",
             "budget_role": "15/15 katkısı 1.58×",
             "gain_15x": 1.58,
             "injuries_home": "Kayıtlı eksik yok",
-            "injuries_away": "Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok), Rico Henry (Kesin Yok)",
+            "injuries_away": "Caoimhin Kelleher (Cezalı), Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-3B-3M",
               "xg_luck": "Hüc -1.1/+6.9 · Sav -1.9/+12.7",
               "styles": "Direkt / Alçak Blok",
-              "inj_rest": "Eksik 0/6 · Dinl 6.0g / 7.1g"
+              "inj_rest": "Eksik 0/7 · Dinl 6.0g / 7.1g"
             }
           }
         },
@@ -2692,9 +2693,9 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 40.7,
-            "X": 26.3,
-            "2": 33.0
+            "1": 42.1,
+            "X": 26.0,
+            "2": 31.9
           },
           "sigma_pp": {
             "1": 6.5,
@@ -2703,26 +2704,26 @@
           },
           "bands": {
             "1": [
-              34.2,
-              47.2
+              35.6,
+              48.6
             ],
             "X": [
-              20.9,
-              31.7
+              20.6,
+              31.4
             ],
             "2": [
-              26.5,
-              39.5
+              25.4,
+              38.4
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 49,
-          "draw_affinity": 44.0,
+          "draw_affinity": 50.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %67.0 ±5.5 · bant %61–%72 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.3 ±5.4) kilit sigorta görevi görüyor. Tottenham Hotspur 1.60 xG / 1.19 xGA, Bournemouth 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
-            "variant": "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+2.9), Piyasa-model ayrışması (+3.7p).",
-            "budget_role": "15/15 katkısı 1.65×",
-            "gain_15x": 1.65,
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.62× güçlendiriyor (kapsama %68.1 ±5.5 · bant %63–%74 · Yüksek Sapma). Beraberlik koruması (1X): İki fiziksel/direkt takım: sert ve dengeli maç; Favori Tottenham Hotspur eksiklerle çıkıyor nedeniyle beraberlik (%26.0 ±5.4) kilit sigorta görevi görüyor. Tottenham Hotspur 1.60 xG / 1.19 xGA, Bournemouth 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
+            "variant": "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+2.9), Piyasa-model ayrışması (+3.8p).",
+            "budget_role": "15/15 katkısı 1.62×",
+            "gain_15x": 1.62,
             "injuries_home": "Savio (Kesin Yok), Tosin Adarabioyo (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
@@ -2742,9 +2743,9 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 19.8,
-            "X": 21.8,
-            "2": 58.4
+            "1": 18.5,
+            "X": 21.6,
+            "2": 59.9
           },
           "sigma_pp": {
             "1": 7.7,
@@ -2753,25 +2754,25 @@
           },
           "bands": {
             "1": [
-              12.1,
-              27.5
+              10.8,
+              26.2
             ],
             "X": [
-              15.1,
-              28.5
+              14.9,
+              28.3
             ],
             "2": [
-              50.7,
-              66.1
+              52.2,
+              67.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 63,
           "draw_affinity": 37.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %58.4 (±7.7 sapma · bant %51–%66, piyasa %60.2) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.22 xG / 1.80 xGA, Liverpool 1.83 xG / 1.34 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
+            "summary": "Model Liverpool ihtimalini %59.9 (±7.7 sapma · bant %52–%68, piyasa %61.7) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.22 xG / 1.80 xGA, Liverpool 1.83 xG / 1.34 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.7 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.7), Hull City savunma şansı (+13.0), Liverpool savunma şansı (+5.1).",
-            "budget_role": "Tek omurga (%58.4 ±7.7)",
+            "budget_role": "Tek omurga (%59.9 ±7.7)",
             "gain_15x": 1.0,
             "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
             "injuries_away": "Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
@@ -2797,33 +2798,33 @@
             "2": 50.9
           },
           "sigma_pp": {
-            "1": 4.8,
-            "X": 4.3,
-            "2": 4.9
+            "1": 5.0,
+            "X": 4.4,
+            "2": 5.1
           },
           "bands": {
             "1": [
-              19.8,
-              29.4
+              19.6,
+              29.6
             ],
             "X": [
-              20.2,
-              28.8
+              20.1,
+              28.9
             ],
             "2": [
-              46.0,
-              55.8
+              45.8,
+              56.0
             ]
           },
           "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 31,
+          "uncertainty_score": 33,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Manchester City ihtimalini %50.9 (±4.9 sapma · bant %46–%56, piyasa %52.3) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Newcastle United 1.24 xG / 1.66 xGA, Manchester City 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Manchester City 3G-5B-2M (1.40p).",
+            "summary": "Model Manchester City ihtimalini %50.9 (±5.1 sapma · bant %46–%56, piyasa %52.3) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Newcastle United 1.24 xG / 1.66 xGA, Manchester City 1.71 xG / 1.20 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Manchester City 3G-5B-2M (1.40p).",
             "variant": "Newcastle United ürettiğinden +2.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Manchester City xG beklentisinin +4.4 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Newcastle United hücum xG sapması (+2.4), Manchester City hücum xG sapması (+4.4), Newcastle United savunma şansı (+4.9).",
-            "budget_role": "Tek omurga (%50.9 ±4.9)",
+            "budget_role": "Tek omurga (%50.9 ±5.1)",
             "gain_15x": 1.0,
-            "injuries_home": "Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok)",
+            "injuries_home": "Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok), Daniel Burn (Şüpheli)",
             "injuries_away": "Mateo Kovacic (Cezalı)",
             "metrics": {
               "last10": "5G-2B-3M · 3G-5B-2M",
@@ -4419,6 +4420,15 @@
           "residual_vs_opp_style": -0.2,
           "injuries": [
             {
+              "name": "Antonee Robinson",
+              "status": "Cezalı",
+              "detail": "Çift sarı (Kırmızı)",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Joshua King",
               "status": "Kesin Yok",
               "detail": "Ayak bileği",
@@ -4690,8 +4700,8 @@
         },
         "sigma_pp": {
           "1": 6.8,
-          "X": 5.3,
-          "2": 7.1
+          "X": 5.4,
+          "2": 7.2
         },
         "bands": {
           "1": [
@@ -4699,16 +4709,16 @@
             36.9
           ],
           "X": [
-            22.5,
-            33.1
+            22.4,
+            33.2
           ],
           "2": [
-            35.0,
-            49.2
+            34.9,
+            49.3
           ]
         },
-        "avg_sigma": 6.4,
-        "uncertainty_score": 52,
+        "avg_sigma": 6.5,
+        "uncertainty_score": 53,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Brighton and Hove Albion savunma şansı (+6.6)",
@@ -4727,7 +4737,7 @@
         "deviations": [
           "Fulham xG'sinin -7.5 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Brighton and Hove Albion kalesinde xGA'sından +6.6 gol az görmüş; savunma regresyonu riski var",
-          "Fulham kadrosunda 4 sakat/cezalı (Joshua King, Oscar Bobb, Ryan Sessegnon) hücum/denge gücünü törpülüyor"
+          "Fulham kadrosunda 5 sakat/cezalı (Antonee Robinson, Joshua King, Oscar Bobb) hücum/denge gücünü törpülüyor"
         ]
       }
     },
@@ -5121,6 +5131,15 @@
           "residual_vs_opp_style": null,
           "injuries": [
             {
+              "name": "Caoimhin Kelleher",
+              "status": "Cezalı",
+              "detail": "Direkt kırmızı kart",
+              "pos": "KL",
+              "apps": 16,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Aaron Hickey",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -5189,7 +5208,7 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 33.1,
+          "1": 33.2,
           "X": 24.5,
           "2": 42.3
         },
@@ -5200,8 +5219,8 @@
         },
         "bands": {
           "1": [
-            25.5,
-            40.7
+            25.6,
+            40.8
           ],
           "X": [
             19.8,
@@ -5218,7 +5237,7 @@
         "uncertainty_reasons": [
           "Brentford hücum xG sapması (+6.9)",
           "Brentford savunma şansı (+12.7)",
-          "Piyasa-model ayrışması (-10.2p)"
+          "Piyasa-model ayrışması (-10.3p)"
         ],
         "draw_affinity": 56.0,
         "draw_reasons": [
@@ -5250,15 +5269,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.16,
-        "X": 3.6,
-        "2": 3.26
+        "1": 2.09,
+        "X": 3.65,
+        "2": 3.39
       },
-      "overround_pct": 4.75,
+      "overround_pct": 4.74,
       "prob_sharp": {
-        "1": 44.2,
-        "X": 26.5,
-        "2": 29.3
+        "1": 45.7,
+        "X": 26.2,
+        "2": 28.2
       },
       "opening_prob": {
         "1": 45.0,
@@ -5266,9 +5285,9 @@
         "2": 28.1
       },
       "delta_pp": {
-        "1": -0.8,
-        "X": -0.4,
-        "2": 1.2
+        "1": 0.7,
+        "X": -0.7,
+        "2": 0.1
       },
       "public_pct": null,
       "edge": null,
@@ -5690,9 +5709,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 40.7,
-          "X": 26.3,
-          "2": 33.0
+          "1": 42.1,
+          "X": 26.0,
+          "2": 31.9
         },
         "sigma_pp": {
           "1": 6.5,
@@ -5701,16 +5720,16 @@
         },
         "bands": {
           "1": [
-            34.2,
-            47.2
+            35.6,
+            48.6
           ],
           "X": [
-            20.9,
-            31.7
+            20.6,
+            31.4
           ],
           "2": [
-            26.5,
-            39.5
+            25.4,
+            38.4
           ]
         },
         "avg_sigma": 6.1,
@@ -5718,16 +5737,17 @@
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Tottenham Hotspur savunma şansı (+2.9)",
-          "Piyasa-model ayrışması (+3.7p)"
+          "Piyasa-model ayrışması (+3.8p)"
         ],
-        "draw_affinity": 44.0,
+        "draw_affinity": 50.0,
         "draw_reasons": [
-          "İki fiziksel/direkt takım: sert ve dengeli maç"
+          "İki fiziksel/direkt takım: sert ve dengeli maç",
+          "Favori Tottenham Hotspur eksiklerle çıkıyor"
         ],
         "best_pair": "1X",
         "best_x_pair": "1X",
         "single_pick": "1",
-        "x_single_eligible": true,
+        "x_single_eligible": false,
         "deviations": [
           "Tottenham Hotspur xG'sinin -8.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Bournemouth oyun gücüne göre -4.6 gol eksik üretmiş; sürpriz gol potansiyeli var",
@@ -5749,15 +5769,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 5.23,
-        "X": 4.4,
-        "2": 1.58
+        "1": 5.63,
+        "X": 4.44,
+        "2": 1.54
       },
-      "overround_pct": 5.14,
+      "overround_pct": 5.22,
       "prob_sharp": {
-        "1": 18.2,
-        "X": 21.6,
-        "2": 60.2
+        "1": 16.9,
+        "X": 21.4,
+        "2": 61.7
       },
       "opening_prob": {
         "1": 18.4,
@@ -5765,9 +5785,9 @@
         "2": 60.1
       },
       "delta_pp": {
-        "1": -0.2,
-        "X": 0.1,
-        "2": 0.1
+        "1": -1.5,
+        "X": -0.1,
+        "2": 1.6
       },
       "public_pct": null,
       "edge": null,
@@ -6225,9 +6245,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 19.8,
-          "X": 21.8,
-          "2": 58.4
+          "1": 18.5,
+          "X": 21.6,
+          "2": 59.9
         },
         "sigma_pp": {
           "1": 7.7,
@@ -6236,16 +6256,16 @@
         },
         "bands": {
           "1": [
-            12.1,
-            27.5
+            10.8,
+            26.2
           ],
           "X": [
-            15.1,
-            28.5
+            14.9,
+            28.3
           ],
           "2": [
-            50.7,
-            66.1
+            52.2,
+            67.6
           ]
         },
         "avg_sigma": 7.4,
@@ -6494,6 +6514,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2026-12-26"
+            },
+            {
+              "name": "Daniel Burn",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 11,
+              "goals": 0,
+              "return": ""
             }
           ]
         },
@@ -6685,26 +6714,26 @@
           "2": 50.9
         },
         "sigma_pp": {
-          "1": 4.8,
-          "X": 4.3,
-          "2": 4.9
+          "1": 5.0,
+          "X": 4.4,
+          "2": 5.1
         },
         "bands": {
           "1": [
-            19.8,
-            29.4
+            19.6,
+            29.6
           ],
           "X": [
-            20.2,
-            28.8
+            20.1,
+            28.9
           ],
           "2": [
-            46.0,
-            55.8
+            45.8,
+            56.0
           ]
         },
-        "avg_sigma": 4.7,
-        "uncertainty_score": 31,
+        "avg_sigma": 4.8,
+        "uncertainty_score": 33,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Newcastle United hücum xG sapması (+2.4)",
@@ -10463,15 +10492,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.7,
-        "X": 3.35,
-        "2": 2.72
+        "1": 2.82,
+        "X": 3.26,
+        "2": 2.71
       },
-      "overround_pct": 3.65,
+      "overround_pct": 3.04,
       "prob_sharp": {
-        "1": 35.7,
-        "X": 28.8,
-        "2": 35.5
+        "1": 34.4,
+        "X": 29.8,
+        "2": 35.8
       },
       "opening_prob": {
         "1": 33.9,
@@ -10479,9 +10508,9 @@
         "2": 37.5
       },
       "delta_pp": {
-        "1": 1.8,
-        "X": 0.2,
-        "2": -2.0
+        "1": 0.5,
+        "X": 1.2,
+        "2": -1.7
       },
       "public_pct": null,
       "edge": null,
@@ -10892,9 +10921,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 33.1,
-          "X": 29.9,
-          "2": 37.0
+          "1": 31.8,
+          "X": 30.9,
+          "2": 37.3
         },
         "sigma_pp": {
           "1": 7.8,
@@ -10903,16 +10932,16 @@
         },
         "bands": {
           "1": [
-            25.3,
-            40.9
+            24.0,
+            39.6
           ],
           "X": [
-            23.1,
-            36.7
+            24.1,
+            37.7
           ],
           "2": [
-            29.3,
-            44.7
+            29.6,
+            45.0
           ]
         },
         "avg_sigma": 7.4,
@@ -10952,15 +10981,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.47,
-        "X": 5.0,
-        "2": 6.16
+        "1": 1.51,
+        "X": 4.91,
+        "2": 5.95
       },
-      "overround_pct": 4.26,
+      "overround_pct": 3.4,
       "prob_sharp": {
-        "1": 65.2,
-        "X": 19.2,
-        "2": 15.6
+        "1": 64.0,
+        "X": 19.7,
+        "2": 16.3
       },
       "opening_prob": {
         "1": 60.9,
@@ -10968,9 +10997,9 @@
         "2": 18.3
       },
       "delta_pp": {
-        "1": 4.3,
-        "X": -1.6,
-        "2": -2.7
+        "1": 3.1,
+        "X": -1.1,
+        "2": -2.0
       },
       "public_pct": null,
       "edge": null,
@@ -11353,9 +11382,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 61.8,
-          "X": 20.9,
-          "2": 17.3
+          "1": 60.6,
+          "X": 21.4,
+          "2": 18.0
         },
         "sigma_pp": {
           "1": 6.0,
@@ -11364,16 +11393,16 @@
         },
         "bands": {
           "1": [
-            55.8,
-            67.8
+            54.6,
+            66.6
           ],
           "X": [
-            15.9,
-            25.9
+            16.4,
+            26.4
           ],
           "2": [
-            11.6,
-            23.0
+            12.3,
+            23.7
           ]
         },
         "avg_sigma": 5.6,
@@ -11412,15 +11441,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.18,
-        "X": 3.47,
-        "2": 3.53
+        "1": 2.17,
+        "X": 3.4,
+        "2": 3.69
       },
-      "overround_pct": 3.02,
+      "overround_pct": 2.59,
       "prob_sharp": {
-        "1": 44.5,
-        "X": 28.0,
-        "2": 27.5
+        "1": 44.9,
+        "X": 28.7,
+        "2": 26.4
       },
       "opening_prob": {
         "1": 42.0,
@@ -11428,9 +11457,9 @@
         "2": 29.6
       },
       "delta_pp": {
-        "1": 2.5,
-        "X": -0.3,
-        "2": -2.1
+        "1": 2.9,
+        "X": 0.4,
+        "2": -3.2
       },
       "public_pct": null,
       "edge": null,
@@ -11877,9 +11906,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 46.3,
-          "X": 27.0,
-          "2": 26.6
+          "1": 46.7,
+          "X": 27.7,
+          "2": 25.5
         },
         "sigma_pp": {
           "1": 9.2,
@@ -11888,16 +11917,16 @@
         },
         "bands": {
           "1": [
-            37.1,
-            55.5
+            37.5,
+            55.9
           ],
           "X": [
-            18.9,
-            35.1
+            19.6,
+            35.8
           ],
           "2": [
-            17.4,
-            35.8
+            16.3,
+            34.7
           ]
         },
         "avg_sigma": 8.8,
@@ -11936,15 +11965,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.03,
-        "X": 3.72,
-        "2": 3.64
+        "1": 2.1,
+        "X": 3.7,
+        "2": 3.51
       },
-      "overround_pct": 3.62,
+      "overround_pct": 3.14,
       "prob_sharp": {
-        "1": 47.5,
-        "X": 25.9,
-        "2": 26.5
+        "1": 46.2,
+        "X": 26.2,
+        "2": 27.6
       },
       "opening_prob": {
         "1": 44.1,
@@ -11952,9 +11981,9 @@
         "2": 29.6
       },
       "delta_pp": {
-        "1": 3.4,
-        "X": -0.3,
-        "2": -3.1
+        "1": 2.1,
+        "X": 0.0,
+        "2": -2.0
       },
       "public_pct": null,
       "edge": null,
@@ -12301,9 +12330,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 45.0,
-          "X": 26.3,
-          "2": 28.7
+          "1": 43.6,
+          "X": 26.6,
+          "2": 29.8
         },
         "sigma_pp": {
           "1": 4.9,
@@ -12312,16 +12341,16 @@
         },
         "bands": {
           "1": [
-            40.1,
-            49.9
+            38.7,
+            48.5
           ],
           "X": [
-            22.2,
-            30.4
+            22.5,
+            30.7
           ],
           "2": [
-            23.9,
-            33.5
+            25.0,
+            34.6
           ]
         },
         "avg_sigma": 4.6,
@@ -12355,15 +12384,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.59,
-        "X": 4.46,
-        "2": 5.54
+        "1": 1.53,
+        "X": 4.6,
+        "2": 6.31
       },
-      "overround_pct": 3.37,
+      "overround_pct": 2.95,
       "prob_sharp": {
-        "1": 60.8,
-        "X": 21.7,
-        "2": 17.5
+        "1": 63.5,
+        "X": 21.1,
+        "2": 15.4
       },
       "opening_prob": {
         "1": 58.9,
@@ -12371,9 +12400,9 @@
         "2": 18.4
       },
       "delta_pp": {
-        "1": 1.9,
-        "X": -0.9,
-        "2": -0.9
+        "1": 4.6,
+        "X": -1.5,
+        "2": -3.0
       },
       "public_pct": null,
       "edge": null,
@@ -12811,9 +12840,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 57.5,
-          "X": 23.4,
-          "2": 19.1
+          "1": 60.2,
+          "X": 22.8,
+          "2": 17.0
         },
         "sigma_pp": {
           "1": 9.6,
@@ -12822,16 +12851,16 @@
         },
         "bands": {
           "1": [
-            47.9,
-            67.1
+            50.6,
+            69.8
           ],
           "X": [
-            15.1,
-            31.7
+            14.5,
+            31.1
           ],
           "2": [
-            9.6,
-            28.6
+            7.5,
+            26.5
           ]
         },
         "avg_sigma": 9.1,
@@ -12840,7 +12869,7 @@
         "uncertainty_reasons": [
           "4 şüpheli oyuncu durumu net değil"
         ],
-        "draw_affinity": 66.0,
+        "draw_affinity": 48.0,
         "draw_reasons": [
           "İki alçak blok takım: düşük tempolu kilitlenme",
           "Favori Rayo Vallecano eksiklerle çıkıyor"
@@ -12870,15 +12899,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.1,
-        "X": 4.11,
-        "2": 3.14
+        "1": 2.08,
+        "X": 4.08,
+        "2": 3.28
       },
-      "overround_pct": 3.8,
+      "overround_pct": 3.07,
       "prob_sharp": {
-        "1": 45.9,
-        "X": 23.4,
-        "2": 30.7
+        "1": 46.6,
+        "X": 23.8,
+        "2": 29.6
       },
       "opening_prob": {
         "1": 44.5,
@@ -12886,9 +12915,9 @@
         "2": 31.5
       },
       "delta_pp": {
-        "1": 1.4,
-        "X": -0.6,
-        "2": -0.8
+        "1": 2.1,
+        "X": -0.2,
+        "2": -1.9
       },
       "public_pct": null,
       "edge": null,
@@ -13335,50 +13364,51 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 39.6,
-          "X": 24.0,
-          "2": 36.5
+          "1": 39.8,
+          "X": 25.4,
+          "2": 34.9
         },
         "sigma_pp": {
-          "1": 7.5,
-          "X": 5.7,
-          "2": 7.4
+          "1": 7.7,
+          "X": 5.8,
+          "2": 7.2
         },
         "bands": {
           "1": [
             32.1,
-            47.1
+            47.5
           ],
           "X": [
-            18.3,
-            29.7
+            19.6,
+            31.2
           ],
           "2": [
-            29.1,
-            43.9
+            27.7,
+            42.1
           ]
         },
         "avg_sigma": 6.9,
-        "uncertainty_score": 57,
+        "uncertainty_score": 58,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Feyenoord hücum xG sapması (+7.3)",
           "9 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-6.3p)"
+          "Piyasa-model ayrışması (-6.8p)"
         ],
-        "draw_affinity": 56.0,
+        "draw_affinity": 63.0,
         "draw_reasons": [
+          "FC Twente Enschede deplasmanda dirençli (2.0p)",
           "İki fiziksel/direkt takım: sert ve dengeli maç",
           "Favori Feyenoord eksiklerle çıkıyor"
         ],
-        "best_pair": "12",
+        "best_pair": "1X",
         "best_x_pair": "1X",
         "single_pick": "1",
         "x_single_eligible": false,
         "deviations": [
           "Feyenoord ürettiğinden +7.3 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
           "Feyenoord verdiği pozisyondan 4.3 gol fazla yemiş; savunması tabeladan sağlam",
-          "Feyenoord kadrosunda 5 sakat/cezalı (Luciano Valente, Shiloh Zand, Bart Nieuwkoop) hücum/denge gücünü törpülüyor"
+          "FC Twente Enschede son 5 deplasmanda 2.0 puan/maç ortalamasıyla kolay kırılmıyor"
         ]
       }
     },
@@ -13396,15 +13426,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.65,
-        "X": 3.86,
-        "2": 2.5
+        "1": 2.69,
+        "X": 3.9,
+        "2": 2.49
       },
-      "overround_pct": 3.64,
+      "overround_pct": 2.98,
       "prob_sharp": {
-        "1": 36.4,
-        "X": 25.0,
-        "2": 38.6
+        "1": 36.1,
+        "X": 24.9,
+        "2": 39.0
       },
       "opening_prob": {
         "1": 32.1,
@@ -13412,9 +13442,9 @@
         "2": 42.4
       },
       "delta_pp": {
-        "1": 4.3,
-        "X": -0.4,
-        "2": -3.8
+        "1": 4.0,
+        "X": -0.5,
+        "2": -3.4
       },
       "public_pct": null,
       "edge": null,
@@ -13789,9 +13819,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 37.5,
-          "X": 30.5,
-          "2": 32.0
+          "1": 37.2,
+          "X": 30.4,
+          "2": 32.4
         },
         "sigma_pp": {
           "1": 8.0,
@@ -13800,16 +13830,16 @@
         },
         "bands": {
           "1": [
-            29.5,
-            45.5
+            29.2,
+            45.2
           ],
           "X": [
-            22.9,
-            38.1
+            22.8,
+            38.0
           ],
           "2": [
-            23.1,
-            40.9
+            23.5,
+            41.3
           ]
         },
         "avg_sigma": 8.2,
@@ -13850,15 +13880,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.32,
-        "X": 5.77,
-        "2": 9.47
+        "1": 1.3,
+        "X": 5.98,
+        "2": 10.63
       },
-      "overround_pct": 3.65,
+      "overround_pct": 3.05,
       "prob_sharp": {
-        "1": 73.1,
-        "X": 16.7,
-        "2": 10.2
+        "1": 74.6,
+        "X": 16.2,
+        "2": 9.1
       },
       "opening_prob": {
         "1": 69.4,
@@ -13866,9 +13896,9 @@
         "2": 12.4
       },
       "delta_pp": {
-        "1": 3.7,
-        "X": -1.5,
-        "2": -2.2
+        "1": 5.2,
+        "X": -2.0,
+        "2": -3.3
       },
       "public_pct": null,
       "edge": null,
@@ -14275,9 +14305,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 65.6,
-          "X": 19.8,
-          "2": 14.6
+          "1": 67.1,
+          "X": 19.3,
+          "2": 13.5
         },
         "sigma_pp": {
           "1": 6.5,
@@ -14286,16 +14316,16 @@
         },
         "bands": {
           "1": [
-            59.1,
-            72.1
+            60.6,
+            73.6
           ],
           "X": [
-            15.4,
-            24.2
+            14.9,
+            23.7
           ],
           "2": [
-            9.2,
-            20.0
+            8.1,
+            18.9
           ]
         },
         "avg_sigma": 5.4,
@@ -14303,7 +14333,7 @@
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Brighton and Hove Albion savunma şansı (+6.6)",
-          "Piyasa-model ayrışması (-7.5p)"
+          "Piyasa-model ayrışması (-7.6p)"
         ],
         "draw_affinity": 56.0,
         "draw_reasons": [
@@ -14336,15 +14366,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.45,
-        "X": 3.37,
-        "2": 3.08
+        "1": 2.55,
+        "X": 3.28,
+        "2": 3.05
       },
-      "overround_pct": 2.96,
+      "overround_pct": 2.49,
       "prob_sharp": {
-        "1": 39.6,
-        "X": 28.8,
-        "2": 31.5
+        "1": 38.3,
+        "X": 29.7,
+        "2": 32.0
       },
       "opening_prob": {
         "1": 44.2,
@@ -14352,9 +14382,9 @@
         "2": 27.7
       },
       "delta_pp": {
-        "1": -4.6,
-        "X": 0.7,
-        "2": 3.8
+        "1": -5.9,
+        "X": 1.6,
+        "2": 4.3
       },
       "public_pct": null,
       "edge": null,
@@ -14774,9 +14804,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 40.2,
-          "X": 30.8,
-          "2": 29.0
+          "1": 39.0,
+          "X": 31.5,
+          "2": 29.4
         },
         "sigma_pp": {
           "1": 7.5,
@@ -14785,16 +14815,16 @@
         },
         "bands": {
           "1": [
-            32.7,
-            47.7
+            31.5,
+            46.5
           ],
           "X": [
-            24.1,
-            37.5
+            24.8,
+            38.2
           ],
           "2": [
-            21.3,
-            36.7
+            21.7,
+            37.1
           ]
         },
         "avg_sigma": 7.3,
@@ -14833,15 +14863,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.18,
-        "X": 3.35,
-        "2": 3.66
+        "1": 2.37,
+        "X": 3.26,
+        "2": 3.38
       },
-      "overround_pct": 3.04,
+      "overround_pct": 2.45,
       "prob_sharp": {
-        "1": 44.5,
-        "X": 29.0,
-        "2": 26.5
+        "1": 41.2,
+        "X": 29.9,
+        "2": 28.9
       },
       "opening_prob": {
         "1": 46.8,
@@ -14849,9 +14879,9 @@
         "2": 25.1
       },
       "delta_pp": {
-        "1": -2.3,
-        "X": 0.9,
-        "2": 1.4
+        "1": -5.6,
+        "X": 1.8,
+        "2": 3.8
       },
       "public_pct": null,
       "edge": null,
@@ -15235,31 +15265,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 46.5,
-          "X": 27.5,
-          "2": 26.0
+          "1": 43.3,
+          "X": 28.4,
+          "2": 28.3
         },
         "sigma_pp": {
-          "1": 6.8,
-          "X": 6.0,
-          "2": 6.7
+          "1": 7.6,
+          "X": 6.6,
+          "2": 7.5
         },
         "bands": {
           "1": [
-            39.7,
-            53.3
+            35.7,
+            50.9
           ],
           "X": [
-            21.5,
-            33.5
+            21.8,
+            35.0
           ],
           "2": [
-            19.3,
-            32.7
+            20.8,
+            35.8
           ]
         },
-        "avg_sigma": 6.5,
-        "uncertainty_score": 53,
+        "avg_sigma": 7.2,
+        "uncertainty_score": 62,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Everton savunma şansı (+3.1)"
@@ -15271,7 +15301,7 @@
         "best_pair": "1X",
         "best_x_pair": "1X",
         "single_pick": "1",
-        "x_single_eligible": false,
+        "x_single_eligible": true,
         "deviations": [
           "Nottingham Forest xG'sinin -6.7 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Everton oyun gücüne göre -5.8 gol eksik üretmiş; sürpriz gol potansiyeli var",
@@ -15293,15 +15323,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.01,
+        "1": 2.11,
         "X": 3.27,
-        "2": 4.37
+        "2": 4.08
       },
-      "overround_pct": 3.22,
+      "overround_pct": 2.48,
       "prob_sharp": {
-        "1": 48.2,
-        "X": 29.6,
-        "2": 22.2
+        "1": 46.2,
+        "X": 29.8,
+        "2": 23.9
       },
       "opening_prob": {
         "1": 45.4,
@@ -15309,9 +15339,9 @@
         "2": 24.0
       },
       "delta_pp": {
-        "1": 2.8,
-        "X": -1.0,
-        "2": -1.8
+        "1": 0.8,
+        "X": -0.8,
+        "2": -0.1
       },
       "public_pct": null,
       "edge": null,
@@ -15704,9 +15734,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 50.2,
-          "X": 27.5,
-          "2": 22.3
+          "1": 48.2,
+          "X": 27.8,
+          "2": 24.0
         },
         "sigma_pp": {
           "1": 5.5,
@@ -15715,16 +15745,16 @@
         },
         "bands": {
           "1": [
-            44.7,
-            55.7
+            42.7,
+            53.7
           ],
           "X": [
-            22.6,
-            32.4
+            22.9,
+            32.7
           ],
           "2": [
-            16.9,
-            27.7
+            18.6,
+            29.4
           ]
         },
         "avg_sigma": 5.3,
@@ -15764,15 +15794,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.36,
-        "X": 3.35,
-        "2": 3.23
+        "1": 2.48,
+        "X": 3.33,
+        "2": 3.11
       },
-      "overround_pct": 3.18,
+      "overround_pct": 2.51,
       "prob_sharp": {
-        "1": 41.1,
-        "X": 28.9,
-        "2": 30.0
+        "1": 39.3,
+        "X": 29.3,
+        "2": 31.4
       },
       "opening_prob": {
         "1": 41.9,
@@ -15780,9 +15810,9 @@
         "2": 30.9
       },
       "delta_pp": {
-        "1": -0.8,
-        "X": 1.6,
-        "2": -0.9
+        "1": -2.6,
+        "X": 2.0,
+        "2": 0.5
       },
       "public_pct": null,
       "edge": null,
@@ -16184,9 +16214,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 41.6,
-          "X": 28.2,
-          "2": 30.2
+          "1": 39.8,
+          "X": 28.6,
+          "2": 31.6
         },
         "sigma_pp": {
           "1": 5.6,
@@ -16195,16 +16225,16 @@
         },
         "bands": {
           "1": [
-            36.0,
-            47.2
+            34.2,
+            45.4
           ],
           "X": [
-            23.3,
-            33.1
+            23.7,
+            33.5
           ],
           "2": [
-            24.6,
-            35.8
+            26.0,
+            37.2
           ]
         },
         "avg_sigma": 5.4,
@@ -16243,15 +16273,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.02,
-        "X": 3.7,
-        "2": 3.74
+        "1": 2.06,
+        "X": 3.73,
+        "2": 3.69
       },
-      "overround_pct": 3.27,
+      "overround_pct": 2.45,
       "prob_sharp": {
-        "1": 47.9,
+        "1": 47.4,
         "X": 26.2,
-        "2": 25.9
+        "2": 26.5
       },
       "opening_prob": {
         "1": 45.0,
@@ -16259,9 +16289,9 @@
         "2": 29.4
       },
       "delta_pp": {
-        "1": 2.9,
+        "1": 2.4,
         "X": 0.6,
-        "2": -3.5
+        "2": -2.9
       },
       "public_pct": null,
       "edge": null,
@@ -16654,9 +16684,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 47.7,
-          "X": 25.5,
-          "2": 26.8
+          "1": 47.2,
+          "X": 25.4,
+          "2": 27.4
         },
         "sigma_pp": {
           "1": 6.5,
@@ -16665,16 +16695,16 @@
         },
         "bands": {
           "1": [
-            41.2,
-            54.2
+            40.7,
+            53.7
           ],
           "X": [
-            19.8,
-            31.2
+            19.7,
+            31.1
           ],
           "2": [
-            20.3,
-            33.3
+            20.9,
+            33.9
           ]
         },
         "avg_sigma": 6.2,
@@ -16714,15 +16744,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.72,
-        "X": 3.45,
-        "2": 2.12
+        "1": 3.94,
+        "X": 3.38,
+        "2": 2.1
       },
-      "overround_pct": 3.04,
+      "overround_pct": 2.59,
       "prob_sharp": {
-        "1": 26.1,
-        "X": 28.1,
-        "2": 45.8
+        "1": 24.7,
+        "X": 28.8,
+        "2": 46.4
       },
       "opening_prob": {
         "1": 23.1,
@@ -16730,9 +16760,9 @@
         "2": 50.1
       },
       "delta_pp": {
-        "1": 3.0,
-        "X": 1.3,
-        "2": -4.3
+        "1": 1.6,
+        "X": 2.0,
+        "2": -3.7
       },
       "public_pct": null,
       "edge": null,
@@ -17203,9 +17233,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 30.3,
-          "X": 30.9,
-          "2": 38.7
+          "1": 29.0,
+          "X": 31.6,
+          "2": 39.4
         },
         "sigma_pp": {
           "1": 9.0,
@@ -17214,16 +17244,16 @@
         },
         "bands": {
           "1": [
-            21.3,
-            39.3
+            20.0,
+            38.0
           ],
           "X": [
-            23.2,
-            38.6
+            23.9,
+            39.3
           ],
           "2": [
-            29.1,
-            48.3
+            29.8,
+            49.0
           ]
         },
         "avg_sigma": 8.8,
@@ -17265,15 +17295,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.57,
-        "X": 3.01,
-        "2": 3.18
+        "1": 2.54,
+        "X": 3.07,
+        "2": 3.22
       },
-      "overround_pct": 3.58,
+      "overround_pct": 3.0,
       "prob_sharp": {
-        "1": 37.6,
-        "X": 32.1,
-        "2": 30.4
+        "1": 38.2,
+        "X": 31.6,
+        "2": 30.2
       },
       "opening_prob": {
         "1": 38.9,
@@ -17281,9 +17311,9 @@
         "2": 30.7
       },
       "delta_pp": {
-        "1": -1.3,
-        "X": 1.7,
-        "2": -0.3
+        "1": -0.7,
+        "X": 1.2,
+        "2": -0.5
       },
       "public_pct": null,
       "edge": null,
@@ -17658,9 +17688,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 35.6,
-          "X": 34.8,
-          "2": 29.6
+          "1": 36.2,
+          "X": 34.4,
+          "2": 29.4
         },
         "sigma_pp": {
           "1": 5.2,
@@ -17669,16 +17699,16 @@
         },
         "bands": {
           "1": [
-            30.4,
-            40.8
+            31.0,
+            41.4
           ],
           "X": [
-            30.1,
-            39.5
+            29.7,
+            39.1
           ],
           "2": [
-            24.5,
-            34.7
+            24.3,
+            34.5
           ]
         },
         "avg_sigma": 5.0,
@@ -17718,15 +17748,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 4.61,
-        "X": 4.48,
-        "2": 1.67
+        "1": 5.46,
+        "X": 4.86,
+        "2": 1.55
       },
-      "overround_pct": 3.89,
+      "overround_pct": 3.41,
       "prob_sharp": {
-        "1": 20.9,
-        "X": 21.5,
-        "2": 57.6
+        "1": 17.7,
+        "X": 19.9,
+        "2": 62.4
       },
       "opening_prob": {
         "1": 21.2,
@@ -17734,9 +17764,9 @@
         "2": 57.6
       },
       "delta_pp": {
-        "1": -0.3,
-        "X": 0.3,
-        "2": 0.0
+        "1": -3.5,
+        "X": -1.3,
+        "2": 4.8
       },
       "public_pct": null,
       "edge": null,
@@ -18101,9 +18131,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 29.5,
-          "X": 22.6,
-          "2": 47.9
+          "1": 26.3,
+          "X": 21.1,
+          "2": 52.6
         },
         "sigma_pp": {
           "1": 8.6,
@@ -18112,16 +18142,16 @@
         },
         "bands": {
           "1": [
-            20.9,
-            38.1
+            17.7,
+            34.9
           ],
           "X": [
-            16.5,
-            28.7
+            15.0,
+            27.2
           ],
           "2": [
-            38.9,
-            56.9
+            43.6,
+            61.6
           ]
         },
         "avg_sigma": 7.9,
@@ -18162,15 +18192,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.39,
-        "X": 5.58,
-        "2": 6.9
+        "1": 1.37,
+        "X": 5.82,
+        "2": 7.55
       },
-      "overround_pct": 4.36,
+      "overround_pct": 3.42,
       "prob_sharp": {
-        "1": 68.9,
-        "X": 17.2,
-        "2": 13.9
+        "1": 70.6,
+        "X": 16.6,
+        "2": 12.8
       },
       "opening_prob": {
         "1": 67.0,
@@ -18178,9 +18208,9 @@
         "2": 14.5
       },
       "delta_pp": {
-        "1": 1.9,
-        "X": -1.3,
-        "2": -0.6
+        "1": 3.6,
+        "X": -1.9,
+        "2": -1.7
       },
       "public_pct": null,
       "edge": null,
@@ -18555,9 +18585,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 63.3,
-          "X": 18.7,
-          "2": 18.0
+          "1": 65.0,
+          "X": 18.1,
+          "2": 16.9
         },
         "sigma_pp": {
           "1": 5.9,
@@ -18566,16 +18596,16 @@
         },
         "bands": {
           "1": [
-            57.4,
-            69.2
+            59.1,
+            70.9
           ],
           "X": [
-            14.4,
-            23.0
+            13.8,
+            22.4
           ],
           "2": [
-            12.6,
-            23.4
+            11.5,
+            22.3
           ]
         },
         "avg_sigma": 5.2,
@@ -18615,15 +18645,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.4,
-        "X": 5.45,
-        "2": 7.33
+        "1": 1.39,
+        "X": 5.46,
+        "2": 7.72
       },
-      "overround_pct": 3.42,
+      "overround_pct": 3.21,
       "prob_sharp": {
-        "1": 69.1,
+        "1": 69.7,
         "X": 17.7,
-        "2": 13.2
+        "2": 12.6
       },
       "opening_prob": {
         "1": 65.5,
@@ -18631,9 +18661,9 @@
         "2": 14.6
       },
       "delta_pp": {
-        "1": 3.6,
+        "1": 4.2,
         "X": -2.2,
-        "2": -1.4
+        "2": -2.0
       },
       "public_pct": null,
       "edge": null,
@@ -19017,9 +19047,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 61.4,
+          "1": 62.0,
           "X": 19.7,
-          "2": 19.0
+          "2": 18.4
         },
         "sigma_pp": {
           "1": 7.3,
@@ -19028,16 +19058,16 @@
         },
         "bands": {
           "1": [
-            54.1,
-            68.7
+            54.7,
+            69.3
           ],
           "X": [
             14.7,
             24.7
           ],
           "2": [
-            12.4,
-            25.6
+            11.8,
+            25.0
           ]
         },
         "avg_sigma": 6.3,
@@ -19078,15 +19108,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 3.85,
-        "X": 4.48,
-        "2": 1.82
+        "1": 4.08,
+        "X": 4.38,
+        "2": 1.81
       },
-      "overround_pct": 3.24,
+      "overround_pct": 2.59,
       "prob_sharp": {
-        "1": 25.2,
-        "X": 21.6,
-        "2": 53.2
+        "1": 23.9,
+        "X": 22.3,
+        "2": 53.9
       },
       "opening_prob": {
         "1": 28.2,
@@ -19094,9 +19124,9 @@
         "2": 49.4
       },
       "delta_pp": {
-        "1": -3.0,
-        "X": -0.7,
-        "2": 3.8
+        "1": -4.3,
+        "X": 0.0,
+        "2": 4.5
       },
       "public_pct": null,
       "edge": null,
@@ -19525,9 +19555,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 26.3,
-          "X": 22.4,
-          "2": 51.3
+          "1": 25.0,
+          "X": 23.1,
+          "2": 51.9
         },
         "sigma_pp": {
           "1": 7.9,
@@ -19536,16 +19566,16 @@
         },
         "bands": {
           "1": [
-            18.4,
-            34.2
+            17.1,
+            32.9
           ],
           "X": [
-            15.5,
-            29.3
+            16.2,
+            30.0
           ],
           "2": [
-            43.4,
-            59.2
+            44.0,
+            59.8
           ]
         },
         "avg_sigma": 7.6,
@@ -19583,15 +19613,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.34,
-        "X": 3.07,
-        "2": 3.62
+        "1": 2.26,
+        "X": 3.17,
+        "2": 3.75
       },
-      "overround_pct": 2.93,
+      "overround_pct": 2.46,
       "prob_sharp": {
-        "1": 41.5,
-        "X": 31.6,
-        "2": 26.8
+        "1": 43.2,
+        "X": 30.8,
+        "2": 26.0
       },
       "opening_prob": {
         "1": 43.2,
@@ -19599,9 +19629,9 @@
         "2": 27.9
       },
       "delta_pp": {
-        "1": -1.7,
-        "X": 2.7,
-        "2": -1.1
+        "1": 0.0,
+        "X": 1.9,
+        "2": -1.9
       },
       "public_pct": null,
       "edge": null,
@@ -20030,9 +20060,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 41.0,
-          "X": 32.4,
-          "2": 26.7
+          "1": 42.6,
+          "X": 31.6,
+          "2": 25.8
         },
         "sigma_pp": {
           "1": 6.3,
@@ -20041,16 +20071,16 @@
         },
         "bands": {
           "1": [
-            34.7,
-            47.3
+            36.3,
+            48.9
           ],
           "X": [
-            26.9,
-            37.9
+            26.1,
+            37.1
           ],
           "2": [
-            20.5,
-            32.9
+            19.6,
+            32.0
           ]
         },
         "avg_sigma": 6.0,
@@ -20086,15 +20116,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.79,
-        "X": 3.73,
-        "2": 4.84
+        "1": 1.84,
+        "X": 3.7,
+        "2": 4.7
       },
-      "overround_pct": 3.34,
+      "overround_pct": 2.65,
       "prob_sharp": {
-        "1": 54.1,
-        "X": 25.9,
-        "2": 20.0
+        "1": 52.9,
+        "X": 26.3,
+        "2": 20.7
       },
       "opening_prob": {
         "1": 53.6,
@@ -20102,9 +20132,9 @@
         "2": 21.2
       },
       "delta_pp": {
-        "1": 0.5,
-        "X": 0.7,
-        "2": -1.2
+        "1": -0.7,
+        "X": 1.1,
+        "2": -0.5
       },
       "public_pct": null,
       "edge": null,
@@ -20542,9 +20572,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 44.8,
-          "X": 27.6,
-          "2": 27.6
+          "1": 43.6,
+          "X": 28.1,
+          "2": 28.3
         },
         "sigma_pp": {
           "1": 8.2,
@@ -20553,16 +20583,16 @@
         },
         "bands": {
           "1": [
-            36.6,
-            53.0
+            35.4,
+            51.8
           ],
           "X": [
-            22.3,
-            32.9
+            22.8,
+            33.4
           ],
           "2": [
-            20.1,
-            35.1
+            20.8,
+            35.8
           ]
         },
         "avg_sigma": 7.0,
@@ -20603,15 +20633,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.51,
-        "X": 3.1,
-        "2": 3.22
+        "1": 2.52,
+        "X": 3.21,
+        "2": 3.15
       },
-      "overround_pct": 3.15,
+      "overround_pct": 2.58,
       "prob_sharp": {
-        "1": 38.6,
-        "X": 31.3,
-        "2": 30.1
+        "1": 38.7,
+        "X": 30.4,
+        "2": 30.9
       },
       "opening_prob": {
         "1": 40.4,
@@ -20619,9 +20649,9 @@
         "2": 31.4
       },
       "delta_pp": {
-        "1": -1.8,
-        "X": 3.1,
-        "2": -1.3
+        "1": -1.7,
+        "X": 2.2,
+        "2": -0.5
       },
       "public_pct": null,
       "edge": null,
@@ -21014,9 +21044,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 33.2,
-          "X": 35.3,
-          "2": 31.5
+          "1": 33.3,
+          "X": 34.4,
+          "2": 32.3
         },
         "sigma_pp": {
           "1": 7.2,
@@ -21025,16 +21055,16 @@
         },
         "bands": {
           "1": [
-            26.0,
-            40.4
+            26.1,
+            40.5
           ],
           "X": [
-            29.2,
-            41.4
+            28.3,
+            40.5
           ],
           "2": [
-            25.0,
-            38.0
+            25.8,
+            38.8
           ]
         },
         "avg_sigma": 6.6,
@@ -21075,15 +21105,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.01,
-        "X": 3.52,
+        "1": 2.14,
+        "X": 3.36,
         "2": 3.76
       },
-      "overround_pct": 4.76,
+      "overround_pct": 3.09,
       "prob_sharp": {
-        "1": 47.5,
-        "X": 27.1,
-        "2": 25.4
+        "1": 45.3,
+        "X": 28.9,
+        "2": 25.8
       },
       "opening_prob": {
         "1": 47.3,
@@ -21091,9 +21121,9 @@
         "2": 24.7
       },
       "delta_pp": {
-        "1": 0.2,
-        "X": -1.0,
-        "2": 0.7
+        "1": -2.0,
+        "X": 0.8,
+        "2": 1.1
       },
       "public_pct": null,
       "edge": null,
@@ -21440,37 +21470,38 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 45.3,
-          "X": 30.0,
-          "2": 24.7
+          "1": 42.7,
+          "X": 32.8,
+          "2": 24.6
         },
         "sigma_pp": {
           "1": 6.2,
-          "X": 5.5,
-          "2": 6.0
+          "X": 5.7,
+          "2": 6.1
         },
         "bands": {
           "1": [
-            39.1,
-            51.5
+            36.5,
+            48.9
           ],
           "X": [
-            24.5,
-            35.5
+            27.1,
+            38.5
           ],
           "2": [
-            18.7,
+            18.5,
             30.7
           ]
         },
-        "avg_sigma": 5.9,
-        "uncertainty_score": 46,
-        "uncertainty_level": "Orta Sapma",
+        "avg_sigma": 6.0,
+        "uncertainty_score": 47,
+        "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "CF Estrela hücum xG sapması (+3.6)",
-          "2 şüpheli oyuncu durumu net değil"
+          "2 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (+3.9p)"
         ],
-        "draw_affinity": 68.0,
+        "draw_affinity": 77.0,
         "draw_reasons": [
           "İki alçak blok takım: düşük tempolu kilitlenme"
         ],
@@ -21499,15 +21530,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.25,
-        "X": 3.84,
-        "2": 3.07
+        "1": 2.34,
+        "X": 3.73,
+        "2": 3.04
       },
-      "overround_pct": 3.06,
+      "overround_pct": 2.44,
       "prob_sharp": {
-        "1": 43.1,
-        "X": 25.3,
-        "2": 31.6
+        "1": 41.7,
+        "X": 26.2,
+        "2": 32.1
       },
       "opening_prob": {
         "1": 40.8,
@@ -21515,9 +21546,9 @@
         "2": 33.8
       },
       "delta_pp": {
-        "1": 2.3,
-        "X": -0.1,
-        "2": -2.2
+        "1": 0.9,
+        "X": 0.8,
+        "2": -1.7
       },
       "public_pct": null,
       "edge": null,
@@ -21882,9 +21913,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 41.3,
-          "X": 26.0,
-          "2": 32.6
+          "1": 40.0,
+          "X": 26.9,
+          "2": 33.1
         },
         "sigma_pp": {
           "1": 6.9,
@@ -21893,16 +21924,16 @@
         },
         "bands": {
           "1": [
-            34.4,
-            48.2
+            33.1,
+            46.9
           ],
           "X": [
-            20.0,
-            32.0
+            20.9,
+            32.9
           ],
           "2": [
-            25.7,
-            39.5
+            26.2,
+            40.0
           ]
         },
         "avg_sigma": 6.6,
@@ -21942,15 +21973,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.12,
-        "X": 10.56,
-        "2": 16.02
+        "1": 1.11,
+        "X": 11.89,
+        "2": 19.07
       },
-      "overround_pct": 5.0,
+      "overround_pct": 3.74,
       "prob_sharp": {
-        "1": 85.0,
-        "X": 9.0,
-        "2": 5.9
+        "1": 86.8,
+        "X": 8.1,
+        "2": 5.1
       },
       "opening_prob": {
         "1": 85.4,
@@ -21958,9 +21989,9 @@
         "2": 5.4
       },
       "delta_pp": {
-        "1": -0.4,
-        "X": -0.2,
-        "2": 0.5
+        "1": 1.4,
+        "X": -1.1,
+        "2": -0.3
       },
       "public_pct": null,
       "edge": null,
@@ -22371,9 +22402,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 73.2,
-          "X": 13.1,
-          "2": 13.7
+          "1": 74.9,
+          "X": 12.2,
+          "2": 12.9
         },
         "sigma_pp": {
           "1": 10.6,
@@ -22382,16 +22413,16 @@
         },
         "bands": {
           "1": [
-            62.6,
-            83.8
+            64.3,
+            85.5
           ],
           "X": [
-            5.9,
-            20.3
+            5.0,
+            19.4
           ],
           "2": [
-            4.6,
-            22.8
+            3.8,
+            22.0
           ]
         },
         "avg_sigma": 9.0,
@@ -22432,15 +22463,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.48,
-        "X": 3.98,
-        "2": 2.66
+        "1": 2.52,
+        "X": 3.89,
+        "2": 2.7
       },
-      "overround_pct": 3.04,
+      "overround_pct": 2.43,
       "prob_sharp": {
-        "1": 39.1,
-        "X": 24.4,
-        "2": 36.5
+        "1": 38.7,
+        "X": 25.1,
+        "2": 36.2
       },
       "opening_prob": {
         "1": 30.9,
@@ -22448,9 +22479,9 @@
         "2": 44.0
       },
       "delta_pp": {
-        "1": 8.2,
-        "X": -0.7,
-        "2": -7.5
+        "1": 7.8,
+        "X": 0.0,
+        "2": -7.8
       },
       "public_pct": null,
       "edge": null,
@@ -22897,9 +22928,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 40.4,
-          "X": 23.4,
-          "2": 36.2
+          "1": 40.1,
+          "X": 24.0,
+          "2": 35.9
         },
         "sigma_pp": {
           "1": 8.4,
@@ -22908,16 +22939,16 @@
         },
         "bands": {
           "1": [
-            32.0,
-            48.8
+            31.7,
+            48.5
           ],
           "X": [
-            16.1,
-            30.7
+            16.7,
+            31.3
           ],
           "2": [
-            27.9,
-            44.5
+            27.6,
+            44.2
           ]
         },
         "avg_sigma": 8.0,
@@ -22958,15 +22989,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 11.87,
-        "X": 7.07,
-        "2": 1.23
+        "1": 13.63,
+        "X": 7.85,
+        "2": 1.2
       },
-      "overround_pct": 3.87,
+      "overround_pct": 3.41,
       "prob_sharp": {
-        "1": 8.1,
-        "X": 13.6,
-        "2": 78.3
+        "1": 7.1,
+        "X": 12.3,
+        "2": 80.6
       },
       "opening_prob": {
         "1": 11.2,
@@ -22974,9 +23005,9 @@
         "2": 73.2
       },
       "delta_pp": {
-        "1": -3.1,
-        "X": -2.0,
-        "2": 5.1
+        "1": -4.1,
+        "X": -3.3,
+        "2": 7.4
       },
       "public_pct": null,
       "edge": null,
@@ -23165,30 +23196,30 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 7.0,
-          "X": 12.9,
-          "2": 80.1
+          "1": 5.7,
+          "X": 11.2,
+          "2": 83.1
         },
         "sigma_pp": {
           "1": 5.4,
-          "X": 4.7,
-          "2": 5.5
+          "X": 4.8,
+          "2": 5.6
         },
         "bands": {
           "1": [
             2.0,
-            12.4
+            11.1
           ],
           "X": [
-            8.2,
-            17.6
+            6.4,
+            16.0
           ],
           "2": [
-            74.6,
-            85.6
+            77.5,
+            88.7
           ]
         },
-        "avg_sigma": 5.2,
+        "avg_sigma": 5.3,
         "uncertainty_score": 38,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
@@ -23217,15 +23248,15 @@
       "away_logo": null,
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 2.5,
-        "X": 3.19,
-        "2": 3.0
+        "1": 2.68,
+        "X": 3.18,
+        "2": 2.92
       },
-      "overround_pct": 4.68,
+      "overround_pct": 3.01,
       "prob_sharp": {
-        "1": 38.2,
-        "X": 29.9,
-        "2": 31.8
+        "1": 36.2,
+        "X": 30.5,
+        "2": 33.2
       },
       "opening_prob": {
         "1": 35.0,
@@ -23233,9 +23264,9 @@
         "2": 35.0
       },
       "delta_pp": {
-        "1": 3.2,
-        "X": -0.1,
-        "2": -3.2
+        "1": 1.2,
+        "X": 0.5,
+        "2": -1.8
       },
       "public_pct": null,
       "edge": null,
@@ -23433,31 +23464,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 39.4,
-          "X": 29.9,
-          "2": 30.7
+          "1": 36.7,
+          "X": 30.7,
+          "2": 32.6
         },
         "sigma_pp": {
-          "1": 5.8,
+          "1": 5.7,
           "X": 5.0,
-          "2": 5.8
+          "2": 5.7
         },
         "bands": {
           "1": [
-            33.6,
-            45.2
+            31.0,
+            42.4
           ],
           "X": [
-            24.9,
-            34.9
+            25.7,
+            35.7
           ],
           "2": [
-            24.9,
-            36.5
+            26.9,
+            38.3
           ]
         },
         "avg_sigma": 5.5,
-        "uncertainty_score": 42,
+        "uncertainty_score": 41,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Takım xG/stil profili eksik"
@@ -23487,14 +23518,14 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.48,
-        "X": 4.67,
-        "2": 6.1
+        "1": 1.49,
+        "X": 4.57,
+        "2": 6.08
       },
-      "overround_pct": 5.37,
+      "overround_pct": 5.44,
       "prob_sharp": {
-        "1": 64.1,
-        "X": 20.3,
+        "1": 63.6,
+        "X": 20.8,
         "2": 15.6
       },
       "opening_prob": {
@@ -23503,8 +23534,8 @@
         "2": 14.6
       },
       "delta_pp": {
-        "1": -1.7,
-        "X": 0.7,
+        "1": -2.2,
+        "X": 1.2,
         "2": 1.0
       },
       "public_pct": null,
@@ -23925,8 +23956,8 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 55.0,
-          "X": 21.6,
+          "1": 54.5,
+          "X": 22.1,
           "2": 23.4
         },
         "sigma_pp": {
@@ -23936,12 +23967,12 @@
         },
         "bands": {
           "1": [
-            44.6,
-            65.4
+            44.1,
+            64.9
           ],
           "X": [
-            13.7,
-            29.5
+            14.2,
+            30.0
           ],
           "2": [
             13.4,
@@ -24470,13 +24501,13 @@
       "sharp_book": "Pinnacle",
       "odds": {
         "1": 2.1,
-        "X": 3.87,
+        "X": 3.88,
         "2": 3.37
       },
-      "overround_pct": 3.13,
+      "overround_pct": 3.07,
       "prob_sharp": {
         "1": 46.2,
-        "X": 25.1,
+        "X": 25.0,
         "2": 28.8
       },
       "opening_prob": {
@@ -24486,7 +24517,7 @@
       },
       "delta_pp": {
         "1": -2.0,
-        "X": 0.4,
+        "X": 0.3,
         "2": 1.7
       },
       "public_pct": null,
@@ -24934,9 +24965,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 42.1,
+          "1": 42.2,
           "X": 30.0,
-          "2": 27.8
+          "2": 27.9
         },
         "sigma_pp": {
           "1": 7.3,
@@ -24945,16 +24976,16 @@
         },
         "bands": {
           "1": [
-            34.8,
-            49.4
+            34.9,
+            49.5
           ],
           "X": [
             23.4,
             36.6
           ],
           "2": [
-            20.9,
-            34.7
+            21.0,
+            34.8
           ]
         },
         "avg_sigma": 6.9,
@@ -24996,15 +25027,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.96,
-        "X": 3.92,
-        "2": 3.76
+        "1": 1.92,
+        "X": 3.96,
+        "2": 3.87
       },
-      "overround_pct": 3.13,
+      "overround_pct": 3.18,
       "prob_sharp": {
-        "1": 49.5,
-        "X": 24.7,
-        "2": 25.8
+        "1": 50.5,
+        "X": 24.5,
+        "2": 25.0
       },
       "opening_prob": {
         "1": 45.5,
@@ -25012,9 +25043,9 @@
         "2": 28.7
       },
       "delta_pp": {
-        "1": 4.0,
-        "X": -1.2,
-        "2": -2.9
+        "1": 5.0,
+        "X": -1.4,
+        "2": -3.7
       },
       "public_pct": null,
       "edge": null,
@@ -25443,9 +25474,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 44.7,
-          "X": 25.1,
-          "2": 30.2
+          "1": 45.6,
+          "X": 24.9,
+          "2": 29.4
         },
         "sigma_pp": {
           "1": 7.5,
@@ -25454,16 +25485,16 @@
         },
         "bands": {
           "1": [
-            37.2,
-            52.2
+            38.1,
+            53.1
           ],
           "X": [
-            19.0,
-            31.2
+            18.8,
+            31.0
           ],
           "2": [
-            22.8,
-            37.6
+            22.0,
+            36.8
           ]
         },
         "avg_sigma": 7.0,
@@ -25505,15 +25536,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 7.04,
-        "X": 4.53,
-        "2": 1.45
+        "1": 7.18,
+        "X": 4.61,
+        "2": 1.43
       },
-      "overround_pct": 5.25,
+      "overround_pct": 5.55,
       "prob_sharp": {
-        "1": 13.5,
-        "X": 21.0,
-        "2": 65.5
+        "1": 13.2,
+        "X": 20.6,
+        "2": 66.3
       },
       "opening_prob": {
         "1": 13.7,
@@ -25521,9 +25552,9 @@
         "2": 65.3
       },
       "delta_pp": {
-        "1": -0.2,
-        "X": 0.0,
-        "2": 0.2
+        "1": -0.5,
+        "X": -0.4,
+        "2": 1.0
       },
       "public_pct": null,
       "edge": null,
@@ -25916,9 +25947,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 21.2,
-          "X": 24.7,
-          "2": 54.1
+          "1": 20.9,
+          "X": 24.2,
+          "2": 54.9
         },
         "sigma_pp": {
           "1": 9.1,
@@ -25927,16 +25958,16 @@
         },
         "bands": {
           "1": [
-            12.1,
-            30.3
+            11.8,
+            30.0
           ],
           "X": [
-            17.6,
-            31.8
+            17.1,
+            31.3
           ],
           "2": [
-            43.7,
-            64.5
+            44.5,
+            65.3
           ]
         },
         "avg_sigma": 8.9,
@@ -26431,15 +26462,15 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
       "sharp_book": "Pinnacle",
       "odds": {
-        "1": 1.19,
-        "X": 7.89,
-        "2": 12.33
+        "1": 1.18,
+        "X": 7.93,
+        "2": 12.5
       },
-      "overround_pct": 4.82,
+      "overround_pct": 5.36,
       "prob_sharp": {
-        "1": 80.2,
-        "X": 12.1,
-        "2": 7.7
+        "1": 80.4,
+        "X": 12.0,
+        "2": 7.6
       },
       "opening_prob": {
         "1": 80.3,
@@ -26447,9 +26478,9 @@
         "2": 7.7
       },
       "delta_pp": {
-        "1": -0.1,
-        "X": 0.1,
-        "2": 0.0
+        "1": 0.1,
+        "X": 0.0,
+        "2": -0.1
       },
       "public_pct": null,
       "edge": null,
@@ -26866,9 +26897,9 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 73.5,
-          "X": 15.3,
-          "2": 11.2
+          "1": 73.7,
+          "X": 15.2,
+          "2": 11.1
         },
         "sigma_pp": {
           "1": 6.8,
@@ -26877,16 +26908,16 @@
         },
         "bands": {
           "1": [
-            66.7,
-            80.3
+            66.9,
+            80.5
           ],
           "X": [
-            10.2,
-            20.4
+            10.1,
+            20.3
           ],
           "2": [
-            5.3,
-            17.1
+            5.2,
+            17.0
           ]
         },
         "avg_sigma": 5.9,
