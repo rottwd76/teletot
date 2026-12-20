@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-20T22:52:31+03:00",
+    "updated_at": "2026-12-21T01:00:48+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 153,
     "odds_credits_used": 347,
-    "week_label": "24 Aktif Maç",
+    "week_label": "22 Aktif Maç",
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1538 maç · Spor Toto profil: 14/15 · Sakatlık: 187 takım",
+    "engine_status": "ESPN: 470 logo / 1546 maç · Spor Toto profil: 14/15 · Sakatlık: 187 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -682,39 +682,41 @@
       },
       "st_official_12_kortrijk_cerclebr": {
         "ai_probs": {
-          "1": 49.7,
-          "X": 23.0,
-          "2": 27.3
+          "1": 43.0,
+          "X": 25.0,
+          "2": 32.1
         },
         "sigma_pp": {
-          "1": 7.6,
-          "X": 6.4,
-          "2": 7.4
+          "1": 6.5,
+          "X": 5.2,
+          "2": 6.2
         },
         "bands": {
           "1": [
-            42.1,
-            57.3
+            36.5,
+            49.5
           ],
           "X": [
-            16.6,
-            29.4
+            19.8,
+            30.2
           ],
           "2": [
-            19.9,
-            34.7
+            25.9,
+            38.3
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 6.0,
+        "uncertainty_score": 47,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Cercle Brugge savunma şansı (+2.3)",
           "2 şüpheli oyuncu durumu net değil",
-          "Keskin oran henüz açılmadı (xG ön tahmini)"
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
-        "draw_affinity": 47.0,
-        "draw_reasons": [],
+        "draw_affinity": 49.0,
+        "draw_reasons": [
+          "Güç dengesi çok yakın"
+        ],
         "best_pair": "1X",
         "best_x_pair": "1X",
         "single_pick": "1",
@@ -727,80 +729,78 @@
       },
       "st_official_13_standard_unionsai": {
         "ai_probs": {
-          "1": 22.3,
-          "X": 23.3,
-          "2": 54.3
+          "1": 19.1,
+          "X": 22.1,
+          "2": 58.8
         },
         "sigma_pp": {
-          "1": 7.3,
-          "X": 5.9,
-          "2": 8.0
+          "1": 4.5,
+          "X": 3.9,
+          "2": 4.5
         },
         "bands": {
           "1": [
-            15.0,
-            29.6
+            14.6,
+            23.6
           ],
           "X": [
-            17.4,
-            29.2
+            18.2,
+            26.0
           ],
           "2": [
-            46.3,
-            62.3
+            54.3,
+            63.3
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 4.3,
+        "uncertainty_score": 27,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Standard Liege savunma şansı (+1.7)",
           "3 şüpheli oyuncu durumu net değil",
-          "Keskin oran henüz açılmadı (xG ön tahmini)"
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
-        "draw_affinity": 34.0,
+        "draw_affinity": 25.0,
         "draw_reasons": [],
         "best_pair": "X2",
         "best_x_pair": "X2",
         "single_pick": "2",
         "x_single_eligible": false,
         "deviations": [
-          "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +7.6p yukarı çekiyor (piyasa %46.7 → model %54.3 ±8.0)"
+          "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
         ]
       },
       "st_official_14_kaagent_antwerp": {
         "ai_probs": {
-          "1": 54.0,
-          "X": 22.3,
-          "2": 23.8
+          "1": 56.1,
+          "X": 23.0,
+          "2": 20.9
         },
         "sigma_pp": {
-          "1": 7.4,
-          "X": 6.1,
-          "2": 7.0
+          "1": 4.6,
+          "X": 4.1,
+          "2": 4.6
         },
         "bands": {
           "1": [
-            46.6,
-            61.4
+            51.5,
+            60.7
           ],
           "X": [
-            16.2,
-            28.4
+            18.9,
+            27.1
           ],
           "2": [
-            16.8,
-            30.8
+            16.3,
+            25.5
           ]
         },
-        "avg_sigma": 6.8,
-        "uncertainty_score": 57,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 4.4,
+        "uncertainty_score": 29,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
-          "KAA Gent savunma şansı (+4.5)",
-          "Keskin oran henüz açılmadı (xG ön tahmini)",
-          "Piyasa-model ayrışması (+4.8p)"
+          "KAA Gent savunma şansı (+3.1)",
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 31.0,
         "draw_reasons": [],
@@ -809,43 +809,41 @@
         "single_pick": "1",
         "x_single_eligible": false,
         "deviations": [
-          "KAA Gent xG'sinin -3.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "KAA Gent verdiği xGA'ya göre +4.5 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "5-sütunlu temel model KAA Gent (1) ihtimalini piyasaya göre +4.8p yukarı çekiyor (piyasa %49.2 → model %54.0 ±7.4)"
+          "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
+          "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
         ]
       },
       "st_official_15_mechelen_zultewar": {
         "ai_probs": {
-          "1": 33.0,
-          "X": 26.9,
-          "2": 40.1
+          "1": 32.5,
+          "X": 27.4,
+          "2": 40.0
         },
         "sigma_pp": {
-          "1": 8.1,
-          "X": 6.9,
-          "2": 7.9
+          "1": 6.1,
+          "X": 5.3,
+          "2": 6.1
         },
         "bands": {
           "1": [
-            24.9,
-            41.1
+            26.4,
+            38.6
           ],
           "X": [
-            20.0,
-            33.8
+            22.1,
+            32.7
           ],
           "2": [
-            32.2,
-            48.0
+            33.9,
+            46.1
           ]
         },
-        "avg_sigma": 7.6,
-        "uncertainty_score": 66,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 5.8,
+        "uncertainty_score": 45,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Mechelen hücum xG sapması (+1.9)",
-          "Keskin oran henüz açılmadı (xG ön tahmini)",
-          "Piyasa-model ayrışması (-4.2p)"
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 53.0,
         "draw_reasons": [
@@ -868,8 +866,8 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0036,
-      "p14_plus_pct": 0.06,
+      "p15_pct": 0.0035,
+      "p14_plus_pct": 0.059,
       "p13_plus_pct": 0.46,
       "p15_range": [
         0.002,
@@ -879,7 +877,7 @@
       "p14_range": [
         0.03,
         0.06,
-        0.1
+        0.09
       ],
       "p13_range": [
         0.3,
@@ -1459,36 +1457,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 49.7,
-            "X": 23.0,
-            "2": 27.3
+            "1": 43.0,
+            "X": 25.0,
+            "2": 32.1
           },
           "sigma_pp": {
-            "1": 7.6,
-            "X": 6.4,
-            "2": 7.4
+            "1": 6.5,
+            "X": 5.2,
+            "2": 6.2
           },
           "bands": {
             "1": [
-              42.1,
-              57.3
+              36.5,
+              49.5
             ],
             "X": [
-              16.6,
-              29.4
+              19.8,
+              30.2
             ],
             "2": [
-              19.9,
-              34.7
+              25.9,
+              38.3
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
-          "draw_affinity": 47.0,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 47,
+          "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Kortrijk ihtimalini %49.7 (±7.6 sapma · bant %42–%57, piyasa %45.8) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%49.7 ±7.6)",
+            "summary": "Model Kortrijk ihtimalini %43.0 (±6.5 sapma · bant %36–%50, piyasa %38.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%43.0 ±6.5)",
             "gain_15x": 1.0,
             "injuries_home": "Gilles Ruyssen (Cezalı)",
             "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
@@ -1509,36 +1507,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 22.3,
-            "X": 23.3,
-            "2": 54.3
+            "1": 19.1,
+            "X": 22.1,
+            "2": 58.8
           },
           "sigma_pp": {
-            "1": 7.3,
-            "X": 5.9,
-            "2": 8.0
+            "1": 4.5,
+            "X": 3.9,
+            "2": 4.5
           },
           "bands": {
             "1": [
-              15.0,
-              29.6
+              14.6,
+              23.6
             ],
             "X": [
-              17.4,
-              29.2
+              18.2,
+              26.0
             ],
             "2": [
-              46.3,
-              62.3
+              54.3,
+              63.3
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
-          "draw_affinity": 34.0,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 27,
+          "draw_affinity": 25.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %54.3 (±8.0 sapma · bant %46–%62, piyasa %46.7) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +7.6p yukarı çekiyor (piyasa %46.7 → model %54.3 ±8.0). Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%54.3 ±8.0)",
+            "summary": "Model Union Saint Gilloise ihtimalini %58.8 (±4.5 sapma · bant %54–%63, piyasa %59.7) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%58.8 ±4.5)",
             "gain_15x": 1.0,
             "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
@@ -1559,42 +1557,42 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 54.0,
-            "X": 22.3,
-            "2": 23.8
+            "1": 56.1,
+            "X": 23.0,
+            "2": 20.9
           },
           "sigma_pp": {
-            "1": 7.4,
-            "X": 6.1,
-            "2": 7.0
+            "1": 4.6,
+            "X": 4.1,
+            "2": 4.6
           },
           "bands": {
             "1": [
-              46.6,
-              61.4
+              51.5,
+              60.7
             ],
             "X": [
-              16.2,
-              28.4
+              18.9,
+              27.1
             ],
             "2": [
-              16.8,
-              30.8
+              16.3,
+              25.5
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 57,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 29,
           "draw_affinity": 31.0,
           "analysis": {
-            "summary": "Model KAA Gent ihtimalini %54.0 (±7.4 sapma · bant %47–%61, piyasa %49.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. KAA Gent 1.62 xG / 1.69 xGA, Antwerp 1.29 xG / 1.83 xGA üretiyor. Son 10 maç: KAA Gent 4G-3B-3M (1.50p), Antwerp 2G-3B-5M (0.90p).",
-            "variant": "KAA Gent xG'sinin -3.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. KAA Gent verdiği xGA'ya göre +4.5 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: KAA Gent savunma şansı (+4.5), Keskin oran henüz açılmadı (xG ön tahmini), Piyasa-model ayrışması (+4.8p).",
-            "budget_role": "Tek omurga (%54.0 ±7.4)",
+            "summary": "Model KAA Gent ihtimalini %56.1 (±4.6 sapma · bant %52–%61, piyasa %56.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. KAA Gent 1.80 xG / 1.88 xGA, Antwerp 1.29 xG / 1.83 xGA üretiyor. Son 10 maç: KAA Gent 3G-3B-4M (1.20p), Antwerp 2G-3B-5M (0.90p).",
+            "variant": "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: KAA Gent savunma şansı (+3.1), ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%56.1 ±4.6)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "4G-3B-3M · 2G-3B-5M",
-              "xg_luck": "Hüc -3.0/+1.7 · Sav +4.5/+0.7",
+              "last10": "3G-3B-4M · 2G-3B-5M",
+              "xg_luck": "Hüc -2.4/+1.7 · Sav +3.1/+0.7",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
               "inj_rest": "Eksik 0/0 · Dinl 7.0g / 8.9g"
             }
@@ -1610,37 +1608,37 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 33.0,
-            "X": 26.9,
-            "2": 40.1
+            "1": 32.5,
+            "X": 27.4,
+            "2": 40.0
           },
           "sigma_pp": {
-            "1": 8.1,
-            "X": 6.9,
-            "2": 7.9
+            "1": 6.1,
+            "X": 5.3,
+            "2": 6.1
           },
           "bands": {
             "1": [
-              24.9,
-              41.1
+              26.4,
+              38.6
             ],
             "X": [
-              20.0,
-              33.8
+              22.1,
+              32.7
             ],
             "2": [
-              32.2,
-              48.0
+              33.9,
+              46.1
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 66,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 45,
           "draw_affinity": 53.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %67.0 ±6.8 · bant %60–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın nedeniyle beraberlik (%26.9 ±6.9) kilit sigorta görevi görüyor. Mechelen 1.14 xG / 1.82 xGA, Zulte Waregem 1.80 xG / 1.83 xGA üretiyor. Son 10 maç: Mechelen 3G-2B-5M (1.10p), Zulte Waregem 2G-2B-6M (0.80p).",
-            "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), Keskin oran henüz açılmadı (xG ön tahmini), Piyasa-model ayrışması (-4.2p).",
-            "budget_role": "15/15 katkısı 1.67×",
-            "gain_15x": 1.67,
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.68× güçlendiriyor (kapsama %67.5 ±5.3 · bant %62–%73 · Orta Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın nedeniyle beraberlik (%27.4 ±5.3) kilit sigorta görevi görüyor. Mechelen 1.14 xG / 1.82 xGA, Zulte Waregem 1.80 xG / 1.83 xGA üretiyor. Son 10 maç: Mechelen 3G-2B-5M (1.10p), Zulte Waregem 2G-2B-6M (0.80p).",
+            "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "15/15 katkısı 1.68×",
+            "gain_15x": 1.68,
             "injuries_home": "Marco Decherf (Kesin Yok), Adeshina Ayodele (Kesin Yok), Leo Hjelde (Kesin Yok)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
@@ -1659,13 +1657,13 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0082,
-      "p14_plus_pct": 0.121,
-      "p13_plus_pct": 0.84,
+      "p15_pct": 0.0081,
+      "p14_plus_pct": 0.12,
+      "p13_plus_pct": 0.83,
       "p15_range": [
         0.004,
         0.008,
-        0.014
+        0.013
       ],
       "p14_range": [
         0.07,
@@ -1675,7 +1673,7 @@
       "p13_range": [
         0.5,
         0.8,
-        1.3
+        1.2
       ],
       "expected_hits": {
         "mean": 8.2,
@@ -2251,36 +2249,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 49.7,
-            "X": 23.0,
-            "2": 27.3
+            "1": 43.0,
+            "X": 25.0,
+            "2": 32.1
           },
           "sigma_pp": {
-            "1": 7.6,
-            "X": 6.4,
-            "2": 7.4
+            "1": 6.5,
+            "X": 5.2,
+            "2": 6.2
           },
           "bands": {
             "1": [
-              42.1,
-              57.3
+              36.5,
+              49.5
             ],
             "X": [
-              16.6,
-              29.4
+              19.8,
+              30.2
             ],
             "2": [
-              19.9,
-              34.7
+              25.9,
+              38.3
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
-          "draw_affinity": 47.0,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 47,
+          "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Kortrijk ihtimalini %49.7 (±7.6 sapma · bant %42–%57, piyasa %45.8) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%49.7 ±7.6)",
+            "summary": "Model Kortrijk ihtimalini %43.0 (±6.5 sapma · bant %36–%50, piyasa %38.3) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%43.0 ±6.5)",
             "gain_15x": 1.0,
             "injuries_home": "Gilles Ruyssen (Cezalı)",
             "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
@@ -2301,36 +2299,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 22.3,
-            "X": 23.3,
-            "2": 54.3
+            "1": 19.1,
+            "X": 22.1,
+            "2": 58.8
           },
           "sigma_pp": {
-            "1": 7.3,
-            "X": 5.9,
-            "2": 8.0
+            "1": 4.5,
+            "X": 3.9,
+            "2": 4.5
           },
           "bands": {
             "1": [
-              15.0,
-              29.6
+              14.6,
+              23.6
             ],
             "X": [
-              17.4,
-              29.2
+              18.2,
+              26.0
             ],
             "2": [
-              46.3,
-              62.3
+              54.3,
+              63.3
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
-          "draw_affinity": 34.0,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 27,
+          "draw_affinity": 25.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %54.3 (±8.0 sapma · bant %46–%62, piyasa %46.7) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +7.6p yukarı çekiyor (piyasa %46.7 → model %54.3 ±8.0). Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%54.3 ±8.0)",
+            "summary": "Model Union Saint Gilloise ihtimalini %58.8 (±4.5 sapma · bant %54–%63, piyasa %59.7) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%58.8 ±4.5)",
             "gain_15x": 1.0,
             "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
@@ -2351,42 +2349,42 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 54.0,
-            "X": 22.3,
-            "2": 23.8
+            "1": 56.1,
+            "X": 23.0,
+            "2": 20.9
           },
           "sigma_pp": {
-            "1": 7.4,
-            "X": 6.1,
-            "2": 7.0
+            "1": 4.6,
+            "X": 4.1,
+            "2": 4.6
           },
           "bands": {
             "1": [
-              46.6,
-              61.4
+              51.5,
+              60.7
             ],
             "X": [
-              16.2,
-              28.4
+              18.9,
+              27.1
             ],
             "2": [
-              16.8,
-              30.8
+              16.3,
+              25.5
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 57,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 29,
           "draw_affinity": 31.0,
           "analysis": {
-            "summary": "Model KAA Gent ihtimalini %54.0 (±7.4 sapma · bant %47–%61, piyasa %49.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. KAA Gent 1.62 xG / 1.69 xGA, Antwerp 1.29 xG / 1.83 xGA üretiyor. Son 10 maç: KAA Gent 4G-3B-3M (1.50p), Antwerp 2G-3B-5M (0.90p).",
-            "variant": "KAA Gent xG'sinin -3.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. KAA Gent verdiği xGA'ya göre +4.5 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: KAA Gent savunma şansı (+4.5), Keskin oran henüz açılmadı (xG ön tahmini), Piyasa-model ayrışması (+4.8p).",
-            "budget_role": "Tek omurga (%54.0 ±7.4)",
+            "summary": "Model KAA Gent ihtimalini %56.1 (±4.6 sapma · bant %52–%61, piyasa %56.3) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. KAA Gent 1.80 xG / 1.88 xGA, Antwerp 1.29 xG / 1.83 xGA üretiyor. Son 10 maç: KAA Gent 3G-3B-4M (1.20p), Antwerp 2G-3B-5M (0.90p).",
+            "variant": "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: KAA Gent savunma şansı (+3.1), ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%56.1 ±4.6)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "4G-3B-3M · 2G-3B-5M",
-              "xg_luck": "Hüc -3.0/+1.7 · Sav +4.5/+0.7",
+              "last10": "3G-3B-4M · 2G-3B-5M",
+              "xg_luck": "Hüc -2.4/+1.7 · Sav +3.1/+0.7",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
               "inj_rest": "Eksik 0/0 · Dinl 7.0g / 8.9g"
             }
@@ -2402,37 +2400,37 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 33.0,
-            "X": 26.9,
-            "2": 40.1
+            "1": 32.5,
+            "X": 27.4,
+            "2": 40.0
           },
           "sigma_pp": {
-            "1": 8.1,
-            "X": 6.9,
-            "2": 7.9
+            "1": 6.1,
+            "X": 5.3,
+            "2": 6.1
           },
           "bands": {
             "1": [
-              24.9,
-              41.1
+              26.4,
+              38.6
             ],
             "X": [
-              20.0,
-              33.8
+              22.1,
+              32.7
             ],
             "2": [
-              32.2,
-              48.0
+              33.9,
+              46.1
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 66,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 45,
           "draw_affinity": 53.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %67.0 ±6.8 · bant %60–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın nedeniyle beraberlik (%26.9 ±6.9) kilit sigorta görevi görüyor. Mechelen 1.14 xG / 1.82 xGA, Zulte Waregem 1.80 xG / 1.83 xGA üretiyor. Son 10 maç: Mechelen 3G-2B-5M (1.10p), Zulte Waregem 2G-2B-6M (0.80p).",
-            "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), Keskin oran henüz açılmadı (xG ön tahmini), Piyasa-model ayrışması (-4.2p).",
-            "budget_role": "15/15 katkısı 1.67×",
-            "gain_15x": 1.67,
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.68× güçlendiriyor (kapsama %67.5 ±5.3 · bant %62–%73 · Orta Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın nedeniyle beraberlik (%27.4 ±5.3) kilit sigorta görevi görüyor. Mechelen 1.14 xG / 1.82 xGA, Zulte Waregem 1.80 xG / 1.83 xGA üretiyor. Son 10 maç: Mechelen 3G-2B-5M (1.10p), Zulte Waregem 2G-2B-6M (0.80p).",
+            "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "15/15 katkısı 1.68×",
+            "gain_15x": 1.68,
             "injuries_home": "Marco Decherf (Kesin Yok), Adeshina Ayodele (Kesin Yok), Leo Hjelde (Kesin Yok)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
@@ -2451,23 +2449,23 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.013,
-      "p14_plus_pct": 0.18,
-      "p13_plus_pct": 1.17,
+      "p15_pct": 0.0127,
+      "p14_plus_pct": 0.178,
+      "p13_plus_pct": 1.16,
       "p15_range": [
         0.007,
         0.012,
-        0.021
+        0.02
       ],
       "p14_range": [
-        0.1,
+        0.11,
         0.17,
-        0.27
+        0.26
       ],
       "p13_range": [
-        0.7,
+        0.8,
         1.1,
-        1.7
+        1.6
       ],
       "expected_hits": {
         "mean": 8.4,
@@ -3044,36 +3042,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 49.7,
-            "X": 23.0,
-            "2": 27.3
+            "1": 43.0,
+            "X": 25.0,
+            "2": 32.1
           },
           "sigma_pp": {
-            "1": 7.6,
-            "X": 6.4,
-            "2": 7.4
+            "1": 6.5,
+            "X": 5.2,
+            "2": 6.2
           },
           "bands": {
             "1": [
-              42.1,
-              57.3
+              36.5,
+              49.5
             ],
             "X": [
-              16.6,
-              29.4
+              19.8,
+              30.2
             ],
             "2": [
-              19.9,
-              34.7
+              25.9,
+              38.3
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
-          "draw_affinity": 47.0,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 47,
+          "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Kortrijk ihtimalini %49.7 (±7.6 sapma · bant %42–%57, piyasa %45.8) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%49.7 ±7.6)",
+            "summary": "Model Kortrijk ihtimalini %43.0 (±6.5 sapma · bant %36–%50, piyasa %38.3) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%43.0 ±6.5)",
             "gain_15x": 1.0,
             "injuries_home": "Gilles Ruyssen (Cezalı)",
             "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
@@ -3094,36 +3092,36 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 22.3,
-            "X": 23.3,
-            "2": 54.3
+            "1": 19.1,
+            "X": 22.1,
+            "2": 58.8
           },
           "sigma_pp": {
-            "1": 7.3,
-            "X": 5.9,
-            "2": 8.0
+            "1": 4.5,
+            "X": 3.9,
+            "2": 4.5
           },
           "bands": {
             "1": [
-              15.0,
-              29.6
+              14.6,
+              23.6
             ],
             "X": [
-              17.4,
-              29.2
+              18.2,
+              26.0
             ],
             "2": [
-              46.3,
-              62.3
+              54.3,
+              63.3
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
-          "draw_affinity": 34.0,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 27,
+          "draw_affinity": 25.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %54.3 (±8.0 sapma · bant %46–%62, piyasa %46.7) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +7.6p yukarı çekiyor (piyasa %46.7 → model %54.3 ±8.0). Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%54.3 ±8.0)",
+            "summary": "Model Union Saint Gilloise ihtimalini %58.8 (±4.5 sapma · bant %54–%63, piyasa %59.7) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%58.8 ±4.5)",
             "gain_15x": 1.0,
             "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
@@ -3144,42 +3142,42 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 54.0,
-            "X": 22.3,
-            "2": 23.8
+            "1": 56.1,
+            "X": 23.0,
+            "2": 20.9
           },
           "sigma_pp": {
-            "1": 7.4,
-            "X": 6.1,
-            "2": 7.0
+            "1": 4.6,
+            "X": 4.1,
+            "2": 4.6
           },
           "bands": {
             "1": [
-              46.6,
-              61.4
+              51.5,
+              60.7
             ],
             "X": [
-              16.2,
-              28.4
+              18.9,
+              27.1
             ],
             "2": [
-              16.8,
-              30.8
+              16.3,
+              25.5
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 57,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 29,
           "draw_affinity": 31.0,
           "analysis": {
-            "summary": "Model KAA Gent ihtimalini %54.0 (±7.4 sapma · bant %47–%61, piyasa %49.2) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. KAA Gent 1.62 xG / 1.69 xGA, Antwerp 1.29 xG / 1.83 xGA üretiyor. Son 10 maç: KAA Gent 4G-3B-3M (1.50p), Antwerp 2G-3B-5M (0.90p).",
-            "variant": "KAA Gent xG'sinin -3.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. KAA Gent verdiği xGA'ya göre +4.5 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: KAA Gent savunma şansı (+4.5), Keskin oran henüz açılmadı (xG ön tahmini), Piyasa-model ayrışması (+4.8p).",
-            "budget_role": "Tek omurga (%54.0 ±7.4)",
+            "summary": "Model KAA Gent ihtimalini %56.1 (±4.6 sapma · bant %52–%61, piyasa %56.3) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. KAA Gent 1.80 xG / 1.88 xGA, Antwerp 1.29 xG / 1.83 xGA üretiyor. Son 10 maç: KAA Gent 3G-3B-4M (1.20p), Antwerp 2G-3B-5M (0.90p).",
+            "variant": "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: KAA Gent savunma şansı (+3.1), ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%56.1 ±4.6)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "4G-3B-3M · 2G-3B-5M",
-              "xg_luck": "Hüc -3.0/+1.7 · Sav +4.5/+0.7",
+              "last10": "3G-3B-4M · 2G-3B-5M",
+              "xg_luck": "Hüc -2.4/+1.7 · Sav +3.1/+0.7",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
               "inj_rest": "Eksik 0/0 · Dinl 7.0g / 8.9g"
             }
@@ -3195,37 +3193,37 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 33.0,
-            "X": 26.9,
-            "2": 40.1
+            "1": 32.5,
+            "X": 27.4,
+            "2": 40.0
           },
           "sigma_pp": {
-            "1": 8.1,
-            "X": 6.9,
-            "2": 7.9
+            "1": 6.1,
+            "X": 5.3,
+            "2": 6.1
           },
           "bands": {
             "1": [
-              24.9,
-              41.1
+              26.4,
+              38.6
             ],
             "X": [
-              20.0,
-              33.8
+              22.1,
+              32.7
             ],
             "2": [
-              32.2,
-              48.0
+              33.9,
+              46.1
             ]
           },
-          "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 66,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 45,
           "draw_affinity": 53.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.67× güçlendiriyor (kapsama %67.0 ±6.8 · bant %60–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın nedeniyle beraberlik (%26.9 ±6.9) kilit sigorta görevi görüyor. Mechelen 1.14 xG / 1.82 xGA, Zulte Waregem 1.80 xG / 1.83 xGA üretiyor. Son 10 maç: Mechelen 3G-2B-5M (1.10p), Zulte Waregem 2G-2B-6M (0.80p).",
-            "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), Keskin oran henüz açılmadı (xG ön tahmini), Piyasa-model ayrışması (-4.2p).",
-            "budget_role": "15/15 katkısı 1.67×",
-            "gain_15x": 1.67,
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.68× güçlendiriyor (kapsama %67.5 ±5.3 · bant %62–%73 · Orta Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın nedeniyle beraberlik (%27.4 ±5.3) kilit sigorta görevi görüyor. Mechelen 1.14 xG / 1.82 xGA, Zulte Waregem 1.80 xG / 1.83 xGA üretiyor. Son 10 maç: Mechelen 3G-2B-5M (1.10p), Zulte Waregem 2G-2B-6M (0.80p).",
+            "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "15/15 katkısı 1.68×",
+            "gain_15x": 1.68,
             "injuries_home": "Marco Decherf (Kesin Yok), Adeshina Ayodele (Kesin Yok), Leo Hjelde (Kesin Yok)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
@@ -8587,17 +8585,17 @@
       "away": "Cercle Brugge",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5786.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png",
-      "sharp_book": "xG Model Tahmini (Oran Bekleniyor)",
+      "sharp_book": "DraftKings (ESPN · 0 Kredi)",
       "odds": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.4,
+        "X": 3.5,
+        "2": 2.6
       },
-      "overround_pct": 0.0,
+      "overround_pct": 8.7,
       "prob_sharp": {
-        "1": 45.8,
-        "X": 24.2,
-        "2": 30.0
+        "1": 38.3,
+        "X": 26.3,
+        "2": 35.4
       },
       "opening_prob": {
         "1": 45.8,
@@ -9012,39 +9010,41 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 49.7,
-          "X": 23.0,
-          "2": 27.3
+          "1": 43.0,
+          "X": 25.0,
+          "2": 32.1
         },
         "sigma_pp": {
-          "1": 7.6,
-          "X": 6.4,
-          "2": 7.4
+          "1": 6.5,
+          "X": 5.2,
+          "2": 6.2
         },
         "bands": {
           "1": [
-            42.1,
-            57.3
+            36.5,
+            49.5
           ],
           "X": [
-            16.6,
-            29.4
+            19.8,
+            30.2
           ],
           "2": [
-            19.9,
-            34.7
+            25.9,
+            38.3
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 6.0,
+        "uncertainty_score": 47,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Cercle Brugge savunma şansı (+2.3)",
           "2 şüpheli oyuncu durumu net değil",
-          "Keskin oran henüz açılmadı (xG ön tahmini)"
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
-        "draw_affinity": 47.0,
-        "draw_reasons": [],
+        "draw_affinity": 49.0,
+        "draw_reasons": [
+          "Güç dengesi çok yakın"
+        ],
         "best_pair": "1X",
         "best_x_pair": "1X",
         "single_pick": "1",
@@ -9068,17 +9068,17 @@
       "away": "Union Saint Gilloise",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/559.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
-      "sharp_book": "xG Model Tahmini (Oran Bekleniyor)",
+      "sharp_book": "DraftKings (ESPN · 0 Kredi)",
       "odds": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 5.0,
+        "X": 4.2,
+        "2": 1.54
       },
-      "overround_pct": 0.0,
+      "overround_pct": 8.72,
       "prob_sharp": {
-        "1": 27.7,
-        "X": 25.5,
-        "2": 46.7
+        "1": 18.4,
+        "X": 21.9,
+        "2": 59.7
       },
       "opening_prob": {
         "1": 27.7,
@@ -9492,46 +9492,45 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 22.3,
-          "X": 23.3,
-          "2": 54.3
+          "1": 19.1,
+          "X": 22.1,
+          "2": 58.8
         },
         "sigma_pp": {
-          "1": 7.3,
-          "X": 5.9,
-          "2": 8.0
+          "1": 4.5,
+          "X": 3.9,
+          "2": 4.5
         },
         "bands": {
           "1": [
-            15.0,
-            29.6
+            14.6,
+            23.6
           ],
           "X": [
-            17.4,
-            29.2
+            18.2,
+            26.0
           ],
           "2": [
-            46.3,
-            62.3
+            54.3,
+            63.3
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 4.3,
+        "uncertainty_score": 27,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Standard Liege savunma şansı (+1.7)",
           "3 şüpheli oyuncu durumu net değil",
-          "Keskin oran henüz açılmadı (xG ön tahmini)"
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
-        "draw_affinity": 34.0,
+        "draw_affinity": 25.0,
         "draw_reasons": [],
         "best_pair": "X2",
         "best_x_pair": "X2",
         "single_pick": "2",
         "x_single_eligible": false,
         "deviations": [
-          "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +7.6p yukarı çekiyor (piyasa %46.7 → model %54.3 ±8.0)"
+          "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
         ]
       }
     },
@@ -9547,17 +9546,17 @@
       "away": "Antwerp",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
-      "sharp_book": "xG Model Tahmini (Oran Bekleniyor)",
+      "sharp_book": "DraftKings (ESPN · 0 Kredi)",
       "odds": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 1.65,
+        "X": 3.85,
+        "2": 4.7
       },
-      "overround_pct": 0.0,
+      "overround_pct": 8.03,
       "prob_sharp": {
-        "1": 49.2,
-        "X": 24.3,
-        "2": 26.5
+        "1": 56.3,
+        "X": 24.0,
+        "2": 19.7
       },
       "opening_prob": {
         "1": 49.2,
@@ -9576,30 +9575,21 @@
         "home": {
           "rank": 5,
           "pts": 29,
-          "form_all": "GMBGMBMGBG",
+          "form_all": "MBGMBMGBGM",
           "form_venue": "GGBBG",
           "last10": {
-            "form": "GMBGMBMGBG",
+            "form": "MBGMBMGBGM",
             "n": 10,
-            "w": 4,
+            "w": 3,
             "d": 3,
-            "l": 3,
-            "pts": 15,
-            "ppg": 1.5,
-            "gf": 14,
-            "ga": 11,
-            "clean_sheets": 4,
-            "btts": 4,
+            "l": 4,
+            "pts": 12,
+            "ppg": 1.2,
+            "gf": 12,
+            "ga": 14,
+            "clean_sheets": 3,
+            "btts": 5,
             "matches": [
-              {
-                "dt": "25.10",
-                "opp": "Anderlecht",
-                "ha": "E",
-                "gf": 4,
-                "ga": 0,
-                "res": "G",
-                "comp": "BEL"
-              },
               {
                 "dt": "01.11",
                 "opp": "Lommel SK",
@@ -9680,6 +9670,15 @@
                 "ga": 0,
                 "res": "G",
                 "comp": "UECL"
+              },
+              {
+                "dt": "20.12",
+                "opp": "KVC Westerlo",
+                "ha": "D",
+                "gf": 2,
+                "ga": 3,
+                "res": "M",
+                "comp": "BEL"
               }
             ]
           },
@@ -9691,38 +9690,38 @@
             "n": 5
           },
           "last5_away": {
-            "form": "MBMMG",
+            "form": "BMMGM",
             "pts": 4,
-            "gf": 4,
-            "ga": 8,
+            "gf": 6,
+            "ga": 9,
             "n": 5
           },
-          "npxg_pg": 1.62,
-          "npxga_pg": 1.69,
-          "luck_goals": -2.98,
-          "concede_luck": 4.48,
+          "npxg_pg": 1.8,
+          "npxga_pg": 1.88,
+          "luck_goals": -2.42,
+          "concede_luck": 3.08,
           "xg_compare": {
             "n": 8,
             "source": "ESPN 28-Metrik (8m)",
-            "xg_pg": 1.62,
-            "npxg_pg": 1.62,
-            "gf_pg": 1.25,
-            "att_diff_total": -2.98,
-            "att_diff_pg": -0.37,
-            "xga_pg": 1.69,
-            "npxga_pg": 1.69,
-            "ga_pg": 1.12,
-            "def_diff_total": 4.48,
-            "def_diff_pg": 0.56
+            "xg_pg": 1.8,
+            "npxg_pg": 1.8,
+            "gf_pg": 1.5,
+            "att_diff_total": -2.42,
+            "att_diff_pg": -0.3,
+            "xga_pg": 1.88,
+            "npxga_pg": 1.88,
+            "ga_pg": 1.5,
+            "def_diff_total": 3.08,
+            "def_diff_pg": 0.39
           },
           "archetype": "Dengeli Hibrit",
           "styles": {
-            "pres": 34.7,
-            "kontrol": 46.8,
-            "direkt": 51.3,
-            "gecis": 53.8,
-            "blok": 52.3,
-            "durantop": 53.2
+            "pres": 34.5,
+            "kontrol": 48.5,
+            "direkt": 48.5,
+            "gecis": 55.6,
+            "blok": 56.4,
+            "durantop": 49.9
           },
           "rest_days": 7.0,
           "matches_14d": 3,
@@ -9733,7 +9732,7 @@
             "prev_date": "20.12 21:15",
             "prev_opp": "KVC Westerlo",
             "prev_comp": "BEL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -9741,16 +9740,16 @@
           "uefa_context": null,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 14,
-            "avg_total": 2.5,
-            "avg_gf": 1.64,
-            "avg_ga": 0.86,
-            "o15_pct": 78.6,
-            "o25_pct": 50.0,
+            "mp": 15,
+            "avg_total": 2.67,
+            "avg_gf": 1.67,
+            "avg_ga": 1.0,
+            "o15_pct": 80.0,
+            "o25_pct": 53.3,
             "o25_h_pct": 57.1,
-            "o25_a_pct": 42.9,
-            "o35_pct": 21.4,
-            "btts_pct": 42.9,
+            "o25_a_pct": 50.0,
+            "o35_pct": 26.7,
+            "btts_pct": 46.7,
             "o25_venue_pct": 57.1
           },
           "goal_rel_vs_opp_style": null,
@@ -9943,36 +9942,35 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 54.0,
-          "X": 22.3,
-          "2": 23.8
+          "1": 56.1,
+          "X": 23.0,
+          "2": 20.9
         },
         "sigma_pp": {
-          "1": 7.4,
-          "X": 6.1,
-          "2": 7.0
+          "1": 4.6,
+          "X": 4.1,
+          "2": 4.6
         },
         "bands": {
           "1": [
-            46.6,
-            61.4
+            51.5,
+            60.7
           ],
           "X": [
-            16.2,
-            28.4
+            18.9,
+            27.1
           ],
           "2": [
-            16.8,
-            30.8
+            16.3,
+            25.5
           ]
         },
-        "avg_sigma": 6.8,
-        "uncertainty_score": 57,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 4.4,
+        "uncertainty_score": 29,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
-          "KAA Gent savunma şansı (+4.5)",
-          "Keskin oran henüz açılmadı (xG ön tahmini)",
-          "Piyasa-model ayrışması (+4.8p)"
+          "KAA Gent savunma şansı (+3.1)",
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 31.0,
         "draw_reasons": [],
@@ -9981,9 +9979,8 @@
         "single_pick": "1",
         "x_single_eligible": false,
         "deviations": [
-          "KAA Gent xG'sinin -3.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "KAA Gent verdiği xGA'ya göre +4.5 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "5-sütunlu temel model KAA Gent (1) ihtimalini piyasaya göre +4.8p yukarı çekiyor (piyasa %49.2 → model %54.0 ±7.4)"
+          "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
+          "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
         ]
       }
     },
@@ -9999,17 +9996,17 @@
       "away": "Zulte Waregem",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7879.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
-      "sharp_book": "xG Model Tahmini (Oran Bekleniyor)",
+      "sharp_book": "DraftKings (ESPN · 0 Kredi)",
       "odds": {
-        "1": 0.0,
-        "X": 0.0,
-        "2": 0.0
+        "1": 2.8,
+        "X": 3.4,
+        "2": 2.35
       },
-      "overround_pct": 0.0,
+      "overround_pct": 7.68,
       "prob_sharp": {
-        "1": 37.2,
-        "X": 25.0,
-        "2": 37.8
+        "1": 33.2,
+        "X": 27.3,
+        "2": 39.5
       },
       "opening_prob": {
         "1": 37.2,
@@ -10423,36 +10420,35 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 33.0,
-          "X": 26.9,
-          "2": 40.1
+          "1": 32.5,
+          "X": 27.4,
+          "2": 40.0
         },
         "sigma_pp": {
-          "1": 8.1,
-          "X": 6.9,
-          "2": 7.9
+          "1": 6.1,
+          "X": 5.3,
+          "2": 6.1
         },
         "bands": {
           "1": [
-            24.9,
-            41.1
+            26.4,
+            38.6
           ],
           "X": [
-            20.0,
-            33.8
+            22.1,
+            32.7
           ],
           "2": [
-            32.2,
-            48.0
+            33.9,
+            46.1
           ]
         },
-        "avg_sigma": 7.6,
-        "uncertainty_score": 66,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 5.8,
+        "uncertainty_score": 45,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Mechelen hücum xG sapması (+1.9)",
-          "Keskin oran henüz açılmadı (xG ön tahmini)",
-          "Piyasa-model ayrışması (-4.2p)"
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 53.0,
         "draw_reasons": [
@@ -10467,535 +10463,6 @@
           "Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam",
           "Zulte Waregem kalesinde xGA'sından 5.3 gol fazla yemiş; direnci sanılandan yüksek"
         ]
-      }
-    },
-    {
-      "id": "f39ad3b2d7ee539f8c661ce41b931a29",
-      "league_key": "soccer_spain_la_liga",
-      "league_name": "La Liga",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-20T23:00:00+03:00",
-      "home": "Deportivo La Coruña",
-      "away": "Real Madrid",
-      "home_logo": null,
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 13.63,
-        "X": 7.85,
-        "2": 1.2
-      },
-      "overround_pct": 3.41,
-      "prob_sharp": {
-        "1": 7.1,
-        "X": 12.3,
-        "2": 80.6
-      },
-      "opening_prob": {
-        "1": 11.2,
-        "X": 15.6,
-        "2": 73.2
-      },
-      "delta_pp": {
-        "1": -4.1,
-        "X": -3.3,
-        "2": 7.4
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (17m)",
-        "home": null,
-        "away": {
-          "rank": 2,
-          "pts": 40,
-          "form_all": "GGGGGGMGBG",
-          "form_venue": "GGGGB",
-          "last10": {
-            "form": "GGGGGGMGBG",
-            "n": 10,
-            "w": 8,
-            "d": 1,
-            "l": 1,
-            "pts": 25,
-            "ppg": 2.5,
-            "gf": 26,
-            "ga": 6,
-            "clean_sheets": 5,
-            "btts": 5,
-            "matches": [
-              {
-                "dt": "2026-10-10",
-                "opp": "Villarreal",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-18",
-                "opp": "Sevilla",
-                "ha": "E",
-                "gf": 4,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Barcelona",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-01",
-                "opp": "Santander",
-                "ha": "D",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-07",
-                "opp": "Valencia",
-                "ha": "D",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-21",
-                "opp": "Celta",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Alaves",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-02",
-                "opp": "Sociedad",
-                "ha": "D",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Ath Bilbao",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Osasuna",
-                "ha": "E",
-                "gf": 5,
-                "ga": 0,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GGGMG",
-            "pts": 12,
-            "gf": 13,
-            "ga": 4,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGGGB",
-            "pts": 13,
-            "gf": 13,
-            "ga": 2,
-            "n": 5
-          },
-          "npxg_pg": 2.26,
-          "npxga_pg": 1.26,
-          "luck_goals": 5.51,
-          "concede_luck": 7.45,
-          "xg_compare": {
-            "n": 17,
-            "source": "Şut-Kalite xG (17m)",
-            "xg_pg": 2.26,
-            "npxg_pg": 2.26,
-            "gf_pg": 2.59,
-            "att_diff_total": 5.51,
-            "att_diff_pg": 0.32,
-            "xga_pg": 1.26,
-            "npxga_pg": 1.26,
-            "ga_pg": 0.82,
-            "def_diff_total": 7.45,
-            "def_diff_pg": 0.44
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 43.2,
-            "kontrol": 64.4,
-            "direkt": 70.1,
-            "gecis": 58.8,
-            "blok": 63.3,
-            "durantop": 95
-          },
-          "rest_days": 3.0,
-          "matches_14d": 4,
-          "rest_detail": {
-            "days": 3.0,
-            "hours": 72.0,
-            "matches_14d": 4,
-            "prev_date": "17.12 23:00",
-            "prev_opp": "Real Ávila",
-            "prev_comp": "Copa",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Dean Huijsen",
-              "status": "Kesin Yok",
-              "detail": "Diz",
-              "pos": "DF",
-              "apps": 15,
-              "goals": 1,
-              "return": "2027-01-03"
-            },
-            {
-              "name": "Raul Asencio",
-              "status": "Kesin Yok",
-              "detail": "Lower leg",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-09"
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 5.7,
-          "X": 11.2,
-          "2": 83.1
-        },
-        "sigma_pp": {
-          "1": 5.4,
-          "X": 4.8,
-          "2": 5.6
-        },
-        "bands": {
-          "1": [
-            2.0,
-            11.1
-          ],
-          "X": [
-            6.4,
-            16.0
-          ],
-          "2": [
-            77.5,
-            88.7
-          ]
-        },
-        "avg_sigma": 5.3,
-        "uncertainty_score": 38,
-        "uncertainty_level": "Orta Sapma",
-        "uncertainty_reasons": [
-          "Takım xG/stil profili eksik"
-        ],
-        "draw_affinity": 17.0,
-        "draw_reasons": [],
-        "best_pair": "X2",
-        "best_x_pair": "X2",
-        "single_pick": "2",
-        "x_single_eligible": false,
-        "deviations": []
-      }
-    },
-    {
-      "id": "dd2aa42799b26ee608f10caf910b2c74",
-      "league_key": "soccer_portugal_primeira_liga",
-      "league_name": "Primeira Liga",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-20T23:30:00+03:00",
-      "home": "Santa Clara",
-      "away": "Vitória SC",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-      "away_logo": null,
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.68,
-        "X": 3.18,
-        "2": 2.92
-      },
-      "overround_pct": 3.01,
-      "prob_sharp": {
-        "1": 36.2,
-        "X": 30.5,
-        "2": 33.2
-      },
-      "opening_prob": {
-        "1": 35.0,
-        "X": 30.0,
-        "2": 35.0
-      },
-      "delta_pp": {
-        "1": 1.2,
-        "X": 0.5,
-        "2": -1.8
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (14m)",
-        "home": {
-          "rank": 4,
-          "pts": 25,
-          "form_all": "GGBGMGMGBM",
-          "form_venue": "GBMMB",
-          "last10": {
-            "form": "GGBGMGMGBM",
-            "n": 10,
-            "w": 5,
-            "d": 2,
-            "l": 3,
-            "pts": 17,
-            "ppg": 1.7,
-            "gf": 15,
-            "ga": 9,
-            "clean_sheets": 5,
-            "btts": 4,
-            "matches": [
-              {
-                "dt": "2026-09-06",
-                "opp": "Rio Ave",
-                "ha": "E",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-13",
-                "opp": "Arouca",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-20",
-                "opp": "Sp Braga",
-                "ha": "E",
-                "gf": 0,
-                "ga": 0,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Casa Pia",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-26",
-                "opp": "Benfica",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-01",
-                "opp": "Maritimo",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Gil Vicente",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Moreirense",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-05",
-                "opp": "Porto",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-12",
-                "opp": "Estoril",
-                "ha": "D",
-                "gf": 0,
-                "ga": 2,
-                "res": "M"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GBMMB",
-            "pts": 5,
-            "gf": 8,
-            "ga": 6,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGGGM",
-            "pts": 12,
-            "gf": 7,
-            "ga": 3,
-            "n": 5
-          },
-          "npxg_pg": 1.32,
-          "npxga_pg": 1.13,
-          "luck_goals": 1.5,
-          "concede_luck": 3.85,
-          "xg_compare": {
-            "n": 14,
-            "source": "Şut-Kalite xG (14m)",
-            "xg_pg": 1.32,
-            "npxg_pg": 1.32,
-            "gf_pg": 1.43,
-            "att_diff_total": 1.5,
-            "att_diff_pg": 0.11,
-            "xga_pg": 1.13,
-            "npxga_pg": 1.13,
-            "ga_pg": 0.86,
-            "def_diff_total": 3.85,
-            "def_diff_pg": 0.28
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 66.1,
-            "kontrol": 56.6,
-            "direkt": 64.1,
-            "gecis": 56.7,
-            "blok": 49.0,
-            "durantop": 56.2
-          },
-          "rest_days": 8.2,
-          "matches_14d": 1,
-          "rest_detail": {
-            "days": 8.2,
-            "hours": 197.0,
-            "matches_14d": 1,
-            "prev_date": "12.12 18:30",
-            "prev_opp": "Estoril",
-            "prev_comp": "LP",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Pedro Pacheco",
-              "status": "Cezalı",
-              "detail": "Direkt kırmızı kart",
-              "pos": "DF",
-              "apps": 13,
-              "goals": 0,
-              "return": "2026-12-27"
-            },
-            {
-              "name": "Lucas Franca",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "KL",
-              "apps": 12,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Matheus Nunes",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": null
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 36.7,
-          "X": 30.7,
-          "2": 32.6
-        },
-        "sigma_pp": {
-          "1": 5.7,
-          "X": 5.0,
-          "2": 5.7
-        },
-        "bands": {
-          "1": [
-            31.0,
-            42.4
-          ],
-          "X": [
-            25.7,
-            35.7
-          ],
-          "2": [
-            26.9,
-            38.3
-          ]
-        },
-        "avg_sigma": 5.5,
-        "uncertainty_score": 41,
-        "uncertainty_level": "Orta Sapma",
-        "uncertainty_reasons": [
-          "Takım xG/stil profili eksik"
-        ],
-        "draw_affinity": 53.0,
-        "draw_reasons": [
-          "Güç dengesi çok yakın"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": true,
-        "deviations": []
       }
     },
     {
@@ -11035,147 +10502,147 @@
       "public_pct": null,
       "edge": null,
       "tactical": {
-        "xg_source": "Şut-Kalite xG (34m)",
+        "xg_source": "Şut-Kalite xG (15m)",
         "home": {
-          "rank": 3,
-          "pts": 69,
-          "form_all": "GGGGBBMBGM",
-          "form_venue": "GGBBM",
+          "rank": 2,
+          "pts": 34,
+          "form_all": "GGGGGGGGGM",
+          "form_venue": "GGGGG",
           "last10": {
-            "form": "GGGGBBMBGM",
+            "form": "GGGGGGGGGM",
             "n": 10,
-            "w": 5,
-            "d": 3,
-            "l": 2,
-            "pts": 18,
-            "ppg": 1.8,
-            "gf": 13,
-            "ga": 11,
-            "clean_sheets": 2,
-            "btts": 7,
+            "w": 9,
+            "d": 0,
+            "l": 1,
+            "pts": 27,
+            "ppg": 2.7,
+            "gf": 23,
+            "ga": 6,
+            "clean_sheets": 8,
+            "btts": 2,
             "matches": [
               {
-                "dt": "2026-03-09",
-                "opp": "Kayserispor",
-                "ha": "D",
-                "gf": 3,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-03-14",
-                "opp": "Rizespor",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-03-18",
-                "opp": "Eyupspor",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-04-04",
+                "dt": "2026-09-19",
                 "opp": "Galatasaray",
                 "ha": "E",
-                "gf": 2,
-                "ga": 1,
+                "gf": 4,
+                "ga": 0,
                 "res": "G"
               },
               {
-                "dt": "2026-04-11",
+                "dt": "2026-10-10",
+                "opp": "Samsunspor",
+                "ha": "D",
+                "gf": 3,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-10-19",
+                "opp": "Besiktas",
+                "ha": "E",
+                "gf": 2,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-10-26",
+                "opp": "Rizespor",
+                "ha": "D",
+                "gf": 4,
+                "ga": 3,
+                "res": "G"
+              },
+              {
+                "dt": "2026-11-01",
+                "opp": "Gaziantep",
+                "ha": "E",
+                "gf": 2,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-11-08",
                 "opp": "Alanyaspor",
                 "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-04-19",
-                "opp": "Buyuksehyr",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-04-27",
-                "opp": "Konyaspor",
-                "ha": "D",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-05-02",
-                "opp": "Goztep",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-05-09",
-                "opp": "Besiktas",
-                "ha": "D",
                 "gf": 2,
-                "ga": 1,
+                "ga": 0,
                 "res": "G"
               },
               {
-                "dt": "2026-05-17",
-                "opp": "Genclerbirligi",
+                "dt": "2026-11-22",
+                "opp": "Eyupspor",
                 "ha": "E",
-                "gf": 0,
+                "gf": 1,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-11-30",
+                "opp": "Goztep",
+                "ha": "D",
+                "gf": 1,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-12-06",
+                "opp": "Corum",
+                "ha": "E",
+                "gf": 3,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-12-13",
+                "opp": "Fenerbahce",
+                "ha": "D",
+                "gf": 1,
                 "ga": 3,
                 "res": "M"
               }
             ]
           },
           "last5_home": {
-            "form": "GGBBM",
-            "pts": 8,
-            "gf": 5,
-            "ga": 6,
+            "form": "GGGGG",
+            "pts": 15,
+            "gf": 12,
+            "ga": 0,
             "n": 5
           },
           "last5_away": {
-            "form": "GGBMG",
-            "pts": 10,
-            "gf": 8,
-            "ga": 5,
+            "form": "GGGGM",
+            "pts": 12,
+            "gf": 11,
+            "ga": 6,
             "n": 5
           },
-          "npxg_pg": 1.71,
-          "npxga_pg": 1.41,
-          "luck_goals": 2.91,
-          "concede_luck": 8.91,
+          "npxg_pg": 1.93,
+          "npxga_pg": 1.66,
+          "luck_goals": 3.02,
+          "concede_luck": 13.84,
           "xg_compare": {
-            "n": 34,
-            "source": "Şut-Kalite xG (34m)",
-            "xg_pg": 1.71,
-            "npxg_pg": 1.71,
-            "gf_pg": 1.79,
-            "att_diff_total": 2.91,
-            "att_diff_pg": 0.09,
-            "xga_pg": 1.41,
-            "npxga_pg": 1.41,
-            "ga_pg": 1.15,
-            "def_diff_total": 8.91,
-            "def_diff_pg": 0.26
+            "n": 15,
+            "source": "Şut-Kalite xG (15m)",
+            "xg_pg": 1.93,
+            "npxg_pg": 1.93,
+            "gf_pg": 2.13,
+            "att_diff_total": 3.02,
+            "att_diff_pg": 0.2,
+            "xga_pg": 1.66,
+            "npxga_pg": 1.66,
+            "ga_pg": 0.73,
+            "def_diff_total": 13.84,
+            "def_diff_pg": 0.92
           },
           "archetype": "Direkt & Fiziksel",
           "styles": {
-            "pres": 53.4,
-            "kontrol": 54.7,
-            "direkt": 71.4,
-            "gecis": 63.4,
-            "blok": 50.1,
-            "durantop": 61.6
+            "pres": 45.9,
+            "kontrol": 54.4,
+            "direkt": 77.0,
+            "gecis": 68.0,
+            "blok": 53.3,
+            "durantop": 70.2
           },
           "rest_days": 3.9,
           "matches_14d": 3,
@@ -11189,10 +10656,10 @@
             "prev_pending": false,
             "long_break": false
           },
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
+          "stakes_label": "Şampiyonluk Yarışı",
+          "stakes_score": 90,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.33,
+          "residual_vs_opp_style": -0.02,
           "injuries": [
             {
               "name": "Fabinho",
@@ -11251,145 +10718,145 @@
           ]
         },
         "away": {
-          "rank": 11,
-          "pts": 37,
-          "form_all": "GMMBBBMBMM",
-          "form_venue": "MBMBM",
+          "rank": 7,
+          "pts": 27,
+          "form_all": "GMMGBGBGBG",
+          "form_venue": "MGGGB",
           "last10": {
-            "form": "GMMBBBMBMM",
+            "form": "GMMGBGBGBG",
             "n": 10,
-            "w": 1,
-            "d": 4,
-            "l": 5,
-            "pts": 7,
-            "ppg": 0.7,
-            "gf": 5,
-            "ga": 13,
-            "clean_sheets": 2,
-            "btts": 4,
+            "w": 5,
+            "d": 3,
+            "l": 2,
+            "pts": 18,
+            "ppg": 1.8,
+            "gf": 15,
+            "ga": 10,
+            "clean_sheets": 4,
+            "btts": 6,
             "matches": [
               {
-                "dt": "2026-03-09",
-                "opp": "Eyupspor",
-                "ha": "D",
-                "gf": 1,
+                "dt": "2026-09-19",
+                "opp": "Gaziantep",
+                "ha": "E",
+                "gf": 2,
                 "ga": 0,
                 "res": "G"
               },
               {
-                "dt": "2026-03-14",
-                "opp": "Konyaspor",
+                "dt": "2026-10-11",
+                "opp": "Besiktas",
+                "ha": "D",
+                "gf": 1,
+                "ga": 2,
+                "res": "M"
+              },
+              {
+                "dt": "2026-10-18",
+                "opp": "Goztep",
                 "ha": "E",
                 "gf": 1,
                 "ga": 2,
                 "res": "M"
               },
               {
-                "dt": "2026-03-18",
+                "dt": "2026-10-23",
                 "opp": "Alanyaspor",
                 "ha": "D",
-                "gf": 0,
-                "ga": 5,
-                "res": "M"
+                "gf": 2,
+                "ga": 1,
+                "res": "G"
               },
               {
-                "dt": "2026-04-06",
-                "opp": "Buyuksehyr",
+                "dt": "2026-10-31",
+                "opp": "Rizespor",
                 "ha": "E",
                 "gf": 0,
                 "ga": 0,
                 "res": "B"
               },
               {
-                "dt": "2026-04-12",
-                "opp": "Galatasaray",
+                "dt": "2026-11-07",
+                "opp": "Eyupspor",
+                "ha": "D",
+                "gf": 2,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-11-21",
+                "opp": "Fenerbahce",
+                "ha": "E",
+                "gf": 2,
+                "ga": 2,
+                "res": "B"
+              },
+              {
+                "dt": "2026-11-29",
+                "opp": "Corum",
                 "ha": "D",
                 "gf": 1,
-                "ga": 1,
+                "ga": 0,
+                "res": "G"
+              },
+              {
+                "dt": "2026-12-06",
+                "opp": "Erzurumspor",
+                "ha": "D",
+                "gf": 2,
+                "ga": 2,
                 "res": "B"
               },
               {
-                "dt": "2026-04-18",
-                "opp": "Goztep",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-04-26",
+                "dt": "2026-12-13",
                 "opp": "Genclerbirligi",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-05-03",
-                "opp": "Kasimpasa",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-05-09",
-                "opp": "Karagumruk",
                 "ha": "E",
-                "gf": 0,
+                "gf": 2,
                 "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-05-17",
-                "opp": "Antalyaspor",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
+                "res": "G"
               }
             ]
           },
           "last5_home": {
-            "form": "MMBBM",
-            "pts": 2,
-            "gf": 2,
+            "form": "GMBBG",
+            "pts": 8,
+            "gf": 7,
             "ga": 5,
             "n": 5
           },
           "last5_away": {
-            "form": "MBMBM",
-            "pts": 2,
-            "gf": 2,
-            "ga": 9,
+            "form": "MGGGB",
+            "pts": 10,
+            "gf": 8,
+            "ga": 5,
             "n": 5
           },
-          "npxg_pg": 1.03,
-          "npxga_pg": 1.16,
-          "luck_goals": -8.91,
-          "concede_luck": 1.41,
+          "npxg_pg": 1.53,
+          "npxga_pg": 1.38,
+          "luck_goals": -2.93,
+          "concede_luck": 6.75,
           "xg_compare": {
-            "n": 34,
-            "source": "Şut-Kalite xG (34m)",
-            "xg_pg": 1.03,
-            "npxg_pg": 1.03,
-            "gf_pg": 0.76,
-            "att_diff_total": -8.91,
-            "att_diff_pg": -0.26,
-            "xga_pg": 1.16,
-            "npxga_pg": 1.16,
-            "ga_pg": 1.12,
-            "def_diff_total": 1.41,
-            "def_diff_pg": 0.04
+            "n": 15,
+            "source": "Şut-Kalite xG (15m)",
+            "xg_pg": 1.53,
+            "npxg_pg": 1.53,
+            "gf_pg": 1.33,
+            "att_diff_total": -2.93,
+            "att_diff_pg": -0.2,
+            "xga_pg": 1.38,
+            "npxga_pg": 1.38,
+            "ga_pg": 0.93,
+            "def_diff_total": 6.75,
+            "def_diff_pg": 0.45
           },
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 64.2,
-            "kontrol": 49.5,
-            "direkt": 68.8,
-            "gecis": 63.1,
-            "blok": 48.9,
-            "durantop": 55.7
+            "pres": 57.7,
+            "kontrol": 51.4,
+            "direkt": 74.3,
+            "gecis": 66.9,
+            "blok": 47.0,
+            "durantop": 54.2
           },
           "rest_days": 8.3,
           "matches_14d": 1,
@@ -11406,7 +10873,7 @@
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
           "uefa_context": null,
-          "residual_vs_opp_style": -0.11,
+          "residual_vs_opp_style": -0.68,
           "injuries": [
             {
               "name": "Dan Agyei",
@@ -11450,41 +10917,41 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 53.3,
-          "X": 23.8,
-          "2": 22.9
+          "1": 54.5,
+          "X": 22.1,
+          "2": 23.4
         },
         "sigma_pp": {
-          "1": 10.6,
-          "X": 7.7,
-          "2": 9.6
+          "1": 10.4,
+          "X": 7.9,
+          "2": 10.0
         },
         "bands": {
           "1": [
-            42.7,
-            63.9
+            44.1,
+            64.9
           ],
           "X": [
-            16.1,
-            31.5
+            14.2,
+            30.0
           ],
           "2": [
-            13.3,
-            32.5
+            13.4,
+            33.4
           ]
         },
-        "avg_sigma": 9.3,
-        "uncertainty_score": 86,
+        "avg_sigma": 9.4,
+        "uncertainty_score": 87,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "Trabzonspor hücum xG sapması (+2.9)",
-          "Trabzonspor savunma şansı (+8.9)",
-          "5 şüpheli oyuncu durumu net değil"
+          "Trabzonspor hücum xG sapması (+3.0)",
+          "Trabzonspor savunma şansı (+13.8)",
+          "Kocaelispor savunma şansı (+6.8)"
         ],
-        "draw_affinity": 54.0,
+        "draw_affinity": 37.0,
         "draw_reasons": [
           "Trabzonspor xG üstü şanslı dönemden geliyor",
-          "Son 10 maçta yüksek beraberlik alışkanlığı (3B + 4B)",
+          "Kocaelispor deplasmanda dirençli (2.0p)",
           "Favori Trabzonspor eksiklerle çıkıyor"
         ],
         "best_pair": "1X",
@@ -11492,9 +10959,9 @@
         "single_pick": "1",
         "x_single_eligible": false,
         "deviations": [
-          "Trabzonspor ürettiğinden +2.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
-          "Kocaelispor oyun gücüne göre -8.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
-          "Trabzonspor verdiği xGA'ya göre +8.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
+          "Trabzonspor ürettiğinden +3.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
+          "Kocaelispor oyun gücüne göre -2.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
+          "Trabzonspor verdiği xGA'ya göre +13.8 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
         ]
       }
     },
