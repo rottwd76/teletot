@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-20T17:05:27+03:00",
+    "updated_at": "2026-12-20T18:54:48+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 153,
     "odds_credits_used": 347,
-    "week_label": "38 Aktif Maç",
+    "week_label": "34 Aktif Maç",
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1492 maç · Spor Toto profil: 14/15 · Sakatlık: 187 takım",
+    "engine_status": "ESPN: 470 logo / 1509 maç · Spor Toto profil: 14/15 · Sakatlık: 187 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -727,34 +727,34 @@
       },
       "st_official_13_standard_unionsai": {
         "ai_probs": {
-          "1": 26.6,
-          "X": 25.0,
-          "2": 48.4
+          "1": 24.4,
+          "X": 24.8,
+          "2": 50.8
         },
         "sigma_pp": {
           "1": 7.4,
-          "X": 6.1,
-          "2": 7.6
+          "X": 5.9,
+          "2": 7.8
         },
         "bands": {
           "1": [
-            19.2,
-            34.0
+            17.0,
+            31.8
           ],
           "X": [
             18.9,
-            31.1
+            30.7
           ],
           "2": [
-            40.8,
-            56.0
+            43.0,
+            58.6
           ]
         },
         "avg_sigma": 7.0,
         "uncertainty_score": 59,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "Standard Liege savunma şansı (+1.8)",
+          "Standard Liege savunma şansı (+1.7)",
           "3 şüpheli oyuncu durumu net değil",
           "Keskin oran henüz açılmadı (xG ön tahmini)"
         ],
@@ -765,8 +765,8 @@
         "single_pick": "2",
         "x_single_eligible": false,
         "deviations": [
-          "Standard Liege verdiği xGA'ya göre +1.8 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +5.2p yukarı çekiyor (piyasa %43.2 → model %48.4 ±7.6)"
+          "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
+          "5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +6.8p yukarı çekiyor (piyasa %44.0 → model %50.8 ±7.8)"
         ]
       },
       "st_official_14_kaagent_antwerp": {
@@ -868,9 +868,9 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0033,
-      "p14_plus_pct": 0.056,
-      "p13_plus_pct": 0.44,
+      "p15_pct": 0.0035,
+      "p14_plus_pct": 0.058,
+      "p13_plus_pct": 0.45,
       "p15_range": [
         0.002,
         0.003,
@@ -878,8 +878,8 @@
       ],
       "p14_range": [
         0.03,
-        0.05,
-        0.09
+        0.06,
+        0.1
       ],
       "p13_range": [
         0.3,
@@ -1509,42 +1509,42 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 26.6,
-            "X": 25.0,
-            "2": 48.4
+            "1": 24.4,
+            "X": 24.8,
+            "2": 50.8
           },
           "sigma_pp": {
             "1": 7.4,
-            "X": 6.1,
-            "2": 7.6
+            "X": 5.9,
+            "2": 7.8
           },
           "bands": {
             "1": [
-              19.2,
-              34.0
+              17.0,
+              31.8
             ],
             "X": [
               18.9,
-              31.1
+              30.7
             ],
             "2": [
-              40.8,
-              56.0
+              43.0,
+              58.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 59,
           "draw_affinity": 44.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %48.4 (±7.6 sapma · bant %41–%56, piyasa %43.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.54 xG / 1.73 xGA, Union Saint Gilloise 1.95 xG / 0.99 xGA üretiyor. Son 10 maç: Standard Liege 4G-1B-5M (1.30p), Union Saint Gilloise 8G-2B-0M (2.60p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.8 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +5.2p yukarı çekiyor (piyasa %43.2 → model %48.4 ±7.6). Sapma kaynakları: Standard Liege savunma şansı (+1.8), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%48.4 ±7.6)",
+            "summary": "Model Union Saint Gilloise ihtimalini %50.8 (±7.8 sapma · bant %43–%59, piyasa %44.0) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 1.95 xG / 0.99 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 8G-2B-0M (2.60p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +6.8p yukarı çekiyor (piyasa %44.0 → model %50.8 ±7.8). Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
+            "budget_role": "Tek omurga (%50.8 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "4G-1B-5M · 8G-2B-0M",
-              "xg_luck": "Hüc +0.7/+1.4 · Sav +1.8/+0.9",
+              "last10": "3G-1B-6M · 8G-2B-0M",
+              "xg_luck": "Hüc +0.4/+1.4 · Sav +1.7/+0.9",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
               "inj_rest": "Eksik 0/0 · Dinl 6.3g / 6.1g"
             }
@@ -1659,18 +1659,18 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0076,
-      "p14_plus_pct": 0.114,
-      "p13_plus_pct": 0.79,
+      "p15_pct": 0.008,
+      "p14_plus_pct": 0.119,
+      "p13_plus_pct": 0.82,
       "p15_range": [
         0.004,
-        0.007,
-        0.013
+        0.008,
+        0.014
       ],
       "p14_range": [
-        0.06,
+        0.07,
         0.11,
-        0.18
+        0.19
       ],
       "p13_range": [
         0.5,
@@ -2301,42 +2301,42 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 26.6,
-            "X": 25.0,
-            "2": 48.4
+            "1": 24.4,
+            "X": 24.8,
+            "2": 50.8
           },
           "sigma_pp": {
             "1": 7.4,
-            "X": 6.1,
-            "2": 7.6
+            "X": 5.9,
+            "2": 7.8
           },
           "bands": {
             "1": [
-              19.2,
-              34.0
+              17.0,
+              31.8
             ],
             "X": [
               18.9,
-              31.1
+              30.7
             ],
             "2": [
-              40.8,
-              56.0
+              43.0,
+              58.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 59,
           "draw_affinity": 44.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %48.4 (±7.6 sapma · bant %41–%56, piyasa %43.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.54 xG / 1.73 xGA, Union Saint Gilloise 1.95 xG / 0.99 xGA üretiyor. Son 10 maç: Standard Liege 4G-1B-5M (1.30p), Union Saint Gilloise 8G-2B-0M (2.60p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.8 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +5.2p yukarı çekiyor (piyasa %43.2 → model %48.4 ±7.6). Sapma kaynakları: Standard Liege savunma şansı (+1.8), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%48.4 ±7.6)",
+            "summary": "Model Union Saint Gilloise ihtimalini %50.8 (±7.8 sapma · bant %43–%59, piyasa %44.0) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 1.95 xG / 0.99 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 8G-2B-0M (2.60p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +6.8p yukarı çekiyor (piyasa %44.0 → model %50.8 ±7.8). Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
+            "budget_role": "Tek omurga (%50.8 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "4G-1B-5M · 8G-2B-0M",
-              "xg_luck": "Hüc +0.7/+1.4 · Sav +1.8/+0.9",
+              "last10": "3G-1B-6M · 8G-2B-0M",
+              "xg_luck": "Hüc +0.4/+1.4 · Sav +1.7/+0.9",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
               "inj_rest": "Eksik 0/0 · Dinl 6.3g / 6.1g"
             }
@@ -2451,18 +2451,18 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0121,
-      "p14_plus_pct": 0.169,
-      "p13_plus_pct": 1.11,
+      "p15_pct": 0.0127,
+      "p14_plus_pct": 0.177,
+      "p13_plus_pct": 1.15,
       "p15_range": [
-        0.006,
-        0.011,
-        0.019
+        0.007,
+        0.012,
+        0.02
       ],
       "p14_range": [
         0.1,
-        0.16,
-        0.26
+        0.17,
+        0.27
       ],
       "p13_range": [
         0.7,
@@ -3094,42 +3094,42 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 26.6,
-            "X": 25.0,
-            "2": 48.4
+            "1": 24.4,
+            "X": 24.8,
+            "2": 50.8
           },
           "sigma_pp": {
             "1": 7.4,
-            "X": 6.1,
-            "2": 7.6
+            "X": 5.9,
+            "2": 7.8
           },
           "bands": {
             "1": [
-              19.2,
-              34.0
+              17.0,
+              31.8
             ],
             "X": [
               18.9,
-              31.1
+              30.7
             ],
             "2": [
-              40.8,
-              56.0
+              43.0,
+              58.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 59,
           "draw_affinity": 44.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %48.4 (±7.6 sapma · bant %41–%56, piyasa %43.2) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.54 xG / 1.73 xGA, Union Saint Gilloise 1.95 xG / 0.99 xGA üretiyor. Son 10 maç: Standard Liege 4G-1B-5M (1.30p), Union Saint Gilloise 8G-2B-0M (2.60p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.8 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +5.2p yukarı çekiyor (piyasa %43.2 → model %48.4 ±7.6). Sapma kaynakları: Standard Liege savunma şansı (+1.8), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
-            "budget_role": "Tek omurga (%48.4 ±7.6)",
+            "summary": "Model Union Saint Gilloise ihtimalini %50.8 (±7.8 sapma · bant %43–%59, piyasa %44.0) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 1.95 xG / 0.99 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 8G-2B-0M (2.60p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. 5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +6.8p yukarı çekiyor (piyasa %44.0 → model %50.8 ±7.8). Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, Keskin oran henüz açılmadı (xG ön tahmini).",
+            "budget_role": "Tek omurga (%50.8 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
-              "last10": "4G-1B-5M · 8G-2B-0M",
-              "xg_luck": "Hüc +0.7/+1.4 · Sav +1.8/+0.9",
+              "last10": "3G-1B-6M · 8G-2B-0M",
+              "xg_luck": "Hüc +0.4/+1.4 · Sav +1.7/+0.9",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
               "inj_rest": "Eksik 0/0 · Dinl 6.3g / 6.1g"
             }
@@ -4626,7 +4626,7 @@
             "prev_date": "20.12 17:00",
             "prev_opp": "Ipswich Town",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -4939,7 +4939,7 @@
             "prev_date": "20.12 17:00",
             "prev_opp": "Brighton & Hove Albion",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -9085,14 +9085,14 @@
       },
       "overround_pct": 0.0,
       "prob_sharp": {
-        "1": 31.0,
-        "X": 25.8,
-        "2": 43.2
+        "1": 29.9,
+        "X": 26.0,
+        "2": 44.0
       },
       "opening_prob": {
-        "1": 31.0,
-        "X": 25.8,
-        "2": 43.2
+        "1": 29.9,
+        "X": 26.0,
+        "2": 44.0
       },
       "delta_pp": {
         "1": 0.0,
@@ -9106,30 +9106,21 @@
         "home": {
           "rank": 5,
           "pts": 21,
-          "form_all": "GMMMMBGGGM",
-          "form_venue": "GMBGG",
+          "form_all": "MMMMBGGGMM",
+          "form_venue": "MBGGM",
           "last10": {
-            "form": "GMMMMBGGGM",
+            "form": "MMMMBGGGMM",
             "n": 10,
-            "w": 4,
+            "w": 3,
             "d": 1,
-            "l": 5,
-            "pts": 13,
-            "ppg": 1.3,
-            "gf": 16,
-            "ga": 16,
-            "clean_sheets": 2,
+            "l": 6,
+            "pts": 10,
+            "ppg": 1.0,
+            "gf": 15,
+            "ga": 18,
+            "clean_sheets": 1,
             "btts": 7,
             "matches": [
-              {
-                "dt": "05.09",
-                "opp": "Antwerp",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G",
-                "comp": "BEL"
-              },
               {
                 "dt": "12.09",
                 "opp": "KVC Westerlo",
@@ -9210,14 +9201,23 @@
                 "ga": 4,
                 "res": "M",
                 "comp": "BEL"
+              },
+              {
+                "dt": "20.12",
+                "opp": "Anderlecht",
+                "ha": "E",
+                "gf": 0,
+                "ga": 2,
+                "res": "M",
+                "comp": "BEL"
               }
             ]
           },
           "last5_home": {
-            "form": "GMBGG",
-            "pts": 10,
-            "gf": 8,
-            "ga": 3,
+            "form": "MBGGM",
+            "pts": 7,
+            "gf": 7,
+            "ga": 5,
             "n": 5
           },
           "last5_away": {
@@ -9227,32 +9227,32 @@
             "ga": 13,
             "n": 5
           },
-          "npxg_pg": 1.54,
-          "npxga_pg": 1.73,
-          "luck_goals": 0.68,
-          "concede_luck": 1.8,
+          "npxg_pg": 1.45,
+          "npxga_pg": 1.71,
+          "luck_goals": 0.38,
+          "concede_luck": 1.7,
           "xg_compare": {
             "n": 8,
             "source": "ESPN 28-Metrik (8m)",
-            "xg_pg": 1.54,
-            "npxg_pg": 1.54,
-            "gf_pg": 1.62,
-            "att_diff_total": 0.68,
-            "att_diff_pg": 0.09,
-            "xga_pg": 1.73,
-            "npxga_pg": 1.73,
+            "xg_pg": 1.45,
+            "npxg_pg": 1.45,
+            "gf_pg": 1.5,
+            "att_diff_total": 0.38,
+            "att_diff_pg": 0.05,
+            "xga_pg": 1.71,
+            "npxga_pg": 1.71,
             "ga_pg": 1.5,
-            "def_diff_total": 1.8,
-            "def_diff_pg": 0.23
+            "def_diff_total": 1.7,
+            "def_diff_pg": 0.21
           },
           "archetype": "Dengeli Hibrit",
           "styles": {
-            "pres": 31.5,
-            "kontrol": 50.0,
+            "pres": 34.1,
+            "kontrol": 49.7,
             "direkt": 32.0,
-            "gecis": 50.4,
-            "blok": 75.2,
-            "durantop": 36.8
+            "gecis": 48.7,
+            "blok": 75.0,
+            "durantop": 35.0
           },
           "rest_days": 6.3,
           "matches_14d": 2,
@@ -9263,7 +9263,7 @@
             "prev_date": "20.12 15:30",
             "prev_opp": "Anderlecht",
             "prev_comp": "BEL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Avrupa Potası",
@@ -9271,17 +9271,17 @@
           "uefa_context": null,
           "residual_vs_opp_style": null,
           "goals_ou": {
-            "mp": 14,
-            "avg_total": 3.36,
-            "avg_gf": 1.79,
-            "avg_ga": 1.57,
-            "o15_pct": 85.7,
-            "o25_pct": 71.4,
-            "o25_h_pct": 42.9,
+            "mp": 15,
+            "avg_total": 3.27,
+            "avg_gf": 1.67,
+            "avg_ga": 1.6,
+            "o15_pct": 86.7,
+            "o25_pct": 66.7,
+            "o25_h_pct": 37.5,
             "o25_a_pct": 100.0,
-            "o35_pct": 35.7,
-            "btts_pct": 71.4,
-            "o25_venue_pct": 42.9
+            "o35_pct": 33.3,
+            "btts_pct": 66.7,
+            "o25_venue_pct": 37.5
           },
           "goal_rel_vs_opp_style": null,
           "injuries": [
@@ -9501,34 +9501,34 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 26.6,
-          "X": 25.0,
-          "2": 48.4
+          "1": 24.4,
+          "X": 24.8,
+          "2": 50.8
         },
         "sigma_pp": {
           "1": 7.4,
-          "X": 6.1,
-          "2": 7.6
+          "X": 5.9,
+          "2": 7.8
         },
         "bands": {
           "1": [
-            19.2,
-            34.0
+            17.0,
+            31.8
           ],
           "X": [
             18.9,
-            31.1
+            30.7
           ],
           "2": [
-            40.8,
-            56.0
+            43.0,
+            58.6
           ]
         },
         "avg_sigma": 7.0,
         "uncertainty_score": 59,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "Standard Liege savunma şansı (+1.8)",
+          "Standard Liege savunma şansı (+1.7)",
           "3 şüpheli oyuncu durumu net değil",
           "Keskin oran henüz açılmadı (xG ön tahmini)"
         ],
@@ -9539,8 +9539,8 @@
         "single_pick": "2",
         "x_single_eligible": false,
         "deviations": [
-          "Standard Liege verdiği xGA'ya göre +1.8 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +5.2p yukarı çekiyor (piyasa %43.2 → model %48.4 ±7.6)"
+          "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
+          "5-sütunlu temel model Union Saint Gilloise (2) ihtimalini piyasaya göre +6.8p yukarı çekiyor (piyasa %44.0 → model %50.8 ±7.8)"
         ]
       }
     },
@@ -10475,1925 +10475,6 @@
           "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
           "Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam",
           "Zulte Waregem kalesinde xGA'sından 5.3 gol fazla yemiş; direnci sanılandan yüksek"
-        ]
-      }
-    },
-    {
-      "id": "ee0009f28c6f14f1b2a19ced97417757",
-      "league_key": "soccer_germany_bundesliga",
-      "league_name": "Bundesliga",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-20T17:30:00+03:00",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.06,
-        "X": 3.73,
-        "2": 3.69
-      },
-      "overround_pct": 2.45,
-      "prob_sharp": {
-        "1": 47.4,
-        "X": 26.2,
-        "2": 26.5
-      },
-      "opening_prob": {
-        "1": 45.0,
-        "X": 25.6,
-        "2": 29.4
-      },
-      "delta_pp": {
-        "1": 2.4,
-        "X": 0.6,
-        "2": -2.9
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (13m)",
-        "home": {
-          "rank": 3,
-          "pts": 27,
-          "form_all": "BGMMGGGBBG",
-          "form_venue": "GMGBB",
-          "last10": {
-            "form": "BGMMGGGBBG",
-            "n": 10,
-            "w": 5,
-            "d": 3,
-            "l": 2,
-            "pts": 18,
-            "ppg": 1.8,
-            "gf": 18,
-            "ga": 13,
-            "clean_sheets": 2,
-            "btts": 8,
-            "matches": [
-              {
-                "dt": "2026-09-19",
-                "opp": "Ein Frankfurt",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-11",
-                "opp": "Schalke 04",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-18",
-                "opp": "Leverkusen",
-                "ha": "D",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Bayern Munich",
-                "ha": "E",
-                "gf": 1,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Augsburg",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Union Berlin",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-21",
-                "opp": "Elversberg",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-29",
-                "opp": "RB Leipzig",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-05",
-                "opp": "Hoffenheim",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Mainz",
-                "ha": "D",
-                "gf": 4,
-                "ga": 1,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GMGBB",
-            "pts": 8,
-            "gf": 8,
-            "ga": 7,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "BMGGG",
-            "pts": 10,
-            "gf": 10,
-            "ga": 6,
-            "n": 5
-          },
-          "npxg_pg": 1.7,
-          "npxga_pg": 1.18,
-          "luck_goals": 5.95,
-          "concede_luck": 1.32,
-          "xg_compare": {
-            "n": 13,
-            "source": "Şut-Kalite xG (13m)",
-            "xg_pg": 1.7,
-            "npxg_pg": 1.7,
-            "gf_pg": 2.15,
-            "att_diff_total": 5.95,
-            "att_diff_pg": 0.46,
-            "xga_pg": 1.18,
-            "npxga_pg": 1.18,
-            "ga_pg": 1.08,
-            "def_diff_total": 1.32,
-            "def_diff_pg": 0.1
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 44.5,
-            "kontrol": 60.9,
-            "direkt": 67.9,
-            "gecis": 58.3,
-            "blok": 56.1,
-            "durantop": 57.4
-          },
-          "rest_days": 2.8,
-          "matches_14d": 3,
-          "rest_detail": {
-            "days": 2.8,
-            "hours": 66.5,
-            "matches_14d": 3,
-            "prev_date": "17.12 23:00",
-            "prev_opp": "Kauno Zalgiris",
-            "prev_comp": "UECL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.8,
-          "injuries": [
-            {
-              "name": "Florent Muslija",
-              "status": "Kesin Yok",
-              "detail": "Çapraz bağ",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-15"
-            },
-            {
-              "name": "Louey Ben Farhat",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 0,
-              "goals": 0,
-              "return": "2026-12-31"
-            },
-            {
-              "name": "Derry Scherhant",
-              "status": "Şüpheli",
-              "detail": "Ayak",
-              "pos": "FV",
-              "apps": 11,
-              "goals": 2,
-              "return": ""
-            },
-            {
-              "name": "Karl Steinmann",
-              "status": "Şüpheli",
-              "detail": "Arka adale",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 10,
-          "pts": 17,
-          "form_all": "MGMMGGBBMG",
-          "form_venue": "GMGBM",
-          "last10": {
-            "form": "MGMMGGBBMG",
-            "n": 10,
-            "w": 4,
-            "d": 2,
-            "l": 4,
-            "pts": 14,
-            "ppg": 1.4,
-            "gf": 15,
-            "ga": 15,
-            "clean_sheets": 3,
-            "btts": 5,
-            "matches": [
-              {
-                "dt": "2026-09-19",
-                "opp": "Dortmund",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Paderborn",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-17",
-                "opp": "Hamburg",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-23",
-                "opp": "M'gladbach",
-                "ha": "E",
-                "gf": 2,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Leverkusen",
-                "ha": "D",
-                "gf": 4,
-                "ga": 2,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-07",
-                "opp": "Werder Bremen",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-21",
-                "opp": "Schalke 04",
-                "ha": "D",
-                "gf": 0,
-                "ga": 0,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Ein Frankfurt",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Elversberg",
-                "ha": "D",
-                "gf": 2,
-                "ga": 5,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-12",
-                "opp": "Union Berlin",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "MMGBG",
-            "pts": 7,
-            "gf": 7,
-            "ga": 7,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GMGBM",
-            "pts": 7,
-            "gf": 8,
-            "ga": 8,
-            "n": 5
-          },
-          "npxg_pg": 1.93,
-          "npxga_pg": 2.05,
-          "luck_goals": -4.09,
-          "concede_luck": 3.68,
-          "xg_compare": {
-            "n": 13,
-            "source": "Şut-Kalite xG (13m)",
-            "xg_pg": 1.93,
-            "npxg_pg": 1.93,
-            "gf_pg": 1.62,
-            "att_diff_total": -4.09,
-            "att_diff_pg": -0.31,
-            "xga_pg": 2.05,
-            "npxga_pg": 2.05,
-            "ga_pg": 1.77,
-            "def_diff_total": 3.68,
-            "def_diff_pg": 0.28
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 42.3,
-            "kontrol": 50.6,
-            "direkt": 71.7,
-            "gecis": 65.1,
-            "blok": 49.2,
-            "durantop": 82.1
-          },
-          "rest_days": 8.0,
-          "matches_14d": 3,
-          "rest_detail": {
-            "days": 8.0,
-            "hours": 192.0,
-            "matches_14d": 3,
-            "prev_date": "12.12 17:30",
-            "prev_opp": "1. FC Union Berlin",
-            "prev_comp": "Bund",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": -0.15,
-          "injuries": [
-            {
-              "name": "Jeff Chabot",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "DF",
-              "apps": 11,
-              "goals": 1,
-              "return": "2027-01-08"
-            },
-            {
-              "name": "Jeremy Arevalo",
-              "status": "Kesin Yok",
-              "detail": "Bel/Sırt",
-              "pos": "FV",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-09"
-            },
-            {
-              "name": "Ramon Hendriks",
-              "status": "Şüpheli",
-              "detail": "Ayak",
-              "pos": "DF",
-              "apps": 11,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 47.2,
-          "X": 25.4,
-          "2": 27.4
-        },
-        "sigma_pp": {
-          "1": 6.5,
-          "X": 5.7,
-          "2": 6.5
-        },
-        "bands": {
-          "1": [
-            40.7,
-            53.7
-          ],
-          "X": [
-            19.7,
-            31.1
-          ],
-          "2": [
-            20.9,
-            33.9
-          ]
-        },
-        "avg_sigma": 6.2,
-        "uncertainty_score": 50,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "SC Freiburg hücum xG sapması (+6.0)",
-          "VfB Stuttgart savunma şansı (+3.7)",
-          "3 şüpheli oyuncu durumu net değil"
-        ],
-        "draw_affinity": 48.0,
-        "draw_reasons": [
-          "Favori SC Freiburg kısa dinlenmeyle çıkıyor (2.8g)"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": false,
-        "deviations": [
-          "SC Freiburg ürettiğinden +6.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
-          "VfB Stuttgart oyun gücüne göre -4.1 gol eksik üretmiş; sürpriz gol potansiyeli var",
-          "VfB Stuttgart kalesinde xGA'sından +3.7 gol az görmüş; savunma regresyonu riski var"
-        ]
-      }
-    },
-    {
-      "id": "26db0f34cd9185b4ee432fa46b96cbcb",
-      "league_key": "soccer_spain_la_liga",
-      "league_name": "La Liga",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-20T18:15:00+03:00",
-      "home": "Celta Vigo",
-      "away": "Atlético Madrid",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 3.94,
-        "X": 3.38,
-        "2": 2.1
-      },
-      "overround_pct": 2.59,
-      "prob_sharp": {
-        "1": 24.7,
-        "X": 28.8,
-        "2": 46.4
-      },
-      "opening_prob": {
-        "1": 23.1,
-        "X": 26.8,
-        "2": 50.1
-      },
-      "delta_pp": {
-        "1": 1.6,
-        "X": 2.0,
-        "2": -3.7
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (17m) + ESPN 28-Metrik (8m)",
-        "home": {
-          "rank": 5,
-          "pts": 14,
-          "form_all": "BMMBMMMMBB",
-          "form_venue": "BMBMM",
-          "last10": {
-            "form": "BMMBMMMMBB",
-            "n": 10,
-            "w": 0,
-            "d": 4,
-            "l": 6,
-            "pts": 4,
-            "ppg": 0.4,
-            "gf": 7,
-            "ga": 17,
-            "clean_sheets": 2,
-            "btts": 7,
-            "matches": [
-              {
-                "dt": "25.10",
-                "opp": "Real Betis",
-                "ha": "E",
-                "gf": 0,
-                "ga": 0,
-                "res": "B",
-                "comp": "LaLiga"
-              },
-              {
-                "dt": "31.10",
-                "opp": "Rayo Vallecano",
-                "ha": "D",
-                "gf": 0,
-                "ga": 3,
-                "res": "M",
-                "comp": "LaLiga"
-              },
-              {
-                "dt": "05.11",
-                "opp": "Union St.-Gilloise",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M",
-                "comp": "UEL"
-              },
-              {
-                "dt": "08.11",
-                "opp": "Levante",
-                "ha": "E",
-                "gf": 0,
-                "ga": 0,
-                "res": "B",
-                "comp": "LaLiga"
-              },
-              {
-                "dt": "21.11",
-                "opp": "Real Madrid",
-                "ha": "D",
-                "gf": 1,
-                "ga": 2,
-                "res": "M",
-                "comp": "LaLiga"
-              },
-              {
-                "dt": "26.11",
-                "opp": "AFC Bournemouth",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M",
-                "comp": "UEL"
-              },
-              {
-                "dt": "29.11",
-                "opp": "Villarreal",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M",
-                "comp": "LaLiga"
-              },
-              {
-                "dt": "05.12",
-                "opp": "Barcelona",
-                "ha": "D",
-                "gf": 1,
-                "ga": 4,
-                "res": "M",
-                "comp": "LaLiga"
-              },
-              {
-                "dt": "10.12",
-                "opp": "Marseille",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B",
-                "comp": "UEL"
-              },
-              {
-                "dt": "14.12",
-                "opp": "Espanyol",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B",
-                "comp": "LaLiga"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "BMBMM",
-            "pts": 2,
-            "gf": 3,
-            "ga": 6,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MMMBB",
-            "pts": 2,
-            "gf": 4,
-            "ga": 11,
-            "n": 5
-          },
-          "npxg_pg": 1.51,
-          "npxga_pg": 1.38,
-          "luck_goals": -5.04,
-          "concede_luck": -2.95,
-          "xg_compare": {
-            "n": 8,
-            "source": "ESPN 28-Metrik (8m)",
-            "xg_pg": 1.51,
-            "npxg_pg": 1.51,
-            "gf_pg": 0.88,
-            "att_diff_total": -5.04,
-            "att_diff_pg": -0.63,
-            "xga_pg": 1.38,
-            "npxga_pg": 1.38,
-            "ga_pg": 1.75,
-            "def_diff_total": -2.95,
-            "def_diff_pg": -0.37
-          },
-          "archetype": "Dengeli Hibrit",
-          "styles": {
-            "pres": 30.4,
-            "kontrol": 52.2,
-            "direkt": 55.8,
-            "gecis": 56.9,
-            "blok": 52.8,
-            "durantop": 64.3
-          },
-          "rest_days": 5.8,
-          "matches_14d": 2,
-          "rest_detail": {
-            "days": 5.8,
-            "hours": 139.2,
-            "matches_14d": 2,
-            "prev_date": "14.12 23:00",
-            "prev_opp": "Espanyol",
-            "prev_comp": "LaLiga",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "goals_ou": {
-            "mp": 16,
-            "avg_total": 2.06,
-            "avg_gf": 0.88,
-            "avg_ga": 1.19,
-            "o15_pct": 68.8,
-            "o25_pct": 43.8,
-            "o25_h_pct": 50.0,
-            "o25_a_pct": 37.5,
-            "o35_pct": 12.5,
-            "btts_pct": 50.0,
-            "o25_venue_pct": 50.0
-          },
-          "goal_rel_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Iago Aspas",
-              "status": "Kesin Yok",
-              "detail": "Arka adale",
-              "pos": "FV",
-              "apps": 13,
-              "goals": 1,
-              "return": "2027-01-02"
-            },
-            {
-              "name": "Carlos Dotor",
-              "status": "Kesin Yok",
-              "detail": "Kas",
-              "pos": "OS",
-              "apps": 12,
-              "goals": 2,
-              "return": "2027-01-02"
-            },
-            {
-              "name": "Manuel Sanchez",
-              "status": "Kesin Yok",
-              "detail": "Çapraz bağ",
-              "pos": "DF",
-              "apps": 11,
-              "goals": 0,
-              "return": "2027-07-24"
-            },
-            {
-              "name": "Aleix Febas",
-              "status": "Cezalı",
-              "detail": "Çift sarı (Kırmızı)",
-              "pos": "OS",
-              "apps": 8,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
-              "name": "Sebastian Caceres",
-              "status": "Kesin Yok",
-              "detail": "Arka adale",
-              "pos": "DF",
-              "apps": 7,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
-              "name": "Alvaro Nunez",
-              "status": "Şüpheli",
-              "detail": "Hastalık",
-              "pos": "DF",
-              "apps": 6,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Borja Iglesias",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 4,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 3,
-          "pts": 35,
-          "form_all": "GGGGMGGMMB",
-          "form_venue": "GGGGM",
-          "last10": {
-            "form": "GGGGMGGMMB",
-            "n": 10,
-            "w": 6,
-            "d": 1,
-            "l": 3,
-            "pts": 19,
-            "ppg": 1.9,
-            "gf": 21,
-            "ga": 15,
-            "clean_sheets": 4,
-            "btts": 6,
-            "matches": [
-              {
-                "dt": "2026-10-10",
-                "opp": "Alaves",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-17",
-                "opp": "Espanol",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-24",
-                "opp": "La Coruna",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Levante",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Barcelona",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-22",
-                "opp": "Getafe",
-                "ha": "D",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Elche",
-                "ha": "D",
-                "gf": 3,
-                "ga": 2,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-02",
-                "opp": "Barcelona",
-                "ha": "D",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Betis",
-                "ha": "E",
-                "gf": 5,
-                "ga": 6,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Valencia",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GGMMB",
-            "pts": 7,
-            "gf": 11,
-            "ga": 11,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGGGM",
-            "pts": 12,
-            "gf": 10,
-            "ga": 4,
-            "n": 5
-          },
-          "npxg_pg": 1.87,
-          "npxga_pg": 1.28,
-          "luck_goals": 5.14,
-          "concede_luck": -0.24,
-          "xg_compare": {
-            "n": 17,
-            "source": "Şut-Kalite xG (17m)",
-            "xg_pg": 1.87,
-            "npxg_pg": 1.87,
-            "gf_pg": 2.18,
-            "att_diff_total": 5.14,
-            "att_diff_pg": 0.3,
-            "xga_pg": 1.28,
-            "npxga_pg": 1.28,
-            "ga_pg": 1.29,
-            "def_diff_total": -0.24,
-            "def_diff_pg": -0.01
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 55.4,
-            "kontrol": 61.6,
-            "direkt": 68.9,
-            "gecis": 58.9,
-            "blok": 60.7,
-            "durantop": 72.9
-          },
-          "rest_days": 3.8,
-          "matches_14d": 4,
-          "rest_detail": {
-            "days": 3.8,
-            "hours": 91.2,
-            "matches_14d": 4,
-            "prev_date": "16.12 23:00",
-            "prev_opp": "Arosa",
-            "prev_comp": "Copa",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Alejandro Baena",
-              "status": "Kesin Yok",
-              "detail": "Kasık",
-              "pos": "FV",
-              "apps": 16,
-              "goals": 7,
-              "return": "2027-01-16"
-            },
-            {
-              "name": "Jose Gimenez",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "DF",
-              "apps": 15,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
-              "name": "Morten Hjulmand",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "OS",
-              "apps": 13,
-              "goals": 0,
-              "return": "2027-01-16"
-            },
-            {
-              "name": "Ademola Lookman",
-              "status": "Kesin Yok",
-              "detail": "Baldır",
-              "pos": "FV",
-              "apps": 11,
-              "goals": 1,
-              "return": "2027-01-02"
-            },
-            {
-              "name": "Robin Le Normand",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "DF",
-              "apps": 11,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Thomas Lemar",
-              "status": "Şüpheli",
-              "detail": "Arka adale",
-              "pos": "OS",
-              "apps": 10,
-              "goals": 1,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 29.0,
-          "X": 31.6,
-          "2": 39.4
-        },
-        "sigma_pp": {
-          "1": 9.0,
-          "X": 7.7,
-          "2": 9.6
-        },
-        "bands": {
-          "1": [
-            20.0,
-            38.0
-          ],
-          "X": [
-            23.9,
-            39.3
-          ],
-          "2": [
-            29.8,
-            49.0
-          ]
-        },
-        "avg_sigma": 8.8,
-        "uncertainty_score": 80,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "Atlético Madrid hücum xG sapması (+5.1)",
-          "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-7.1p)"
-        ],
-        "draw_affinity": 73.0,
-        "draw_reasons": [
-          "Atlético Madrid xG üstü şanslı dönemden geliyor",
-          "Favori Atlético Madrid eksiklerle çıkıyor",
-          "Favori Atlético Madrid kısa dinlenmeyle çıkıyor (3.8g)"
-        ],
-        "best_pair": "X2",
-        "best_x_pair": "X2",
-        "single_pick": "2",
-        "x_single_eligible": true,
-        "deviations": [
-          "Celta Vigo xG'sinin -5.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "Atlético Madrid xG beklentisinin +5.1 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "Celta Vigo verdiği pozisyondan 3.0 gol fazla yemiş; savunması tabeladan sağlam"
-        ]
-      }
-    },
-    {
-      "id": "ce674cd40905622e485f4f077a734c84",
-      "league_key": "soccer_portugal_primeira_liga",
-      "league_name": "Primeira Liga",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-20T18:30:00+03:00",
-      "home": "Nacional",
-      "away": "Moreirense FC",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.54,
-        "X": 3.07,
-        "2": 3.22
-      },
-      "overround_pct": 3.0,
-      "prob_sharp": {
-        "1": 38.2,
-        "X": 31.6,
-        "2": 30.2
-      },
-      "opening_prob": {
-        "1": 38.9,
-        "X": 30.4,
-        "2": 30.7
-      },
-      "delta_pp": {
-        "1": -0.7,
-        "X": 1.2,
-        "2": -0.5
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (14m)",
-        "home": {
-          "rank": 11,
-          "pts": 16,
-          "form_all": "MMMMGMGGMG",
-          "form_venue": "MMGGM",
-          "last10": {
-            "form": "MMMMGMGGMG",
-            "n": 10,
-            "w": 4,
-            "d": 0,
-            "l": 6,
-            "pts": 12,
-            "ppg": 1.2,
-            "gf": 8,
-            "ga": 18,
-            "clean_sheets": 3,
-            "btts": 3,
-            "matches": [
-              {
-                "dt": "2026-09-05",
-                "opp": "Sp Lisbon",
-                "ha": "D",
-                "gf": 0,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-09-12",
-                "opp": "Alverca",
-                "ha": "E",
-                "gf": 1,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-09-19",
-                "opp": "Famalicao",
-                "ha": "E",
-                "gf": 0,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-11",
-                "opp": "Rio Ave",
-                "ha": "D",
-                "gf": 2,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Sp Braga",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-01",
-                "opp": "Arouca",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Academico Viseu",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-27",
-                "opp": "Maritimo",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-05",
-                "opp": "Benfica",
-                "ha": "E",
-                "gf": 0,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Casa Pia",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "MMGGM",
-            "pts": 6,
-            "gf": 3,
-            "ga": 11,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MMMGG",
-            "pts": 6,
-            "gf": 5,
-            "ga": 7,
-            "n": 5
-          },
-          "npxg_pg": 1.1,
-          "npxga_pg": 1.74,
-          "luck_goals": -1.43,
-          "concede_luck": 0.29,
-          "xg_compare": {
-            "n": 14,
-            "source": "Şut-Kalite xG (14m)",
-            "xg_pg": 1.1,
-            "npxg_pg": 1.1,
-            "gf_pg": 1.0,
-            "att_diff_total": -1.43,
-            "att_diff_pg": -0.1,
-            "xga_pg": 1.74,
-            "npxga_pg": 1.74,
-            "ga_pg": 1.71,
-            "def_diff_total": 0.29,
-            "def_diff_pg": 0.02
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 48.4,
-            "kontrol": 43.5,
-            "direkt": 75.0,
-            "gecis": 70.4,
-            "blok": 41.6,
-            "durantop": 52.4
-          },
-          "rest_days": 7.0,
-          "matches_14d": 1,
-          "rest_detail": {
-            "days": 7.0,
-            "hours": 168.0,
-            "matches_14d": 1,
-            "prev_date": "13.12 18:30",
-            "prev_opp": "Casa Pia",
-            "prev_comp": "LP",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": -0.1,
-          "injuries": [
-            {
-              "name": "Leonardo Santos",
-              "status": "Kesin Yok",
-              "detail": "Çapraz bağ",
-              "pos": "DF",
-              "apps": 5,
-              "goals": 1,
-              "return": "2027-08-14"
-            },
-            {
-              "name": "Filipe Soares",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 4,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 12,
-          "pts": 15,
-          "form_all": "MGBMGGMMMB",
-          "form_venue": "MBGMM",
-          "last10": {
-            "form": "MGBMGGMMMB",
-            "n": 10,
-            "w": 3,
-            "d": 2,
-            "l": 5,
-            "pts": 11,
-            "ppg": 1.1,
-            "gf": 13,
-            "ga": 18,
-            "clean_sheets": 0,
-            "btts": 6,
-            "matches": [
-              {
-                "dt": "2026-09-09",
-                "opp": "Benfica",
-                "ha": "E",
-                "gf": 0,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-09-14",
-                "opp": "Maritimo",
-                "ha": "E",
-                "gf": 3,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-20",
-                "opp": "Guimaraes",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-09",
-                "opp": "Gil Vicente",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Estoril",
-                "ha": "D",
-                "gf": 3,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Estrela",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-07",
-                "opp": "Sp Lisbon",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Santa Clara",
-                "ha": "E",
-                "gf": 0,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-07",
-                "opp": "Alverca",
-                "ha": "D",
-                "gf": 2,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Famalicao",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GMGMB",
-            "pts": 7,
-            "gf": 7,
-            "ga": 7,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MBGMM",
-            "pts": 4,
-            "gf": 7,
-            "ga": 9,
-            "n": 5
-          },
-          "npxg_pg": 1.01,
-          "npxga_pg": 1.61,
-          "luck_goals": 2.91,
-          "concede_luck": -3.48,
-          "xg_compare": {
-            "n": 14,
-            "source": "Şut-Kalite xG (14m)",
-            "xg_pg": 1.01,
-            "npxg_pg": 1.01,
-            "gf_pg": 1.21,
-            "att_diff_total": 2.91,
-            "att_diff_pg": 0.21,
-            "xga_pg": 1.61,
-            "npxga_pg": 1.61,
-            "ga_pg": 1.86,
-            "def_diff_total": -3.48,
-            "def_diff_pg": -0.25
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 51.6,
-            "kontrol": 40.1,
-            "direkt": 76.8,
-            "gecis": 73.0,
-            "blok": 38.4,
-            "durantop": 41.0
-          },
-          "rest_days": 7.0,
-          "matches_14d": 2,
-          "rest_detail": {
-            "days": 7.0,
-            "hours": 168.0,
-            "matches_14d": 2,
-            "prev_date": "13.12 18:30",
-            "prev_opp": "FC Famalicao",
-            "prev_comp": "LP",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.44,
-          "injuries": [
-            {
-              "name": "Kiko",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 10,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Kiko Bondoso",
-              "status": "Şüpheli",
-              "detail": "Kas",
-              "pos": "FV",
-              "apps": 8,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Fabiano Silva",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 36.2,
-          "X": 34.4,
-          "2": 29.4
-        },
-        "sigma_pp": {
-          "1": 5.2,
-          "X": 4.7,
-          "2": 5.1
-        },
-        "bands": {
-          "1": [
-            31.0,
-            41.4
-          ],
-          "X": [
-            29.7,
-            39.1
-          ],
-          "2": [
-            24.3,
-            34.5
-          ]
-        },
-        "avg_sigma": 5.0,
-        "uncertainty_score": 35,
-        "uncertainty_level": "Orta Sapma",
-        "uncertainty_reasons": [
-          "Moreirense FC hücum xG sapması (+2.9)",
-          "3 şüpheli oyuncu durumu net değil"
-        ],
-        "draw_affinity": 73.0,
-        "draw_reasons": [
-          "Güç dengesi çok yakın",
-          "İki alçak blok takım: düşük tempolu kilitlenme"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": true,
-        "deviations": [
-          "Nacional xG'sinin -1.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "Moreirense FC xG beklentisinin +2.9 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "Moreirense FC kalesinde xGA'sından 3.5 gol fazla yemiş; direnci sanılandan yüksek"
-        ]
-      }
-    },
-    {
-      "id": "bfcd460f28a448ec83a6fc205ec7164d",
-      "league_key": "soccer_netherlands_eredivisie",
-      "league_name": "Eredivisie",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-20T18:45:00+03:00",
-      "home": "Go Ahead Eagles",
-      "away": "Ajax",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-      "away_logo": null,
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 5.46,
-        "X": 4.86,
-        "2": 1.55
-      },
-      "overround_pct": 3.41,
-      "prob_sharp": {
-        "1": 17.7,
-        "X": 19.9,
-        "2": 62.4
-      },
-      "opening_prob": {
-        "1": 21.2,
-        "X": 21.2,
-        "2": 57.6
-      },
-      "delta_pp": {
-        "1": -3.5,
-        "X": -1.3,
-        "2": 4.8
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (16m)",
-        "home": {
-          "rank": 11,
-          "pts": 20,
-          "form_all": "BBMGMGMMGM",
-          "form_venue": "BBGMG",
-          "last10": {
-            "form": "BBMGMGMMGM",
-            "n": 10,
-            "w": 3,
-            "d": 2,
-            "l": 5,
-            "pts": 11,
-            "ppg": 1.1,
-            "gf": 12,
-            "ga": 24,
-            "clean_sheets": 1,
-            "btts": 5,
-            "matches": [
-              {
-                "dt": "2026-09-20",
-                "opp": "Nijmegen",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Sparta Rotterdam",
-                "ha": "E",
-                "gf": 3,
-                "ga": 3,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-18",
-                "opp": "Zwolle",
-                "ha": "D",
-                "gf": 1,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-23",
-                "opp": "Telstar",
-                "ha": "E",
-                "gf": 3,
-                "ga": 2,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Cambuur",
-                "ha": "D",
-                "gf": 0,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-07",
-                "opp": "Excelsior",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-22",
-                "opp": "For Sittard",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "PSV Eindhoven",
-                "ha": "D",
-                "gf": 0,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Twente",
-                "ha": "E",
-                "gf": 3,
-                "ga": 2,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-12",
-                "opp": "Heerenveen",
-                "ha": "D",
-                "gf": 0,
-                "ga": 3,
-                "res": "M"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "BBGMG",
-            "pts": 8,
-            "gf": 10,
-            "ga": 9,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MMGMM",
-            "pts": 3,
-            "gf": 2,
-            "ga": 15,
-            "n": 5
-          },
-          "npxg_pg": 1.83,
-          "npxga_pg": 1.75,
-          "luck_goals": -2.24,
-          "concede_luck": -9.05,
-          "xg_compare": {
-            "n": 16,
-            "source": "Şut-Kalite xG (16m)",
-            "xg_pg": 1.83,
-            "npxg_pg": 1.83,
-            "gf_pg": 1.69,
-            "att_diff_total": -2.24,
-            "att_diff_pg": -0.14,
-            "xga_pg": 1.75,
-            "npxga_pg": 1.75,
-            "ga_pg": 2.31,
-            "def_diff_total": -9.05,
-            "def_diff_pg": -0.57
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 34.8,
-            "kontrol": 49.8,
-            "direkt": 77.9,
-            "gecis": 70.5,
-            "blok": 51.1,
-            "durantop": 79.2
-          },
-          "rest_days": 7.9,
-          "matches_14d": 2,
-          "rest_detail": {
-            "days": 7.9,
-            "hours": 190.0,
-            "matches_14d": 2,
-            "prev_date": "12.12 20:45",
-            "prev_opp": "Heerenveen",
-            "prev_comp": "Ered",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": -0.08,
-          "injuries": []
-        },
-        "away": {
-          "rank": 2,
-          "pts": 35,
-          "form_all": "BBGGGBGBGG",
-          "form_venue": "GGGBB",
-          "last10": {
-            "form": "BBGGGBGBGG",
-            "n": 10,
-            "w": 6,
-            "d": 4,
-            "l": 0,
-            "pts": 22,
-            "ppg": 2.2,
-            "gf": 23,
-            "ga": 10,
-            "clean_sheets": 3,
-            "btts": 7,
-            "matches": [
-              {
-                "dt": "2026-09-19",
-                "opp": "Excelsior",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Nijmegen",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-18",
-                "opp": "Groningen",
-                "ha": "D",
-                "gf": 5,
-                "ga": 2,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Sparta Rotterdam",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "AZ Alkmaar",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Twente",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-22",
-                "opp": "Den Haag",
-                "ha": "E",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-29",
-                "opp": "Feyenoord",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Utrecht",
-                "ha": "E",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Cambuur",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "BGGGG",
-            "pts": 13,
-            "gf": 11,
-            "ga": 2,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGGBB",
-            "pts": 11,
-            "gf": 15,
-            "ga": 7,
-            "n": 5
-          },
-          "npxg_pg": 2.28,
-          "npxga_pg": 1.34,
-          "luck_goals": 5.53,
-          "concede_luck": 4.51,
-          "xg_compare": {
-            "n": 16,
-            "source": "Şut-Kalite xG (16m)",
-            "xg_pg": 2.28,
-            "npxg_pg": 2.28,
-            "gf_pg": 2.62,
-            "att_diff_total": 5.53,
-            "att_diff_pg": 0.35,
-            "xga_pg": 1.34,
-            "npxga_pg": 1.34,
-            "ga_pg": 1.06,
-            "def_diff_total": 4.51,
-            "def_diff_pg": 0.28
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 47.8,
-            "kontrol": 66.0,
-            "direkt": 65.7,
-            "gecis": 54.7,
-            "blok": 61.2,
-            "durantop": 78.3
-          },
-          "rest_days": null,
-          "matches_14d": null,
-          "rest_detail": null,
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "uefa_context": null,
-          "residual_vs_opp_style": -0.45,
-          "injuries": [
-            {
-              "name": "Anton Gaaei",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "DF",
-              "apps": 6,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Jorthy Mokio",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 13,
-              "goals": 4,
-              "return": ""
-            },
-            {
-              "name": "Owen Wijndal",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "DF",
-              "apps": 9,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Kasper Dolberg",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "FV",
-              "apps": 6,
-              "goals": 2,
-              "return": ""
-            },
-            {
-              "name": "Youri Regeer",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 2,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 26.3,
-          "X": 21.1,
-          "2": 52.6
-        },
-        "sigma_pp": {
-          "1": 8.6,
-          "X": 6.1,
-          "2": 9.0
-        },
-        "bands": {
-          "1": [
-            17.7,
-            34.9
-          ],
-          "X": [
-            15.0,
-            27.2
-          ],
-          "2": [
-            43.6,
-            61.6
-          ]
-        },
-        "avg_sigma": 7.9,
-        "uncertainty_score": 69,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "Ajax hücum xG sapması (+5.5)",
-          "Ajax savunma şansı (+4.5)",
-          "4 şüpheli oyuncu durumu net değil"
-        ],
-        "draw_affinity": 50.0,
-        "draw_reasons": [
-          "Ajax xG üstü şanslı dönemden geliyor",
-          "İki fiziksel/direkt takım: sert ve dengeli maç"
-        ],
-        "best_pair": "X2",
-        "best_x_pair": "X2",
-        "single_pick": "2",
-        "x_single_eligible": false,
-        "deviations": [
-          "Go Ahead Eagles xG'sinin -2.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "Ajax xG beklentisinin +5.5 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "Go Ahead Eagles verdiği pozisyondan 9.1 gol fazla yemiş; savunması tabeladan sağlam"
         ]
       }
     },
