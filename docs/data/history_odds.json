@@ -134,5 +134,125 @@
       "2": 65.9
     },
     "commence_time": "2026-12-27T19:00:00+00:00"
+  },
+  "7b8e9fbe2e01f6d226912da50200056b": {
+    "opening_prob": {
+      "1": 37.8,
+      "X": 26.5,
+      "2": 35.8
+    },
+    "commence_time": "2026-12-29T19:30:00+00:00"
+  },
+  "11f8dde7b5944d106be79aee8c88f4db": {
+    "opening_prob": {
+      "1": 18.9,
+      "X": 25.6,
+      "2": 55.5
+    },
+    "commence_time": "2026-12-29T19:30:00+00:00"
+  },
+  "bcbe960e6a5b39536305f784e72be6c9": {
+    "opening_prob": {
+      "1": 20.6,
+      "X": 22.9,
+      "2": 56.5
+    },
+    "commence_time": "2026-12-29T20:15:00+00:00"
+  },
+  "dd26c58d8d16d61459d2f466db206ed5": {
+    "opening_prob": {
+      "1": 17.8,
+      "X": 23.1,
+      "2": 59.1
+    },
+    "commence_time": "2026-12-30T19:30:00+00:00"
+  },
+  "614e16c3fea8e90c03ccb61f5f66eea7": {
+    "opening_prob": {
+      "1": 26.0,
+      "X": 24.6,
+      "2": 49.4
+    },
+    "commence_time": "2026-12-30T19:30:00+00:00"
+  },
+  "59173e89b34c91bdb63264dfe7bc8d44": {
+    "opening_prob": {
+      "1": 24.9,
+      "X": 23.3,
+      "2": 51.8
+    },
+    "commence_time": "2026-12-30T19:30:00+00:00"
+  },
+  "f75d58e41afc77de7f5e1fbf892a579d": {
+    "opening_prob": {
+      "1": 56.5,
+      "X": 23.7,
+      "2": 19.7
+    },
+    "commence_time": "2026-12-30T19:30:00+00:00"
+  },
+  "7173e037440dfe4d2677523af25d7a9c": {
+    "opening_prob": {
+      "1": 45.0,
+      "X": 26.3,
+      "2": 28.7
+    },
+    "commence_time": "2026-12-30T19:30:00+00:00"
+  },
+  "3a22512dccf13c475e6592e80fc898e3": {
+    "opening_prob": {
+      "1": 35.5,
+      "X": 23.8,
+      "2": 40.8
+    },
+    "commence_time": "2026-12-30T20:15:00+00:00"
+  },
+  "9c2249676e25040a6e28e430b8067ed3": {
+    "opening_prob": {
+      "1": 22.0,
+      "X": 22.1,
+      "2": 55.9
+    },
+    "commence_time": "2026-12-30T20:15:00+00:00"
+  },
+  "054964c59ca26de663dc123ca3d6f0c5": {
+    "opening_prob": {
+      "1": 47.0,
+      "X": 27.7,
+      "2": 25.3
+    },
+    "commence_time": "2026-12-27T15:30:00+00:00"
+  },
+  "st_official_12_kortrijk_cerclebr": {
+    "opening_prob": {
+      "1": 38.3,
+      "X": 26.3,
+      "2": 35.4
+    },
+    "commence_time": "2026-12-26T15:00:00+00:00"
+  },
+  "st_official_13_standard_unionsai": {
+    "opening_prob": {
+      "1": 18.4,
+      "X": 21.9,
+      "2": 59.7
+    },
+    "commence_time": "2026-12-26T19:45:00+00:00"
+  },
+  "st_official_14_kaagent_antwerp": {
+    "opening_prob": {
+      "1": 56.3,
+      "X": 24.0,
+      "2": 19.7
+    },
+    "commence_time": "2026-12-27T17:30:00+00:00"
+  },
+  "st_official_15_mechelen_zultewar": {
+    "opening_prob": {
+      "1": 33.2,
+      "X": 27.3,
+      "2": 39.5
+    },
+    "commence_time": "2026-12-27T18:15:00+00:00"
   }
 }
