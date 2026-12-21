@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-21T19:04:10+03:00",
+    "updated_at": "2026-12-21T20:58:07+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 143,
     "odds_credits_used": 357,
-    "week_label": "33 Aktif Maç",
+    "week_label": "32 Aktif Maç",
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1547 maç · Spor Toto profil: 14/15 · Sakatlık: 188 takım",
+    "engine_status": "ESPN: 470 logo / 1547 maç · Spor Toto profil: 14/15 · Sakatlık: 191 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -685,30 +685,30 @@
           "2": 32.1
         },
         "sigma_pp": {
-          "1": 6.5,
-          "X": 5.2,
-          "2": 6.2
+          "1": 6.7,
+          "X": 5.4,
+          "2": 6.4
         },
         "bands": {
           "1": [
-            36.5,
-            49.5
+            36.3,
+            49.7
           ],
           "X": [
-            19.8,
-            30.2
+            19.6,
+            30.4
           ],
           "2": [
-            25.9,
-            38.3
+            25.7,
+            38.5
           ]
         },
-        "avg_sigma": 6.0,
-        "uncertainty_score": 47,
-        "uncertainty_level": "Orta Sapma",
+        "avg_sigma": 6.2,
+        "uncertainty_score": 49,
+        "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Cercle Brugge savunma şansı (+2.3)",
-          "2 şüpheli oyuncu durumu net değil",
+          "3 şüpheli oyuncu durumu net değil",
           "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 49.0,
@@ -1436,13 +1436,13 @@
             "variant": "Tahmin mutlak değildir (±8.8p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "15/15 katkısı 1.76×",
             "gain_15x": 1.76,
-            "injuries_home": "Joel Ordonez (Şüpheli)",
+            "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
               "xg_luck": "Veri sınırlı",
               "styles": "Veri sınırlı",
-              "inj_rest": "Eksik 0/0 · Dinl 5.8g / —"
+              "inj_rest": "Eksik 1/0 · Dinl 5.8g / —"
             }
           }
         },
@@ -1460,33 +1460,33 @@
             "2": 32.1
           },
           "sigma_pp": {
-            "1": 6.5,
-            "X": 5.2,
-            "2": 6.2
+            "1": 6.7,
+            "X": 5.4,
+            "2": 6.4
           },
           "bands": {
             "1": [
-              36.5,
-              49.5
+              36.3,
+              49.7
             ],
             "X": [
-              19.8,
-              30.2
+              19.6,
+              30.4
             ],
             "2": [
-              25.9,
-              38.3
+              25.7,
+              38.5
             ]
           },
-          "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 47,
+          "uncertainty_level": "Yüksek Sapma",
+          "uncertainty_score": 49,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Kortrijk ihtimalini %43.0 (±6.5 sapma · bant %36–%50, piyasa %38.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
-            "budget_role": "Tek omurga (%43.0 ±6.5)",
+            "summary": "Model Kortrijk ihtimalini %43.0 (±6.7 sapma · bant %36–%50, piyasa %38.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%43.0 ±6.7)",
             "gain_15x": 1.0,
-            "injuries_home": "Gilles Ruyssen (Cezalı)",
+            "injuries_home": "Gilles Ruyssen (Cezalı), Boris Lambert (Şüpheli)",
             "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-2B-4M",
@@ -2227,13 +2227,13 @@
             "variant": "Tahmin mutlak değildir (±8.8p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "15/15 katkısı 1.76×",
             "gain_15x": 1.76,
-            "injuries_home": "Joel Ordonez (Şüpheli)",
+            "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
               "xg_luck": "Veri sınırlı",
               "styles": "Veri sınırlı",
-              "inj_rest": "Eksik 0/0 · Dinl 5.8g / —"
+              "inj_rest": "Eksik 1/0 · Dinl 5.8g / —"
             }
           }
         },
@@ -2252,33 +2252,33 @@
             "2": 32.1
           },
           "sigma_pp": {
-            "1": 6.5,
-            "X": 5.2,
-            "2": 6.2
+            "1": 6.7,
+            "X": 5.4,
+            "2": 6.4
           },
           "bands": {
             "1": [
-              36.5,
-              49.5
+              36.3,
+              49.7
             ],
             "X": [
-              19.8,
-              30.2
+              19.6,
+              30.4
             ],
             "2": [
-              25.9,
-              38.3
+              25.7,
+              38.5
             ]
           },
-          "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 47,
+          "uncertainty_level": "Yüksek Sapma",
+          "uncertainty_score": 49,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.9 ±5.4 · bant %63–%73 · Orta Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%25.0 ±5.2) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.9 ±5.6 · bant %62–%74 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%25.0 ±5.4) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
             "budget_role": "15/15 katkısı 1.58×",
             "gain_15x": 1.58,
-            "injuries_home": "Gilles Ruyssen (Cezalı)",
+            "injuries_home": "Gilles Ruyssen (Cezalı), Boris Lambert (Şüpheli)",
             "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-2B-4M",
@@ -3020,13 +3020,13 @@
             "variant": "Tahmin mutlak değildir (±8.8p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "15/15 katkısı 1.76×",
             "gain_15x": 1.76,
-            "injuries_home": "Joel Ordonez (Şüpheli)",
+            "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
               "xg_luck": "Veri sınırlı",
               "styles": "Veri sınırlı",
-              "inj_rest": "Eksik 0/0 · Dinl 5.8g / —"
+              "inj_rest": "Eksik 1/0 · Dinl 5.8g / —"
             }
           }
         },
@@ -3045,33 +3045,33 @@
             "2": 32.1
           },
           "sigma_pp": {
-            "1": 6.5,
-            "X": 5.2,
-            "2": 6.2
+            "1": 6.7,
+            "X": 5.4,
+            "2": 6.4
           },
           "bands": {
             "1": [
-              36.5,
-              49.5
+              36.3,
+              49.7
             ],
             "X": [
-              19.8,
-              30.2
+              19.6,
+              30.4
             ],
             "2": [
-              25.9,
-              38.3
+              25.7,
+              38.5
             ]
           },
-          "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 47,
+          "uncertainty_level": "Yüksek Sapma",
+          "uncertainty_score": 49,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.9 ±5.4 · bant %63–%73 · Orta Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%25.0 ±5.2) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 2 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.9 ±5.6 · bant %62–%74 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%25.0 ±5.4) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
             "budget_role": "15/15 katkısı 1.58×",
             "gain_15x": 1.58,
-            "injuries_home": "Gilles Ruyssen (Cezalı)",
+            "injuries_home": "Gilles Ruyssen (Cezalı), Boris Lambert (Şüpheli)",
             "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-2B-4M",
@@ -8495,6 +8495,15 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
+              "name": "Gustaf Nilsson",
+              "status": "Kesin Yok",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 0,
+              "goals": 0,
+              "return": "2026-12-31"
+            },
+            {
               "name": "Joel Ordonez",
               "status": "Şüpheli",
               "detail": "Ayak",
@@ -8779,6 +8788,15 @@
               "apps": 8,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Boris Lambert",
+              "status": "Şüpheli",
+              "detail": "Darbe",
+              "pos": "OS",
+              "apps": 10,
+              "goals": 0,
+              "return": ""
             }
           ]
         },
@@ -8993,30 +9011,30 @@
           "2": 32.1
         },
         "sigma_pp": {
-          "1": 6.5,
-          "X": 5.2,
-          "2": 6.2
+          "1": 6.7,
+          "X": 5.4,
+          "2": 6.4
         },
         "bands": {
           "1": [
-            36.5,
-            49.5
+            36.3,
+            49.7
           ],
           "X": [
-            19.8,
-            30.2
+            19.6,
+            30.4
           ],
           "2": [
-            25.9,
-            38.3
+            25.7,
+            38.5
           ]
         },
-        "avg_sigma": 6.0,
-        "uncertainty_score": 47,
-        "uncertainty_level": "Orta Sapma",
+        "avg_sigma": 6.2,
+        "uncertainty_score": 49,
+        "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Cercle Brugge savunma şansı (+2.3)",
-          "2 şüpheli oyuncu durumu net değil",
+          "3 şüpheli oyuncu durumu net değil",
           "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 49.0,
@@ -10440,497 +10458,6 @@
           "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
           "Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam",
           "Zulte Waregem kalesinde xGA'sından 5.3 gol fazla yemiş; direnci sanılandan yüksek"
-        ]
-      }
-    },
-    {
-      "id": "a05e3e42e31ae8552773d5590ecb1064",
-      "league_key": "soccer_turkey_super_league",
-      "league_name": "Süper Lig",
-      "group": "tr",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-21T20:00:00+03:00",
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.54,
-        "X": 4.49,
-        "2": 6.1
-      },
-      "overround_pct": 3.6,
-      "prob_sharp": {
-        "1": 62.7,
-        "X": 21.5,
-        "2": 15.8
-      },
-      "opening_prob": {
-        "1": 65.8,
-        "X": 19.6,
-        "2": 14.6
-      },
-      "delta_pp": {
-        "1": -3.1,
-        "X": 1.9,
-        "2": 1.2
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (15m)",
-        "home": {
-          "rank": 2,
-          "pts": 34,
-          "form_all": "GGGGGGGGGM",
-          "form_venue": "GGGGG",
-          "last10": {
-            "form": "GGGGGGGGGM",
-            "n": 10,
-            "w": 9,
-            "d": 0,
-            "l": 1,
-            "pts": 27,
-            "ppg": 2.7,
-            "gf": 23,
-            "ga": 6,
-            "clean_sheets": 8,
-            "btts": 2,
-            "matches": [
-              {
-                "dt": "2026-09-19",
-                "opp": "Galatasaray",
-                "ha": "E",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Samsunspor",
-                "ha": "D",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-19",
-                "opp": "Besiktas",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-26",
-                "opp": "Rizespor",
-                "ha": "D",
-                "gf": 4,
-                "ga": 3,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-01",
-                "opp": "Gaziantep",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Alanyaspor",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-22",
-                "opp": "Eyupspor",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-30",
-                "opp": "Goztep",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Corum",
-                "ha": "E",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Fenerbahce",
-                "ha": "D",
-                "gf": 1,
-                "ga": 3,
-                "res": "M"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GGGGG",
-            "pts": 15,
-            "gf": 12,
-            "ga": 0,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGGGM",
-            "pts": 12,
-            "gf": 11,
-            "ga": 6,
-            "n": 5
-          },
-          "npxg_pg": 1.93,
-          "npxga_pg": 1.66,
-          "luck_goals": 3.02,
-          "concede_luck": 13.84,
-          "xg_compare": {
-            "n": 15,
-            "source": "Şut-Kalite xG (15m)",
-            "xg_pg": 1.93,
-            "npxg_pg": 1.93,
-            "gf_pg": 2.13,
-            "att_diff_total": 3.02,
-            "att_diff_pg": 0.2,
-            "xga_pg": 1.66,
-            "npxga_pg": 1.66,
-            "ga_pg": 0.73,
-            "def_diff_total": 13.84,
-            "def_diff_pg": 0.92
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 45.9,
-            "kontrol": 54.4,
-            "direkt": 77.0,
-            "gecis": 68.0,
-            "blok": 53.3,
-            "durantop": 70.2
-          },
-          "rest_days": 3.9,
-          "matches_14d": 3,
-          "rest_detail": {
-            "days": 3.9,
-            "hours": 93.0,
-            "matches_14d": 3,
-            "prev_date": "17.12 23:00",
-            "prev_opp": "Red Star Belgrade",
-            "prev_comp": "UECL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "uefa_context": null,
-          "residual_vs_opp_style": -0.02,
-          "injuries": [
-            {
-              "name": "Fabinho",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "OS",
-              "apps": 13,
-              "goals": 0,
-              "return": "2027-01-17"
-            },
-            {
-              "name": "Batista Mendy",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Muhammed Cham",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Mohamed Salah",
-              "status": "Şüpheli",
-              "detail": "Arka adale",
-              "pos": "FV",
-              "apps": 15,
-              "goals": 11,
-              "return": "2026-12-25"
-            },
-            {
-              "name": "Arseniy Batagov",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Okay Yokuslu",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 7,
-          "pts": 27,
-          "form_all": "GMMGBGBGBG",
-          "form_venue": "MGGGB",
-          "last10": {
-            "form": "GMMGBGBGBG",
-            "n": 10,
-            "w": 5,
-            "d": 3,
-            "l": 2,
-            "pts": 18,
-            "ppg": 1.8,
-            "gf": 15,
-            "ga": 10,
-            "clean_sheets": 4,
-            "btts": 6,
-            "matches": [
-              {
-                "dt": "2026-09-19",
-                "opp": "Gaziantep",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-11",
-                "opp": "Besiktas",
-                "ha": "D",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-18",
-                "opp": "Goztep",
-                "ha": "E",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-23",
-                "opp": "Alanyaspor",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Rizespor",
-                "ha": "E",
-                "gf": 0,
-                "ga": 0,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-07",
-                "opp": "Eyupspor",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-21",
-                "opp": "Fenerbahce",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-29",
-                "opp": "Corum",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Erzurumspor",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Genclerbirligi",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GMBBG",
-            "pts": 8,
-            "gf": 7,
-            "ga": 5,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MGGGB",
-            "pts": 10,
-            "gf": 8,
-            "ga": 5,
-            "n": 5
-          },
-          "npxg_pg": 1.53,
-          "npxga_pg": 1.38,
-          "luck_goals": -2.93,
-          "concede_luck": 6.75,
-          "xg_compare": {
-            "n": 15,
-            "source": "Şut-Kalite xG (15m)",
-            "xg_pg": 1.53,
-            "npxg_pg": 1.53,
-            "gf_pg": 1.33,
-            "att_diff_total": -2.93,
-            "att_diff_pg": -0.2,
-            "xga_pg": 1.38,
-            "npxga_pg": 1.38,
-            "ga_pg": 0.93,
-            "def_diff_total": 6.75,
-            "def_diff_pg": 0.45
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 57.7,
-            "kontrol": 51.4,
-            "direkt": 74.3,
-            "gecis": 66.9,
-            "blok": 47.0,
-            "durantop": 54.2
-          },
-          "rest_days": 8.3,
-          "matches_14d": 1,
-          "rest_detail": {
-            "days": 8.3,
-            "hours": 198.5,
-            "matches_14d": 1,
-            "prev_date": "13.12 13:30",
-            "prev_opp": "Genclerbirligi",
-            "prev_comp": "SL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": -0.68,
-          "injuries": [
-            {
-              "name": "Dan Agyei",
-              "status": "Kesin Yok",
-              "detail": "Kas",
-              "pos": "FV",
-              "apps": 13,
-              "goals": 3,
-              "return": "2026-12-31"
-            },
-            {
-              "name": "Show",
-              "status": "Şüpheli",
-              "detail": "Kasık",
-              "pos": "OS",
-              "apps": 11,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Aleksandar Jovanovic",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "KL",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 52.3,
-          "X": 22.7,
-          "2": 25.0
-        },
-        "sigma_pp": {
-          "1": 10.1,
-          "X": 7.0,
-          "2": 9.6
-        },
-        "bands": {
-          "1": [
-            42.2,
-            62.4
-          ],
-          "X": [
-            15.7,
-            29.7
-          ],
-          "2": [
-            15.4,
-            34.6
-          ]
-        },
-        "avg_sigma": 8.9,
-        "uncertainty_score": 81,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "Trabzonspor hücum xG sapması (+3.0)",
-          "Trabzonspor savunma şansı (+13.8)",
-          "Kocaelispor savunma şansı (+6.8)"
-        ],
-        "draw_affinity": 37.0,
-        "draw_reasons": [
-          "Trabzonspor xG üstü şanslı dönemden geliyor",
-          "Kocaelispor deplasmanda dirençli (2.0p)",
-          "Favori Trabzonspor eksiklerle çıkıyor"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": false,
-        "deviations": [
-          "Trabzonspor ürettiğinden +3.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
-          "Kocaelispor oyun gücüne göre -2.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
-          "Trabzonspor verdiği xGA'ya göre +13.8 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan"
         ]
       }
     },
