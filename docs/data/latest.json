@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-21T22:58:02+03:00",
+    "updated_at": "2026-12-22T00:56:41+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 143,
     "odds_credits_used": 357,
-    "week_label": "31 Aktif Maç",
+    "week_label": "28 Aktif Maç",
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1548 maç · Spor Toto profil: 14/15 · Sakatlık: 191 takım",
+    "engine_status": "ESPN: 470 logo / 1550 maç · Spor Toto profil: 14/15 · Sakatlık: 191 takım",
     "rps_signals": {
       "n_matches": 3582,
       "signals": [
@@ -677,7 +677,7 @@
         "single_pick": "1",
         "x_single_eligible": true,
         "deviations": [
-          "Halk 1 tarafına %81 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %80 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_12_kortrijk_cerclebr": {
@@ -811,7 +811,7 @@
         "deviations": [
           "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %74 yığılmış (piyasa %56.3); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %75 yığılmış (piyasa %56.3); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_15_mechelen_zultewar": {
@@ -1436,7 +1436,7 @@
           "draw_affinity": 53.0,
           "analysis": {
             "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.76× güçlendiriyor (kapsama %67.0 ±8.0 · bant %59–%75 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%29.0 ±8.1) kilit sigorta görevi görüyor.",
-            "variant": "Halk 1 tarafına %81 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır. Sapma kaynakları: Takım xG/stil profili eksik, Keskin oran henüz açılmadı (xG ön tahmini).",
+            "variant": "Halk 1 tarafına %80 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır. Sapma kaynakları: Takım xG/stil profili eksik, Keskin oran henüz açılmadı (xG ön tahmini).",
             "budget_role": "15/15 katkısı 1.76×",
             "gain_15x": 1.76,
             "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
@@ -2227,7 +2227,7 @@
           "draw_affinity": 53.0,
           "analysis": {
             "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.76× güçlendiriyor (kapsama %67.0 ±8.0 · bant %59–%75 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%29.0 ±8.1) kilit sigorta görevi görüyor.",
-            "variant": "Halk 1 tarafına %81 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır. Sapma kaynakları: Takım xG/stil profili eksik, Keskin oran henüz açılmadı (xG ön tahmini).",
+            "variant": "Halk 1 tarafına %80 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır. Sapma kaynakları: Takım xG/stil profili eksik, Keskin oran henüz açılmadı (xG ön tahmini).",
             "budget_role": "15/15 katkısı 1.76×",
             "gain_15x": 1.76,
             "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
@@ -3020,7 +3020,7 @@
           "draw_affinity": 53.0,
           "analysis": {
             "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.76× güçlendiriyor (kapsama %67.0 ±8.0 · bant %59–%75 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%29.0 ±8.1) kilit sigorta görevi görüyor.",
-            "variant": "Halk 1 tarafına %81 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır. Sapma kaynakları: Takım xG/stil profili eksik, Keskin oran henüz açılmadı (xG ön tahmini).",
+            "variant": "Halk 1 tarafına %80 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır. Sapma kaynakları: Takım xG/stil profili eksik, Keskin oran henüz açılmadı (xG ön tahmini).",
             "budget_role": "15/15 katkısı 1.76×",
             "gain_15x": 1.76,
             "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
@@ -3274,14 +3274,14 @@
         "2": 0.2
       },
       "public_pct": {
-        "1": 55.2,
-        "X": 30.0,
-        "2": 14.8
+        "1": 54.4,
+        "X": 31.3,
+        "2": 14.3
       },
       "edge": {
-        "1": 0.75,
-        "X": 0.92,
-        "2": 2.1
+        "1": 0.76,
+        "X": 0.88,
+        "2": 2.17
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -3765,7 +3765,7 @@
         "2": -2.3
       },
       "public_pct": {
-        "1": 59.6,
+        "1": 59.7,
         "X": 28.6,
         "2": 11.7
       },
@@ -4254,14 +4254,14 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 11.7,
-        "X": 33.6,
-        "2": 54.8
+        "1": 13.3,
+        "X": 33.3,
+        "2": 53.4
       },
       "edge": {
-        "1": 2.01,
-        "X": 0.76,
-        "2": 0.93
+        "1": 1.77,
+        "X": 0.77,
+        "2": 0.96
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -4790,12 +4790,12 @@
         "2": 3.4
       },
       "public_pct": {
-        "1": 9.1,
+        "1": 8.8,
         "X": 25.6,
-        "2": 65.3
+        "2": 65.7
       },
       "edge": {
-        "1": 2.41,
+        "1": 2.49,
         "X": 0.87,
         "2": 0.85
       },
@@ -5312,14 +5312,14 @@
         "2": 2.0
       },
       "public_pct": {
-        "1": 58.3,
-        "X": 28.0,
-        "2": 13.7
+        "1": 58.1,
+        "X": 27.7,
+        "2": 14.2
       },
       "edge": {
-        "1": 0.74,
-        "X": 0.95,
-        "2": 2.2
+        "1": 0.75,
+        "X": 0.96,
+        "2": 2.12
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -5819,13 +5819,13 @@
         "2": 2.3
       },
       "public_pct": {
-        "1": 12.9,
-        "X": 31.5,
+        "1": 12.6,
+        "X": 31.8,
         "2": 55.6
       },
       "edge": {
-        "1": 1.28,
-        "X": 0.67,
+        "1": 1.31,
+        "X": 0.66,
         "2": 1.12
       },
       "tactical": {
@@ -6363,14 +6363,14 @@
         "2": -0.7
       },
       "public_pct": {
-        "1": 15.1,
-        "X": 27.3,
-        "2": 57.6
+        "1": 16.5,
+        "X": 27.0,
+        "2": 56.4
       },
       "edge": {
-        "1": 1.64,
-        "X": 0.85,
-        "2": 0.9
+        "1": 1.5,
+        "X": 0.86,
+        "2": 0.92
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -6836,13 +6836,13 @@
       },
       "public_pct": {
         "1": 13.7,
-        "X": 9.8,
-        "2": 76.5
+        "X": 10.5,
+        "2": 75.7
       },
       "edge": {
         "1": 1.49,
-        "X": 2.18,
-        "2": 0.76
+        "X": 2.04,
+        "2": 0.77
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -7370,14 +7370,14 @@
         "2": 1.3
       },
       "public_pct": {
-        "1": 66.5,
-        "X": 19.4,
-        "2": 14.1
+        "1": 65.1,
+        "X": 20.3,
+        "2": 14.5
       },
       "edge": {
-        "1": 0.67,
-        "X": 1.31,
-        "2": 2.14
+        "1": 0.68,
+        "X": 1.26,
+        "2": 2.08
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -7893,13 +7893,13 @@
       },
       "public_pct": {
         "1": 7.4,
-        "X": 15.5,
-        "2": 77.1
+        "X": 17.3,
+        "2": 75.3
       },
       "edge": {
         "1": 1.96,
-        "X": 1.3,
-        "2": 0.85
+        "X": 1.17,
+        "2": 0.87
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
@@ -8392,14 +8392,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 80.6,
-        "X": 12.5,
-        "2": 6.9
+        "1": 79.5,
+        "X": 14.6,
+        "2": 5.9
       },
       "edge": {
-        "1": 0.47,
-        "X": 2.32,
-        "2": 4.78
+        "1": 0.48,
+        "X": 1.99,
+        "2": 5.59
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -8649,7 +8649,7 @@
         "single_pick": "1",
         "x_single_eligible": true,
         "deviations": [
-          "Halk 1 tarafına %81 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %80 yığılmış (piyasa %38.0); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -8688,14 +8688,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 18.9,
-        "X": 44.2,
-        "2": 36.9
+        "1": 18.4,
+        "X": 43.3,
+        "2": 38.3
       },
       "edge": {
-        "1": 2.03,
-        "X": 0.6,
-        "2": 0.96
+        "1": 2.08,
+        "X": 0.61,
+        "2": 0.92
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9188,14 +9188,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 18.9,
-        "X": 30.4,
-        "2": 50.7
+        "1": 17.2,
+        "X": 30.3,
+        "2": 52.5
       },
       "edge": {
-        "1": 0.97,
+        "1": 1.07,
         "X": 0.72,
-        "2": 1.18
+        "2": 1.14
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9674,14 +9674,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 74.4,
+        "1": 74.8,
         "X": 15.4,
-        "2": 10.3
+        "2": 9.8
       },
       "edge": {
-        "1": 0.76,
+        "1": 0.75,
         "X": 1.56,
-        "2": 1.91
+        "2": 2.01
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -10094,7 +10094,7 @@
         "deviations": [
           "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %74 yığılmış (piyasa %56.3); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %75 yığılmış (piyasa %56.3); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -10133,14 +10133,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 50.4,
-        "X": 25.4,
-        "2": 24.3
+        "1": 48.7,
+        "X": 25.1,
+        "2": 26.2
       },
       "edge": {
-        "1": 0.66,
-        "X": 1.07,
-        "2": 1.63
+        "1": 0.68,
+        "X": 1.09,
+        "2": 1.51
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -10584,1470 +10584,6 @@
           "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
           "Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam",
           "Zulte Waregem kalesinde xGA'sından 5.3 gol fazla yemiş; direnci sanılandan yüksek"
-        ]
-      }
-    },
-    {
-      "id": "99bda48fd8bed04e7157ac15a1b50a9a",
-      "league_key": "soccer_epl",
-      "league_name": "Premier Lig",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-21T23:00:00+03:00",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 2.02,
-        "X": 3.81,
-        "2": 3.64
-      },
-      "overround_pct": 3.22,
-      "prob_sharp": {
-        "1": 48.0,
-        "X": 25.4,
-        "2": 26.6
-      },
-      "opening_prob": {
-        "1": 48.2,
-        "X": 24.7,
-        "2": 27.1
-      },
-      "delta_pp": {
-        "1": -0.2,
-        "X": 0.7,
-        "2": -0.5
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (15m)",
-        "home": {
-          "rank": 8,
-          "pts": 23,
-          "form_all": "GGMGMMMGGB",
-          "form_venue": "MGMGG",
-          "last10": {
-            "form": "GGMGMMMGGB",
-            "n": 10,
-            "w": 5,
-            "d": 1,
-            "l": 4,
-            "pts": 16,
-            "ppg": 1.6,
-            "gf": 20,
-            "ga": 15,
-            "clean_sheets": 3,
-            "btts": 5,
-            "matches": [
-              {
-                "dt": "2026-10-10",
-                "opp": "Bournemouth",
-                "ha": "E",
-                "gf": 5,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-17",
-                "opp": "Everton",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-24",
-                "opp": "Tottenham",
-                "ha": "E",
-                "gf": 0,
-                "ga": 2,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Man United",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Sunderland",
-                "ha": "D",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-21",
-                "opp": "Leeds",
-                "ha": "E",
-                "gf": 1,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-27",
-                "opp": "Nott'm Forest",
-                "ha": "D",
-                "gf": 2,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-02",
-                "opp": "Crystal Palace",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-05",
-                "opp": "Liverpool",
-                "ha": "E",
-                "gf": 3,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-12",
-                "opp": "Man City",
-                "ha": "D",
-                "gf": 3,
-                "ga": 3,
-                "res": "B"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "MGMGG",
-            "pts": 9,
-            "gf": 8,
-            "ga": 7,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MGMMB",
-            "pts": 4,
-            "gf": 7,
-            "ga": 10,
-            "n": 5
-          },
-          "npxg_pg": 1.77,
-          "npxga_pg": 1.57,
-          "luck_goals": 3.44,
-          "concede_luck": -3.41,
-          "xg_compare": {
-            "n": 15,
-            "source": "Şut-Kalite xG (15m)",
-            "xg_pg": 1.77,
-            "npxg_pg": 1.77,
-            "gf_pg": 2.0,
-            "att_diff_total": 3.44,
-            "att_diff_pg": 0.23,
-            "xga_pg": 1.57,
-            "npxga_pg": 1.57,
-            "ga_pg": 1.8,
-            "def_diff_total": -3.41,
-            "def_diff_pg": -0.23
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 42.3,
-            "kontrol": 55.9,
-            "direkt": 75.2,
-            "gecis": 66.0,
-            "blok": 53.4,
-            "durantop": 74.7
-          },
-          "rest_days": 9.1,
-          "matches_14d": 1,
-          "rest_detail": {
-            "days": 9.1,
-            "hours": 218.5,
-            "matches_14d": 1,
-            "prev_date": "12.12 20:30",
-            "prev_opp": "Manchester City",
-            "prev_comp": "EPL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.42,
-          "injuries": [
-            {
-              "name": "Emanuel Emegha",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "FV",
-              "apps": 6,
-              "goals": 4,
-              "return": "2027-01-16"
-            },
-            {
-              "name": "Jorrel Hato",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 6,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
-              "name": "Reece James",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "DF",
-              "apps": 4,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
-              "name": "Mykhaylo Mudryk",
-              "status": "Kesin Yok",
-              "detail": "Ayak bileği",
-              "pos": "FV",
-              "apps": 1,
-              "goals": 0,
-              "return": "2027-01-17"
-            },
-            {
-              "name": "Aaron Anselmino",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-30"
-            },
-            {
-              "name": "Alejandro Garnacho",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 4,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Dario Essugo",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 9,
-          "pts": 22,
-          "form_all": "BGGBBBBGBG",
-          "form_venue": "GGBBG",
-          "last10": {
-            "form": "BGGBBBBGBG",
-            "n": 10,
-            "w": 4,
-            "d": 6,
-            "l": 0,
-            "pts": 18,
-            "ppg": 1.8,
-            "gf": 23,
-            "ga": 14,
-            "clean_sheets": 3,
-            "btts": 7,
-            "matches": [
-              {
-                "dt": "2026-10-10",
-                "opp": "Brentford",
-                "ha": "E",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-17",
-                "opp": "Newcastle",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-24",
-                "opp": "Man City",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Fulham",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Man United",
-                "ha": "D",
-                "gf": 4,
-                "ga": 4,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-21",
-                "opp": "Sunderland",
-                "ha": "E",
-                "gf": 0,
-                "ga": 0,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Ipswich",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-02",
-                "opp": "Everton",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-05",
-                "opp": "Crystal Palace",
-                "ha": "E",
-                "gf": 3,
-                "ga": 3,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Coventry",
-                "ha": "D",
-                "gf": 6,
-                "ga": 0,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GBBGB",
-            "pts": 9,
-            "gf": 8,
-            "ga": 6,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGBBG",
-            "pts": 11,
-            "gf": 16,
-            "ga": 8,
-            "n": 5
-          },
-          "npxg_pg": 1.53,
-          "npxga_pg": 1.53,
-          "luck_goals": 4.01,
-          "concede_luck": 0.02,
-          "xg_compare": {
-            "n": 15,
-            "source": "Şut-Kalite xG (15m)",
-            "xg_pg": 1.53,
-            "npxg_pg": 1.53,
-            "gf_pg": 1.8,
-            "att_diff_total": 4.01,
-            "att_diff_pg": 0.27,
-            "xga_pg": 1.53,
-            "npxga_pg": 1.53,
-            "ga_pg": 1.53,
-            "def_diff_total": 0.02,
-            "def_diff_pg": 0.0
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 47.8,
-            "kontrol": 51.5,
-            "direkt": 70.6,
-            "gecis": 63.8,
-            "blok": 50.4,
-            "durantop": 66.7
-          },
-          "rest_days": 8.1,
-          "matches_14d": 2,
-          "rest_detail": {
-            "days": 8.1,
-            "hours": 195.5,
-            "matches_14d": 2,
-            "prev_date": "13.12 19:30",
-            "prev_opp": "Coventry City",
-            "prev_comp": "EPL",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": -0.01,
-          "injuries": [
-            {
-              "name": "V. Nilsson Lindeloef",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "DF",
-              "apps": 14,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
-              "name": "Leon Goretzka",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "OS",
-              "apps": 9,
-              "goals": 1,
-              "return": "2027-01-16"
-            },
-            {
-              "name": "Amadou Onana",
-              "status": "Kesin Yok",
-              "detail": "Diz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-06-01"
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 44.2,
-          "X": 30.2,
-          "2": 25.5
-        },
-        "sigma_pp": {
-          "1": 6.7,
-          "X": 6.1,
-          "2": 6.3
-        },
-        "bands": {
-          "1": [
-            37.5,
-            50.9
-          ],
-          "X": [
-            24.1,
-            36.3
-          ],
-          "2": [
-            19.2,
-            31.8
-          ]
-        },
-        "avg_sigma": 6.4,
-        "uncertainty_score": 51,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "Chelsea hücum xG sapması (+3.4)",
-          "Aston Villa hücum xG sapması (+4.0)",
-          "2 şüpheli oyuncu durumu net değil"
-        ],
-        "draw_affinity": 81.0,
-        "draw_reasons": [
-          "Son 10 maçta yüksek beraberlik alışkanlığı (1B + 6B)",
-          "Aston Villa deplasmanda dirençli (2.2p)",
-          "İki fiziksel/direkt takım: sert ve dengeli maç"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": true,
-        "deviations": [
-          "Chelsea ürettiğinden +3.4 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
-          "Aston Villa xG beklentisinin +4.0 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "Chelsea verdiği pozisyondan 3.4 gol fazla yemiş; savunması tabeladan sağlam"
-        ]
-      }
-    },
-    {
-      "id": "757d17128db67ba3b3eb351149229ff8",
-      "league_key": "soccer_spain_la_liga",
-      "league_name": "La Liga",
-      "group": "top5",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-21T23:00:00+03:00",
-      "home": "Athletic Bilbao",
-      "away": "Real Betis",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 1.93,
-        "X": 3.93,
-        "2": 3.87
-      },
-      "overround_pct": 3.1,
-      "prob_sharp": {
-        "1": 50.3,
-        "X": 24.7,
-        "2": 25.1
-      },
-      "opening_prob": {
-        "1": 45.5,
-        "X": 25.9,
-        "2": 28.7
-      },
-      "delta_pp": {
-        "1": 4.8,
-        "X": -1.2,
-        "2": -3.6
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (16m)",
-        "home": {
-          "rank": 7,
-          "pts": 24,
-          "form_all": "BMGGBMGBGB",
-          "form_venue": "BGGMB",
-          "last10": {
-            "form": "BMGGBMGBGB",
-            "n": 10,
-            "w": 4,
-            "d": 4,
-            "l": 2,
-            "pts": 16,
-            "ppg": 1.6,
-            "gf": 19,
-            "ga": 11,
-            "clean_sheets": 3,
-            "btts": 6,
-            "matches": [
-              {
-                "dt": "2026-10-17",
-                "opp": "Valencia",
-                "ha": "D",
-                "gf": 0,
-                "ga": 0,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-21",
-                "opp": "Levante",
-                "ha": "D",
-                "gf": 1,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Getafe",
-                "ha": "E",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-01",
-                "opp": "Sociedad",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-07",
-                "opp": "Osasuna",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-20",
-                "opp": "Espanol",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Malaga",
-                "ha": "D",
-                "gf": 4,
-                "ga": 3,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Real Madrid",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Vallecano",
-                "ha": "D",
-                "gf": 5,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "La Coruna",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "BGGMB",
-            "pts": 8,
-            "gf": 7,
-            "ga": 3,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "MBGGB",
-            "pts": 8,
-            "gf": 12,
-            "ga": 8,
-            "n": 5
-          },
-          "npxg_pg": 1.63,
-          "npxga_pg": 1.25,
-          "luck_goals": -0.09,
-          "concede_luck": 3.04,
-          "xg_compare": {
-            "n": 16,
-            "source": "Şut-Kalite xG (16m)",
-            "xg_pg": 1.63,
-            "npxg_pg": 1.63,
-            "gf_pg": 1.62,
-            "att_diff_total": -0.09,
-            "att_diff_pg": -0.01,
-            "xga_pg": 1.25,
-            "npxga_pg": 1.25,
-            "ga_pg": 1.06,
-            "def_diff_total": 3.04,
-            "def_diff_pg": 0.19
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 59.1,
-            "kontrol": 61.6,
-            "direkt": 63.6,
-            "gecis": 54.6,
-            "blok": 58.4,
-            "durantop": 83.3
-          },
-          "rest_days": 4.0,
-          "matches_14d": 3,
-          "rest_detail": {
-            "days": 4.0,
-            "hours": 96.0,
-            "matches_14d": 3,
-            "prev_date": "17.12 23:00",
-            "prev_opp": "Granada",
-            "prev_comp": "Copa",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.47,
-          "injuries": [
-            {
-              "name": "Yuri Berchiche",
-              "status": "Cezalı",
-              "detail": "Sarı kart cezası",
-              "pos": "DF",
-              "apps": 14,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Gorka Guruzeta",
-              "status": "Kesin Yok",
-              "detail": "Çapraz bağ",
-              "pos": "FV",
-              "apps": 5,
-              "goals": 0,
-              "return": "2027-06-19"
-            },
-            {
-              "name": "Unai Eguiluz",
-              "status": "Kesin Yok",
-              "detail": "Diz",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-16"
-            },
-            {
-              "name": "Yeray Alvarez",
-              "status": "Şüpheli",
-              "detail": "Baldır",
-              "pos": "DF",
-              "apps": 9,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 4,
-          "pts": 31,
-          "form_all": "BGMBGGBMGB",
-          "form_venue": "BBGBG",
-          "last10": {
-            "form": "BGMBGGBMGB",
-            "n": 10,
-            "w": 4,
-            "d": 4,
-            "l": 2,
-            "pts": 16,
-            "ppg": 1.6,
-            "gf": 20,
-            "ga": 17,
-            "clean_sheets": 2,
-            "btts": 7,
-            "matches": [
-              {
-                "dt": "2026-09-20",
-                "opp": "La Coruna",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-11",
-                "opp": "Osasuna",
-                "ha": "E",
-                "gf": 5,
-                "ga": 2,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-17",
-                "opp": "Barcelona",
-                "ha": "E",
-                "gf": 2,
-                "ga": 5,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Celta",
-                "ha": "D",
-                "gf": 0,
-                "ga": 0,
-                "res": "B"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Malaga",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Elche",
-                "ha": "D",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-21",
-                "opp": "Sevilla",
-                "ha": "D",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-11-28",
-                "opp": "Vallecano",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Ath Madrid",
-                "ha": "D",
-                "gf": 6,
-                "ga": 5,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-12",
-                "opp": "Santander",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GMGMB",
-            "pts": 7,
-            "gf": 10,
-            "ga": 10,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "BBGBG",
-            "pts": 9,
-            "gf": 10,
-            "ga": 7,
-            "n": 5
-          },
-          "npxg_pg": 1.94,
-          "npxga_pg": 1.74,
-          "luck_goals": -2.99,
-          "concede_luck": 4.84,
-          "xg_compare": {
-            "n": 16,
-            "source": "Şut-Kalite xG (16m)",
-            "xg_pg": 1.94,
-            "npxg_pg": 1.94,
-            "gf_pg": 1.75,
-            "att_diff_total": -2.99,
-            "att_diff_pg": -0.19,
-            "xga_pg": 1.74,
-            "npxga_pg": 1.74,
-            "ga_pg": 1.44,
-            "def_diff_total": 4.84,
-            "def_diff_pg": 0.3
-          },
-          "archetype": "Direkt & Fiziksel",
-          "styles": {
-            "pres": 43.7,
-            "kontrol": 55.3,
-            "direkt": 72.9,
-            "gecis": 64.4,
-            "blok": 50.9,
-            "durantop": 71.7
-          },
-          "rest_days": 6.1,
-          "matches_14d": 3,
-          "rest_detail": {
-            "days": 6.1,
-            "hours": 146.0,
-            "matches_14d": 3,
-            "prev_date": "15.12 21:00",
-            "prev_opp": "Zamora CF",
-            "prev_comp": "Copa",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.84,
-          "injuries": [
-            {
-              "name": "Antony",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 14,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Pablo Fornals",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 14,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Natan",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 13,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Dani Ceballos",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 9,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Valentin Gomez",
-              "status": "Şüpheli",
-              "detail": "Bel/Sırt",
-              "pos": "DF",
-              "apps": 5,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Giovani Lo Celso",
-              "status": "Şüpheli",
-              "detail": "Diz",
-              "pos": "OS",
-              "apps": 3,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 46.2,
-          "X": 25.1,
-          "2": 28.7
-        },
-        "sigma_pp": {
-          "1": 6.9,
-          "X": 5.7,
-          "2": 6.9
-        },
-        "bands": {
-          "1": [
-            39.3,
-            53.1
-          ],
-          "X": [
-            19.4,
-            30.8
-          ],
-          "2": [
-            21.8,
-            35.6
-          ]
-        },
-        "avg_sigma": 6.5,
-        "uncertainty_score": 53,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "Athletic Bilbao savunma şansı (+3.0)",
-          "Real Betis savunma şansı (+4.8)",
-          "7 şüpheli oyuncu durumu net değil"
-        ],
-        "draw_affinity": 63.0,
-        "draw_reasons": [
-          "Son 10 maçta yüksek beraberlik alışkanlığı (4B + 4B)",
-          "İki fiziksel/direkt takım: sert ve dengeli maç",
-          "Favori Athletic Bilbao eksiklerle çıkıyor"
-        ],
-        "best_pair": "1X",
-        "best_x_pair": "1X",
-        "single_pick": "1",
-        "x_single_eligible": false,
-        "deviations": [
-          "Real Betis oyun gücüne göre -3.0 gol eksik üretmiş; sürpriz gol potansiyeli var",
-          "Athletic Bilbao verdiği xGA'ya göre +3.0 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Real Betis kalesinde xGA'sından +4.8 gol az görmüş; savunma regresyonu riski var"
-        ]
-      }
-    },
-    {
-      "id": "31348cffd76312794d62f735906f8617",
-      "league_key": "soccer_portugal_primeira_liga",
-      "league_name": "Primeira Liga",
-      "group": "other",
-      "in_sportoto": false,
-      "toto_no": null,
-      "commence_time": "2026-12-21T23:45:00+03:00",
-      "home": "Famalicão",
-      "away": "FC Porto",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "sharp_book": "Pinnacle",
-      "odds": {
-        "1": 8.58,
-        "X": 5.03,
-        "2": 1.39
-      },
-      "overround_pct": 3.48,
-      "prob_sharp": {
-        "1": 11.3,
-        "X": 19.2,
-        "2": 69.5
-      },
-      "opening_prob": {
-        "1": 13.7,
-        "X": 21.0,
-        "2": 65.3
-      },
-      "delta_pp": {
-        "1": -2.4,
-        "X": -1.8,
-        "2": 4.2
-      },
-      "public_pct": null,
-      "edge": null,
-      "tactical": {
-        "xg_source": "Şut-Kalite xG (14m)",
-        "home": {
-          "rank": 10,
-          "pts": 17,
-          "form_all": "BBGMGMGMGB",
-          "form_venue": "BBMGG",
-          "last10": {
-            "form": "BBGMGMGMGB",
-            "n": 10,
-            "w": 4,
-            "d": 3,
-            "l": 3,
-            "pts": 15,
-            "ppg": 1.5,
-            "gf": 18,
-            "ga": 17,
-            "clean_sheets": 3,
-            "btts": 5,
-            "matches": [
-              {
-                "dt": "2026-09-05",
-                "opp": "Estrela",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-09-13",
-                "opp": "Sp Lisbon",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B"
-              },
-              {
-                "dt": "2026-09-19",
-                "opp": "Nacional",
-                "ha": "D",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-12",
-                "opp": "Alverca",
-                "ha": "E",
-                "gf": 1,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-10-25",
-                "opp": "Rio Ave",
-                "ha": "D",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-01",
-                "opp": "Sp Braga",
-                "ha": "D",
-                "gf": 0,
-                "ga": 3,
-                "res": "M"
-              },
-              {
-                "dt": "2026-11-06",
-                "opp": "Arouca",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-30",
-                "opp": "Benfica",
-                "ha": "D",
-                "gf": 0,
-                "ga": 4,
-                "res": "M"
-              },
-              {
-                "dt": "2026-12-06",
-                "opp": "Academico Viseu",
-                "ha": "E",
-                "gf": 3,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Moreirense",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "BBMGG",
-            "pts": 8,
-            "gf": 6,
-            "ga": 6,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGMMB",
-            "pts": 7,
-            "gf": 10,
-            "ga": 9,
-            "n": 5
-          },
-          "npxg_pg": 1.13,
-          "npxga_pg": 1.25,
-          "luck_goals": 4.17,
-          "concede_luck": -3.44,
-          "xg_compare": {
-            "n": 14,
-            "source": "Şut-Kalite xG (14m)",
-            "xg_pg": 1.13,
-            "npxg_pg": 1.13,
-            "gf_pg": 1.43,
-            "att_diff_total": 4.17,
-            "att_diff_pg": 0.3,
-            "xga_pg": 1.25,
-            "npxga_pg": 1.25,
-            "ga_pg": 1.5,
-            "def_diff_total": -3.44,
-            "def_diff_pg": -0.25
-          },
-          "archetype": "Alçak Blok & Geçiş",
-          "styles": {
-            "pres": 47.7,
-            "kontrol": 47.2,
-            "direkt": 75.3,
-            "gecis": 69.2,
-            "blok": 48.7,
-            "durantop": 67.6
-          },
-          "rest_days": 8.2,
-          "matches_14d": 1,
-          "rest_detail": {
-            "days": 8.2,
-            "hours": 197.2,
-            "matches_14d": 1,
-            "prev_date": "13.12 18:30",
-            "prev_opp": "Moreirense",
-            "prev_comp": "LP",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
-          "uefa_context": null,
-          "residual_vs_opp_style": null,
-          "injuries": [
-            {
-              "name": "Otar Mamageishvili",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-03-01"
-            },
-            {
-              "name": "Finn van Breemen",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 11,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Leny Meyer",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 4,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        },
-        "away": {
-          "rank": 1,
-          "pts": 40,
-          "form_all": "GGGGGGGGBG",
-          "form_venue": "GGGGB",
-          "last10": {
-            "form": "GGGGGGGGBG",
-            "n": 10,
-            "w": 9,
-            "d": 1,
-            "l": 0,
-            "pts": 28,
-            "ppg": 2.8,
-            "gf": 25,
-            "ga": 9,
-            "clean_sheets": 3,
-            "btts": 7,
-            "matches": [
-              {
-                "dt": "2026-09-04",
-                "opp": "Moreirense",
-                "ha": "E",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-12",
-                "opp": "Casa Pia",
-                "ha": "D",
-                "gf": 4,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-09-20",
-                "opp": "Benfica",
-                "ha": "E",
-                "gf": 3,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-10",
-                "opp": "Maritimo",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-24",
-                "opp": "Gil Vicente",
-                "ha": "D",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-10-31",
-                "opp": "Estoril",
-                "ha": "E",
-                "gf": 4,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-08",
-                "opp": "Guimaraes",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G"
-              },
-              {
-                "dt": "2026-11-29",
-                "opp": "Sp Lisbon",
-                "ha": "E",
-                "gf": 2,
-                "ga": 0,
-                "res": "G"
-              },
-              {
-                "dt": "2026-12-05",
-                "opp": "Santa Clara",
-                "ha": "D",
-                "gf": 2,
-                "ga": 2,
-                "res": "B"
-              },
-              {
-                "dt": "2026-12-13",
-                "opp": "Estrela",
-                "ha": "E",
-                "gf": 3,
-                "ga": 2,
-                "res": "G"
-              }
-            ]
-          },
-          "last5_home": {
-            "form": "GGGGG",
-            "pts": 15,
-            "gf": 14,
-            "ga": 4,
-            "n": 5
-          },
-          "last5_away": {
-            "form": "GGGGB",
-            "pts": 13,
-            "gf": 11,
-            "ga": 5,
-            "n": 5
-          },
-          "npxg_pg": 2.01,
-          "npxga_pg": 1.03,
-          "luck_goals": 5.8,
-          "concede_luck": 5.46,
-          "xg_compare": {
-            "n": 14,
-            "source": "Şut-Kalite xG (14m)",
-            "xg_pg": 2.01,
-            "npxg_pg": 2.01,
-            "gf_pg": 2.43,
-            "att_diff_total": 5.8,
-            "att_diff_pg": 0.41,
-            "xga_pg": 1.03,
-            "npxga_pg": 1.03,
-            "ga_pg": 0.64,
-            "def_diff_total": 5.46,
-            "def_diff_pg": 0.39
-          },
-          "archetype": "Yüksek Pres & Set",
-          "styles": {
-            "pres": 66.0,
-            "kontrol": 64.5,
-            "direkt": 69.3,
-            "gecis": 58.1,
-            "blok": 63.7,
-            "durantop": 91.4
-          },
-          "rest_days": 4.1,
-          "matches_14d": 3,
-          "rest_detail": {
-            "days": 4.1,
-            "hours": 97.8,
-            "matches_14d": 3,
-            "prev_date": "17.12 22:00",
-            "prev_opp": "Uniao Leiria",
-            "prev_comp": "Taça",
-            "prev_pending": false,
-            "long_break": false
-          },
-          "stakes_label": "Şampiyonluk Yarışı",
-          "stakes_score": 90,
-          "uefa_context": null,
-          "residual_vs_opp_style": 0.4,
-          "injuries": [
-            {
-              "name": "Nehuen Perez",
-              "status": "Cezalı",
-              "detail": "Çift sarı (Kırmızı)",
-              "pos": "DF",
-              "apps": 7,
-              "goals": 1,
-              "return": ""
-            },
-            {
-              "name": "Dominik Prpic",
-              "status": "Cezalı",
-              "detail": "Çift sarı (Kırmızı)",
-              "pos": "DF",
-              "apps": 1,
-              "goals": 0,
-              "return": ""
-            },
-            {
-              "name": "Vasco Sousa",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": ""
-            }
-          ]
-        }
-      },
-      "notes": "",
-      "ai_eval": {
-        "ai_probs": {
-          "1": 19.0,
-          "X": 22.9,
-          "2": 58.1
-        },
-        "sigma_pp": {
-          "1": 8.7,
-          "X": 6.8,
-          "2": 10.1
-        },
-        "bands": {
-          "1": [
-            10.3,
-            27.7
-          ],
-          "X": [
-            16.1,
-            29.7
-          ],
-          "2": [
-            48.0,
-            68.2
-          ]
-        },
-        "avg_sigma": 8.5,
-        "uncertainty_score": 77,
-        "uncertainty_level": "Yüksek Sapma",
-        "uncertainty_reasons": [
-          "Famalicão hücum xG sapması (+4.2)",
-          "FC Porto hücum xG sapması (+5.8)",
-          "FC Porto savunma şansı (+5.5)"
-        ],
-        "draw_affinity": 48.0,
-        "draw_reasons": [
-          "FC Porto xG üstü şanslı dönemden geliyor",
-          "Favori FC Porto eksiklerle çıkıyor",
-          "Favori FC Porto kısa dinlenmeyle çıkıyor (4.1g)"
-        ],
-        "best_pair": "X2",
-        "best_x_pair": "X2",
-        "single_pick": "2",
-        "x_single_eligible": false,
-        "deviations": [
-          "Famalicão ürettiğinden +4.2 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir",
-          "FC Porto xG beklentisinin +5.8 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "Famalicão verdiği pozisyondan 3.4 gol fazla yemiş; savunması tabeladan sağlam"
         ]
       }
     },
