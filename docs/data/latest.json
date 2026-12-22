@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-22T02:51:46+03:00",
+    "updated_at": "2026-12-22T05:15:20+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 143,
     "odds_credits_used": 357,
@@ -5818,13 +5818,13 @@
         "2": 2.3
       },
       "public_pct": {
-        "1": 12.2,
-        "X": 32.5,
+        "1": 12.6,
+        "X": 32.1,
         "2": 55.2
       },
       "edge": {
-        "1": 1.35,
-        "X": 0.65,
+        "1": 1.31,
+        "X": 0.66,
         "2": 1.13
       },
       "tactical": {
@@ -6362,14 +6362,14 @@
         "2": -0.7
       },
       "public_pct": {
-        "1": 15.6,
-        "X": 28.4,
-        "2": 56.0
+        "1": 15.5,
+        "X": 28.0,
+        "2": 56.4
       },
       "edge": {
-        "1": 1.59,
-        "X": 0.82,
-        "2": 0.93
+        "1": 1.6,
+        "X": 0.83,
+        "2": 0.92
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6834,12 +6834,12 @@
         "2": 2.3
       },
       "public_pct": {
-        "1": 10.7,
+        "1": 11.1,
         "X": 14.2,
-        "2": 75.0
+        "2": 74.7
       },
       "edge": {
-        "1": 1.91,
+        "1": 1.84,
         "X": 1.51,
         "2": 0.78
       },
@@ -7368,13 +7368,13 @@
         "2": 1.3
       },
       "public_pct": {
-        "1": 64.4,
-        "X": 19.6,
+        "1": 64.0,
+        "X": 19.9,
         "2": 16.0
       },
       "edge": {
         "1": 0.69,
-        "X": 1.3,
+        "X": 1.28,
         "2": 1.89
       },
       "tactical": {
@@ -7891,12 +7891,12 @@
       },
       "public_pct": {
         "1": 7.0,
-        "X": 19.7,
-        "2": 73.4
+        "X": 19.9,
+        "2": 73.1
       },
       "edge": {
         "1": 2.07,
-        "X": 1.03,
+        "X": 1.02,
         "2": 0.89
       },
       "tactical": {
@@ -9186,12 +9186,12 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 16.0,
-        "X": 31.4,
-        "2": 52.6
+        "1": 15.7,
+        "X": 31.3,
+        "2": 53.0
       },
       "edge": {
-        "1": 1.15,
+        "1": 1.17,
         "X": 0.7,
         "2": 1.13
       },
@@ -9672,13 +9672,13 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 70.7,
-        "X": 19.0,
+        "1": 70.9,
+        "X": 18.7,
         "2": 10.3
       },
       "edge": {
-        "1": 0.8,
-        "X": 1.26,
+        "1": 0.79,
+        "X": 1.28,
         "2": 1.91
       },
       "tactical": {
@@ -10131,13 +10131,13 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 46.4,
-        "X": 26.8,
-        "2": 26.8
+        "1": 46.2,
+        "X": 26.9,
+        "2": 26.9
       },
       "edge": {
         "1": 0.72,
-        "X": 1.02,
+        "X": 1.01,
         "2": 1.47
       },
       "tactical": {
@@ -10791,15 +10791,6 @@
               "return": ""
             },
             {
-              "name": "Gabri Martinez",
-              "status": "Cezalı",
-              "detail": "Direkt kırmızı kart",
-              "pos": "FV",
-              "apps": 10,
-              "goals": 3,
-              "return": "2026-12-22"
-            },
-            {
               "name": "Gustaf Lagerbielke",
               "status": "Şüpheli",
               "detail": "Kas",
@@ -10991,41 +10982,40 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 60.7,
-          "X": 22.4,
-          "2": 16.9
+          "1": 62.4,
+          "X": 21.9,
+          "2": 15.8
         },
         "sigma_pp": {
-          "1": 6.7,
-          "X": 4.8,
-          "2": 6.0
+          "1": 5.2,
+          "X": 3.8,
+          "2": 4.7
         },
         "bands": {
           "1": [
-            54.0,
-            67.4
+            57.2,
+            67.6
           ],
           "X": [
-            17.6,
-            27.2
+            18.1,
+            25.7
           ],
           "2": [
-            10.9,
-            22.9
+            11.1,
+            20.5
           ]
         },
-        "avg_sigma": 5.8,
-        "uncertainty_score": 45,
+        "avg_sigma": 4.6,
+        "uncertainty_score": 30,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Académico de Viseu savunma şansı (+6.5)",
           "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-6.9p)"
+          "Piyasa-model ayrışması (-5.2p)"
         ],
-        "draw_affinity": 27.0,
+        "draw_affinity": 21.0,
         "draw_reasons": [
-          "Stil kilitlenmesi (Yüksek Pres & Set vs Alçak Blok & Geçiş)",
-          "Favori Braga eksiklerle çıkıyor"
+          "Stil kilitlenmesi (Yüksek Pres & Set vs Alçak Blok & Geçiş)"
         ],
         "best_pair": "1X",
         "best_x_pair": "1X",
@@ -11259,15 +11249,6 @@
           "goal_rel_vs_opp_style": null,
           "injuries": [
             {
-              "name": "Eduardo Quaresma",
-              "status": "Cezalı",
-              "detail": "Direkt kırmızı kart",
-              "pos": "DF",
-              "apps": 8,
-              "goals": 0,
-              "return": "2026-12-22"
-            },
-            {
               "name": "Nuno Santos",
               "status": "Şüpheli",
               "detail": "Kas",
@@ -11448,11 +11429,11 @@
             {
               "name": "Antef Tsoungui",
               "status": "Cezalı",
-              "detail": "Direkt kırmızı kart",
+              "detail": "Sarı kart cezası",
               "pos": "DF",
               "apps": 11,
               "goals": 0,
-              "return": "2026-12-22"
+              "return": ""
             },
             {
               "name": "Fabricio Garcia",
@@ -11471,15 +11452,6 @@
               "apps": 0,
               "goals": 0,
               "return": ""
-            },
-            {
-              "name": "Longin Bimai",
-              "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": "2026-12-22"
             }
           ]
         }
@@ -11492,30 +11464,29 @@
           "2": 11.1
         },
         "sigma_pp": {
-          "1": 6.8,
-          "X": 5.1,
-          "2": 5.9
+          "1": 6.3,
+          "X": 4.6,
+          "2": 5.2
         },
         "bands": {
           "1": [
-            66.9,
-            80.5
+            67.4,
+            80.0
           ],
           "X": [
-            10.1,
-            20.3
+            10.6,
+            19.8
           ],
           "2": [
-            5.2,
-            17.0
+            5.9,
+            16.3
           ]
         },
-        "avg_sigma": 5.9,
-        "uncertainty_score": 46,
+        "avg_sigma": 5.4,
+        "uncertainty_score": 40,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Sporting Lisbon savunma şansı (+2.3)",
-          "2 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-6.7p)"
         ],
         "draw_affinity": 7.0,
