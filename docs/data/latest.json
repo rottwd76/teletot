@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-24T00:55:54+03:00",
+    "updated_at": "2026-12-24T02:52:42+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 125,
     "odds_credits_used": 375,
@@ -1439,13 +1439,13 @@
             "variant": "Tahmin mutlak değildir (±8.6p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "Tek omurga (%79.0 ±9.0)",
             "gain_15x": 1.0,
-            "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
+            "injuries_home": "Gustaf Nilsson (Şüpheli), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
               "xg_luck": "Veri sınırlı",
               "styles": "Veri sınırlı",
-              "inj_rest": "Eksik 1/0 · Dinl 5.8g / —"
+              "inj_rest": "Eksik 0/0 · Dinl 5.8g / —"
             }
           }
         },
@@ -2230,13 +2230,13 @@
             "variant": "Tahmin mutlak değildir (±8.6p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "Tek omurga (%79.0 ±9.0)",
             "gain_15x": 1.0,
-            "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
+            "injuries_home": "Gustaf Nilsson (Şüpheli), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
               "xg_luck": "Veri sınırlı",
               "styles": "Veri sınırlı",
-              "inj_rest": "Eksik 1/0 · Dinl 5.8g / —"
+              "inj_rest": "Eksik 0/0 · Dinl 5.8g / —"
             }
           }
         },
@@ -3023,13 +3023,13 @@
             "variant": "Tahmin mutlak değildir (±8.6p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "Tek omurga (%79.0 ±9.0)",
             "gain_15x": 1.0,
-            "injuries_home": "Gustaf Nilsson (Kesin Yok), Joel Ordonez (Şüpheli)",
+            "injuries_home": "Gustaf Nilsson (Şüpheli), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
               "xg_luck": "Veri sınırlı",
               "styles": "Veri sınırlı",
-              "inj_rest": "Eksik 1/0 · Dinl 5.8g / —"
+              "inj_rest": "Eksik 0/0 · Dinl 5.8g / —"
             }
           }
         },
@@ -3274,14 +3274,14 @@
         "2": -2.1
       },
       "public_pct": {
-        "1": 51.4,
-        "X": 30.1,
-        "2": 18.5
+        "1": 51.5,
+        "X": 30.4,
+        "2": 18.1
       },
       "edge": {
         "1": 0.85,
-        "X": 0.91,
-        "2": 1.56
+        "X": 0.9,
+        "2": 1.59
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -3782,14 +3782,14 @@
         "2": -1.9
       },
       "public_pct": {
-        "1": 55.4,
-        "X": 31.1,
-        "2": 13.4
+        "1": 55.6,
+        "X": 30.9,
+        "2": 13.5
       },
       "edge": {
-        "1": 0.93,
-        "X": 0.89,
-        "2": 1.57
+        "1": 0.92,
+        "X": 0.9,
+        "2": 1.56
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4326,14 +4326,14 @@
         "2": 2.3
       },
       "public_pct": {
-        "1": 14.4,
-        "X": 33.6,
-        "2": 52.0
+        "1": 14.2,
+        "X": 33.7,
+        "2": 52.1
       },
       "edge": {
-        "1": 1.62,
+        "1": 1.64,
         "X": 0.77,
-        "2": 0.98
+        "2": 0.97
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5403,14 +5403,14 @@
         "2": 1.9
       },
       "public_pct": {
-        "1": 54.5,
-        "X": 28.6,
-        "2": 16.9
+        "1": 54.7,
+        "X": 28.3,
+        "2": 17.0
       },
       "edge": {
         "1": 0.8,
-        "X": 0.93,
-        "2": 1.78
+        "X": 0.94,
+        "2": 1.76
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5920,14 +5920,14 @@
         "2": 2.7
       },
       "public_pct": {
-        "1": 16.2,
-        "X": 30.7,
-        "2": 53.1
+        "1": 15.8,
+        "X": 30.5,
+        "2": 53.8
       },
       "edge": {
-        "1": 0.99,
+        "1": 1.02,
         "X": 0.69,
-        "2": 1.18
+        "2": 1.17
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6999,14 +6999,14 @@
         "2": 2.7
       },
       "public_pct": {
-        "1": 10.7,
-        "X": 14.6,
-        "2": 74.7
+        "1": 10.6,
+        "X": 14.8,
+        "2": 74.6
       },
       "edge": {
-        "1": 1.87,
-        "X": 1.46,
-        "2": 0.78
+        "1": 1.89,
+        "X": 1.44,
+        "2": 0.79
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8094,14 +8094,14 @@
         "2": 0.3
       },
       "public_pct": {
-        "1": 6.7,
-        "X": 18.1,
-        "2": 75.2
+        "1": 6.1,
+        "X": 17.9,
+        "2": 76.0
       },
       "edge": {
-        "1": 2.07,
-        "X": 1.1,
-        "2": 0.88
+        "1": 2.28,
+        "X": 1.11,
+        "2": 0.87
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8816,7 +8816,7 @@
           "injuries": [
             {
               "name": "Gustaf Nilsson",
-              "status": "Kesin Yok",
+              "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
               "pos": "FV",
               "apps": 0,
@@ -8913,13 +8913,13 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 23.2,
-        "X": 35.4,
+        "1": 22.8,
+        "X": 35.8,
         "2": 41.4
       },
       "edge": {
-        "1": 1.65,
-        "X": 0.74,
+        "1": 1.68,
+        "X": 0.73,
         "2": 0.86
       },
       "tactical": {
