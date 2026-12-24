@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-24T12:41:49+03:00",
+    "updated_at": "2026-12-24T15:00:00+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 115,
     "odds_credits_used": 385,
@@ -9,7 +9,7 @@
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1556 maç · xG/Stil: 234 takım · Spor Toto: 14/15 · Sakatlık: 193 takım",
+    "engine_status": "ESPN: 470 logo / 1556 maç · Spor Toto profil: 14/15 · Sakatlık: 193 takım",
     "rps_signals": {
       "n_matches": 3646,
       "signals": [
@@ -3274,12 +3274,12 @@
         "2": -2.1
       },
       "public_pct": {
-        "1": 50.7,
-        "X": 30.3,
-        "2": 19.0
+        "1": 50.8,
+        "X": 30.2,
+        "2": 18.9
       },
       "edge": {
-        "1": 0.87,
+        "1": 0.86,
         "X": 0.9,
         "2": 1.52
       },
@@ -3782,14 +3782,14 @@
         "2": -1.6
       },
       "public_pct": {
-        "1": 54.6,
+        "1": 55.0,
         "X": 31.1,
-        "2": 14.4
+        "2": 13.9
       },
       "edge": {
-        "1": 0.93,
+        "1": 0.92,
         "X": 0.89,
-        "2": 1.49
+        "2": 1.54
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4326,14 +4326,14 @@
         "2": 2.8
       },
       "public_pct": {
-        "1": 15.2,
-        "X": 32.3,
-        "2": 52.5
+        "1": 14.9,
+        "X": 32.4,
+        "2": 52.7
       },
       "edge": {
-        "1": 1.52,
-        "X": 0.8,
-        "2": 0.98
+        "1": 1.55,
+        "X": 0.79,
+        "2": 0.97
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4881,13 +4881,13 @@
       },
       "public_pct": {
         "1": 9.9,
-        "X": 28.1,
-        "2": 62.0
+        "X": 27.5,
+        "2": 62.6
       },
       "edge": {
         "1": 2.08,
-        "X": 0.8,
-        "2": 0.92
+        "X": 0.82,
+        "2": 0.91
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m) + ESPN 28-Metrik (8m)",
@@ -5402,14 +5402,14 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 54.1,
-        "X": 28.4,
-        "2": 17.5
+        "1": 53.7,
+        "X": 28.3,
+        "2": 18.0
       },
       "edge": {
-        "1": 0.78,
+        "1": 0.79,
         "X": 0.95,
-        "2": 1.75
+        "2": 1.71
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5920,14 +5920,14 @@
         "2": 1.9
       },
       "public_pct": {
-        "1": 15.4,
-        "X": 31.6,
-        "2": 53.0
+        "1": 15.2,
+        "X": 31.3,
+        "2": 53.5
       },
       "edge": {
-        "1": 1.08,
+        "1": 1.1,
         "X": 0.68,
-        "2": 1.17
+        "2": 1.16
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6501,13 +6501,13 @@
       },
       "public_pct": {
         "1": 20.2,
-        "X": 26.9,
-        "2": 52.9
+        "X": 27.3,
+        "2": 52.5
       },
       "edge": {
         "1": 1.25,
-        "X": 0.86,
-        "2": 0.97
+        "X": 0.85,
+        "2": 0.98
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7551,14 +7551,14 @@
         "2": -1.6
       },
       "public_pct": {
-        "1": 60.7,
-        "X": 23.2,
-        "2": 16.1
+        "1": 60.8,
+        "X": 23.0,
+        "2": 16.2
       },
       "edge": {
         "1": 0.78,
-        "X": 1.09,
-        "2": 1.7
+        "X": 1.1,
+        "2": 1.69
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8113,12 +8113,12 @@
       },
       "public_pct": {
         "1": 6.1,
-        "X": 18.3,
-        "2": 75.6
+        "X": 17.9,
+        "2": 76.0
       },
       "edge": {
         "1": 2.21,
-        "X": 1.07,
+        "X": 1.09,
         "2": 0.88
       },
       "tactical": {
@@ -8648,11 +8648,15 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 79.5,
-        "X": 14.0,
-        "2": 6.5
+        "1": 79.6,
+        "X": 14.4,
+        "2": 6.0
       },
-      "edge": null,
+      "edge": {
+        "1": 1.0,
+        "X": 0.97,
+        "2": 1.08
+      },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
         "home": {
@@ -8936,14 +8940,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 23.5,
-        "X": 35.5,
-        "2": 40.9
+        "1": 22.9,
+        "X": 36.0,
+        "2": 41.1
       },
       "edge": {
-        "1": 1.63,
-        "X": 0.74,
-        "2": 0.87
+        "1": 1.67,
+        "X": 0.73,
+        "2": 0.86
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9437,13 +9441,13 @@
       },
       "public_pct": {
         "1": 14.7,
-        "X": 30.7,
-        "2": 54.6
+        "X": 31.1,
+        "2": 54.2
       },
       "edge": {
         "1": 1.16,
-        "X": 0.69,
-        "2": 1.13
+        "X": 0.68,
+        "2": 1.14
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -10381,14 +10385,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 38.6,
+        "1": 38.2,
         "X": 29.5,
-        "2": 31.8
+        "2": 32.3
       },
       "edge": {
-        "1": 0.86,
+        "1": 0.87,
         "X": 0.93,
-        "2": 1.24
+        "2": 1.22
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -11029,7 +11033,7 @@
           "stakes_label": "Avrupa Potası",
           "stakes_score": 75,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.42,
+          "residual_vs_opp_style": 0.41,
           "injuries": [
             {
               "name": "Lucas Franca",
@@ -11225,7 +11229,7 @@
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.77,
+          "residual_vs_opp_style": 0.78,
           "injuries": [
             {
               "name": "Abraham Marcus",
@@ -11514,31 +11518,23 @@
           ]
         },
         "away": {
-          "rank": 7,
-          "pts": 21,
-          "form_all": "GBMMMGGBGM",
+          "rank": 5,
+          "pts": 24,
+          "form_all": "BMMMGGBGMG",
           "form_venue": "BMGBM",
           "last10": {
-            "form": "GBMMMGGBGM",
+            "form": "BMMMGGBGMG",
             "n": 10,
             "w": 4,
             "d": 2,
             "l": 4,
             "pts": 14,
             "ppg": 1.4,
-            "gf": 13,
-            "ga": 12,
-            "clean_sheets": 4,
-            "btts": 5,
+            "gf": 15,
+            "ga": 14,
+            "clean_sheets": 3,
+            "btts": 6,
             "matches": [
-              {
-                "dt": "2026-09-14",
-                "opp": "Estoril",
-                "ha": "E",
-                "gf": 1,
-                "ga": 0,
-                "res": "G"
-              },
               {
                 "dt": "2026-09-20",
                 "opp": "Santa Clara",
@@ -11610,14 +11606,22 @@
                 "gf": 2,
                 "ga": 3,
                 "res": "M"
+              },
+              {
+                "dt": "2026-12-22",
+                "opp": "Academico Viseu",
+                "ha": "E",
+                "gf": 3,
+                "ga": 2,
+                "res": "G"
               }
             ]
           },
           "last5_home": {
-            "form": "GMMGG",
+            "form": "MMGGG",
             "pts": 9,
-            "gf": 9,
-            "ga": 7,
+            "gf": 11,
+            "ga": 9,
             "n": 5
           },
           "last5_away": {
@@ -11627,32 +11631,32 @@
             "ga": 5,
             "n": 5
           },
-          "npxg_pg": 1.52,
-          "npxga_pg": 1.1,
-          "luck_goals": -2.27,
-          "concede_luck": -1.54,
+          "npxg_pg": 1.59,
+          "npxga_pg": 1.09,
+          "luck_goals": -1.89,
+          "concede_luck": -2.64,
           "xg_compare": {
-            "n": 14,
-            "source": "Şut-Kalite xG (14m)",
-            "xg_pg": 1.52,
-            "npxg_pg": 1.52,
-            "gf_pg": 1.36,
-            "att_diff_total": -2.27,
-            "att_diff_pg": -0.16,
-            "xga_pg": 1.1,
-            "npxga_pg": 1.1,
-            "ga_pg": 1.21,
-            "def_diff_total": -1.54,
-            "def_diff_pg": -0.11
+            "n": 15,
+            "source": "Şut-Kalite xG (15m)",
+            "xg_pg": 1.59,
+            "npxg_pg": 1.59,
+            "gf_pg": 1.47,
+            "att_diff_total": -1.89,
+            "att_diff_pg": -0.13,
+            "xga_pg": 1.09,
+            "npxga_pg": 1.09,
+            "ga_pg": 1.27,
+            "def_diff_total": -2.64,
+            "def_diff_pg": -0.18
           },
           "archetype": "Yüksek Pres & Set",
           "styles": {
-            "pres": 65.6,
-            "kontrol": 62.8,
-            "direkt": 61.9,
-            "gecis": 52.7,
-            "blok": 62.0,
-            "durantop": 73.3
+            "pres": 65.0,
+            "kontrol": 64.2,
+            "direkt": 61.6,
+            "gecis": 51.9,
+            "blok": 62.9,
+            "durantop": 77.3
           },
           "rest_days": 6.0,
           "matches_14d": 3,
@@ -11666,10 +11670,10 @@
             "prev_pending": false,
             "long_break": false
           },
-          "stakes_label": "Orta Sıra",
-          "stakes_score": 52,
+          "stakes_label": "Avrupa Potası",
+          "stakes_score": 75,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.17,
+          "residual_vs_opp_style": 0.23,
           "injuries": [
             {
               "name": "Carvalho",
@@ -11713,27 +11717,27 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 22.6,
+          "1": 22.1,
           "X": 26.1,
-          "2": 51.3
+          "2": 51.8
         },
         "sigma_pp": {
           "1": 5.6,
-          "X": 4.4,
-          "2": 6.1
+          "X": 4.5,
+          "2": 6.0
         },
         "bands": {
           "1": [
-            17.0,
-            28.2
+            16.5,
+            27.7
           ],
           "X": [
-            21.7,
-            30.5
+            21.6,
+            30.6
           ],
           "2": [
-            45.2,
-            57.4
+            45.8,
+            57.8
           ]
         },
         "avg_sigma": 5.4,
@@ -11741,7 +11745,7 @@
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-6.0p)"
+          "Piyasa-model ayrışması (-5.5p)"
         ],
         "draw_affinity": 35.0,
         "draw_reasons": [],
@@ -11751,7 +11755,7 @@
         "x_single_eligible": false,
         "deviations": [
           "CS Maritimo xG'sinin -3.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "Braga oyun gücüne göre -2.3 gol eksik üretmiş; sürpriz gol potansiyeli var",
+          "Braga oyun gücüne göre -1.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "CS Maritimo verdiği pozisyondan 5.1 gol fazla yemiş; savunması tabeladan sağlam"
         ]
       }
@@ -11795,7 +11799,7 @@
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m)",
         "home": {
-          "rank": 5,
+          "rank": 6,
           "pts": 24,
           "form_all": "BGGMBGGMMG",
           "form_venue": "BMBGM",
@@ -11947,10 +11951,10 @@
             "prev_pending": false,
             "long_break": false
           },
-          "stakes_label": "Avrupa Potası",
-          "stakes_score": 75,
+          "stakes_label": "Orta Sıra",
+          "stakes_score": 52,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.05,
+          "residual_vs_opp_style": 0.04,
           "injuries": [
             {
               "name": "Ricardo Esgaio",
@@ -11982,7 +11986,7 @@
           ]
         },
         "away": {
-          "rank": 6,
+          "rank": 7,
           "pts": 23,
           "form_all": "MBGGGMBMBB",
           "form_venue": "BGMMB",
@@ -12137,7 +12141,7 @@
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
           "uefa_context": null,
-          "residual_vs_opp_style": -0.55,
+          "residual_vs_opp_style": -0.52,
           "injuries": [
             {
               "name": "Jose Fontan",
@@ -12410,7 +12414,7 @@
           "stakes_label": "Şampiyonluk Yarışı",
           "stakes_score": 90,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.38,
+          "residual_vs_opp_style": 0.37,
           "injuries": [
             {
               "name": "Nehuen Perez",
@@ -12597,7 +12601,7 @@
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.24,
+          "residual_vs_opp_style": 0.28,
           "injuries": [
             {
               "name": "Leonardo Santos",
@@ -13025,7 +13029,7 @@
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.25,
+          "residual_vs_opp_style": 0.24,
           "injuries": [
             {
               "name": "Otar Mamageishvili",
@@ -18694,14 +18698,14 @@
       "public_pct": null,
       "edge": null,
       "tactical": {
-        "xg_source": "Şut-Kalite xG (13m)",
+        "xg_source": "Şut-Kalite xG (14m)",
         "home": {
           "rank": 18,
           "pts": 6,
-          "form_all": "MBMMMMMMBG",
+          "form_all": "BMMMMMMBGM",
           "form_venue": "BMMBG",
           "last10": {
-            "form": "MBMMMMMMBG",
+            "form": "BMMMMMMBGM",
             "n": 10,
             "w": 1,
             "d": 2,
@@ -18709,18 +18713,10 @@
             "pts": 5,
             "ppg": 0.5,
             "gf": 7,
-            "ga": 18,
+            "ga": 19,
             "clean_sheets": 3,
             "btts": 5,
             "matches": [
-              {
-                "dt": "2026-08-31",
-                "opp": "Benfica",
-                "ha": "D",
-                "gf": 1,
-                "ga": 2,
-                "res": "M"
-              },
               {
                 "dt": "2026-09-07",
                 "opp": "Arouca",
@@ -18792,6 +18788,14 @@
                 "gf": 2,
                 "ga": 0,
                 "res": "G"
+              },
+              {
+                "dt": "2026-12-22",
+                "opp": "Sp Lisbon",
+                "ha": "D",
+                "gf": 1,
+                "ga": 3,
+                "res": "M"
               }
             ]
           },
@@ -18806,35 +18810,35 @@
             "form": "MMMMM",
             "pts": 0,
             "gf": 3,
-            "ga": 13,
+            "ga": 14,
             "n": 5
           },
-          "npxg_pg": 1.46,
-          "npxga_pg": 1.66,
-          "luck_goals": -10.95,
-          "concede_luck": -1.48,
+          "npxg_pg": 1.44,
+          "npxga_pg": 1.7,
+          "luck_goals": -11.13,
+          "concede_luck": -2.23,
           "xg_compare": {
-            "n": 13,
-            "source": "Şut-Kalite xG (13m)",
-            "xg_pg": 1.46,
-            "npxg_pg": 1.46,
-            "gf_pg": 0.62,
-            "att_diff_total": -10.95,
-            "att_diff_pg": -0.84,
-            "xga_pg": 1.66,
-            "npxga_pg": 1.66,
-            "ga_pg": 1.77,
-            "def_diff_total": -1.48,
-            "def_diff_pg": -0.11
+            "n": 14,
+            "source": "Şut-Kalite xG (14m)",
+            "xg_pg": 1.44,
+            "npxg_pg": 1.44,
+            "gf_pg": 0.64,
+            "att_diff_total": -11.13,
+            "att_diff_pg": -0.8,
+            "xga_pg": 1.7,
+            "npxga_pg": 1.7,
+            "ga_pg": 1.86,
+            "def_diff_total": -2.23,
+            "def_diff_pg": -0.16
           },
           "archetype": "Alçak Blok & Geçiş",
           "styles": {
-            "pres": 47.8,
-            "kontrol": 47.8,
-            "direkt": 74.5,
-            "gecis": 68.4,
-            "blok": 46.6,
-            "durantop": 64.6
+            "pres": 45.3,
+            "kontrol": 46.8,
+            "direkt": 75.4,
+            "gecis": 69.5,
+            "blok": 45.9,
+            "durantop": 64.8
           },
           "rest_days": 8.0,
           "matches_14d": 1,
@@ -18851,7 +18855,7 @@
           "stakes_label": "Küme Düşme Hattı",
           "stakes_score": 88,
           "uefa_context": null,
-          "residual_vs_opp_style": -0.56,
+          "residual_vs_opp_style": -0.55,
           "injuries": [
             {
               "name": "Pedro Carvalho",
@@ -19047,7 +19051,7 @@
           "stakes_label": "Orta Sıra",
           "stakes_score": 52,
           "uefa_context": null,
-          "residual_vs_opp_style": 0.71,
+          "residual_vs_opp_style": 0.7,
           "injuries": [
             {
               "name": "Sabit Abdulai",
@@ -19083,30 +19087,30 @@
       "ai_eval": {
         "ai_probs": {
           "1": 35.1,
-          "X": 30.4,
+          "X": 30.5,
           "2": 34.5
         },
         "sigma_pp": {
-          "1": 5.3,
-          "X": 4.8,
-          "2": 5.3
+          "1": 5.5,
+          "X": 4.9,
+          "2": 5.4
         },
         "bands": {
           "1": [
-            29.8,
-            40.4
+            29.6,
+            40.6
           ],
           "X": [
             25.6,
-            35.2
+            35.4
           ],
           "2": [
-            29.2,
-            39.8
+            29.1,
+            39.9
           ]
         },
-        "avg_sigma": 5.1,
-        "uncertainty_score": 37,
+        "avg_sigma": 5.3,
+        "uncertainty_score": 38,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "2 şüpheli oyuncu durumu net değil"
@@ -19121,9 +19125,9 @@
         "single_pick": "1",
         "x_single_eligible": true,
         "deviations": [
-          "Estoril xG'sinin -10.9 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
-          "İki alçak bloklu takımın temkinli eşleşmesi 0-0 / 1-1 beraberlik riskini büyütüyor",
-          "Estoril kadrosunda 4 sakat/cezalı (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia) hücum/denge gücünü törpülüyor"
+          "Estoril xG'sinin -11.1 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
+          "Estoril verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam",
+          "İki alçak bloklu takımın temkinli eşleşmesi 0-0 / 1-1 beraberlik riskini büyütüyor"
         ]
       }
     },
