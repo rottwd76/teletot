@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-24T19:04:04+03:00",
+    "updated_at": "2026-12-24T20:57:09+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 115,
     "odds_credits_used": 385,
@@ -9,7 +9,7 @@
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 470 logo / 1556 maç · Spor Toto profil: 14/15 · Sakatlık: 193 takım",
+    "engine_status": "ESPN: 470 logo / 1556 maç · Spor Toto profil: 14/15 · Sakatlık: 192 takım",
     "rps_signals": {
       "n_matches": 3646,
       "signals": [
@@ -175,26 +175,26 @@
           "2": 29.1
         },
         "sigma_pp": {
-          "1": 6.4,
-          "X": 5.6,
-          "2": 6.4
+          "1": 7.1,
+          "X": 6.2,
+          "2": 7.1
         },
         "bands": {
           "1": [
-            36.2,
-            49.0
+            35.5,
+            49.7
           ],
           "X": [
-            22.6,
-            33.8
+            22.0,
+            34.4
           ],
           "2": [
-            22.7,
-            35.5
+            22.0,
+            36.2
           ]
         },
-        "avg_sigma": 6.1,
-        "uncertainty_score": 49,
+        "avg_sigma": 6.8,
+        "uncertainty_score": 56,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Aston Villa hücum xG sapması (+5.0)",
@@ -408,30 +408,30 @@
       },
       "680ffa7384c1137e4ff2049506e55af2": {
         "ai_probs": {
-          "1": 18.4,
-          "X": 21.5,
-          "2": 60.1
+          "1": 18.0,
+          "X": 21.3,
+          "2": 60.8
         },
         "sigma_pp": {
-          "1": 9.4,
+          "1": 9.3,
           "X": 8.2,
-          "2": 9.4
+          "2": 9.3
         },
         "bands": {
           "1": [
-            9.0,
-            27.8
+            8.7,
+            27.3
           ],
           "X": [
-            13.3,
-            29.7
+            13.1,
+            29.5
           ],
           "2": [
-            50.7,
-            69.5
+            51.5,
+            70.1
           ]
         },
-        "avg_sigma": 9.0,
+        "avg_sigma": 8.9,
         "uncertainty_score": 82,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
@@ -867,16 +867,16 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0167,
-      "p14_plus_pct": 0.22,
-      "p13_plus_pct": 1.36,
+      "p15_pct": 0.0169,
+      "p14_plus_pct": 0.222,
+      "p13_plus_pct": 1.38,
       "p15_range": [
         0.009,
         0.015,
         0.029
       ],
       "p14_range": [
-        0.12,
+        0.13,
         0.21,
         0.36
       ],
@@ -912,34 +912,34 @@
             "2": 29.1
           },
           "sigma_pp": {
-            "1": 6.4,
-            "X": 5.6,
-            "2": 6.4
+            "1": 7.1,
+            "X": 6.2,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              36.2,
-              49.0
+              35.5,
+              49.7
             ],
             "X": [
-              22.6,
-              33.8
+              22.0,
+              34.4
             ],
             "2": [
-              22.7,
-              35.5
+              22.0,
+              36.2
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 49,
+          "uncertainty_score": 56,
           "draw_affinity": 58.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %70.9 ±5.5 · bant %65–%76 · Yüksek Sapma). Beraberlik koruması (1X): Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%28.2 ±5.6) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Aston Villa 3G-5B-2M (1.40p), Leeds United 5G-3B-2M (1.80p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %70.9 ±6.1 · bant %65–%77 · Yüksek Sapma). Beraberlik koruması (1X): Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%28.2 ±6.2) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Aston Villa 3G-5B-2M (1.40p), Leeds United 5G-3B-2M (1.80p).",
             "variant": "Aston Villa ürettiğinden +5.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Aston Villa verdiği xGA'ya göre +1.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Aston Villa hücum xG sapması (+5.0), Aston Villa savunma şansı (+1.9), Leeds United savunma şansı (+9.2).",
             "budget_role": "15/15 katkısı 1.66×",
             "gain_15x": 1.66,
             "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok)",
-            "injuries_away": "Ethan Ampadu (Cezalı), Noah Okafor (Kesin Yok), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok)",
+            "injuries_away": "Ethan Ampadu (Cezalı), Noah Okafor (Kesin Yok), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok), Anton Stach (Şüpheli)",
             "metrics": {
               "last10": "3G-5B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +5.0/-0.2 · Sav +1.9/+9.2",
@@ -1158,44 +1158,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 18.4,
-            "X": 21.5,
-            "2": 60.1
+            "1": 18.0,
+            "X": 21.3,
+            "2": 60.8
           },
           "sigma_pp": {
-            "1": 9.4,
+            "1": 9.3,
             "X": 8.2,
-            "2": 9.4
+            "2": 9.3
           },
           "bands": {
             "1": [
-              9.0,
-              27.8
+              8.7,
+              27.3
             ],
             "X": [
-              13.3,
-              29.7
+              13.1,
+              29.5
             ],
             "2": [
-              50.7,
-              69.5
+              51.5,
+              70.1
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 82,
           "draw_affinity": 19.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %60.1 (±9.4 sapma · bant %51–%70, piyasa %61.9) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
+            "summary": "Model Liverpool ihtimalini %60.8 (±9.3 sapma · bant %52–%70, piyasa %61.9) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Liverpool savunma şansı (+6.3).",
-            "budget_role": "Tek omurga (%60.1 ±9.4)",
+            "budget_role": "Tek omurga (%60.8 ±9.3)",
             "gain_15x": 1.0,
             "injuries_home": "Lewie Coyle (Kesin Yok), Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok)",
-            "injuries_away": "Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
+            "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Victor Munoz (Şüpheli)",
             "metrics": {
               "last10": "4G-3B-3M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-6.7 · Sav +13.2/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 7/5 · Dinl 7.1g / 7.0g"
+              "inj_rest": "Eksik 7/4 · Dinl 7.1g / 7.0g"
             }
           }
         },
@@ -1658,18 +1658,18 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0264,
-      "p14_plus_pct": 0.326,
-      "p13_plus_pct": 1.89,
+      "p15_pct": 0.0267,
+      "p14_plus_pct": 0.329,
+      "p13_plus_pct": 1.91,
       "p15_range": [
         0.014,
         0.025,
-        0.044
+        0.045
       ],
       "p14_range": [
         0.19,
         0.31,
-        0.51
+        0.52
       ],
       "p13_range": [
         1.2,
@@ -1703,34 +1703,34 @@
             "2": 29.1
           },
           "sigma_pp": {
-            "1": 6.4,
-            "X": 5.6,
-            "2": 6.4
+            "1": 7.1,
+            "X": 6.2,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              36.2,
-              49.0
+              35.5,
+              49.7
             ],
             "X": [
-              22.6,
-              33.8
+              22.0,
+              34.4
             ],
             "2": [
-              22.7,
-              35.5
+              22.0,
+              36.2
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 49,
+          "uncertainty_score": 56,
           "draw_affinity": 58.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %70.9 ±5.5 · bant %65–%76 · Yüksek Sapma). Beraberlik koruması (1X): Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%28.2 ±5.6) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Aston Villa 3G-5B-2M (1.40p), Leeds United 5G-3B-2M (1.80p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %70.9 ±6.1 · bant %65–%77 · Yüksek Sapma). Beraberlik koruması (1X): Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%28.2 ±6.2) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Aston Villa 3G-5B-2M (1.40p), Leeds United 5G-3B-2M (1.80p).",
             "variant": "Aston Villa ürettiğinden +5.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Aston Villa verdiği xGA'ya göre +1.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Aston Villa hücum xG sapması (+5.0), Aston Villa savunma şansı (+1.9), Leeds United savunma şansı (+9.2).",
             "budget_role": "15/15 katkısı 1.66×",
             "gain_15x": 1.66,
             "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok)",
-            "injuries_away": "Ethan Ampadu (Cezalı), Noah Okafor (Kesin Yok), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok)",
+            "injuries_away": "Ethan Ampadu (Cezalı), Noah Okafor (Kesin Yok), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok), Anton Stach (Şüpheli)",
             "metrics": {
               "last10": "3G-5B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +5.0/-0.2 · Sav +1.9/+9.2",
@@ -1949,44 +1949,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 18.4,
-            "X": 21.5,
-            "2": 60.1
+            "1": 18.0,
+            "X": 21.3,
+            "2": 60.8
           },
           "sigma_pp": {
-            "1": 9.4,
+            "1": 9.3,
             "X": 8.2,
-            "2": 9.4
+            "2": 9.3
           },
           "bands": {
             "1": [
-              9.0,
-              27.8
+              8.7,
+              27.3
             ],
             "X": [
-              13.3,
-              29.7
+              13.1,
+              29.5
             ],
             "2": [
-              50.7,
-              69.5
+              51.5,
+              70.1
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 82,
           "draw_affinity": 19.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %60.1 (±9.4 sapma · bant %51–%70, piyasa %61.9) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
+            "summary": "Model Liverpool ihtimalini %60.8 (±9.3 sapma · bant %52–%70, piyasa %61.9) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Liverpool savunma şansı (+6.3).",
-            "budget_role": "Tek omurga (%60.1 ±9.4)",
+            "budget_role": "Tek omurga (%60.8 ±9.3)",
             "gain_15x": 1.0,
             "injuries_home": "Lewie Coyle (Kesin Yok), Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok)",
-            "injuries_away": "Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
+            "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Victor Munoz (Şüpheli)",
             "metrics": {
               "last10": "4G-3B-3M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-6.7 · Sav +13.2/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 7/5 · Dinl 7.1g / 7.0g"
+              "inj_rest": "Eksik 7/4 · Dinl 7.1g / 7.0g"
             }
           }
         },
@@ -2450,18 +2450,18 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0412,
-      "p14_plus_pct": 0.476,
-      "p13_plus_pct": 2.59,
+      "p15_pct": 0.0417,
+      "p14_plus_pct": 0.48,
+      "p13_plus_pct": 2.61,
       "p15_range": [
         0.021,
-        0.04,
-        0.069
+        0.041,
+        0.071
       ],
       "p14_range": [
         0.27,
-        0.47,
-        0.75
+        0.48,
+        0.76
       ],
       "p13_range": [
         1.7,
@@ -2495,34 +2495,34 @@
             "2": 29.1
           },
           "sigma_pp": {
-            "1": 6.4,
-            "X": 5.6,
-            "2": 6.4
+            "1": 7.1,
+            "X": 6.2,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              36.2,
-              49.0
+              35.5,
+              49.7
             ],
             "X": [
-              22.6,
-              33.8
+              22.0,
+              34.4
             ],
             "2": [
-              22.7,
-              35.5
+              22.0,
+              36.2
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 49,
+          "uncertainty_score": 56,
           "draw_affinity": 58.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %70.9 ±5.5 · bant %65–%76 · Yüksek Sapma). Beraberlik koruması (1X): Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%28.2 ±5.6) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Aston Villa 3G-5B-2M (1.40p), Leeds United 5G-3B-2M (1.80p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.66× güçlendiriyor (kapsama %70.9 ±6.1 · bant %65–%77 · Yüksek Sapma). Beraberlik koruması (1X): Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%28.2 ±6.2) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Aston Villa 3G-5B-2M (1.40p), Leeds United 5G-3B-2M (1.80p).",
             "variant": "Aston Villa ürettiğinden +5.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Aston Villa verdiği xGA'ya göre +1.9 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Aston Villa hücum xG sapması (+5.0), Aston Villa savunma şansı (+1.9), Leeds United savunma şansı (+9.2).",
             "budget_role": "15/15 katkısı 1.66×",
             "gain_15x": 1.66,
             "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok)",
-            "injuries_away": "Ethan Ampadu (Cezalı), Noah Okafor (Kesin Yok), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok)",
+            "injuries_away": "Ethan Ampadu (Cezalı), Noah Okafor (Kesin Yok), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok), Anton Stach (Şüpheli)",
             "metrics": {
               "last10": "3G-5B-2M · 5G-3B-2M",
               "xg_luck": "Hüc +5.0/-0.2 · Sav +1.9/+9.2",
@@ -2742,44 +2742,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 18.4,
-            "X": 21.5,
-            "2": 60.1
+            "1": 18.0,
+            "X": 21.3,
+            "2": 60.8
           },
           "sigma_pp": {
-            "1": 9.4,
+            "1": 9.3,
             "X": 8.2,
-            "2": 9.4
+            "2": 9.3
           },
           "bands": {
             "1": [
-              9.0,
-              27.8
+              8.7,
+              27.3
             ],
             "X": [
-              13.3,
-              29.7
+              13.1,
+              29.5
             ],
             "2": [
-              50.7,
-              69.5
+              51.5,
+              70.1
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
           "uncertainty_score": 82,
           "draw_affinity": 19.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %60.1 (±9.4 sapma · bant %51–%70, piyasa %61.9) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
+            "summary": "Model Liverpool ihtimalini %60.8 (±9.3 sapma · bant %52–%70, piyasa %61.9) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Hull City 4G-3B-3M (1.50p), Liverpool 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Liverpool savunma şansı (+6.3).",
-            "budget_role": "Tek omurga (%60.1 ±9.4)",
+            "budget_role": "Tek omurga (%60.8 ±9.3)",
             "gain_15x": 1.0,
             "injuries_home": "Lewie Coyle (Kesin Yok), Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok)",
-            "injuries_away": "Ryan Gravenberch (Kesin Yok), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
+            "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Victor Munoz (Şüpheli)",
             "metrics": {
               "last10": "4G-3B-3M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-6.7 · Sav +13.2/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 7/5 · Dinl 7.1g / 7.0g"
+              "inj_rest": "Eksik 7/4 · Dinl 7.1g / 7.0g"
             }
           }
         },
@@ -3675,7 +3675,7 @@
               "pos": "FV",
               "apps": 13,
               "goals": 4,
-              "return": "2026-12-29"
+              "return": "2026-12-26"
             },
             {
               "name": "Brenden Aaronson",
@@ -3694,6 +3694,24 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Anton Stach",
+              "status": "Şüpheli",
+              "detail": "Abdomen",
+              "pos": "OS",
+              "apps": 14,
+              "goals": 1,
+              "return": "2026-12-26"
+            },
+            {
+              "name": "Gabriel Gudmundsson",
+              "status": "Şüpheli",
+              "detail": "Kasık",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 0,
+              "return": "2026-12-26"
             }
           ]
         }
@@ -3706,26 +3724,26 @@
           "2": 29.1
         },
         "sigma_pp": {
-          "1": 6.4,
-          "X": 5.6,
-          "2": 6.4
+          "1": 7.1,
+          "X": 6.2,
+          "2": 7.1
         },
         "bands": {
           "1": [
-            36.2,
-            49.0
+            35.5,
+            49.7
           ],
           "X": [
-            22.6,
-            33.8
+            22.0,
+            34.4
           ],
           "2": [
-            22.7,
-            35.5
+            22.0,
+            36.2
           ]
         },
-        "avg_sigma": 6.1,
-        "uncertainty_score": 49,
+        "avg_sigma": 6.8,
+        "uncertainty_score": 56,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Aston Villa hücum xG sapması (+5.0)",
@@ -4165,7 +4183,7 @@
               "pos": "OS",
               "apps": 10,
               "goals": 0,
-              "return": "2027-01-16"
+              "return": "2027-01-31"
             },
             {
               "name": "Brian Brobbey",
@@ -4174,7 +4192,7 @@
               "pos": "FV",
               "apps": 9,
               "goals": 3,
-              "return": "2027-01-16"
+              "return": "2027-01-31"
             },
             {
               "name": "Chemsdine Talbi",
@@ -4228,7 +4246,7 @@
               "pos": "DF",
               "apps": 4,
               "goals": 0,
-              "return": "2026-12-30"
+              "return": "2026-12-26"
             },
             {
               "name": "Alan Browne",
@@ -5402,14 +5420,14 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 52.7,
-        "X": 28.3,
-        "2": 19.0
+        "1": 53.1,
+        "X": 28.4,
+        "2": 18.5
       },
       "edge": {
         "1": 0.8,
         "X": 0.95,
-        "2": 1.62
+        "2": 1.66
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5597,7 +5615,7 @@
               "pos": "DF",
               "apps": 3,
               "goals": 0,
-              "return": "2027-01-17"
+              "return": "2027-01-10"
             },
             {
               "name": "Wilson Odobert",
@@ -5920,13 +5938,13 @@
         "2": 1.9
       },
       "public_pct": {
-        "1": 16.3,
-        "X": 31.1,
+        "1": 16.0,
+        "X": 31.4,
         "2": 52.6
       },
       "edge": {
-        "1": 1.02,
-        "X": 0.69,
+        "1": 1.04,
+        "X": 0.68,
         "2": 1.18
       },
       "tactical": {
@@ -6351,22 +6369,13 @@
           "residual_vs_opp_style": 0.23,
           "injuries": [
             {
-              "name": "Ryan Gravenberch",
-              "status": "Kesin Yok",
-              "detail": "Baldır",
-              "pos": "OS",
-              "apps": 7,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Conor Bradley",
               "status": "Kesin Yok",
               "detail": "Diz",
               "pos": "DF",
               "apps": 0,
               "goals": 0,
-              "return": "2027-01-02"
+              "return": "2027-01-30"
             },
             {
               "name": "Hugo Ekitike",
@@ -6375,7 +6384,7 @@
               "pos": "FV",
               "apps": 0,
               "goals": 0,
-              "return": "2027-01-16"
+              "return": "2027-02-03"
             },
             {
               "name": "Vitezslav Jaros",
@@ -6396,6 +6405,15 @@
               "return": "2027-01-16"
             },
             {
+              "name": "Victor Munoz",
+              "status": "Şüpheli",
+              "detail": "Hastalık",
+              "pos": "FV",
+              "apps": 15,
+              "goals": 3,
+              "return": "2026-12-26"
+            },
+            {
               "name": "Dominik Szoboszlai",
               "status": "Şüpheli",
               "detail": "Hastalık",
@@ -6412,6 +6430,15 @@
               "apps": 14,
               "goals": 0,
               "return": "2026-12-26"
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "OS",
+              "apps": 7,
+              "goals": 0,
+              "return": "2026-12-30"
             }
           ]
         }
@@ -6419,30 +6446,30 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 18.4,
-          "X": 21.5,
-          "2": 60.1
+          "1": 18.0,
+          "X": 21.3,
+          "2": 60.8
         },
         "sigma_pp": {
-          "1": 9.4,
+          "1": 9.3,
           "X": 8.2,
-          "2": 9.4
+          "2": 9.3
         },
         "bands": {
           "1": [
-            9.0,
-            27.8
+            8.7,
+            27.3
           ],
           "X": [
-            13.3,
-            29.7
+            13.1,
+            29.5
           ],
           "2": [
-            50.7,
-            69.5
+            51.5,
+            70.1
           ]
         },
-        "avg_sigma": 9.0,
+        "avg_sigma": 8.9,
         "uncertainty_score": 82,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
@@ -6704,7 +6731,7 @@
               "pos": "KL",
               "apps": 0,
               "goals": 0,
-              "return": "2026-12-26"
+              "return": "2027-01-07"
             },
             {
               "name": "Amar Dedic",
@@ -7551,14 +7578,14 @@
         "2": -1.6
       },
       "public_pct": {
-        "1": 60.9,
-        "X": 22.1,
-        "2": 17.1
+        "1": 61.0,
+        "X": 22.0,
+        "2": 17.0
       },
       "edge": {
         "1": 0.78,
         "X": 1.15,
-        "2": 1.6
+        "2": 1.61
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7979,7 +8006,7 @@
               "pos": "FV",
               "apps": 13,
               "goals": 0,
-              "return": "2027-01-16"
+              "return": "2027-01-02"
             },
             {
               "name": "James McAtee",
@@ -7988,7 +8015,7 @@
               "pos": "OS",
               "apps": 12,
               "goals": 0,
-              "return": "2027-01-02"
+              "return": "2026-12-27"
             },
             {
               "name": "Nicolas Dominguez",
@@ -8113,12 +8140,12 @@
       },
       "public_pct": {
         "1": 6.1,
-        "X": 17.3,
-        "2": 76.5
+        "X": 17.0,
+        "2": 76.9
       },
       "edge": {
         "1": 2.21,
-        "X": 1.13,
+        "X": 1.15,
         "2": 0.87
       },
       "tactical": {
@@ -8648,13 +8675,13 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 77.6,
-        "X": 15.9,
+        "1": 77.3,
+        "X": 16.1,
         "2": 6.6
       },
       "edge": {
-        "1": 1.02,
-        "X": 0.88,
+        "1": 1.03,
+        "X": 0.87,
         "2": 0.98
       },
       "tactical": {
@@ -9441,13 +9468,13 @@
       },
       "public_pct": {
         "1": 13.7,
-        "X": 31.3,
-        "2": 55.0
+        "X": 30.7,
+        "2": 55.6
       },
       "edge": {
         "1": 1.24,
-        "X": 0.68,
-        "2": 1.12
+        "X": 0.69,
+        "2": 1.11
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9926,14 +9953,14 @@
         "2": 0.9
       },
       "public_pct": {
-        "1": 67.4,
+        "1": 66.9,
         "X": 20.5,
-        "2": 12.1
+        "2": 12.6
       },
       "edge": {
-        "1": 0.81,
+        "1": 0.82,
         "X": 1.19,
-        "2": 1.7
+        "2": 1.63
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -13323,7 +13350,7 @@
               "pos": "DF",
               "apps": 3,
               "goals": 0,
-              "return": "2027-01-17"
+              "return": "2027-01-10"
             },
             {
               "name": "Wilson Odobert",
@@ -14063,7 +14090,7 @@
               "pos": "FV",
               "apps": 13,
               "goals": 4,
-              "return": "2026-12-29"
+              "return": "2026-12-26"
             },
             {
               "name": "Brenden Aaronson",
@@ -14082,6 +14109,24 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Anton Stach",
+              "status": "Şüpheli",
+              "detail": "Abdomen",
+              "pos": "OS",
+              "apps": 14,
+              "goals": 1,
+              "return": "2026-12-26"
+            },
+            {
+              "name": "Gabriel Gudmundsson",
+              "status": "Şüpheli",
+              "detail": "Kasık",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 0,
+              "return": "2026-12-26"
             }
           ]
         }
@@ -14094,26 +14139,26 @@
           "2": 49.8
         },
         "sigma_pp": {
-          "1": 8.0,
-          "X": 6.4,
-          "2": 8.0
+          "1": 8.6,
+          "X": 7.1,
+          "2": 8.7
         },
         "bands": {
           "1": [
-            16.2,
-            32.2
+            15.6,
+            32.8
           ],
           "X": [
-            19.6,
-            32.4
+            18.9,
+            33.1
           ],
           "2": [
-            41.8,
-            57.8
+            41.1,
+            58.5
           ]
         },
-        "avg_sigma": 7.5,
-        "uncertainty_score": 64,
+        "avg_sigma": 8.1,
+        "uncertainty_score": 72,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Hull City hücum xG sapması (+2.6)",
@@ -17003,7 +17048,7 @@
               "pos": "OS",
               "apps": 10,
               "goals": 0,
-              "return": "2027-01-16"
+              "return": "2027-01-31"
             },
             {
               "name": "Brian Brobbey",
@@ -17012,7 +17057,7 @@
               "pos": "FV",
               "apps": 9,
               "goals": 3,
-              "return": "2027-01-16"
+              "return": "2027-01-31"
             },
             {
               "name": "Chemsdine Talbi",
@@ -17066,7 +17111,7 @@
               "pos": "DF",
               "apps": 4,
               "goals": 0,
-              "return": "2026-12-30"
+              "return": "2026-12-26"
             },
             {
               "name": "Alan Browne",
@@ -17348,7 +17393,7 @@
               "pos": "KL",
               "apps": 0,
               "goals": 0,
-              "return": "2026-12-26"
+              "return": "2027-01-07"
             },
             {
               "name": "Amar Dedic",
@@ -17553,7 +17598,7 @@
               "pos": "FV",
               "apps": 13,
               "goals": 0,
-              "return": "2027-01-16"
+              "return": "2027-01-02"
             },
             {
               "name": "James McAtee",
@@ -17562,7 +17607,7 @@
               "pos": "OS",
               "apps": 12,
               "goals": 0,
-              "return": "2027-01-02"
+              "return": "2026-12-27"
             },
             {
               "name": "Nicolas Dominguez",
@@ -18043,22 +18088,13 @@
           "residual_vs_opp_style": 0.23,
           "injuries": [
             {
-              "name": "Ryan Gravenberch",
-              "status": "Kesin Yok",
-              "detail": "Baldır",
-              "pos": "OS",
-              "apps": 7,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Conor Bradley",
               "status": "Kesin Yok",
               "detail": "Diz",
               "pos": "DF",
               "apps": 0,
               "goals": 0,
-              "return": "2027-01-02"
+              "return": "2027-01-30"
             },
             {
               "name": "Hugo Ekitike",
@@ -18067,7 +18103,7 @@
               "pos": "FV",
               "apps": 0,
               "goals": 0,
-              "return": "2027-01-16"
+              "return": "2027-02-03"
             },
             {
               "name": "Vitezslav Jaros",
@@ -18088,6 +18124,15 @@
               "return": "2027-01-16"
             },
             {
+              "name": "Victor Munoz",
+              "status": "Şüpheli",
+              "detail": "Hastalık",
+              "pos": "FV",
+              "apps": 15,
+              "goals": 3,
+              "return": "2026-12-26"
+            },
+            {
               "name": "Dominik Szoboszlai",
               "status": "Şüpheli",
               "detail": "Hastalık",
@@ -18104,6 +18149,15 @@
               "apps": 14,
               "goals": 0,
               "return": "2026-12-26"
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "OS",
+              "apps": 7,
+              "goals": 0,
+              "return": "2026-12-30"
             }
           ]
         }
@@ -18111,31 +18165,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 33.2,
-          "X": 24.8,
-          "2": 42.0
+          "1": 32.7,
+          "X": 24.6,
+          "2": 42.7
         },
         "sigma_pp": {
-          "1": 9.2,
-          "X": 8.0,
-          "2": 9.2
+          "1": 9.9,
+          "X": 8.6,
+          "2": 9.9
         },
         "bands": {
           "1": [
-            24.0,
-            42.4
+            22.8,
+            42.6
           ],
           "X": [
-            16.8,
-            32.8
+            16.0,
+            33.2
           ],
           "2": [
             32.8,
-            51.2
+            52.6
           ]
         },
-        "avg_sigma": 8.8,
-        "uncertainty_score": 80,
+        "avg_sigma": 9.5,
+        "uncertainty_score": 88,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Aston Villa hücum xG sapması (+5.0)",
@@ -21407,7 +21461,7 @@
               "pos": "OS",
               "apps": 10,
               "goals": 0,
-              "return": "2027-01-16"
+              "return": "2027-01-31"
             },
             {
               "name": "Brian Brobbey",
@@ -21416,7 +21470,7 @@
               "pos": "FV",
               "apps": 9,
               "goals": 3,
-              "return": "2027-01-16"
+              "return": "2027-01-31"
             },
             {
               "name": "Chemsdine Talbi",
@@ -21470,7 +21524,7 @@
               "pos": "DF",
               "apps": 4,
               "goals": 0,
-              "return": "2026-12-30"
+              "return": "2026-12-26"
             },
             {
               "name": "Alan Browne",
