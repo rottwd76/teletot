@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-25T02:52:49+03:00",
+    "updated_at": "2026-12-25T05:16:39+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 115,
     "odds_credits_used": 385,
@@ -811,7 +811,7 @@
         "deviations": [
           "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %66 yığılmış (piyasa %55.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %67 yığılmış (piyasa %55.0); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_15_mechelen_zultewar": {
@@ -4344,14 +4344,14 @@
         "2": 2.8
       },
       "public_pct": {
-        "1": 14.9,
-        "X": 32.8,
-        "2": 52.3
+        "1": 15.2,
+        "X": 32.1,
+        "2": 52.7
       },
       "edge": {
-        "1": 1.55,
-        "X": 0.78,
-        "2": 0.98
+        "1": 1.52,
+        "X": 0.8,
+        "2": 0.97
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6527,13 +6527,13 @@
         "2": -1.2
       },
       "public_pct": {
-        "1": 21.1,
-        "X": 27.1,
+        "1": 20.8,
+        "X": 27.4,
         "2": 51.8
       },
       "edge": {
-        "1": 1.2,
-        "X": 0.86,
+        "1": 1.22,
+        "X": 0.85,
         "2": 0.99
       },
       "tactical": {
@@ -7026,13 +7026,13 @@
         "2": 2.1
       },
       "public_pct": {
-        "1": 9.8,
-        "X": 15.2,
-        "2": 75.0
+        "1": 9.4,
+        "X": 15.5,
+        "2": 75.1
       },
       "edge": {
-        "1": 2.08,
-        "X": 1.42,
+        "1": 2.17,
+        "X": 1.39,
         "2": 0.77
       },
       "tactical": {
@@ -8139,13 +8139,13 @@
         "2": 1.0
       },
       "public_pct": {
-        "1": 5.4,
-        "X": 16.7,
-        "2": 77.9
+        "1": 5.8,
+        "X": 16.6,
+        "2": 77.6
       },
       "edge": {
-        "1": 2.5,
-        "X": 1.17,
+        "1": 2.33,
+        "X": 1.18,
         "2": 0.86
       },
       "tactical": {
@@ -9467,14 +9467,14 @@
         "2": 2.1
       },
       "public_pct": {
-        "1": 13.0,
-        "X": 30.6,
-        "2": 56.4
+        "1": 12.7,
+        "X": 30.3,
+        "2": 57.0
       },
       "edge": {
-        "1": 1.31,
-        "X": 0.69,
-        "2": 1.1
+        "1": 1.34,
+        "X": 0.7,
+        "2": 1.08
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9953,14 +9953,14 @@
         "2": 0.9
       },
       "public_pct": {
-        "1": 66.4,
-        "X": 20.9,
-        "2": 12.6
+        "1": 66.9,
+        "X": 21.0,
+        "2": 12.2
       },
       "edge": {
-        "1": 0.83,
-        "X": 1.17,
-        "2": 1.63
+        "1": 0.82,
+        "X": 1.16,
+        "2": 1.69
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -10373,7 +10373,7 @@
         "deviations": [
           "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %66 yığılmış (piyasa %55.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %67 yığılmış (piyasa %55.0); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
