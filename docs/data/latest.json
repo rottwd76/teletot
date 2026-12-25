@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-25T22:55:06+03:00",
+    "updated_at": "2026-12-26T00:53:00+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 95,
     "odds_credits_used": 405,
@@ -810,7 +810,7 @@
         "deviations": [
           "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %66 yığılmış (piyasa %56.1); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %65 yığılmış (piyasa %56.1); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_15_mechelen_zultewar": {
@@ -3273,8 +3273,8 @@
         "2": -2.1
       },
       "public_pct": {
-        "1": 48.3,
-        "X": 32.4,
+        "1": 48.4,
+        "X": 32.3,
         "2": 19.3
       },
       "edge": {
@@ -4343,14 +4343,14 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 19.1,
-        "X": 29.8,
-        "2": 51.1
+        "1": 18.7,
+        "X": 29.9,
+        "2": 51.4
       },
       "edge": {
-        "1": 1.21,
-        "X": 0.87,
-        "2": 1.0
+        "1": 1.24,
+        "X": 0.86,
+        "2": 0.99
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5419,14 +5419,14 @@
         "2": 1.7
       },
       "public_pct": {
-        "1": 51.5,
-        "X": 28.7,
-        "2": 19.8
+        "1": 51.2,
+        "X": 28.6,
+        "2": 20.2
       },
       "edge": {
         "1": 0.84,
-        "X": 0.94,
-        "2": 1.51
+        "X": 0.95,
+        "2": 1.48
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5936,14 +5936,14 @@
         "2": 3.5
       },
       "public_pct": {
-        "1": 16.3,
-        "X": 29.2,
-        "2": 54.5
+        "1": 16.4,
+        "X": 28.9,
+        "2": 54.7
       },
       "edge": {
-        "1": 0.97,
+        "1": 0.96,
         "X": 0.71,
-        "2": 1.17
+        "2": 1.16
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6525,14 +6525,14 @@
         "2": -1.5
       },
       "public_pct": {
-        "1": 20.8,
-        "X": 27.6,
-        "2": 51.6
+        "1": 21.0,
+        "X": 27.7,
+        "2": 51.3
       },
       "edge": {
-        "1": 1.21,
-        "X": 0.86,
-        "2": 0.99
+        "1": 1.2,
+        "X": 0.85,
+        "2": 1.0
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7024,13 +7024,13 @@
         "2": 1.7
       },
       "public_pct": {
-        "1": 10.2,
-        "X": 17.3,
-        "2": 72.6
+        "1": 10.1,
+        "X": 17.4,
+        "2": 72.5
       },
       "edge": {
-        "1": 2.0,
-        "X": 1.27,
+        "1": 2.02,
+        "X": 1.26,
         "2": 0.79
       },
       "tactical": {
@@ -7576,14 +7576,14 @@
         "2": -1.7
       },
       "public_pct": {
-        "1": 57.4,
-        "X": 24.0,
-        "2": 18.5
+        "1": 58.2,
+        "X": 23.8,
+        "2": 18.1
       },
       "edge": {
-        "1": 0.82,
-        "X": 1.06,
-        "2": 1.47
+        "1": 0.81,
+        "X": 1.07,
+        "2": 1.5
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8138,12 +8138,12 @@
       },
       "public_pct": {
         "1": 6.0,
-        "X": 17.0,
-        "2": 77.0
+        "X": 17.2,
+        "2": 76.8
       },
       "edge": {
         "1": 2.17,
-        "X": 1.14,
+        "X": 1.13,
         "2": 0.88
       },
       "tactical": {
@@ -8673,13 +8673,13 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 77.9,
-        "X": 16.0,
+        "1": 78.5,
+        "X": 15.5,
         "2": 6.1
       },
       "edge": {
-        "1": 1.0,
-        "X": 1.02,
+        "1": 0.99,
+        "X": 1.05,
         "2": 1.0
       },
       "tactical": {
@@ -9951,14 +9951,14 @@
         "2": 0.2
       },
       "public_pct": {
-        "1": 65.6,
-        "X": 22.0,
-        "2": 12.5
+        "1": 65.4,
+        "X": 22.2,
+        "2": 12.4
       },
       "edge": {
         "1": 0.86,
-        "X": 1.09,
-        "2": 1.59
+        "X": 1.08,
+        "2": 1.6
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -10371,7 +10371,7 @@
         "deviations": [
           "KAA Gent xG'sinin -2.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "KAA Gent verdiği xGA'ya göre +3.1 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %66 yığılmış (piyasa %56.1); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %65 yığılmış (piyasa %56.1); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -10410,14 +10410,14 @@
         "2": 1.2
       },
       "public_pct": {
-        "1": 31.8,
-        "X": 32.8,
-        "2": 35.4
+        "1": 31.3,
+        "X": 33.0,
+        "2": 35.7
       },
       "edge": {
-        "1": 1.0,
-        "X": 0.84,
-        "2": 1.15
+        "1": 1.01,
+        "X": 0.83,
+        "2": 1.14
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
