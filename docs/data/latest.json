@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-26T00:53:00+03:00",
+    "updated_at": "2026-12-26T02:50:09+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 95,
     "odds_credits_used": 405,
@@ -1187,13 +1187,13 @@
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Liverpool savunma şansı (+6.3).",
             "budget_role": "Tek omurga (%62.4 ±9.3)",
             "gain_15x": 1.0,
-            "injuries_home": "Lewie Coyle (Kesin Yok), Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok)",
+            "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
             "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Victor Munoz (Şüpheli)",
             "metrics": {
               "last10": "4G-3B-3M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-6.7 · Sav +13.2/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 7/4 · Dinl 7.1g / 7.0g"
+              "inj_rest": "Eksik 6/4 · Dinl 7.1g / 7.0g"
             }
           }
         },
@@ -1387,13 +1387,13 @@
             "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3).",
             "budget_role": "Tek omurga (%61.5 ±7.8)",
             "gain_15x": 1.0,
-            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ben Chilwell (Kesin Yok), Ismaila Sarr (Kesin Yok)",
+            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok)",
             "injuries_away": "Bukayo Saka (Kesin Yok)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-5B-1M",
               "xg_luck": "Hüc +2.6/+2.3 · Sav -3.9/+5.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 6/1 · Dinl 7.2g / 7.1g"
+              "inj_rest": "Eksik 5/1 · Dinl 7.2g / 7.1g"
             }
           }
         },
@@ -1979,13 +1979,13 @@
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Liverpool savunma şansı (+6.3).",
             "budget_role": "Tek omurga (%62.4 ±9.3)",
             "gain_15x": 1.0,
-            "injuries_home": "Lewie Coyle (Kesin Yok), Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok)",
+            "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
             "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Victor Munoz (Şüpheli)",
             "metrics": {
               "last10": "4G-3B-3M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-6.7 · Sav +13.2/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 7/4 · Dinl 7.1g / 7.0g"
+              "inj_rest": "Eksik 6/4 · Dinl 7.1g / 7.0g"
             }
           }
         },
@@ -2179,13 +2179,13 @@
             "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3).",
             "budget_role": "Tek omurga (%61.5 ±7.8)",
             "gain_15x": 1.0,
-            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ben Chilwell (Kesin Yok), Ismaila Sarr (Kesin Yok)",
+            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok)",
             "injuries_away": "Bukayo Saka (Kesin Yok)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-5B-1M",
               "xg_luck": "Hüc +2.6/+2.3 · Sav -3.9/+5.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 6/1 · Dinl 7.2g / 7.1g"
+              "inj_rest": "Eksik 5/1 · Dinl 7.2g / 7.1g"
             }
           }
         },
@@ -2771,13 +2771,13 @@
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Liverpool savunma şansı (+6.3).",
             "budget_role": "Tek omurga (%62.4 ±9.3)",
             "gain_15x": 1.0,
-            "injuries_home": "Lewie Coyle (Kesin Yok), Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok)",
+            "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
             "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Victor Munoz (Şüpheli)",
             "metrics": {
               "last10": "4G-3B-3M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-6.7 · Sav +13.2/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 7/4 · Dinl 7.1g / 7.0g"
+              "inj_rest": "Eksik 6/4 · Dinl 7.1g / 7.0g"
             }
           }
         },
@@ -2972,13 +2972,13 @@
             "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3).",
             "budget_role": "Tek omurga (%61.5 ±7.8)",
             "gain_15x": 1.0,
-            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ben Chilwell (Kesin Yok), Ismaila Sarr (Kesin Yok)",
+            "injuries_home": "Tyrick Mitchell (Kesin Yok), Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok)",
             "injuries_away": "Bukayo Saka (Kesin Yok)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-5B-1M",
               "xg_luck": "Hüc +2.6/+2.3 · Sav -3.9/+5.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 6/1 · Dinl 7.2g / 7.1g"
+              "inj_rest": "Eksik 5/1 · Dinl 7.2g / 7.1g"
             }
           }
         },
@@ -3273,14 +3273,14 @@
         "2": -2.1
       },
       "public_pct": {
-        "1": 48.4,
-        "X": 32.3,
-        "2": 19.3
+        "1": 48.5,
+        "X": 32.6,
+        "2": 18.9
       },
       "edge": {
-        "1": 0.92,
+        "1": 0.91,
         "X": 0.83,
-        "2": 1.49
+        "2": 1.52
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -3799,8 +3799,8 @@
         "2": -1.7
       },
       "public_pct": {
-        "1": 55.6,
-        "X": 31.5,
+        "1": 55.5,
+        "X": 31.6,
         "2": 12.9
       },
       "edge": {
@@ -5419,14 +5419,14 @@
         "2": 1.7
       },
       "public_pct": {
-        "1": 51.2,
-        "X": 28.6,
-        "2": 20.2
+        "1": 50.9,
+        "X": 28.3,
+        "2": 20.7
       },
       "edge": {
-        "1": 0.84,
-        "X": 0.95,
-        "2": 1.48
+        "1": 0.85,
+        "X": 0.96,
+        "2": 1.44
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5936,14 +5936,14 @@
         "2": 3.5
       },
       "public_pct": {
-        "1": 16.4,
-        "X": 28.9,
-        "2": 54.7
+        "1": 15.6,
+        "X": 29.3,
+        "2": 55.1
       },
       "edge": {
-        "1": 0.96,
-        "X": 0.71,
-        "2": 1.16
+        "1": 1.01,
+        "X": 0.7,
+        "2": 1.15
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6116,15 +6116,6 @@
           "residual_vs_opp_style": 0.56,
           "injuries": [
             {
-              "name": "Lewie Coyle",
-              "status": "Kesin Yok",
-              "detail": "Head",
-              "pos": "DF",
-              "apps": 15,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Oli McBurnie",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -6177,6 +6168,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-02-20"
+            },
+            {
+              "name": "Lewie Coyle",
+              "status": "Şüpheli",
+              "detail": "Head",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 0,
+              "return": "2027-01-02"
             },
             {
               "name": "Ryan Giles",
@@ -6525,14 +6525,14 @@
         "2": -1.5
       },
       "public_pct": {
-        "1": 21.0,
-        "X": 27.7,
-        "2": 51.3
+        "1": 20.7,
+        "X": 27.8,
+        "2": 51.5
       },
       "edge": {
-        "1": 1.2,
+        "1": 1.22,
         "X": 0.85,
-        "2": 1.0
+        "2": 0.99
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7024,13 +7024,13 @@
         "2": 1.7
       },
       "public_pct": {
-        "1": 10.1,
-        "X": 17.4,
-        "2": 72.5
+        "1": 9.8,
+        "X": 17.1,
+        "2": 73.1
       },
       "edge": {
-        "1": 2.02,
-        "X": 1.26,
+        "1": 2.08,
+        "X": 1.29,
         "2": 0.79
       },
       "tactical": {
@@ -7576,14 +7576,14 @@
         "2": -1.7
       },
       "public_pct": {
-        "1": 58.2,
-        "X": 23.8,
-        "2": 18.1
+        "1": 57.8,
+        "X": 23.7,
+        "2": 18.5
       },
       "edge": {
-        "1": 0.81,
-        "X": 1.07,
-        "2": 1.5
+        "1": 0.82,
+        "X": 1.08,
+        "2": 1.47
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8138,12 +8138,12 @@
       },
       "public_pct": {
         "1": 6.0,
-        "X": 17.2,
-        "2": 76.8
+        "X": 16.9,
+        "2": 77.1
       },
       "edge": {
         "1": 2.17,
-        "X": 1.13,
+        "X": 1.15,
         "2": 0.88
       },
       "tactical": {
@@ -8344,15 +8344,6 @@
               "return": "2027-01-16"
             },
             {
-              "name": "Ben Chilwell",
-              "status": "Kesin Yok",
-              "detail": "Baldır",
-              "pos": "DF",
-              "apps": 6,
-              "goals": 1,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Ismaila Sarr",
               "status": "Kesin Yok",
               "detail": "Kasık",
@@ -8387,6 +8378,15 @@
               "apps": 12,
               "goals": 0,
               "return": "2026-12-27"
+            },
+            {
+              "name": "Ben Chilwell",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "DF",
+              "apps": 6,
+              "goals": 1,
+              "return": "2027-01-02"
             },
             {
               "name": "Walter Benitez",
@@ -8673,7 +8673,7 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 78.5,
+        "1": 78.4,
         "X": 15.5,
         "2": 6.1
       },
@@ -8965,14 +8965,14 @@
         "2": 0.8
       },
       "public_pct": {
-        "1": 25.8,
-        "X": 33.1,
-        "2": 41.1
+        "1": 26.2,
+        "X": 33.0,
+        "2": 40.8
       },
       "edge": {
-        "1": 1.46,
+        "1": 1.44,
         "X": 0.79,
-        "2": 0.88
+        "2": 0.89
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9465,13 +9465,13 @@
         "2": 2.1
       },
       "public_pct": {
-        "1": 12.6,
-        "X": 28.3,
-        "2": 59.2
+        "1": 12.9,
+        "X": 27.7,
+        "2": 59.4
       },
       "edge": {
-        "1": 1.35,
-        "X": 0.75,
+        "1": 1.32,
+        "X": 0.77,
         "2": 1.04
       },
       "tactical": {
@@ -10411,13 +10411,13 @@
       },
       "public_pct": {
         "1": 31.3,
-        "X": 33.0,
-        "2": 35.7
+        "X": 32.6,
+        "2": 36.2
       },
       "edge": {
         "1": 1.01,
-        "X": 0.83,
-        "2": 1.14
+        "X": 0.84,
+        "2": 1.12
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -13833,15 +13833,6 @@
           "residual_vs_opp_style": 0.56,
           "injuries": [
             {
-              "name": "Lewie Coyle",
-              "status": "Kesin Yok",
-              "detail": "Head",
-              "pos": "DF",
-              "apps": 15,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Oli McBurnie",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -13894,6 +13885,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-02-20"
+            },
+            {
+              "name": "Lewie Coyle",
+              "status": "Şüpheli",
+              "detail": "Head",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 0,
+              "return": "2027-01-02"
             },
             {
               "name": "Ryan Giles",
@@ -15766,15 +15766,6 @@
               "return": "2027-01-16"
             },
             {
-              "name": "Ben Chilwell",
-              "status": "Kesin Yok",
-              "detail": "Baldır",
-              "pos": "DF",
-              "apps": 6,
-              "goals": 1,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Ismaila Sarr",
               "status": "Kesin Yok",
               "detail": "Kasık",
@@ -15809,6 +15800,15 @@
               "apps": 12,
               "goals": 0,
               "return": "2026-12-27"
+            },
+            {
+              "name": "Ben Chilwell",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "DF",
+              "apps": 6,
+              "goals": 1,
+              "return": "2027-01-02"
             },
             {
               "name": "Walter Benitez",
@@ -16067,7 +16067,7 @@
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Crystal Palace hücum xG sapması (+2.6)",
-          "6 şüpheli oyuncu durumu net değil",
+          "7 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (+4.9p)"
         ],
         "draw_affinity": 41.0,
@@ -19408,15 +19408,6 @@
               "return": "2027-07-01"
             },
             {
-              "name": "Kingstone Mutandwa",
-              "status": "Kesin Yok",
-              "detail": "Ayak bileği",
-              "pos": "FV",
-              "apps": 1,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Yerry Mina",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -19424,6 +19415,15 @@
               "apps": 5,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Kingstone Mutandwa",
+              "status": "Şüpheli",
+              "detail": "Ayak bileği",
+              "pos": "FV",
+              "apps": 1,
+              "goals": 0,
+              "return": "2027-01-02"
             }
           ]
         },
@@ -19618,34 +19618,35 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 35.2,
+          "1": 35.5,
           "X": 29.9,
-          "2": 34.8
+          "2": 34.6
         },
         "sigma_pp": {
-          "1": 6.9,
-          "X": 6.1,
-          "2": 6.9
+          "1": 7.4,
+          "X": 6.6,
+          "2": 7.4
         },
         "bands": {
           "1": [
-            28.3,
-            42.1
+            28.1,
+            42.9
           ],
           "X": [
-            23.8,
-            36.0
+            23.3,
+            36.5
           ],
           "2": [
-            27.9,
-            41.7
+            27.2,
+            42.0
           ]
         },
-        "avg_sigma": 6.6,
-        "uncertainty_score": 55,
+        "avg_sigma": 7.1,
+        "uncertainty_score": 60,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "Cagliari savunma şansı (+8.8)"
+          "Cagliari savunma şansı (+8.8)",
+          "2 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 55.0,
         "draw_reasons": [
@@ -21695,15 +21696,6 @@
           "residual_vs_opp_style": -0.37,
           "injuries": [
             {
-              "name": "Lewie Coyle",
-              "status": "Kesin Yok",
-              "detail": "Head",
-              "pos": "DF",
-              "apps": 15,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Oli McBurnie",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -21758,6 +21750,15 @@
               "return": "2027-02-20"
             },
             {
+              "name": "Lewie Coyle",
+              "status": "Şüpheli",
+              "detail": "Head",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Ryan Giles",
               "status": "Şüpheli",
               "detail": "Baldır",
@@ -21810,7 +21811,7 @@
         "uncertainty_reasons": [
           "Hull City hücum xG sapması (+2.6)",
           "Hull City savunma şansı (+13.2)",
-          "6 şüpheli oyuncu durumu net değil"
+          "7 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 89.0,
         "draw_reasons": [
@@ -22222,15 +22223,6 @@
               "return": "2027-01-02"
             },
             {
-              "name": "Diego Lopez",
-              "status": "Kesin Yok",
-              "detail": "Diz",
-              "pos": "FV",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Sergi Canos",
               "status": "Kesin Yok",
               "detail": "Çapraz bağ",
@@ -22247,6 +22239,15 @@
               "apps": 7,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Diego Lopez",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "FV",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-01-02"
             }
           ]
         }
@@ -22254,35 +22255,35 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 37.0,
+          "1": 36.7,
           "X": 32.6,
-          "2": 30.4
+          "2": 30.7
         },
         "sigma_pp": {
-          "1": 6.2,
-          "X": 5.8,
-          "2": 6.5
+          "1": 6.4,
+          "X": 6.0,
+          "2": 6.7
         },
         "bands": {
           "1": [
-            30.8,
-            43.2
+            30.3,
+            43.1
           ],
           "X": [
-            26.8,
-            38.4
+            26.6,
+            38.6
           ],
           "2": [
-            23.9,
-            36.9
+            24.0,
+            37.4
           ]
         },
-        "avg_sigma": 6.2,
-        "uncertainty_score": 49,
+        "avg_sigma": 6.4,
+        "uncertainty_score": 51,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Valencia savunma şansı (+4.1)",
-          "2 şüpheli oyuncu durumu net değil",
+          "3 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (+3.9p)"
         ],
         "draw_affinity": 85.0,
@@ -23471,15 +23472,6 @@
           "residual_vs_opp_style": 0.81,
           "injuries": [
             {
-              "name": "Ander Barrenetxea",
-              "status": "Kesin Yok",
-              "detail": "Arka adale",
-              "pos": "FV",
-              "apps": 11,
-              "goals": 2,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Job Ochieng",
               "status": "Kesin Yok",
               "detail": "Ayak bileği",
@@ -23505,6 +23497,15 @@
               "apps": 14,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Ander Barrenetxea",
+              "status": "Şüpheli",
+              "detail": "Arka adale",
+              "pos": "FV",
+              "apps": 11,
+              "goals": 2,
+              "return": "2027-01-02"
             }
           ]
         },
@@ -23708,34 +23709,34 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 53.4,
-          "X": 24.3,
-          "2": 22.3
+          "1": 54.2,
+          "X": 24.0,
+          "2": 21.7
         },
         "sigma_pp": {
-          "1": 7.8,
-          "X": 6.5,
-          "2": 7.5
+          "1": 8.1,
+          "X": 6.9,
+          "2": 7.9
         },
         "bands": {
           "1": [
-            45.6,
-            61.2
+            46.1,
+            62.3
           ],
           "X": [
-            17.8,
-            30.8
+            17.1,
+            30.9
           ],
           "2": [
-            14.8,
-            29.8
+            13.8,
+            29.6
           ]
         },
-        "avg_sigma": 7.3,
-        "uncertainty_score": 62,
+        "avg_sigma": 7.6,
+        "uncertainty_score": 66,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "Piyasa-model ayrışması (-4.2p)"
+          "2 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 35.0,
         "draw_reasons": [
@@ -25179,24 +25180,6 @@
               "return": "2027-04-24"
             },
             {
-              "name": "Moise Bombito",
-              "status": "Kesin Yok",
-              "detail": "Lower leg",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
-              "name": "Salis Abdul Samed",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "OS",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Sofiane Diop",
               "status": "Şüpheli",
               "detail": "Ayak bileği",
@@ -25222,6 +25205,24 @@
               "apps": 0,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Moise Bombito",
+              "status": "Şüpheli",
+              "detail": "Lower leg",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
+              "name": "Salis Abdul Samed",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-01-02"
             }
           ]
         }
@@ -25229,31 +25230,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 48.1,
+          "1": 46.8,
           "X": 25.2,
-          "2": 26.7
+          "2": 28.0
         },
         "sigma_pp": {
-          "1": 5.5,
-          "X": 4.8,
-          "2": 5.5
+          "1": 4.6,
+          "X": 3.9,
+          "2": 4.7
         },
         "bands": {
           "1": [
-            42.6,
-            53.6
+            42.2,
+            51.4
           ],
           "X": [
-            20.4,
-            30.0
+            21.3,
+            29.1
           ],
           "2": [
-            21.2,
-            32.2
+            23.3,
+            32.7
           ]
         },
-        "avg_sigma": 5.3,
-        "uncertainty_score": 38,
+        "avg_sigma": 4.4,
+        "uncertainty_score": 28,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Nice hücum xG sapması (+2.1)",
@@ -25952,15 +25953,6 @@
               "return": "2027-01-02"
             },
             {
-              "name": "Mohamed Bamba",
-              "status": "Kesin Yok",
-              "detail": "Physical discom",
-              "pos": "FV",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "Nathaniel Adjei",
               "status": "Şüpheli",
               "detail": "Ayak",
@@ -25968,6 +25960,15 @@
               "apps": 12,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Mohamed Bamba",
+              "status": "Şüpheli",
+              "detail": "Physical discom",
+              "pos": "FV",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-01-02"
             }
           ]
         },
@@ -26185,30 +26186,30 @@
           "2": 23.2
         },
         "sigma_pp": {
-          "1": 6.9,
-          "X": 5.5,
-          "2": 6.7
+          "1": 7.2,
+          "X": 5.8,
+          "2": 7.0
         },
         "bands": {
           "1": [
-            43.6,
-            57.4
+            43.3,
+            57.7
           ],
           "X": [
-            20.8,
-            31.8
+            20.5,
+            32.1
           ],
           "2": [
-            16.5,
-            29.9
+            16.2,
+            30.2
           ]
         },
-        "avg_sigma": 6.4,
-        "uncertainty_score": 51,
+        "avg_sigma": 6.7,
+        "uncertainty_score": 55,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Lorient savunma şansı (+10.9)",
-          "3 şüpheli oyuncu durumu net değil",
+          "4 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-4.9p)"
         ],
         "draw_affinity": 68.0,
@@ -31113,15 +31114,6 @@
               "return": "2027-01-30"
             },
             {
-              "name": "Cyril Ngonge",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 4,
-              "goals": 0,
-              "return": "2027-01-02"
-            },
-            {
               "name": "A. Buongiorno",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -31185,6 +31177,15 @@
               "return": ""
             },
             {
+              "name": "Cyril Ngonge",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 4,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Jesper Lindstroem",
               "status": "Şüpheli",
               "detail": "Arka adale",
@@ -31199,36 +31200,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 18.5,
+          "1": 18.2,
           "X": 19.8,
-          "2": 61.6
+          "2": 62.0
         },
         "sigma_pp": {
-          "1": 9.0,
+          "1": 8.9,
           "X": 7.3,
-          "2": 9.1
+          "2": 9.0
         },
         "bands": {
           "1": [
-            9.5,
-            27.5
+            9.3,
+            27.1
           ],
           "X": [
             12.5,
             27.1
           ],
           "2": [
-            52.5,
-            70.7
+            53.0,
+            71.0
           ]
         },
-        "avg_sigma": 8.5,
-        "uncertainty_score": 76,
+        "avg_sigma": 8.4,
+        "uncertainty_score": 75,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Parma savunma şansı (+3.9)",
           "Napoli savunma şansı (+5.2)",
-          "9 şüpheli oyuncu durumu net değil"
+          "10 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 19.0,
         "draw_reasons": [
