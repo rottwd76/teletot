@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-25T05:16:39+03:00",
+    "updated_at": "2026-12-25T07:13:41+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 115,
     "odds_credits_used": 385,
@@ -398,7 +398,7 @@
         ],
         "best_pair": "1X",
         "best_x_pair": "1X",
-        "single_pick": "2",
+        "single_pick": "1",
         "x_single_eligible": true,
         "deviations": [
           "Tottenham Hotspur xG'sinin -9.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
@@ -1135,10 +1135,10 @@
           "uncertainty_score": 70,
           "draw_affinity": 53.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.81× güçlendiriyor (kapsama %64.5 ±7.1 · bant %57–%72 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.0) kilit sigorta görevi görüyor. Tottenham Hotspur 1.64 xG / 1.27 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.70× güçlendiriyor (kapsama %64.5 ±7.1 · bant %57–%72 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.0) kilit sigorta görevi görüyor. Tottenham Hotspur 1.64 xG / 1.27 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
             "variant": "Tottenham Hotspur xG'sinin -9.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+3.2), 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.8p).",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.70×",
+            "gain_15x": 1.7,
             "injuries_home": "Savio (Kesin Yok), Tosin Adarabioyo (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Alex Scott (Şüpheli), Romain Faivre (Şüpheli)",
             "metrics": {
@@ -1926,10 +1926,10 @@
           "uncertainty_score": 70,
           "draw_affinity": 53.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.81× güçlendiriyor (kapsama %64.5 ±7.1 · bant %57–%72 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.0) kilit sigorta görevi görüyor. Tottenham Hotspur 1.64 xG / 1.27 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.70× güçlendiriyor (kapsama %64.5 ±7.1 · bant %57–%72 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.0) kilit sigorta görevi görüyor. Tottenham Hotspur 1.64 xG / 1.27 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
             "variant": "Tottenham Hotspur xG'sinin -9.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+3.2), 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.8p).",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.70×",
+            "gain_15x": 1.7,
             "injuries_home": "Savio (Kesin Yok), Tosin Adarabioyo (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Alex Scott (Şüpheli), Romain Faivre (Şüpheli)",
             "metrics": {
@@ -2719,10 +2719,10 @@
           "uncertainty_score": 70,
           "draw_affinity": 53.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.81× güçlendiriyor (kapsama %64.5 ±7.1 · bant %57–%72 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.0) kilit sigorta görevi görüyor. Tottenham Hotspur 1.64 xG / 1.27 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.70× güçlendiriyor (kapsama %64.5 ±7.1 · bant %57–%72 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%26.5 ±7.0) kilit sigorta görevi görüyor. Tottenham Hotspur 1.64 xG / 1.27 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Bournemouth 5G-2B-3M (1.70p).",
             "variant": "Tottenham Hotspur xG'sinin -9.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Tottenham Hotspur savunma şansı (+3.2), 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.8p).",
-            "budget_role": "15/15 katkısı 1.81×",
-            "gain_15x": 1.81,
+            "budget_role": "15/15 katkısı 1.70×",
+            "gain_15x": 1.7,
             "injuries_home": "Savio (Kesin Yok), Tosin Adarabioyo (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Alex Scott (Şüpheli), Romain Faivre (Şüpheli)",
             "metrics": {
@@ -3274,14 +3274,14 @@
         "2": -2.1
       },
       "public_pct": {
-        "1": 49.2,
-        "X": 31.2,
-        "2": 19.6
+        "1": 45.7,
+        "X": 27.5,
+        "2": 26.8
       },
       "edge": {
-        "1": 0.89,
-        "X": 0.88,
-        "2": 1.47
+        "1": 0.96,
+        "X": 0.99,
+        "2": 1.07
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -3800,14 +3800,14 @@
         "2": -1.6
       },
       "public_pct": {
-        "1": 53.8,
-        "X": 31.7,
-        "2": 14.5
+        "1": 51.1,
+        "X": 28.6,
+        "2": 20.4
       },
       "edge": {
-        "1": 0.94,
-        "X": 0.88,
-        "2": 1.48
+        "1": 0.99,
+        "X": 0.97,
+        "2": 1.05
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4344,14 +4344,14 @@
         "2": 2.8
       },
       "public_pct": {
-        "1": 15.2,
-        "X": 32.1,
-        "2": 52.7
+        "1": 39.2,
+        "X": 16.3,
+        "2": 44.6
       },
       "edge": {
-        "1": 1.52,
-        "X": 0.8,
-        "2": 0.97
+        "1": 0.59,
+        "X": 1.58,
+        "2": 1.15
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4898,14 +4898,14 @@
         "2": 4.6
       },
       "public_pct": {
-        "1": 9.1,
-        "X": 26.0,
-        "2": 64.8
+        "1": 33.1,
+        "X": 13.8,
+        "2": 53.0
       },
       "edge": {
-        "1": 2.26,
-        "X": 0.87,
-        "2": 0.88
+        "1": 0.62,
+        "X": 1.63,
+        "2": 1.07
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m) + ESPN 28-Metrik (8m)",
@@ -5420,14 +5420,14 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 52.7,
-        "X": 28.2,
-        "2": 19.1
+        "1": 48.4,
+        "X": 25.3,
+        "2": 26.3
       },
       "edge": {
-        "1": 0.8,
-        "X": 0.96,
-        "2": 1.61
+        "1": 0.87,
+        "X": 1.07,
+        "2": 1.17
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5894,7 +5894,7 @@
         ],
         "best_pair": "1X",
         "best_x_pair": "1X",
-        "single_pick": "2",
+        "single_pick": "1",
         "x_single_eligible": true,
         "deviations": [
           "Tottenham Hotspur xG'sinin -9.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
@@ -5938,14 +5938,14 @@
         "2": 1.9
       },
       "public_pct": {
-        "1": 16.0,
-        "X": 31.0,
-        "2": 53.0
+        "1": 13.1,
+        "X": 23.8,
+        "2": 63.1
       },
       "edge": {
-        "1": 1.04,
-        "X": 0.69,
-        "2": 1.17
+        "1": 1.27,
+        "X": 0.9,
+        "2": 0.98
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6527,14 +6527,14 @@
         "2": -1.2
       },
       "public_pct": {
-        "1": 20.8,
-        "X": 27.4,
-        "2": 51.8
+        "1": 22.8,
+        "X": 33.1,
+        "2": 44.1
       },
       "edge": {
-        "1": 1.22,
-        "X": 0.85,
-        "2": 0.99
+        "1": 1.11,
+        "X": 0.7,
+        "2": 1.17
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7026,14 +7026,14 @@
         "2": 2.1
       },
       "public_pct": {
-        "1": 9.4,
-        "X": 15.5,
-        "2": 75.1
+        "1": 6.9,
+        "X": 11.8,
+        "2": 81.3
       },
       "edge": {
-        "1": 2.17,
-        "X": 1.39,
-        "2": 0.77
+        "1": 2.96,
+        "X": 1.83,
+        "2": 0.71
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7578,14 +7578,14 @@
         "2": -1.6
       },
       "public_pct": {
-        "1": 60.2,
-        "X": 22.8,
-        "2": 17.1
+        "1": 53.1,
+        "X": 22.6,
+        "2": 24.3
       },
       "edge": {
-        "1": 0.79,
-        "X": 1.11,
-        "2": 1.6
+        "1": 0.89,
+        "X": 1.12,
+        "2": 1.12
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8139,14 +8139,14 @@
         "2": 1.0
       },
       "public_pct": {
-        "1": 5.8,
-        "X": 16.6,
-        "2": 77.6
+        "1": 4.7,
+        "X": 12.3,
+        "2": 83.0
       },
       "edge": {
-        "1": 2.33,
-        "X": 1.18,
-        "2": 0.86
+        "1": 2.87,
+        "X": 1.59,
+        "2": 0.81
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8675,14 +8675,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 78.2,
-        "X": 15.2,
-        "2": 6.6
+        "1": 82.2,
+        "X": 11.8,
+        "2": 5.9
       },
       "edge": {
-        "1": 1.02,
-        "X": 0.92,
-        "2": 0.98
+        "1": 0.97,
+        "X": 1.19,
+        "2": 1.1
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -8967,14 +8967,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 23.4,
-        "X": 34.9,
-        "2": 41.7
+        "1": 20.9,
+        "X": 27.9,
+        "2": 51.2
       },
       "edge": {
-        "1": 1.63,
-        "X": 0.76,
-        "2": 0.85
+        "1": 1.83,
+        "X": 0.95,
+        "2": 0.69
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9467,14 +9467,14 @@
         "2": 2.1
       },
       "public_pct": {
-        "1": 12.7,
-        "X": 30.3,
-        "2": 57.0
+        "1": 14.1,
+        "X": 37.8,
+        "2": 48.1
       },
       "edge": {
-        "1": 1.34,
-        "X": 0.7,
-        "2": 1.08
+        "1": 1.21,
+        "X": 0.56,
+        "2": 1.28
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9953,14 +9953,14 @@
         "2": 0.9
       },
       "public_pct": {
-        "1": 66.9,
-        "X": 21.0,
-        "2": 12.2
+        "1": 67.2,
+        "X": 21.2,
+        "2": 11.6
       },
       "edge": {
         "1": 0.82,
-        "X": 1.16,
-        "2": 1.69
+        "X": 1.15,
+        "2": 1.78
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -10412,14 +10412,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 36.2,
-        "X": 30.3,
-        "2": 33.6
+        "1": 31.5,
+        "X": 26.3,
+        "2": 42.2
       },
       "edge": {
-        "1": 0.92,
-        "X": 0.9,
-        "2": 1.18
+        "1": 1.05,
+        "X": 1.04,
+        "2": 0.94
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
