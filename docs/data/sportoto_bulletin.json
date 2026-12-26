@@ -1,18 +1,7 @@
 {
-  "source": "masteranaliz.com (15 maç · açık bülten)",
-  "updated_at": "2026-12-26T11:49:22.241735+00:00",
+  "source": "masteranaliz.com (13 maç · açık bülten)",
+  "updated_at": "2026-12-26T13:56:32.701417+00:00",
   "matches": [
-    {
-      "no": 1,
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "commence_time": "2026-12-26T15:30:00+03:00",
-      "league_hint": "Premier Lig",
-      "week_title": "24. Hafta",
-      "1": null,
-      "X": null,
-      "2": null
-    },
     {
       "no": 2,
       "home": "Everton",
@@ -106,17 +95,6 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "commence_time": "2026-12-27T22:00:00+03:00",
-      "league_hint": "Premier Lig",
-      "week_title": "24. Hafta",
-      "1": null,
-      "X": null,
-      "2": null
-    },
-    {
-      "no": 11,
-      "home": "Club Brugge",
-      "away": "Charleroi",
-      "commence_time": "2026-12-26T15:30:00+03:00",
       "league_hint": "Premier Lig",
       "week_title": "24. Hafta",
       "1": null,
