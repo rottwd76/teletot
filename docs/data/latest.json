@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-27T00:51:27+03:00",
+    "updated_at": "2026-12-27T02:48:30+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 75,
     "odds_credits_used": 425,
@@ -9,7 +9,7 @@
     "sportoto_week": "25. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-29T22:30:00+03:00",
-    "engine_status": "ESPN: 435 logo / 721 maç · Spor Toto profil: 15/15 · Sakatlık: 191 takım",
+    "engine_status": "ESPN: 435 logo / 722 maç · Spor Toto profil: 15/15 · Sakatlık: 191 takım",
     "rps_signals": {
       "n_matches": 3648,
       "signals": [
@@ -4517,30 +4517,21 @@
         "away": {
           "rank": 2,
           "pts": 31,
-          "form_all": "GMBBBGBMBG",
+          "form_all": "MBBBGBMBGG",
           "form_venue": "GMMBB",
           "last10": {
-            "form": "GMBBBGBMBG",
+            "form": "MBBBGBMBGG",
             "n": 10,
             "w": 3,
             "d": 5,
             "l": 2,
             "pts": 14,
             "ppg": 1.4,
-            "gf": 18,
-            "ga": 17,
+            "gf": 17,
+            "ga": 16,
             "clean_sheets": 1,
             "btts": 9,
             "matches": [
-              {
-                "dt": "04.11",
-                "opp": "RB Leipzig",
-                "ha": "D",
-                "gf": 3,
-                "ga": 2,
-                "res": "G",
-                "comp": "UCL"
-              },
               {
                 "dt": "07.11",
                 "opp": "Nottingham Forest",
@@ -4621,6 +4612,15 @@
                 "ga": 1,
                 "res": "G",
                 "comp": "EPL"
+              },
+              {
+                "dt": "26.12",
+                "opp": "Newcastle United",
+                "ha": "D",
+                "gf": 2,
+                "ga": 1,
+                "res": "G",
+                "comp": "EPL"
               }
             ]
           },
@@ -4632,10 +4632,10 @@
             "n": 5
           },
           "last5_away": {
-            "form": "GMBBM",
+            "form": "MBBMG",
             "pts": 5,
-            "gf": 8,
-            "ga": 10,
+            "gf": 7,
+            "ga": 9,
             "n": 5
           },
           "npxg_pg": 1.73,
@@ -4674,7 +4674,7 @@
             "prev_date": "26.12 23:00",
             "prev_opp": "Newcastle United",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Şampiyonluk Yarışı",
@@ -6892,30 +6892,21 @@
         "home": {
           "rank": 8,
           "pts": 25,
-          "form_all": "MGMBBGGMGG",
+          "form_all": "GMBBGGMGGM",
           "form_venue": "MMBGM",
           "last10": {
-            "form": "MGMBBGGMGG",
+            "form": "GMBBGGMGGM",
             "n": 10,
             "w": 5,
             "d": 2,
             "l": 3,
             "pts": 17,
             "ppg": 1.7,
-            "gf": 15,
-            "ga": 8,
+            "gf": 16,
+            "ga": 9,
             "clean_sheets": 3,
-            "btts": 4,
+            "btts": 5,
             "matches": [
-              {
-                "dt": "17.10",
-                "opp": "Aston Villa",
-                "ha": "E",
-                "gf": 0,
-                "ga": 1,
-                "res": "M",
-                "comp": "EPL"
-              },
               {
                 "dt": "25.10",
                 "opp": "Crystal Palace",
@@ -6996,14 +6987,23 @@
                 "ga": 1,
                 "res": "G",
                 "comp": "EPL"
+              },
+              {
+                "dt": "26.12",
+                "opp": "Manchester City",
+                "ha": "E",
+                "gf": 1,
+                "ga": 2,
+                "res": "M",
+                "comp": "EPL"
               }
             ]
           },
           "last5_home": {
-            "form": "MMBGM",
+            "form": "MBGMM",
             "pts": 4,
-            "gf": 4,
-            "ga": 6,
+            "gf": 5,
+            "ga": 7,
             "n": 5
           },
           "last5_away": {
@@ -7049,7 +7049,7 @@
             "prev_date": "26.12 23:00",
             "prev_opp": "Manchester City",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Orta Sıra",
@@ -15789,15 +15789,6 @@
               "return": "2027-01-16"
             },
             {
-              "name": "Julian Alvarez",
-              "status": "Kesin Yok",
-              "detail": "Ayak",
-              "pos": "FV",
-              "apps": 12,
-              "goals": 2,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Robin Le Normand",
               "status": "Cezalı",
               "detail": "Sarı kart cezası",
@@ -15825,6 +15816,15 @@
               "return": "2027-01-03"
             },
             {
+              "name": "Julian Alvarez",
+              "status": "Şüpheli",
+              "detail": "Ayak",
+              "pos": "FV",
+              "apps": 12,
+              "goals": 2,
+              "return": "2027-01-03"
+            },
+            {
               "name": "Thomas Lemar",
               "status": "Şüpheli",
               "detail": "Arka adale",
@@ -15844,29 +15844,30 @@
           "2": 46.6
         },
         "sigma_pp": {
-          "1": 8.5,
-          "X": 6.3,
-          "2": 8.7
+          "1": 9.0,
+          "X": 6.8,
+          "2": 9.3
         },
         "bands": {
           "1": [
-            19.8,
-            36.8
+            19.3,
+            37.3
           ],
           "X": [
-            18.8,
-            31.4
+            18.3,
+            31.9
           ],
           "2": [
-            37.9,
-            55.3
+            37.3,
+            55.9
           ]
         },
-        "avg_sigma": 7.8,
-        "uncertainty_score": 69,
+        "avg_sigma": 8.4,
+        "uncertainty_score": 75,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Atlético Madrid hücum xG sapması (+5.2)",
+          "2 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-8.4p)"
         ],
         "draw_affinity": 34.0,
@@ -17660,15 +17661,6 @@
               "return": "2027-01-09"
             },
             {
-              "name": "Jeremy Toljan",
-              "status": "Kesin Yok",
-              "detail": "Arka adale",
-              "pos": "DF",
-              "apps": 12,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Oriol Rey",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -17676,6 +17668,15 @@
               "apps": 13,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Jeremy Toljan",
+              "status": "Şüpheli",
+              "detail": "Arka adale",
+              "pos": "DF",
+              "apps": 12,
+              "goals": 0,
+              "return": "2027-01-03"
             }
           ]
         },
@@ -17879,36 +17880,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 36.7,
-          "X": 32.6,
-          "2": 30.7
+          "1": 38.3,
+          "X": 32.2,
+          "2": 29.6
         },
         "sigma_pp": {
-          "1": 6.4,
-          "X": 6.0,
-          "2": 6.7
+          "1": 5.8,
+          "X": 5.4,
+          "2": 6.3
         },
         "bands": {
           "1": [
-            30.3,
-            43.1
+            32.5,
+            44.1
           ],
           "X": [
-            26.6,
-            38.6
+            26.8,
+            37.6
           ],
           "2": [
-            24.0,
-            37.4
+            23.3,
+            35.9
           ]
         },
-        "avg_sigma": 6.4,
-        "uncertainty_score": 51,
-        "uncertainty_level": "Yüksek Sapma",
+        "avg_sigma": 5.8,
+        "uncertainty_score": 45,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Valencia savunma şansı (+4.1)",
-          "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (+3.9p)"
+          "4 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (-4.3p)"
         ],
         "draw_affinity": 85.0,
         "draw_reasons": [
@@ -20100,15 +20101,6 @@
               "return": "2027-08-07"
             },
             {
-              "name": "Kike Garcia",
-              "status": "Kesin Yok",
-              "detail": "Arka adale",
-              "pos": "FV",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Edu Exposito",
               "status": "Şüpheli",
               "detail": "Omuz",
@@ -20125,6 +20117,15 @@
               "apps": 12,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Kike Garcia",
+              "status": "Şüpheli",
+              "detail": "Arka adale",
+              "pos": "FV",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-01-03"
             }
           ]
         },
@@ -20305,15 +20306,6 @@
               "return": "2027-01-09"
             },
             {
-              "name": "Andreas Christensen",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 9,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Frenkie de Jong",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -20348,6 +20340,15 @@
               "apps": 17,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Andreas Christensen",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 9,
+              "goals": 0,
+              "return": "2027-01-03"
             }
           ]
         }
@@ -20355,36 +20356,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 11.6,
+          "1": 11.9,
           "X": 16.4,
-          "2": 72.0
+          "2": 71.7
         },
         "sigma_pp": {
-          "1": 8.2,
-          "X": 7.2,
-          "2": 9.1
+          "1": 8.5,
+          "X": 7.4,
+          "2": 9.4
         },
         "bands": {
           "1": [
             3.4,
-            19.8
+            20.4
           ],
           "X": [
-            9.2,
-            23.6
+            9.0,
+            23.8
           ],
           "2": [
-            62.9,
+            62.3,
             81.1
           ]
         },
-        "avg_sigma": 8.2,
-        "uncertainty_score": 73,
+        "avg_sigma": 8.4,
+        "uncertainty_score": 76,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Barcelona hücum xG sapması (+25.5)",
           "Espanyol savunma şansı (+9.9)",
-          "3 şüpheli oyuncu durumu net değil"
+          "5 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 28.0,
         "draw_reasons": [
@@ -23037,15 +23038,6 @@
               "return": "2027-01-10"
             },
             {
-              "name": "Renato Veiga",
-              "status": "Kesin Yok",
-              "detail": "Diz",
-              "pos": "OS",
-              "apps": 13,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Nathan Saliba",
               "status": "Kesin Yok",
               "detail": "Ayak bileği",
@@ -23071,6 +23063,15 @@
               "apps": 13,
               "goals": 2,
               "return": ""
+            },
+            {
+              "name": "Renato Veiga",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "OS",
+              "apps": 13,
+              "goals": 0,
+              "return": "2027-01-03"
             }
           ]
         },
@@ -23288,7 +23289,7 @@
             },
             {
               "name": "Marcao",
-              "status": "Kesin Yok",
+              "status": "Şüpheli",
               "detail": "Kas",
               "pos": "DF",
               "apps": 0,
@@ -23301,34 +23302,35 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 50.4,
-          "X": 25.4,
-          "2": 24.2
+          "1": 51.3,
+          "X": 25.1,
+          "2": 23.7
         },
         "sigma_pp": {
-          "1": 5.3,
-          "X": 4.7,
-          "2": 5.4
+          "1": 6.1,
+          "X": 5.3,
+          "2": 6.2
         },
         "bands": {
           "1": [
-            45.1,
-            55.7
+            45.2,
+            57.4
           ],
           "X": [
-            20.7,
-            30.1
+            19.8,
+            30.4
           ],
           "2": [
-            18.8,
-            29.6
+            17.5,
+            29.9
           ]
         },
-        "avg_sigma": 5.1,
-        "uncertainty_score": 37,
+        "avg_sigma": 5.9,
+        "uncertainty_score": 45,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
-          "Sevilla hücum xG sapması (+4.2)"
+          "Sevilla hücum xG sapması (+4.2)",
+          "3 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 57.0,
         "draw_reasons": [
@@ -23342,7 +23344,7 @@
         "deviations": [
           "Villarreal xG'sinin -2.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek",
           "Sevilla xG beklentisinin +4.2 gol üzerinde skor bulmuş; regresyon riski taşıyor",
-          "Villarreal kadrosunda 4 sakat/cezalı (Santi Comesana, Renato Veiga, Nathan Saliba) hücum/denge gücünü törpülüyor"
+          "Villarreal kadrosunda 3 sakat/cezalı (Santi Comesana, Nathan Saliba, Alassane Diatta) hücum/denge gücünü törpülüyor"
         ]
       }
     },
@@ -23579,15 +23581,6 @@
               "return": ""
             },
             {
-              "name": "Alessandro Zanoli",
-              "status": "Kesin Yok",
-              "detail": "Uyluk",
-              "pos": "DF",
-              "apps": 4,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Jordan Zemura",
               "status": "Kesin Yok",
               "detail": "Arka adale",
@@ -23595,6 +23588,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-02-05"
+            },
+            {
+              "name": "Alessandro Zanoli",
+              "status": "Şüpheli",
+              "detail": "Uyluk",
+              "pos": "DF",
+              "apps": 4,
+              "goals": 0,
+              "return": "2027-01-03"
             }
           ]
         },
@@ -23803,31 +23805,31 @@
           "2": 39.1
         },
         "sigma_pp": {
-          "1": 6.6,
-          "X": 5.8,
-          "2": 7.5
+          "1": 7.2,
+          "X": 6.3,
+          "2": 8.0
         },
         "bands": {
           "1": [
-            24.9,
-            38.1
+            24.3,
+            38.7
           ],
           "X": [
-            23.6,
-            35.2
+            23.1,
+            35.7
           ],
           "2": [
-            31.6,
-            46.6
+            31.1,
+            47.1
           ]
         },
-        "avg_sigma": 6.6,
-        "uncertainty_score": 55,
+        "avg_sigma": 7.2,
+        "uncertainty_score": 61,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Atalanta BC hücum xG sapması (+1.9)",
           "Atalanta BC savunma şansı (+1.7)",
-          "Piyasa-model ayrışması (-6.8p)"
+          "2 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 81.0,
         "draw_reasons": [
@@ -24043,15 +24045,6 @@
           "residual_vs_opp_style": 0.19,
           "injuries": [
             {
-              "name": "Jayden Addai",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 5,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Jesus Rodriguez",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -24068,6 +24061,15 @@
               "apps": 0,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Jayden Addai",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 5,
+              "goals": 0,
+              "return": "2027-01-03"
             }
           ]
         },
@@ -24271,41 +24273,39 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 65.7,
-          "X": 18.3,
-          "2": 16.0
+          "1": 67.1,
+          "X": 17.9,
+          "2": 15.0
         },
         "sigma_pp": {
-          "1": 9.2,
-          "X": 6.8,
-          "2": 8.3
+          "1": 8.5,
+          "X": 6.5,
+          "2": 7.8
         },
         "bands": {
           "1": [
-            56.5,
-            74.9
+            58.6,
+            75.6
           ],
           "X": [
-            11.5,
-            25.1
+            11.4,
+            24.4
           ],
           "2": [
-            7.7,
-            24.3
+            7.2,
+            22.8
           ]
         },
-        "avg_sigma": 8.1,
-        "uncertainty_score": 72,
+        "avg_sigma": 7.6,
+        "uncertainty_score": 66,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Como savunma şansı (+4.8)",
-          "2 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-8.7p)"
+          "3 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (-7.3p)"
         ],
-        "draw_affinity": 7.0,
-        "draw_reasons": [
-          "Favori Como eksiklerle çıkıyor"
-        ],
+        "draw_affinity": 5.0,
+        "draw_reasons": [],
         "best_pair": "1X",
         "best_x_pair": "1X",
         "single_pick": "1",
@@ -25733,15 +25733,6 @@
               "return": ""
             },
             {
-              "name": "Lionel Mpasi-Nzau",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "KL",
-              "apps": 3,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Felix Mambimbi",
               "status": "Kesin Yok",
               "detail": "Kas",
@@ -25760,6 +25751,15 @@
               "return": ""
             },
             {
+              "name": "Lionel Mpasi-Nzau",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "KL",
+              "apps": 3,
+              "goals": 0,
+              "return": "2027-01-03"
+            },
+            {
               "name": "Timothee Pembele",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -25774,35 +25774,35 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 67.3,
+          "1": 67.0,
           "X": 19.1,
-          "2": 13.6
+          "2": 13.8
         },
         "sigma_pp": {
-          "1": 7.0,
-          "X": 5.7,
-          "2": 6.6
+          "1": 7.3,
+          "X": 5.9,
+          "2": 6.9
         },
         "bands": {
           "1": [
-            60.3,
+            59.7,
             74.3
           ],
           "X": [
-            13.4,
-            24.8
+            13.2,
+            25.0
           ],
           "2": [
-            7.0,
-            20.2
+            6.9,
+            20.7
           ]
         },
-        "avg_sigma": 6.4,
-        "uncertainty_score": 52,
+        "avg_sigma": 6.7,
+        "uncertainty_score": 55,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-4.7p)"
+          "4 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (-5.0p)"
         ],
         "draw_affinity": 15.0,
         "draw_reasons": [
@@ -26221,24 +26221,6 @@
           "residual_vs_opp_style": -0.21,
           "injuries": [
             {
-              "name": "Deivid Washington",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "FV",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
-              "name": "Hermann Diandaga",
-              "status": "Kesin Yok",
-              "detail": "Kadro dışı / Belirsiz",
-              "pos": "DF",
-              "apps": 0,
-              "goals": 0,
-              "return": "2027-01-03"
-            },
-            {
               "name": "Joaquin Panichelli",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -26282,6 +26264,24 @@
               "apps": 4,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Deivid Washington",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-01-03"
+            },
+            {
+              "name": "Hermann Diandaga",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-01-03"
             }
           ]
         }
@@ -26289,36 +26289,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 44.6,
-          "X": 26.0,
-          "2": 29.5
+          "1": 43.2,
+          "X": 25.7,
+          "2": 31.0
         },
         "sigma_pp": {
-          "1": 9.3,
-          "X": 7.8,
-          "2": 9.5
+          "1": 8.5,
+          "X": 6.8,
+          "2": 8.8
         },
         "bands": {
           "1": [
-            35.3,
-            53.9
+            34.7,
+            51.7
           ],
           "X": [
-            18.2,
-            33.8
+            18.9,
+            32.5
           ],
           "2": [
-            20.0,
-            39.0
+            22.2,
+            39.8
           ]
         },
-        "avg_sigma": 8.9,
-        "uncertainty_score": 81,
+        "avg_sigma": 8.0,
+        "uncertainty_score": 71,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Lille savunma şansı (+8.7)",
-          "6 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (+5.5p)"
+          "8 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (+7.0p)"
         ],
         "draw_affinity": 40.0,
         "draw_reasons": [
