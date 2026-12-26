@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-26T07:04:03+03:00",
+    "updated_at": "2026-12-26T08:57:07+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 95,
     "odds_credits_used": 405,
@@ -9,7 +9,7 @@
     "sportoto_week": "24. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-26T15:30:00+03:00",
-    "engine_status": "ESPN: 435 logo / 692 maç · Spor Toto profil: 14/15 · Sakatlık: 175 takım",
+    "engine_status": "ESPN: 435 logo / 692 maç · Spor Toto profil: 14/15 · Sakatlık: 192 takım",
     "rps_signals": {
       "n_matches": 3648,
       "signals": [
@@ -684,31 +684,31 @@
           "2": 32.9
         },
         "sigma_pp": {
-          "1": 6.1,
-          "X": 4.8,
-          "2": 5.8
+          "1": 6.7,
+          "X": 5.4,
+          "2": 6.4
         },
         "bands": {
           "1": [
-            36.3,
-            48.5
+            35.7,
+            49.1
           ],
           "X": [
-            20.0,
-            29.6
+            19.4,
+            30.2
           ],
           "2": [
-            27.1,
-            38.7
+            26.5,
+            39.3
           ]
         },
-        "avg_sigma": 5.6,
-        "uncertainty_score": 42,
-        "uncertainty_level": "Orta Sapma",
+        "avg_sigma": 6.2,
+        "uncertainty_score": 49,
+        "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Cercle Brugge savunma şansı (+2.3)",
-          "ESPN kapanış/açılış oranı kullanılıyor",
-          "Piyasa-model ayrışması (+4.7p)"
+          "3 şüpheli oyuncu durumu net değil",
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 49.0,
         "draw_reasons": [
@@ -731,29 +731,30 @@
           "2": 60.9
         },
         "sigma_pp": {
-          "1": 4.2,
-          "X": 3.7,
-          "2": 4.3
+          "1": 4.5,
+          "X": 3.9,
+          "2": 4.5
         },
         "bands": {
           "1": [
-            13.5,
-            21.9
+            13.2,
+            22.2
           ],
           "X": [
-            17.7,
-            25.1
+            17.5,
+            25.3
           ],
           "2": [
-            56.6,
-            65.2
+            56.4,
+            65.4
           ]
         },
-        "avg_sigma": 4.1,
-        "uncertainty_score": 24,
-        "uncertainty_level": "Düşük Sapma",
+        "avg_sigma": 4.3,
+        "uncertainty_score": 27,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Standard Liege savunma şansı (+1.7)",
+          "3 şüpheli oyuncu durumu net değil",
           "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 25.0,
@@ -863,13 +864,13 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0108,
-      "p14_plus_pct": 0.157,
-      "p13_plus_pct": 1.06,
+      "p15_pct": 0.0109,
+      "p14_plus_pct": 0.159,
+      "p13_plus_pct": 1.07,
       "p15_range": [
         0.005,
         0.01,
-        0.018
+        0.019
       ],
       "p14_range": [
         0.09,
@@ -998,11 +999,10 @@
           "match_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
           "toto_no": 3,
           "signs": [
-            "X",
             "2"
           ],
           "alt_sign": null,
-          "role": "double",
+          "role": "single",
           "ai_probs": {
             "1": 28.8,
             "X": 25.6,
@@ -1031,10 +1031,10 @@
           "uncertainty_score": 57,
           "draw_affinity": 54.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.56× güçlendiriyor (kapsama %71.2 ±6.1 · bant %65–%77 · Yüksek Sapma). Beraberlik koruması (X2): Brighton and Hove Albion xG üstü şanslı dönemden geliyor; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 4B) nedeniyle beraberlik (%25.6 ±5.8) kilit sigorta görevi görüyor. Fulham 1.45 xG / 1.46 xGA, Brighton and Hove Albion 1.90 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
+            "summary": "Model Brighton and Hove Albion ihtimalini %45.5 (±7.4 sapma · bant %38–%53, piyasa %51.1) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Fulham 1.45 xG / 1.46 xGA, Brighton and Hove Albion 1.90 xG / 1.17 xGA üretiyor. Son 10 maç: Fulham 2G-5B-3M (1.10p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
             "variant": "Fulham xG'sinin -8.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brighton and Hove Albion kalesinde xGA'sından +7.7 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Brighton and Hove Albion savunma şansı (+7.7), Piyasa-model ayrışması (+5.7p).",
-            "budget_role": "15/15 katkısı 1.56×",
-            "gain_15x": 1.56,
+            "budget_role": "Tek omurga (%45.5 ±7.4)",
+            "gain_15x": 1.0,
             "injuries_home": "Shea Charles (Cezalı), Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok)",
             "injuries_away": "M. Junior Yalcouye (Kesin Yok), Lewis Dunk (Kesin Yok), Zadok Yohanna (Kesin Yok), Evan Ferguson (Kesin Yok), Kaoru Mitoma (Kesin Yok)",
             "metrics": {
@@ -1435,7 +1435,7 @@
             "variant": "Tahmin mutlak değildir (±8.6p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "Tek omurga (%77.6 ±9.0)",
             "gain_15x": 1.0,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Gustaf Nilsson (Şüpheli), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
@@ -1449,49 +1449,50 @@
           "match_id": "st_official_12_kortrijk_cerclebr",
           "toto_no": 12,
           "signs": [
-            "1"
+            "1",
+            "X"
           ],
           "alt_sign": null,
-          "role": "single",
+          "role": "double",
           "ai_probs": {
             "1": 42.4,
             "X": 24.8,
             "2": 32.9
           },
           "sigma_pp": {
-            "1": 6.1,
-            "X": 4.8,
-            "2": 5.8
+            "1": 6.7,
+            "X": 5.4,
+            "2": 6.4
           },
           "bands": {
             "1": [
-              36.3,
-              48.5
+              35.7,
+              49.1
             ],
             "X": [
-              20.0,
-              29.6
+              19.4,
+              30.2
             ],
             "2": [
-              27.1,
-              38.7
+              26.5,
+              39.3
             ]
           },
-          "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 42,
+          "uncertainty_level": "Yüksek Sapma",
+          "uncertainty_score": 49,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Model Kortrijk ihtimalini %42.4 (±6.1 sapma · bant %36–%48, piyasa %37.7) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), ESPN kapanış/açılış oranı kullanılıyor, Piyasa-model ayrışması (+4.7p).",
-            "budget_role": "Tek omurga (%42.4 ±6.1)",
-            "gain_15x": 1.0,
-            "injuries_home": "Kayıtlı eksik yok",
-            "injuries_away": "Kayıtlı eksik yok",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.1 ±5.6 · bant %62–%73 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%24.8 ±5.4) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "15/15 katkısı 1.58×",
+            "gain_15x": 1.58,
+            "injuries_home": "Gilles Ruyssen (Cezalı), Boris Lambert (Şüpheli)",
+            "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-2B-4M",
               "xg_luck": "Hüc -4.0/+1.6 · Sav -2.2/+2.3",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
-              "inj_rest": "Eksik 0/0 · Dinl 6.0g / 6.9g"
+              "inj_rest": "Eksik 1/0 · Dinl 6.0g / 6.9g"
             }
           }
         },
@@ -1509,33 +1510,33 @@
             "2": 60.9
           },
           "sigma_pp": {
-            "1": 4.2,
-            "X": 3.7,
-            "2": 4.3
+            "1": 4.5,
+            "X": 3.9,
+            "2": 4.5
           },
           "bands": {
             "1": [
-              13.5,
-              21.9
+              13.2,
+              22.2
             ],
             "X": [
-              17.7,
-              25.1
+              17.5,
+              25.3
             ],
             "2": [
-              56.6,
-              65.2
+              56.4,
+              65.4
             ]
           },
-          "uncertainty_level": "Düşük Sapma",
-          "uncertainty_score": 24,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 27,
           "draw_affinity": 25.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %60.9 (±4.3 sapma · bant %57–%65, piyasa %61.8) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), ESPN kapanış/açılış oranı kullanılıyor.",
-            "budget_role": "Tek omurga (%60.9 ±4.3)",
+            "summary": "Model Union Saint Gilloise ihtimalini %60.9 (±4.5 sapma · bant %56–%65, piyasa %61.8) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%60.9 ±4.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "3G-1B-6M · 7G-3B-0M",
@@ -1636,13 +1637,13 @@
             "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), ESPN kapanış/açılış oranı kullanılıyor.",
             "budget_role": "15/15 katkısı 1.68×",
             "gain_15x": 1.68,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Adeshina Ayodele (Kesin Yok), Leo Hjelde (Kesin Yok), Marco Decherf (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "3G-2B-5M · 2G-2B-6M",
               "xg_luck": "Hüc +1.9/-1.4 · Sav -4.5/-5.3",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
-              "inj_rest": "Eksik 0/0 · Dinl 8.1g / 8.0g"
+              "inj_rest": "Eksik 2/0 · Dinl 8.1g / 8.0g"
             }
           }
         }
@@ -1668,7 +1669,7 @@
         0.36
       ],
       "p13_range": [
-        1.0,
+        0.9,
         1.4,
         2.1
       ],
@@ -2226,7 +2227,7 @@
             "variant": "Tahmin mutlak değildir (±8.6p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "Tek omurga (%77.6 ±9.0)",
             "gain_15x": 1.0,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Gustaf Nilsson (Şüpheli), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
@@ -2251,39 +2252,39 @@
             "2": 32.9
           },
           "sigma_pp": {
-            "1": 6.1,
-            "X": 4.8,
-            "2": 5.8
+            "1": 6.7,
+            "X": 5.4,
+            "2": 6.4
           },
           "bands": {
             "1": [
-              36.3,
-              48.5
+              35.7,
+              49.1
             ],
             "X": [
-              20.0,
-              29.6
+              19.4,
+              30.2
             ],
             "2": [
-              27.1,
-              38.7
+              26.5,
+              39.3
             ]
           },
-          "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 42,
+          "uncertainty_level": "Yüksek Sapma",
+          "uncertainty_score": 49,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.1 ±5.0 · bant %62–%72 · Orta Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%24.8 ±4.8) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), ESPN kapanış/açılış oranı kullanılıyor, Piyasa-model ayrışması (+4.7p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.1 ±5.6 · bant %62–%73 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%24.8 ±5.4) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
             "budget_role": "15/15 katkısı 1.58×",
             "gain_15x": 1.58,
-            "injuries_home": "Kayıtlı eksik yok",
-            "injuries_away": "Kayıtlı eksik yok",
+            "injuries_home": "Gilles Ruyssen (Cezalı), Boris Lambert (Şüpheli)",
+            "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-2B-4M",
               "xg_luck": "Hüc -4.0/+1.6 · Sav -2.2/+2.3",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
-              "inj_rest": "Eksik 0/0 · Dinl 6.0g / 6.9g"
+              "inj_rest": "Eksik 1/0 · Dinl 6.0g / 6.9g"
             }
           }
         },
@@ -2301,33 +2302,33 @@
             "2": 60.9
           },
           "sigma_pp": {
-            "1": 4.2,
-            "X": 3.7,
-            "2": 4.3
+            "1": 4.5,
+            "X": 3.9,
+            "2": 4.5
           },
           "bands": {
             "1": [
-              13.5,
-              21.9
+              13.2,
+              22.2
             ],
             "X": [
-              17.7,
-              25.1
+              17.5,
+              25.3
             ],
             "2": [
-              56.6,
-              65.2
+              56.4,
+              65.4
             ]
           },
-          "uncertainty_level": "Düşük Sapma",
-          "uncertainty_score": 24,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 27,
           "draw_affinity": 25.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %60.9 (±4.3 sapma · bant %57–%65, piyasa %61.8) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), ESPN kapanış/açılış oranı kullanılıyor.",
-            "budget_role": "Tek omurga (%60.9 ±4.3)",
+            "summary": "Model Union Saint Gilloise ihtimalini %60.9 (±4.5 sapma · bant %56–%65, piyasa %61.8) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%60.9 ±4.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "3G-1B-6M · 7G-3B-0M",
@@ -2428,13 +2429,13 @@
             "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), ESPN kapanış/açılış oranı kullanılıyor.",
             "budget_role": "15/15 katkısı 1.68×",
             "gain_15x": 1.68,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Adeshina Ayodele (Kesin Yok), Leo Hjelde (Kesin Yok), Marco Decherf (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "3G-2B-5M · 2G-2B-6M",
               "xg_luck": "Hüc +1.9/-1.4 · Sav -4.5/-5.3",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
-              "inj_rest": "Eksik 0/0 · Dinl 8.1g / 8.0g"
+              "inj_rest": "Eksik 2/0 · Dinl 8.1g / 8.0g"
             }
           }
         }
@@ -2455,7 +2456,7 @@
         0.042
       ],
       "p14_range": [
-        0.21,
+        0.2,
         0.33,
         0.51
       ],
@@ -3019,7 +3020,7 @@
             "variant": "Tahmin mutlak değildir (±8.6p model sapması · dengeli tempo): Erken kırmızı kart, penaltı veya duran top golü olasılık bandının üst/alt ucuna kayma yaratabilir.",
             "budget_role": "Tek omurga (%77.6 ±9.0)",
             "gain_15x": 1.0,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Gustaf Nilsson (Şüpheli), Joel Ordonez (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "Veri sınırlı",
@@ -3044,39 +3045,39 @@
             "2": 32.9
           },
           "sigma_pp": {
-            "1": 6.1,
-            "X": 4.8,
-            "2": 5.8
+            "1": 6.7,
+            "X": 5.4,
+            "2": 6.4
           },
           "bands": {
             "1": [
-              36.3,
-              48.5
+              35.7,
+              49.1
             ],
             "X": [
-              20.0,
-              29.6
+              19.4,
+              30.2
             ],
             "2": [
-              27.1,
-              38.7
+              26.5,
+              39.3
             ]
           },
-          "uncertainty_level": "Orta Sapma",
-          "uncertainty_score": 42,
+          "uncertainty_level": "Yüksek Sapma",
+          "uncertainty_score": 49,
           "draw_affinity": 49.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.1 ±5.0 · bant %62–%72 · Orta Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%24.8 ±4.8) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
-            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), ESPN kapanış/açılış oranı kullanılıyor, Piyasa-model ayrışması (+4.7p).",
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %67.1 ±5.6 · bant %62–%73 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın nedeniyle beraberlik (%24.8 ±5.4) kilit sigorta görevi görüyor. Kortrijk 1.25 xG / 1.85 xGA, Cercle Brugge 1.43 xG / 2.16 xGA üretiyor. Son 10 maç: Kortrijk 1G-3B-6M (0.60p), Cercle Brugge 4G-2B-4M (1.40p).",
+            "variant": "Kortrijk xG'sinin -4.0 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Kortrijk verdiği pozisyondan 2.2 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Cercle Brugge savunma şansı (+2.3), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
             "budget_role": "15/15 katkısı 1.58×",
             "gain_15x": 1.58,
-            "injuries_home": "Kayıtlı eksik yok",
-            "injuries_away": "Kayıtlı eksik yok",
+            "injuries_home": "Gilles Ruyssen (Cezalı), Boris Lambert (Şüpheli)",
+            "injuries_away": "Joel Ndala (Şüpheli), Maxime Delanghe (Şüpheli)",
             "metrics": {
               "last10": "1G-3B-6M · 4G-2B-4M",
               "xg_luck": "Hüc -4.0/+1.6 · Sav -2.2/+2.3",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
-              "inj_rest": "Eksik 0/0 · Dinl 6.0g / 6.9g"
+              "inj_rest": "Eksik 1/0 · Dinl 6.0g / 6.9g"
             }
           }
         },
@@ -3094,33 +3095,33 @@
             "2": 60.9
           },
           "sigma_pp": {
-            "1": 4.2,
-            "X": 3.7,
-            "2": 4.3
+            "1": 4.5,
+            "X": 3.9,
+            "2": 4.5
           },
           "bands": {
             "1": [
-              13.5,
-              21.9
+              13.2,
+              22.2
             ],
             "X": [
-              17.7,
-              25.1
+              17.5,
+              25.3
             ],
             "2": [
-              56.6,
-              65.2
+              56.4,
+              65.4
             ]
           },
-          "uncertainty_level": "Düşük Sapma",
-          "uncertainty_score": 24,
+          "uncertainty_level": "Orta Sapma",
+          "uncertainty_score": 27,
           "draw_affinity": 25.0,
           "analysis": {
-            "summary": "Model Union Saint Gilloise ihtimalini %60.9 (±4.3 sapma · bant %57–%65, piyasa %61.8) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
-            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), ESPN kapanış/açılış oranı kullanılıyor.",
-            "budget_role": "Tek omurga (%60.9 ±4.3)",
+            "summary": "Model Union Saint Gilloise ihtimalini %60.9 (±4.5 sapma · bant %56–%65, piyasa %61.8) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Standard Liege 1.45 xG / 1.71 xGA, Union Saint Gilloise 2.12 xG / 0.92 xGA üretiyor. Son 10 maç: Standard Liege 3G-1B-6M (1.00p), Union Saint Gilloise 7G-3B-0M (2.40p).",
+            "variant": "Standard Liege verdiği xGA'ya göre +1.7 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Standard Liege savunma şansı (+1.7), 3 şüpheli oyuncu durumu net değil, ESPN kapanış/açılış oranı kullanılıyor.",
+            "budget_role": "Tek omurga (%60.9 ±4.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Marlon Fossey (Şüpheli), Josue Homawoo (Şüpheli), Mohamed El Hankouri (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "3G-1B-6M · 7G-3B-0M",
@@ -3221,13 +3222,13 @@
             "variant": "Mechelen ürettiğinden +1.9 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Mechelen verdiği pozisyondan 4.5 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: Mechelen hücum xG sapması (+1.9), ESPN kapanış/açılış oranı kullanılıyor.",
             "budget_role": "15/15 katkısı 1.68×",
             "gain_15x": 1.68,
-            "injuries_home": "Kayıtlı eksik yok",
+            "injuries_home": "Adeshina Ayodele (Kesin Yok), Leo Hjelde (Kesin Yok), Marco Decherf (Şüpheli)",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
               "last10": "3G-2B-5M · 2G-2B-6M",
               "xg_luck": "Hüc +1.9/-1.4 · Sav -4.5/-5.3",
               "styles": "Dengeli Hibrit / Dengeli Hibrit",
-              "inj_rest": "Eksik 0/0 · Dinl 8.1g / 8.0g"
+              "inj_rest": "Eksik 2/0 · Dinl 8.1g / 8.0g"
             }
           }
         }
@@ -4258,14 +4259,14 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 18.7,
-        "X": 29.9,
-        "2": 51.4
+        "1": 18.6,
+        "X": 29.6,
+        "2": 51.8
       },
       "edge": {
         "1": 1.24,
-        "X": 0.86,
-        "2": 0.99
+        "X": 0.87,
+        "2": 0.98
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4804,12 +4805,12 @@
       },
       "public_pct": {
         "1": 10.3,
-        "X": 26.9,
-        "2": 62.8
+        "X": 26.7,
+        "2": 63.0
       },
       "edge": {
         "1": 2.0,
-        "X": 0.83,
+        "X": 0.84,
         "2": 0.91
       },
       "tactical": {
@@ -6367,14 +6368,14 @@
         "2": -1.5
       },
       "public_pct": {
-        "1": 20.7,
-        "X": 27.8,
-        "2": 51.5
+        "1": 21.1,
+        "X": 27.9,
+        "2": 51.0
       },
       "edge": {
-        "1": 1.22,
+        "1": 1.19,
         "X": 0.85,
-        "2": 0.99
+        "2": 1.0
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6839,14 +6840,14 @@
         "2": 1.7
       },
       "public_pct": {
-        "1": 10.1,
+        "1": 10.8,
         "X": 16.8,
-        "2": 73.1
+        "2": 72.4
       },
       "edge": {
-        "1": 2.02,
+        "1": 1.89,
         "X": 1.31,
-        "2": 0.79
+        "2": 0.8
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -8680,7 +8681,26 @@
             "o25_venue_pct": 71.4
           },
           "goal_rel_vs_opp_style": null,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Gustaf Nilsson",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 0,
+              "goals": 0,
+              "return": "2026-12-31"
+            },
+            {
+              "name": "Joel Ordonez",
+              "status": "Şüpheli",
+              "detail": "Ayak",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": ""
+            }
+          ]
         },
         "away": null
       },
@@ -8953,7 +8973,26 @@
             "o25_venue_pct": 42.9
           },
           "goal_rel_vs_opp_style": null,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Gilles Ruyssen",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "DF",
+              "apps": 8,
+              "goals": 0,
+              "return": ""
+            },
+            {
+              "name": "Boris Lambert",
+              "status": "Şüpheli",
+              "detail": "Darbe",
+              "pos": "OS",
+              "apps": 10,
+              "goals": 0,
+              "return": ""
+            }
+          ]
         },
         "away": {
           "rank": 5,
@@ -9136,7 +9175,26 @@
             "o25_venue_pct": 57.1
           },
           "goal_rel_vs_opp_style": null,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Joel Ndala",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "FV",
+              "apps": 1,
+              "goals": 0,
+              "return": ""
+            },
+            {
+              "name": "Maxime Delanghe",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "KL",
+              "apps": 0,
+              "goals": 0,
+              "return": ""
+            }
+          ]
         }
       },
       "notes": "",
@@ -9147,31 +9205,31 @@
           "2": 32.9
         },
         "sigma_pp": {
-          "1": 6.1,
-          "X": 4.8,
-          "2": 5.8
+          "1": 6.7,
+          "X": 5.4,
+          "2": 6.4
         },
         "bands": {
           "1": [
-            36.3,
-            48.5
+            35.7,
+            49.1
           ],
           "X": [
-            20.0,
-            29.6
+            19.4,
+            30.2
           ],
           "2": [
-            27.1,
-            38.7
+            26.5,
+            39.3
           ]
         },
-        "avg_sigma": 5.6,
-        "uncertainty_score": 42,
-        "uncertainty_level": "Orta Sapma",
+        "avg_sigma": 6.2,
+        "uncertainty_score": 49,
+        "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Cercle Brugge savunma şansı (+2.3)",
-          "ESPN kapanış/açılış oranı kullanılıyor",
-          "Piyasa-model ayrışması (+4.7p)"
+          "3 şüpheli oyuncu durumu net değil",
+          "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 49.0,
         "draw_reasons": [
@@ -9415,7 +9473,35 @@
             "o25_venue_pct": 37.5
           },
           "goal_rel_vs_opp_style": null,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Marlon Fossey",
+              "status": "Şüpheli",
+              "detail": "Çapraz bağ",
+              "pos": "DF",
+              "apps": 10,
+              "goals": 0,
+              "return": ""
+            },
+            {
+              "name": "Josue Homawoo",
+              "status": "Şüpheli",
+              "detail": "Lower leg",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": ""
+            },
+            {
+              "name": "Mohamed El Hankouri",
+              "status": "Şüpheli",
+              "detail": "Arka adale",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": ""
+            }
+          ]
         },
         "away": {
           "rank": 5,
@@ -9609,29 +9695,30 @@
           "2": 60.9
         },
         "sigma_pp": {
-          "1": 4.2,
-          "X": 3.7,
-          "2": 4.3
+          "1": 4.5,
+          "X": 3.9,
+          "2": 4.5
         },
         "bands": {
           "1": [
-            13.5,
-            21.9
+            13.2,
+            22.2
           ],
           "X": [
-            17.7,
-            25.1
+            17.5,
+            25.3
           ],
           "2": [
-            56.6,
-            65.2
+            56.4,
+            65.4
           ]
         },
-        "avg_sigma": 4.1,
-        "uncertainty_score": 24,
-        "uncertainty_level": "Düşük Sapma",
+        "avg_sigma": 4.3,
+        "uncertainty_score": 27,
+        "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Standard Liege savunma şansı (+1.7)",
+          "3 şüpheli oyuncu durumu net değil",
           "ESPN kapanış/açılış oranı kullanılıyor"
         ],
         "draw_affinity": 25.0,
@@ -9680,13 +9767,13 @@
         "2": 0.2
       },
       "public_pct": {
-        "1": 65.1,
-        "X": 22.5,
+        "1": 65.0,
+        "X": 22.6,
         "2": 12.4
       },
       "edge": {
         "1": 0.86,
-        "X": 1.07,
+        "X": 1.06,
         "2": 1.6
       },
       "tactical": {
@@ -10139,12 +10226,12 @@
         "2": 1.2
       },
       "public_pct": {
-        "1": 31.0,
-        "X": 32.7,
-        "2": 36.3
+        "1": 31.3,
+        "X": 32.6,
+        "2": 36.2
       },
       "edge": {
-        "1": 1.02,
+        "1": 1.01,
         "X": 0.84,
         "2": 1.12
       },
@@ -10331,7 +10418,35 @@
             "o25_venue_pct": 71.4
           },
           "goal_rel_vs_opp_style": null,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Adeshina Ayodele",
+              "status": "Kesin Yok",
+              "detail": "Çapraz bağ",
+              "pos": "FV",
+              "apps": 4,
+              "goals": 1,
+              "return": "2027-05-01"
+            },
+            {
+              "name": "Leo Hjelde",
+              "status": "Kesin Yok",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 1,
+              "goals": 0,
+              "return": "2027-05-01"
+            },
+            {
+              "name": "Marco Decherf",
+              "status": "Şüpheli",
+              "detail": "Ayak bileği",
+              "pos": "OS",
+              "apps": 7,
+              "goals": 0,
+              "return": "2027-01-01"
+            }
+          ]
         },
         "away": {
           "rank": 5,
