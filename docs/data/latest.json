@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-27T22:52:20+03:00",
+    "updated_at": "2026-12-28T00:51:44+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 65,
     "odds_credits_used": 435,
@@ -9,7 +9,7 @@
     "sportoto_week": "25. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten)",
     "sportoto_first_kickoff": "2026-12-29T22:30:00+03:00",
-    "engine_status": "ESPN: 435 logo / 737 maç · Spor Toto profil: 15/15 · Sakatlık: 191 takım",
+    "engine_status": "ESPN: 435 logo / 740 maç · Spor Toto profil: 15/15 · Sakatlık: 191 takım",
     "rps_signals": {
       "n_matches": 3648,
       "signals": [
@@ -407,41 +407,41 @@
       },
       "dd26c58d8d16d61459d2f466db206ed5": {
         "ai_probs": {
-          "1": 20.8,
+          "1": 21.3,
           "X": 22.3,
-          "2": 56.9
+          "2": 56.4
         },
         "sigma_pp": {
-          "1": 6.4,
+          "1": 6.6,
           "X": 4.8,
-          "2": 6.8
+          "2": 7.0
         },
         "bands": {
           "1": [
-            14.4,
-            27.2
+            14.7,
+            27.9
           ],
           "X": [
             17.5,
             27.1
           ],
           "2": [
-            50.1,
-            63.7
+            49.4,
+            63.4
           ]
         },
-        "avg_sigma": 6.0,
-        "uncertainty_score": 47,
+        "avg_sigma": 6.1,
+        "uncertainty_score": 49,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Arsenal hücum xG sapması (+2.3)",
           "Arsenal savunma şansı (+5.3)",
-          "Piyasa-model ayrışması (-6.9p)"
+          "Piyasa-model ayrışması (-7.4p)"
         ],
         "draw_affinity": 30.0,
         "draw_reasons": [
           "Arsenal xG üstü şanslı dönemden geliyor",
-          "Son 10 maçta yüksek beraberlik alışkanlığı (5B + 5B)"
+          "Son 10 maçta yüksek beraberlik alışkanlığı (5B + 6B)"
         ],
         "best_pair": "X2",
         "best_x_pair": "X2",
@@ -875,11 +875,11 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.007,
-      "p14_plus_pct": 0.104,
+      "p15_pct": 0.0069,
+      "p14_plus_pct": 0.103,
       "p13_plus_pct": 0.72,
       "p15_range": [
-        0.004,
+        0.003,
         0.006,
         0.012
       ],
@@ -1165,41 +1165,41 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 20.8,
+            "1": 21.3,
             "X": 22.3,
-            "2": 56.9
+            "2": 56.4
           },
           "sigma_pp": {
-            "1": 6.4,
+            "1": 6.6,
             "X": 4.8,
-            "2": 6.8
+            "2": 7.0
           },
           "bands": {
             "1": [
-              14.4,
-              27.2
+              14.7,
+              27.9
             ],
             "X": [
               17.5,
               27.1
             ],
             "2": [
-              50.1,
-              63.7
+              49.4,
+              63.4
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 47,
+          "uncertainty_score": 49,
           "draw_affinity": 30.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %56.9 (±6.8 sapma · bant %50–%64, piyasa %63.8) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Fulham 1.45 xG / 1.46 xGA, Arsenal 1.61 xG / 1.21 xGA üretiyor. Son 10 maç: Fulham 1G-5B-4M (0.80p), Arsenal 4G-5B-1M (1.70p).",
-            "variant": "Fulham xG'sinin -8.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3), Piyasa-model ayrışması (-6.9p).",
-            "budget_role": "Tek omurga (%56.9 ±6.8)",
+            "summary": "Model Arsenal ihtimalini %56.4 (±7.0 sapma · bant %49–%63, piyasa %63.8) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Fulham 1.45 xG / 1.46 xGA, Arsenal 1.61 xG / 1.21 xGA üretiyor. Son 10 maç: Fulham 1G-5B-4M (0.80p), Arsenal 3G-6B-1M (1.50p).",
+            "variant": "Fulham xG'sinin -8.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3), Piyasa-model ayrışması (-7.4p).",
+            "budget_role": "Tek omurga (%56.4 ±7.0)",
             "gain_15x": 1.0,
             "injuries_home": "Shea Charles (Cezalı), Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok)",
             "injuries_away": "Bukayo Saka (Kesin Yok)",
             "metrics": {
-              "last10": "1G-5B-4M · 4G-5B-1M",
+              "last10": "1G-5B-4M · 3G-6B-1M",
               "xg_luck": "Hüc -8.2/+2.3 · Sav +0.4/+5.3",
               "styles": "Alçak Blok / Direkt",
               "inj_rest": "Eksik 6/1 · Dinl 4.2g / 3.0g"
@@ -1666,9 +1666,9 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0078,
-      "p14_plus_pct": 0.118,
-      "p13_plus_pct": 0.83,
+      "p15_pct": 0.0077,
+      "p14_plus_pct": 0.117,
+      "p13_plus_pct": 0.82,
       "p15_range": [
         0.004,
         0.007,
@@ -1957,41 +1957,41 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 20.8,
+            "1": 21.3,
             "X": 22.3,
-            "2": 56.9
+            "2": 56.4
           },
           "sigma_pp": {
-            "1": 6.4,
+            "1": 6.6,
             "X": 4.8,
-            "2": 6.8
+            "2": 7.0
           },
           "bands": {
             "1": [
-              14.4,
-              27.2
+              14.7,
+              27.9
             ],
             "X": [
               17.5,
               27.1
             ],
             "2": [
-              50.1,
-              63.7
+              49.4,
+              63.4
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 47,
+          "uncertainty_score": 49,
           "draw_affinity": 30.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %56.9 (±6.8 sapma · bant %50–%64, piyasa %63.8) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Fulham 1.45 xG / 1.46 xGA, Arsenal 1.61 xG / 1.21 xGA üretiyor. Son 10 maç: Fulham 1G-5B-4M (0.80p), Arsenal 4G-5B-1M (1.70p).",
-            "variant": "Fulham xG'sinin -8.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3), Piyasa-model ayrışması (-6.9p).",
-            "budget_role": "Tek omurga (%56.9 ±6.8)",
+            "summary": "Model Arsenal ihtimalini %56.4 (±7.0 sapma · bant %49–%63, piyasa %63.8) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Fulham 1.45 xG / 1.46 xGA, Arsenal 1.61 xG / 1.21 xGA üretiyor. Son 10 maç: Fulham 1G-5B-4M (0.80p), Arsenal 3G-6B-1M (1.50p).",
+            "variant": "Fulham xG'sinin -8.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3), Piyasa-model ayrışması (-7.4p).",
+            "budget_role": "Tek omurga (%56.4 ±7.0)",
             "gain_15x": 1.0,
             "injuries_home": "Shea Charles (Cezalı), Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok)",
             "injuries_away": "Bukayo Saka (Kesin Yok)",
             "metrics": {
-              "last10": "1G-5B-4M · 4G-5B-1M",
+              "last10": "1G-5B-4M · 3G-6B-1M",
               "xg_luck": "Hüc -8.2/+2.3 · Sav +0.4/+5.3",
               "styles": "Alçak Blok / Direkt",
               "inj_rest": "Eksik 6/1 · Dinl 4.2g / 3.0g"
@@ -2458,9 +2458,9 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.012,
-      "p14_plus_pct": 0.173,
-      "p13_plus_pct": 1.15,
+      "p15_pct": 0.0119,
+      "p14_plus_pct": 0.172,
+      "p13_plus_pct": 1.14,
       "p15_range": [
         0.006,
         0.011,
@@ -2749,41 +2749,41 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 20.8,
+            "1": 21.3,
             "X": 22.3,
-            "2": 56.9
+            "2": 56.4
           },
           "sigma_pp": {
-            "1": 6.4,
+            "1": 6.6,
             "X": 4.8,
-            "2": 6.8
+            "2": 7.0
           },
           "bands": {
             "1": [
-              14.4,
-              27.2
+              14.7,
+              27.9
             ],
             "X": [
               17.5,
               27.1
             ],
             "2": [
-              50.1,
-              63.7
+              49.4,
+              63.4
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 47,
+          "uncertainty_score": 49,
           "draw_affinity": 30.0,
           "analysis": {
-            "summary": "Model Arsenal ihtimalini %56.9 (±6.8 sapma · bant %50–%64, piyasa %63.8) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Fulham 1.45 xG / 1.46 xGA, Arsenal 1.61 xG / 1.21 xGA üretiyor. Son 10 maç: Fulham 1G-5B-4M (0.80p), Arsenal 4G-5B-1M (1.70p).",
-            "variant": "Fulham xG'sinin -8.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3), Piyasa-model ayrışması (-6.9p).",
-            "budget_role": "Tek omurga (%56.9 ±6.8)",
+            "summary": "Model Arsenal ihtimalini %56.4 (±7.0 sapma · bant %49–%63, piyasa %63.8) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Fulham 1.45 xG / 1.46 xGA, Arsenal 1.61 xG / 1.21 xGA üretiyor. Son 10 maç: Fulham 1G-5B-4M (0.80p), Arsenal 3G-6B-1M (1.50p).",
+            "variant": "Fulham xG'sinin -8.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Arsenal xG beklentisinin +2.3 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Arsenal hücum xG sapması (+2.3), Arsenal savunma şansı (+5.3), Piyasa-model ayrışması (-7.4p).",
+            "budget_role": "Tek omurga (%56.4 ±7.0)",
             "gain_15x": 1.0,
             "injuries_home": "Shea Charles (Cezalı), Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok)",
             "injuries_away": "Bukayo Saka (Kesin Yok)",
             "metrics": {
-              "last10": "1G-5B-4M · 4G-5B-1M",
+              "last10": "1G-5B-4M · 3G-6B-1M",
               "xg_luck": "Hüc -8.2/+2.3 · Sav +0.4/+5.3",
               "styles": "Alçak Blok / Direkt",
               "inj_rest": "Eksik 6/1 · Dinl 4.2g / 3.0g"
@@ -5328,10 +5328,10 @@
         "home": {
           "rank": 18,
           "pts": 12,
-          "form_all": "BMMGMMBBGB",
+          "form_all": "MMGMMBBGBB",
           "form_venue": "GMMMG",
           "last10": {
-            "form": "BMMGMMBBGB",
+            "form": "MMGMMBBGBB",
             "n": 10,
             "w": 2,
             "d": 4,
@@ -5343,15 +5343,6 @@
             "clean_sheets": 0,
             "btts": 10,
             "matches": [
-              {
-                "dt": "05.11",
-                "opp": "TSG Hoffenheim",
-                "ha": "E",
-                "gf": 1,
-                "ga": 1,
-                "res": "B",
-                "comp": "UEL"
-              },
               {
                 "dt": "08.11",
                 "opp": "Liverpool",
@@ -5432,11 +5423,20 @@
                 "ga": 2,
                 "res": "B",
                 "comp": "EPL"
+              },
+              {
+                "dt": "27.12",
+                "opp": "Arsenal",
+                "ha": "E",
+                "gf": 1,
+                "ga": 1,
+                "res": "B",
+                "comp": "EPL"
               }
             ]
           },
           "last5_home": {
-            "form": "BMGMG",
+            "form": "MGMGB",
             "pts": 7,
             "gf": 8,
             "ga": 9,
@@ -5485,7 +5485,7 @@
             "prev_date": "27.12 22:00",
             "prev_opp": "Arsenal",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Küme Düşme Hattı",
@@ -6068,30 +6068,21 @@
         "away": {
           "rank": 1,
           "pts": 37,
-          "form_all": "GGBBBBBMGG",
+          "form_all": "GBBBBBMGGB",
           "form_venue": "GGBBB",
           "last10": {
-            "form": "GGBBBBBMGG",
+            "form": "GBBBBBMGGB",
             "n": 10,
-            "w": 4,
-            "d": 5,
+            "w": 3,
+            "d": 6,
             "l": 1,
-            "pts": 17,
-            "ppg": 1.7,
-            "gf": 19,
+            "pts": 15,
+            "ppg": 1.5,
+            "gf": 18,
             "ga": 15,
             "clean_sheets": 1,
             "btts": 9,
             "matches": [
-              {
-                "dt": "04.11",
-                "opp": "Slavia Prague",
-                "ha": "D",
-                "gf": 2,
-                "ga": 1,
-                "res": "G",
-                "comp": "UCL"
-              },
               {
                 "dt": "07.11",
                 "opp": "Hull City",
@@ -6172,6 +6163,15 @@
                 "ga": 2,
                 "res": "G",
                 "comp": "EPL"
+              },
+              {
+                "dt": "27.12",
+                "opp": "Crystal Palace",
+                "ha": "D",
+                "gf": 1,
+                "ga": 1,
+                "res": "B",
+                "comp": "EPL"
               }
             ]
           },
@@ -6183,10 +6183,10 @@
             "n": 5
           },
           "last5_away": {
-            "form": "GGBBB",
-            "pts": 9,
+            "form": "GBBBB",
+            "pts": 7,
             "gf": 7,
-            "ga": 5,
+            "ga": 6,
             "n": 5
           },
           "npxg_pg": 1.61,
@@ -6225,7 +6225,7 @@
             "prev_date": "27.12 22:00",
             "prev_opp": "Crystal Palace",
             "prev_comp": "EPL",
-            "prev_pending": true,
+            "prev_pending": false,
             "long_break": false
           },
           "stakes_label": "Şampiyonluk Yarışı",
@@ -6248,41 +6248,41 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 20.8,
+          "1": 21.3,
           "X": 22.3,
-          "2": 56.9
+          "2": 56.4
         },
         "sigma_pp": {
-          "1": 6.4,
+          "1": 6.6,
           "X": 4.8,
-          "2": 6.8
+          "2": 7.0
         },
         "bands": {
           "1": [
-            14.4,
-            27.2
+            14.7,
+            27.9
           ],
           "X": [
             17.5,
             27.1
           ],
           "2": [
-            50.1,
-            63.7
+            49.4,
+            63.4
           ]
         },
-        "avg_sigma": 6.0,
-        "uncertainty_score": 47,
+        "avg_sigma": 6.1,
+        "uncertainty_score": 49,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Arsenal hücum xG sapması (+2.3)",
           "Arsenal savunma şansı (+5.3)",
-          "Piyasa-model ayrışması (-6.9p)"
+          "Piyasa-model ayrışması (-7.4p)"
         ],
         "draw_affinity": 30.0,
         "draw_reasons": [
           "Arsenal xG üstü şanslı dönemden geliyor",
-          "Son 10 maçta yüksek beraberlik alışkanlığı (5B + 5B)"
+          "Son 10 maçta yüksek beraberlik alışkanlığı (5B + 6B)"
         ],
         "best_pair": "X2",
         "best_x_pair": "X2",
