@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-28T19:06:48+03:00",
+    "updated_at": "2026-12-28T20:59:10+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 55,
     "odds_credits_used": 445,
@@ -175,26 +175,26 @@
           "2": 46.7
         },
         "sigma_pp": {
-          "1": 7.5,
-          "X": 6.1,
-          "2": 7.6
+          "1": 8.5,
+          "X": 7.0,
+          "2": 8.6
         },
         "bands": {
           "1": [
-            18.6,
-            33.6
+            17.6,
+            34.6
           ],
           "X": [
-            21.1,
-            33.3
+            20.2,
+            34.2
           ],
           "2": [
-            39.1,
-            54.3
+            38.1,
+            55.3
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
+        "avg_sigma": 8.0,
+        "uncertainty_score": 71,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Hull City hücum xG sapması (+2.6)",
@@ -313,36 +313,36 @@
       },
       "59173e89b34c91bdb63264dfe7bc8d44": {
         "ai_probs": {
-          "1": 34.4,
-          "X": 24.2,
-          "2": 41.4
+          "1": 33.5,
+          "X": 24.6,
+          "2": 41.9
         },
         "sigma_pp": {
           "1": 9.8,
-          "X": 6.6,
-          "2": 10.3
+          "X": 7.0,
+          "2": 10.4
         },
         "bands": {
           "1": [
-            24.6,
-            44.2
+            23.7,
+            43.3
           ],
           "X": [
             17.6,
-            30.8
+            31.6
           ],
           "2": [
-            31.1,
-            51.7
+            31.5,
+            52.3
           ]
         },
-        "avg_sigma": 8.9,
-        "uncertainty_score": 81,
+        "avg_sigma": 9.1,
+        "uncertainty_score": 83,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Brentford hücum xG sapması (+6.5)",
           "Brentford savunma şansı (+11.5)",
-          "Piyasa-model ayrışması (-11.8p)"
+          "Piyasa-model ayrışması (-11.3p)"
         ],
         "draw_affinity": 74.0,
         "draw_reasons": [
@@ -350,7 +350,7 @@
           "İki alçak blok takım: düşük tempolu kilitlenme",
           "Favori Brentford eksiklerle çıkıyor"
         ],
-        "best_pair": "12",
+        "best_pair": "X2",
         "best_x_pair": "X2",
         "single_pick": "2",
         "x_single_eligible": false,
@@ -362,39 +362,40 @@
       },
       "614e16c3fea8e90c03ccb61f5f66eea7": {
         "ai_probs": {
-          "1": 25.1,
-          "X": 24.6,
-          "2": 50.4
+          "1": 26.2,
+          "X": 25.4,
+          "2": 48.5
         },
         "sigma_pp": {
-          "1": 7.0,
-          "X": 5.9,
-          "2": 7.1
+          "1": 7.8,
+          "X": 6.7,
+          "2": 7.8
         },
         "bands": {
           "1": [
-            18.1,
-            32.1
+            18.4,
+            34.0
           ],
           "X": [
             18.7,
-            30.5
+            32.1
           ],
           "2": [
-            43.3,
-            57.5
+            40.7,
+            56.3
           ]
         },
-        "avg_sigma": 6.7,
-        "uncertainty_score": 55,
+        "avg_sigma": 7.4,
+        "uncertainty_score": 64,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Crystal Palace hücum xG sapması (+2.6)",
-          "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (+4.3p)"
+          "3 şüpheli oyuncu durumu net değil"
         ],
-        "draw_affinity": 50.0,
-        "draw_reasons": [],
+        "draw_affinity": 56.0,
+        "draw_reasons": [
+          "Favori Bournemouth eksiklerle çıkıyor"
+        ],
         "best_pair": "X2",
         "best_x_pair": "X2",
         "single_pick": "2",
@@ -455,34 +456,34 @@
       },
       "f75d58e41afc77de7f5e1fbf892a579d": {
         "ai_probs": {
-          "1": 60.7,
-          "X": 21.0,
+          "1": 60.4,
+          "X": 21.2,
           "2": 18.4
         },
         "sigma_pp": {
-          "1": 7.2,
-          "X": 6.4,
-          "2": 7.2
+          "1": 8.5,
+          "X": 7.5,
+          "2": 8.5
         },
         "bands": {
           "1": [
-            53.5,
-            67.9
+            51.9,
+            68.9
           ],
           "X": [
-            14.6,
-            27.4
+            13.7,
+            28.7
           ],
           "2": [
-            11.2,
-            25.6
+            9.9,
+            26.9
           ]
         },
-        "avg_sigma": 6.9,
-        "uncertainty_score": 58,
+        "avg_sigma": 8.2,
+        "uncertainty_score": 73,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "2 şüpheli oyuncu durumu net değil"
+          "7 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 45.0,
         "draw_reasons": [
@@ -501,36 +502,36 @@
       },
       "7173e037440dfe4d2677523af25d7a9c": {
         "ai_probs": {
-          "1": 37.4,
-          "X": 27.5,
-          "2": 35.1
+          "1": 37.7,
+          "X": 27.6,
+          "2": 34.7
         },
         "sigma_pp": {
-          "1": 8.7,
-          "X": 6.4,
-          "2": 8.4
+          "1": 9.2,
+          "X": 7.0,
+          "2": 8.9
         },
         "bands": {
           "1": [
-            28.7,
-            46.1
+            28.5,
+            46.9
           ],
           "X": [
-            21.1,
-            33.9
+            20.6,
+            34.6
           ],
           "2": [
-            26.7,
-            43.5
+            25.8,
+            43.6
           ]
         },
-        "avg_sigma": 7.8,
-        "uncertainty_score": 69,
+        "avg_sigma": 8.4,
+        "uncertainty_score": 75,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Newcastle United hücum xG sapması (+3.6)",
           "Newcastle United savunma şansı (+5.3)",
-          "2 şüpheli oyuncu durumu net değil"
+          "3 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 63.0,
         "draw_reasons": [
@@ -548,31 +549,31 @@
       },
       "3a22512dccf13c475e6592e80fc898e3": {
         "ai_probs": {
-          "1": 34.1,
-          "X": 24.7,
-          "2": 41.1
+          "1": 34.8,
+          "X": 24.9,
+          "2": 40.2
         },
         "sigma_pp": {
-          "1": 8.1,
-          "X": 7.0,
-          "2": 8.1
+          "1": 10.0,
+          "X": 8.8,
+          "2": 10.0
         },
         "bands": {
           "1": [
-            26.0,
-            42.2
+            24.8,
+            44.8
           ],
           "X": [
-            17.7,
-            31.7
+            16.1,
+            33.7
           ],
           "2": [
-            33.0,
-            49.2
+            30.2,
+            50.2
           ]
         },
-        "avg_sigma": 7.7,
-        "uncertainty_score": 67,
+        "avg_sigma": 9.6,
+        "uncertainty_score": 89,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Aston Villa hücum xG sapması (+5.0)",
@@ -601,29 +602,29 @@
           "2": 54.5
         },
         "sigma_pp": {
-          "1": 6.1,
-          "X": 5.3,
-          "2": 6.8
+          "1": 6.4,
+          "X": 5.5,
+          "2": 7.1
         },
         "bands": {
           "1": [
-            16.3,
-            28.5
+            16.0,
+            28.8
           ],
           "X": [
-            17.8,
-            28.4
+            17.6,
+            28.6
           ],
           "2": [
-            47.7,
-            61.3
+            47.4,
+            61.6
           ]
         },
-        "avg_sigma": 6.1,
-        "uncertainty_score": 48,
+        "avg_sigma": 6.3,
+        "uncertainty_score": 51,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "2 şüpheli oyuncu durumu net değil",
+          "3 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-6.0p)"
         ],
         "draw_affinity": 57.0,
@@ -730,7 +731,7 @@
         "deviations": [
           "Queens Park Rangers oyun gücüne göre -2.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Queens Park Rangers kalesinde xGA'sından +2.2 gol az görmüş; savunma regresyonu riski var",
-          "Halk 1 tarafına %55 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %54 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_13_watford_wolverha": {
@@ -823,7 +824,7 @@
         "deviations": [
           "Cardiff City oyun gücüne göre -3.1 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Birmingham verdiği xGA'ya göre +5.6 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %62 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %63 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_15_southamp_westham": {
@@ -881,26 +882,26 @@
       "cost": 80,
       "label": "8 Kolon · 80 TL",
       "sub": "3 Tam Çifte · 12 Tek",
-      "p15_pct": 0.0075,
-      "p14_plus_pct": 0.11,
-      "p13_plus_pct": 0.75,
+      "p15_pct": 0.007,
+      "p14_plus_pct": 0.103,
+      "p13_plus_pct": 0.71,
       "p15_range": [
-        0.004,
-        0.007,
-        0.013
+        0.003,
+        0.006,
+        0.012
       ],
       "p14_range": [
         0.06,
         0.1,
-        0.18
+        0.17
       ],
       "p13_range": [
-        0.5,
+        0.4,
         0.7,
         1.1
       ],
       "expected_hits": {
-        "mean": 8.1,
+        "mean": 8.0,
         "std": 1.9
       },
       "draw_stats": {
@@ -925,39 +926,39 @@
             "2": 46.7
           },
           "sigma_pp": {
-            "1": 7.5,
-            "X": 6.1,
-            "2": 7.6
+            "1": 8.5,
+            "X": 7.0,
+            "2": 8.6
           },
           "bands": {
             "1": [
-              18.6,
-              33.6
+              17.6,
+              34.6
             ],
             "X": [
-              21.1,
-              33.3
+              20.2,
+              34.2
             ],
             "2": [
-              39.1,
-              54.3
+              38.1,
+              55.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
+          "uncertainty_score": 71,
           "draw_affinity": 46.0,
           "analysis": {
-            "summary": "Model Leeds United ihtimalini %46.7 (±7.6 sapma · bant %39–%54, piyasa %51.8) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Hull City 4G-4B-2M (1.60p), Leeds United 5G-2B-3M (1.70p).",
+            "summary": "Model Leeds United ihtimalini %46.7 (±8.6 sapma · bant %38–%55, piyasa %51.8) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Hull City 4G-4B-2M (1.60p), Leeds United 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Hull City verdiği xGA'ya göre +13.2 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Leeds United savunma şansı (+9.2).",
-            "budget_role": "Tek omurga (%46.7 ±7.6)",
+            "budget_role": "Tek omurga (%46.7 ±8.6)",
             "gain_15x": 1.0,
-            "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
-            "injuries_away": "Ethan Ampadu (Cezalı), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok)",
+            "injuries_home": "Oli McBurnie (Kesin Yok), Brooke Norton-Cuffy (Cezalı), Lucas Gourna-Douath (Cezalı), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok)",
+            "injuries_away": "Ethan Ampadu (Cezalı), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok), Anton Stach (Şüpheli), Gabriel Gudmundsson (Şüpheli)",
             "metrics": {
               "last10": "4G-4B-2M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-0.2 · Sav +13.2/+9.2",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 6/3 · Dinl 3.1g / 3.3g"
+              "inj_rest": "Eksik 8/3 · Dinl 3.1g / 3.3g"
             }
           }
         },
@@ -1053,7 +1054,7 @@
             "budget_role": "Tek omurga (%53.9 ±5.9)",
             "gain_15x": 1.0,
             "injuries_home": "James Garner (Cezalı), Christian Noergaard (Kesin Yok)",
-            "injuries_away": "Mateo Kovacic (Cezalı)",
+            "injuries_away": "Mateo Kovacic (Cezalı), Jack Grealish (Şüpheli)",
             "metrics": {
               "last10": "2G-2B-6M · 3G-5B-2M",
               "xg_luck": "Hüc -5.8/+4.2 · Sav +2.9/-1.9",
@@ -1071,44 +1072,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 34.4,
-            "X": 24.2,
-            "2": 41.4
+            "1": 33.5,
+            "X": 24.6,
+            "2": 41.9
           },
           "sigma_pp": {
             "1": 9.8,
-            "X": 6.6,
-            "2": 10.3
+            "X": 7.0,
+            "2": 10.4
           },
           "bands": {
             "1": [
-              24.6,
-              44.2
+              23.7,
+              43.3
             ],
             "X": [
               17.6,
-              30.8
+              31.6
             ],
             "2": [
-              31.1,
-              51.7
+              31.5,
+              52.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 81,
+          "uncertainty_score": 83,
           "draw_affinity": 74.0,
           "analysis": {
-            "summary": "Model Brentford ihtimalini %41.4 (±10.3 sapma · bant %31–%52, piyasa %53.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Coventry City 1.27 xG / 1.84 xGA, Brentford 1.40 xG / 1.78 xGA üretiyor. Son 10 maç: Coventry City 3G-1B-6M (1.00p), Brentford 4G-4B-2M (1.60p).",
-            "variant": "Coventry City xG'sinin -3.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brentford xG beklentisinin +6.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Brentford hücum xG sapması (+6.5), Brentford savunma şansı (+11.5), Piyasa-model ayrışması (-11.8p).",
-            "budget_role": "Tek omurga (%41.4 ±10.3)",
+            "summary": "Model Brentford ihtimalini %41.9 (±10.4 sapma · bant %32–%52, piyasa %53.2) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Coventry City 1.27 xG / 1.84 xGA, Brentford 1.40 xG / 1.78 xGA üretiyor. Son 10 maç: Coventry City 3G-1B-6M (1.00p), Brentford 4G-4B-2M (1.60p).",
+            "variant": "Coventry City xG'sinin -3.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brentford xG beklentisinin +6.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Brentford hücum xG sapması (+6.5), Brentford savunma şansı (+11.5), Piyasa-model ayrışması (-11.3p).",
+            "budget_role": "Tek omurga (%41.9 ±10.4)",
             "gain_15x": 1.0,
-            "injuries_home": "Taiwo Awoniyi (Kesin Yok), Haji Wright (Kesin Yok), Josh Eccles (Kesin Yok), Miguel Angel Brau (Kesin Yok)",
+            "injuries_home": "Caleb Yirenkyi (Cezalı), Taiwo Awoniyi (Kesin Yok), Haji Wright (Kesin Yok), Josh Eccles (Kesin Yok), Miguel Angel Brau (Kesin Yok)",
             "injuries_away": "Caoimhin Kelleher (Cezalı), Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok)",
             "metrics": {
               "last10": "3G-1B-6M · 4G-4B-2M",
               "xg_luck": "Hüc -3.2/+6.5 · Sav -4.5/+11.5",
               "styles": "Alçak Blok / Alçak Blok",
-              "inj_rest": "Eksik 4/7 · Dinl 3.2g / 4.2g"
+              "inj_rest": "Eksik 5/7 · Dinl 3.2g / 4.2g"
             }
           }
         },
@@ -1121,44 +1122,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 25.1,
-            "X": 24.6,
-            "2": 50.4
+            "1": 26.2,
+            "X": 25.4,
+            "2": 48.5
           },
           "sigma_pp": {
-            "1": 7.0,
-            "X": 5.9,
-            "2": 7.1
+            "1": 7.8,
+            "X": 6.7,
+            "2": 7.8
           },
           "bands": {
             "1": [
-              18.1,
-              32.1
+              18.4,
+              34.0
             ],
             "X": [
               18.7,
-              30.5
+              32.1
             ],
             "2": [
-              43.3,
-              57.5
+              40.7,
+              56.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 55,
-          "draw_affinity": 50.0,
+          "uncertainty_score": 64,
+          "draw_affinity": 56.0,
           "analysis": {
-            "summary": "Model Bournemouth ihtimalini %50.4 (±7.1 sapma · bant %43–%58, piyasa %46.1) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
-            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.3p).",
-            "budget_role": "Tek omurga (%50.4 ±7.1)",
+            "summary": "Model Bournemouth ihtimalini %48.5 (±7.8 sapma · bant %41–%56, piyasa %46.1) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
+            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil.",
+            "budget_role": "Tek omurga (%48.5 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Ben Chilwell (Şüpheli)",
-            "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Romain Faivre (Şüpheli)",
+            "injuries_away": "Adrien Truffert (Cezalı), Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-2B-4M",
               "xg_luck": "Hüc +2.6/-6.2 · Sav -3.9/-3.1",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/2 · Dinl 3.0g / 4.2g"
+              "inj_rest": "Eksik 4/4 · Dinl 3.0g / 4.2g"
             }
           }
         },
@@ -1203,7 +1204,7 @@
             "budget_role": "Tek omurga (%56.8 ±7.0)",
             "gain_15x": 1.0,
             "injuries_home": "Shea Charles (Cezalı), Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok)",
-            "injuries_away": "Bukayo Saka (Kesin Yok)",
+            "injuries_away": "Bukayo Saka (Kesin Yok), Kepa Arrizabalaga (Şüpheli)",
             "metrics": {
               "last10": "1G-5B-4M · 3G-6B-1M",
               "xg_luck": "Hüc -8.2/+2.3 · Sav +0.4/+5.3",
@@ -1221,44 +1222,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 60.7,
-            "X": 21.0,
+            "1": 60.4,
+            "X": 21.2,
             "2": 18.4
           },
           "sigma_pp": {
-            "1": 7.2,
-            "X": 6.4,
-            "2": 7.2
+            "1": 8.5,
+            "X": 7.5,
+            "2": 8.5
           },
           "bands": {
             "1": [
-              53.5,
-              67.9
+              51.9,
+              68.9
             ],
             "X": [
-              14.6,
-              27.4
+              13.7,
+              28.7
             ],
             "2": [
-              11.2,
-              25.6
+              9.9,
+              26.9
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 58,
+          "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Manchester United ihtimalini %60.7 (±7.2 sapma · bant %54–%68, piyasa %60.5) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Manchester United 2.02 xG / 1.63 xGA, Sunderland 1.15 xG / 1.52 xGA üretiyor. Son 10 maç: Manchester United 2G-3B-5M (0.90p), Sunderland 3G-4B-3M (1.30p).",
-            "variant": "Manchester United xG'sinin -11.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Sunderland oyun gücüne göre -4.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil.",
-            "budget_role": "Tek omurga (%60.7 ±7.2)",
+            "summary": "Model Manchester United ihtimalini %60.4 (±8.5 sapma · bant %52–%69, piyasa %60.5) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Manchester United 2.02 xG / 1.63 xGA, Sunderland 1.15 xG / 1.52 xGA üretiyor. Son 10 maç: Manchester United 2G-3B-5M (0.90p), Sunderland 3G-4B-3M (1.30p).",
+            "variant": "Manchester United xG'sinin -11.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Sunderland oyun gücüne göre -4.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 7 şüpheli oyuncu durumu net değil.",
+            "budget_role": "Tek omurga (%60.4 ±8.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Leny Yoro (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok), Patrick Dorgu (Şüpheli)",
-            "injuries_away": "Granit Xhaka (Kesin Yok), Brian Brobbey (Kesin Yok), Chemsdine Talbi (Kesin Yok), Alan Browne (Şüpheli)",
+            "injuries_home": "Leny Yoro (Kesin Yok), Lisandro Martinez (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok)",
+            "injuries_away": "Nilson Angulo (Cezalı), Enzo Le Fee (Kesin Yok), Granit Xhaka (Kesin Yok), Brian Brobbey (Kesin Yok), Chemsdine Talbi (Kesin Yok)",
             "metrics": {
               "last10": "2G-3B-5M · 3G-4B-3M",
               "xg_luck": "Hüc -11.4/-4.4 · Sav -8.9/-0.7",
               "styles": "Direkt / Alçak Blok",
-              "inj_rest": "Eksik 4/3 · Dinl 3.1g / 4.2g"
+              "inj_rest": "Eksik 5/6 · Dinl 3.1g / 4.2g"
             }
           }
         },
@@ -1272,44 +1273,44 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 37.4,
-            "X": 27.5,
-            "2": 35.1
+            "1": 37.7,
+            "X": 27.6,
+            "2": 34.7
           },
           "sigma_pp": {
-            "1": 8.7,
-            "X": 6.4,
-            "2": 8.4
+            "1": 9.2,
+            "X": 7.0,
+            "2": 8.9
           },
           "bands": {
             "1": [
-              28.7,
-              46.1
+              28.5,
+              46.9
             ],
             "X": [
-              21.1,
-              33.9
+              20.6,
+              34.6
             ],
             "2": [
-              26.7,
-              43.5
+              25.8,
+              43.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 69,
+          "uncertainty_score": 75,
           "draw_affinity": 63.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.85× güçlendiriyor (kapsama %64.9 ±7.0 · bant %58–%72 · Yüksek Sapma). Beraberlik koruması (1X): Favori Newcastle United eksiklerle çıkıyor nedeniyle beraberlik (%27.5 ±6.4) kilit sigorta görevi görüyor. Newcastle United 1.34 xG / 1.64 xGA, Nottingham Forest 1.47 xG / 1.19 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Nottingham Forest 3G-4B-3M (1.30p).",
-            "variant": "Newcastle United ürettiğinden +3.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Nottingham Forest oyun gücüne göre -6.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Newcastle United hücum xG sapması (+3.6), Newcastle United savunma şansı (+5.3), 2 şüpheli oyuncu durumu net değil.",
-            "budget_role": "15/15 katkısı 1.85×",
-            "gain_15x": 1.85,
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.88× güçlendiriyor (kapsama %65.3 ±7.5 · bant %58–%73 · Yüksek Sapma). Beraberlik koruması (1X): Favori Newcastle United eksiklerle çıkıyor nedeniyle beraberlik (%27.6 ±7.0) kilit sigorta görevi görüyor. Newcastle United 1.34 xG / 1.64 xGA, Nottingham Forest 1.47 xG / 1.19 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Nottingham Forest 3G-4B-3M (1.30p).",
+            "variant": "Newcastle United ürettiğinden +3.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Nottingham Forest oyun gücüne göre -6.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Newcastle United hücum xG sapması (+3.6), Newcastle United savunma şansı (+5.3), 3 şüpheli oyuncu durumu net değil.",
+            "budget_role": "15/15 katkısı 1.88×",
+            "gain_15x": 1.88,
             "injuries_home": "Yoane Wissa (Cezalı), Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok), Malick Thiaw (Şüpheli), Joelinton (Şüpheli)",
-            "injuries_away": "Chris Wood (Kesin Yok), Nicolo Savona (Kesin Yok), Tyler Bindon (Cezalı)",
+            "injuries_away": "Chris Wood (Kesin Yok), Nicolas Dominguez (Kesin Yok), Nicolo Savona (Kesin Yok), Tyler Bindon (Cezalı), Jair Cunha (Şüpheli)",
             "metrics": {
               "last10": "5G-2B-3M · 3G-4B-3M",
               "xg_luck": "Hüc +3.6/-6.5 · Sav +5.3/-1.9",
               "styles": "Alçak Blok / Dengeli Hibrit",
-              "inj_rest": "Eksik 3/3 · Dinl 4.0g / 3.1g"
+              "inj_rest": "Eksik 3/4 · Dinl 4.0g / 3.1g"
             }
           }
         },
@@ -1317,49 +1318,50 @@
           "match_id": "3a22512dccf13c475e6592e80fc898e3",
           "toto_no": 9,
           "signs": [
+            "X",
             "2"
           ],
           "alt_sign": null,
-          "role": "single",
+          "role": "double",
           "ai_probs": {
-            "1": 34.1,
-            "X": 24.7,
-            "2": 41.1
+            "1": 34.8,
+            "X": 24.9,
+            "2": 40.2
           },
           "sigma_pp": {
-            "1": 8.1,
-            "X": 7.0,
-            "2": 8.1
+            "1": 10.0,
+            "X": 8.8,
+            "2": 10.0
           },
           "bands": {
             "1": [
-              26.0,
-              42.2
+              24.8,
+              44.8
             ],
             "X": [
-              17.7,
-              31.7
+              16.1,
+              33.7
             ],
             "2": [
-              33.0,
-              49.2
+              30.2,
+              50.2
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 67,
+          "uncertainty_score": 89,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Model Liverpool ihtimalini %41.1 (±8.1 sapma · bant %33–%49, piyasa %38.7) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Aston Villa 1.50 xG / 1.56 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Aston Villa 4G-5B-1M (1.70p), Liverpool 5G-3B-2M (1.80p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.62× güçlendiriyor (kapsama %65.2 ±8.7 · bant %56–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%24.9 ±8.8) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Aston Villa 4G-5B-1M (1.70p), Liverpool 5G-3B-2M (1.80p).",
             "variant": "Aston Villa ürettiğinden +5.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Aston Villa hücum xG sapması (+5.0), Aston Villa savunma şansı (+1.9), Liverpool savunma şansı (+6.3).",
-            "budget_role": "Tek omurga (%41.1 ±8.1)",
-            "gain_15x": 1.0,
-            "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok)",
-            "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Ryan Gravenberch (Şüpheli)",
+            "budget_role": "15/15 katkısı 1.62×",
+            "gain_15x": 1.62,
+            "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok), Alysson Edward (Şüpheli)",
+            "injuries_away": "Milos Kerkez (Cezalı), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
             "metrics": {
               "last10": "4G-5B-1M · 5G-3B-2M",
               "xg_luck": "Hüc +5.0/-6.7 · Sav +1.9/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/4 · Dinl 4.3g / 4.1g"
+              "inj_rest": "Eksik 4/5 · Dinl 4.3g / 4.1g"
             }
           }
         },
@@ -1377,31 +1379,31 @@
             "2": 54.5
           },
           "sigma_pp": {
-            "1": 6.1,
-            "X": 5.3,
-            "2": 6.8
+            "1": 6.4,
+            "X": 5.5,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              16.3,
-              28.5
+              16.0,
+              28.8
             ],
             "X": [
-              17.8,
-              28.4
+              17.6,
+              28.6
             ],
             "2": [
-              47.7,
-              61.3
+              47.4,
+              61.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 48,
+          "uncertainty_score": 51,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Model Chelsea ihtimalini %54.5 (±6.8 sapma · bant %48–%61, piyasa %60.5) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 0.96 xG / 1.89 xGA, Chelsea 1.78 xG / 1.53 xGA üretiyor. Son 10 maç: Ipswich Town 0G-4B-6M (0.40p), Chelsea 4G-1B-5M (1.30p).",
-            "variant": "Ipswich Town xG'sinin -3.7 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.0p).",
-            "budget_role": "Tek omurga (%54.5 ±6.8)",
+            "summary": "Model Chelsea ihtimalini %54.5 (±7.1 sapma · bant %47–%62, piyasa %60.5) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 0.96 xG / 1.89 xGA, Chelsea 1.78 xG / 1.53 xGA üretiyor. Son 10 maç: Ipswich Town 0G-4B-6M (0.40p), Chelsea 4G-1B-5M (1.30p).",
+            "variant": "Ipswich Town xG'sinin -3.7 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.0p).",
+            "budget_role": "Tek omurga (%54.5 ±7.1)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
             "injuries_away": "Levi Colwill (Cezalı), Emanuel Emegha (Kesin Yok), Jorrel Hato (Kesin Yok), Reece James (Kesin Yok), Mykhaylo Mudryk (Kesin Yok)",
@@ -1467,11 +1469,10 @@
           "match_id": "st_official_12_swanseac_queenspa",
           "toto_no": 12,
           "signs": [
-            "1",
-            "X"
+            "1"
           ],
           "alt_sign": null,
-          "role": "double",
+          "role": "single",
           "ai_probs": {
             "1": 42.4,
             "X": 27.7,
@@ -1500,10 +1501,10 @@
           "uncertainty_score": 33,
           "draw_affinity": 67.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.65× güçlendiriyor (kapsama %70.1 ±4.3 · bant %66–%74 · Orta Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; Son 10 maçta yüksek beraberlik alışkanlığı (4B + 4B) nedeniyle beraberlik (%27.7 ±4.4) kilit sigorta görevi görüyor. Swansea City 1.66 xG / 1.52 xGA, Queens Park Rangers 1.36 xG / 1.40 xGA üretiyor. Son 10 maç: Swansea City 2G-4B-4M (1.00p), Queens Park Rangers 3G-4B-3M (1.30p).",
+            "summary": "Model Swansea City ihtimalini %42.4 (±4.9 sapma · bant %38–%47, piyasa %42.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Swansea City 1.66 xG / 1.52 xGA, Queens Park Rangers 1.36 xG / 1.40 xGA üretiyor. Son 10 maç: Swansea City 2G-4B-4M (1.00p), Queens Park Rangers 3G-4B-3M (1.30p).",
             "variant": "Queens Park Rangers oyun gücüne göre -2.9 gol eksik üretmiş; sürpriz gol potansiyeli var. Queens Park Rangers kalesinde xGA'sından +2.2 gol az görmüş; savunma regresyonu riski var. Sapma kaynakları: Queens Park Rangers savunma şansı (+2.2), ESPN kapanış/açılış oranı kullanılıyor.",
-            "budget_role": "15/15 katkısı 1.65×",
-            "gain_15x": 1.65,
+            "budget_role": "Tek omurga (%42.4 ±4.9)",
+            "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
             "injuries_away": "Kayıtlı eksik yok",
             "metrics": {
@@ -1672,18 +1673,18 @@
       "cost": 160,
       "label": "16 Kolon · 160 TL",
       "sub": "4 Tam Çifte · 11 Tek",
-      "p15_pct": 0.0081,
-      "p14_plus_pct": 0.121,
-      "p13_plus_pct": 0.84,
+      "p15_pct": 0.0078,
+      "p14_plus_pct": 0.117,
+      "p13_plus_pct": 0.81,
       "p15_range": [
         0.004,
-        0.008,
+        0.007,
         0.013
       ],
       "p14_range": [
         0.07,
-        0.12,
-        0.19
+        0.11,
+        0.18
       ],
       "p13_range": [
         0.5,
@@ -1706,50 +1707,49 @@
           "match_id": "11f8dde7b5944d106be79aee8c88f4db",
           "toto_no": 1,
           "signs": [
-            "X",
             "2"
           ],
           "alt_sign": null,
-          "role": "double",
+          "role": "single",
           "ai_probs": {
             "1": 26.1,
             "X": 27.2,
             "2": 46.7
           },
           "sigma_pp": {
-            "1": 7.5,
-            "X": 6.1,
-            "2": 7.6
+            "1": 8.5,
+            "X": 7.0,
+            "2": 8.6
           },
           "bands": {
             "1": [
-              18.6,
-              33.6
+              17.6,
+              34.6
             ],
             "X": [
-              21.1,
-              33.3
+              20.2,
+              34.2
             ],
             "2": [
-              39.1,
-              54.3
+              38.1,
+              55.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
+          "uncertainty_score": 71,
           "draw_affinity": 46.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %73.9 ±6.3 · bant %68–%80 · Yüksek Sapma). Beraberlik koruması (X2): Leeds United xG üstü şanslı dönemden geliyor; Favori Leeds United eksiklerle çıkıyor nedeniyle beraberlik (%27.2 ±6.1) kilit sigorta görevi görüyor. Hull City 1.21 xG / 1.82 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Hull City 4G-4B-2M (1.60p), Leeds United 5G-2B-3M (1.70p).",
+            "summary": "Model Leeds United ihtimalini %46.7 (±8.6 sapma · bant %38–%55, piyasa %51.8) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Hull City 1.21 xG / 1.82 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Hull City 4G-4B-2M (1.60p), Leeds United 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Hull City verdiği xGA'ya göre +13.2 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Leeds United savunma şansı (+9.2).",
-            "budget_role": "15/15 katkısı 1.58×",
-            "gain_15x": 1.58,
-            "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
-            "injuries_away": "Ethan Ampadu (Cezalı), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok)",
+            "budget_role": "Tek omurga (%46.7 ±8.6)",
+            "gain_15x": 1.0,
+            "injuries_home": "Oli McBurnie (Kesin Yok), Brooke Norton-Cuffy (Cezalı), Lucas Gourna-Douath (Cezalı), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok)",
+            "injuries_away": "Ethan Ampadu (Cezalı), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok), Anton Stach (Şüpheli), Gabriel Gudmundsson (Şüpheli)",
             "metrics": {
               "last10": "4G-4B-2M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-0.2 · Sav +13.2/+9.2",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 6/3 · Dinl 3.1g / 3.3g"
+              "inj_rest": "Eksik 8/3 · Dinl 3.1g / 3.3g"
             }
           }
         },
@@ -1844,7 +1844,7 @@
             "budget_role": "Tek omurga (%53.9 ±5.9)",
             "gain_15x": 1.0,
             "injuries_home": "James Garner (Cezalı), Christian Noergaard (Kesin Yok)",
-            "injuries_away": "Mateo Kovacic (Cezalı)",
+            "injuries_away": "Mateo Kovacic (Cezalı), Jack Grealish (Şüpheli)",
             "metrics": {
               "last10": "2G-2B-6M · 3G-5B-2M",
               "xg_luck": "Hüc -5.8/+4.2 · Sav +2.9/-1.9",
@@ -1857,49 +1857,50 @@
           "match_id": "59173e89b34c91bdb63264dfe7bc8d44",
           "toto_no": 4,
           "signs": [
+            "X",
             "2"
           ],
           "alt_sign": null,
-          "role": "single",
+          "role": "double",
           "ai_probs": {
-            "1": 34.4,
-            "X": 24.2,
-            "2": 41.4
+            "1": 33.5,
+            "X": 24.6,
+            "2": 41.9
           },
           "sigma_pp": {
             "1": 9.8,
-            "X": 6.6,
-            "2": 10.3
+            "X": 7.0,
+            "2": 10.4
           },
           "bands": {
             "1": [
-              24.6,
-              44.2
+              23.7,
+              43.3
             ],
             "X": [
               17.6,
-              30.8
+              31.6
             ],
             "2": [
-              31.1,
-              51.7
+              31.5,
+              52.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 81,
+          "uncertainty_score": 83,
           "draw_affinity": 74.0,
           "analysis": {
-            "summary": "Model Brentford ihtimalini %41.4 (±10.3 sapma · bant %31–%52, piyasa %53.2) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Coventry City 1.27 xG / 1.84 xGA, Brentford 1.40 xG / 1.78 xGA üretiyor. Son 10 maç: Coventry City 3G-1B-6M (1.00p), Brentford 4G-4B-2M (1.60p).",
-            "variant": "Coventry City xG'sinin -3.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brentford xG beklentisinin +6.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Brentford hücum xG sapması (+6.5), Brentford savunma şansı (+11.5), Piyasa-model ayrışması (-11.8p).",
-            "budget_role": "Tek omurga (%41.4 ±10.3)",
-            "gain_15x": 1.0,
-            "injuries_home": "Taiwo Awoniyi (Kesin Yok), Haji Wright (Kesin Yok), Josh Eccles (Kesin Yok), Miguel Angel Brau (Kesin Yok)",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.59× güçlendiriyor (kapsama %66.5 ±8.1 · bant %58–%75 · Yüksek Sapma). Beraberlik koruması (X2): Brentford xG üstü şanslı dönemden geliyor; İki alçak blok takım: düşük tempolu kilitlenme nedeniyle beraberlik (%24.6 ±7.0) kilit sigorta görevi görüyor. Coventry City 1.27 xG / 1.84 xGA, Brentford 1.40 xG / 1.78 xGA üretiyor. Son 10 maç: Coventry City 3G-1B-6M (1.00p), Brentford 4G-4B-2M (1.60p).",
+            "variant": "Coventry City xG'sinin -3.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brentford xG beklentisinin +6.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Brentford hücum xG sapması (+6.5), Brentford savunma şansı (+11.5), Piyasa-model ayrışması (-11.3p).",
+            "budget_role": "15/15 katkısı 1.59×",
+            "gain_15x": 1.59,
+            "injuries_home": "Caleb Yirenkyi (Cezalı), Taiwo Awoniyi (Kesin Yok), Haji Wright (Kesin Yok), Josh Eccles (Kesin Yok), Miguel Angel Brau (Kesin Yok)",
             "injuries_away": "Caoimhin Kelleher (Cezalı), Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok)",
             "metrics": {
               "last10": "3G-1B-6M · 4G-4B-2M",
               "xg_luck": "Hüc -3.2/+6.5 · Sav -4.5/+11.5",
               "styles": "Alçak Blok / Alçak Blok",
-              "inj_rest": "Eksik 4/7 · Dinl 3.2g / 4.2g"
+              "inj_rest": "Eksik 5/7 · Dinl 3.2g / 4.2g"
             }
           }
         },
@@ -1912,44 +1913,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 25.1,
-            "X": 24.6,
-            "2": 50.4
+            "1": 26.2,
+            "X": 25.4,
+            "2": 48.5
           },
           "sigma_pp": {
-            "1": 7.0,
-            "X": 5.9,
-            "2": 7.1
+            "1": 7.8,
+            "X": 6.7,
+            "2": 7.8
           },
           "bands": {
             "1": [
-              18.1,
-              32.1
+              18.4,
+              34.0
             ],
             "X": [
               18.7,
-              30.5
+              32.1
             ],
             "2": [
-              43.3,
-              57.5
+              40.7,
+              56.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 55,
-          "draw_affinity": 50.0,
+          "uncertainty_score": 64,
+          "draw_affinity": 56.0,
           "analysis": {
-            "summary": "Model Bournemouth ihtimalini %50.4 (±7.1 sapma · bant %43–%58, piyasa %46.1) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
-            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.3p).",
-            "budget_role": "Tek omurga (%50.4 ±7.1)",
+            "summary": "Model Bournemouth ihtimalini %48.5 (±7.8 sapma · bant %41–%56, piyasa %46.1) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
+            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil.",
+            "budget_role": "Tek omurga (%48.5 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Ben Chilwell (Şüpheli)",
-            "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Romain Faivre (Şüpheli)",
+            "injuries_away": "Adrien Truffert (Cezalı), Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-2B-4M",
               "xg_luck": "Hüc +2.6/-6.2 · Sav -3.9/-3.1",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/2 · Dinl 3.0g / 4.2g"
+              "inj_rest": "Eksik 4/4 · Dinl 3.0g / 4.2g"
             }
           }
         },
@@ -1994,7 +1995,7 @@
             "budget_role": "Tek omurga (%56.8 ±7.0)",
             "gain_15x": 1.0,
             "injuries_home": "Shea Charles (Cezalı), Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok)",
-            "injuries_away": "Bukayo Saka (Kesin Yok)",
+            "injuries_away": "Bukayo Saka (Kesin Yok), Kepa Arrizabalaga (Şüpheli)",
             "metrics": {
               "last10": "1G-5B-4M · 3G-6B-1M",
               "xg_luck": "Hüc -8.2/+2.3 · Sav +0.4/+5.3",
@@ -2012,44 +2013,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 60.7,
-            "X": 21.0,
+            "1": 60.4,
+            "X": 21.2,
             "2": 18.4
           },
           "sigma_pp": {
-            "1": 7.2,
-            "X": 6.4,
-            "2": 7.2
+            "1": 8.5,
+            "X": 7.5,
+            "2": 8.5
           },
           "bands": {
             "1": [
-              53.5,
-              67.9
+              51.9,
+              68.9
             ],
             "X": [
-              14.6,
-              27.4
+              13.7,
+              28.7
             ],
             "2": [
-              11.2,
-              25.6
+              9.9,
+              26.9
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 58,
+          "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Manchester United ihtimalini %60.7 (±7.2 sapma · bant %54–%68, piyasa %60.5) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Manchester United 2.02 xG / 1.63 xGA, Sunderland 1.15 xG / 1.52 xGA üretiyor. Son 10 maç: Manchester United 2G-3B-5M (0.90p), Sunderland 3G-4B-3M (1.30p).",
-            "variant": "Manchester United xG'sinin -11.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Sunderland oyun gücüne göre -4.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil.",
-            "budget_role": "Tek omurga (%60.7 ±7.2)",
+            "summary": "Model Manchester United ihtimalini %60.4 (±8.5 sapma · bant %52–%69, piyasa %60.5) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Manchester United 2.02 xG / 1.63 xGA, Sunderland 1.15 xG / 1.52 xGA üretiyor. Son 10 maç: Manchester United 2G-3B-5M (0.90p), Sunderland 3G-4B-3M (1.30p).",
+            "variant": "Manchester United xG'sinin -11.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Sunderland oyun gücüne göre -4.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 7 şüpheli oyuncu durumu net değil.",
+            "budget_role": "Tek omurga (%60.4 ±8.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Leny Yoro (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok), Patrick Dorgu (Şüpheli)",
-            "injuries_away": "Granit Xhaka (Kesin Yok), Brian Brobbey (Kesin Yok), Chemsdine Talbi (Kesin Yok), Alan Browne (Şüpheli)",
+            "injuries_home": "Leny Yoro (Kesin Yok), Lisandro Martinez (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok)",
+            "injuries_away": "Nilson Angulo (Cezalı), Enzo Le Fee (Kesin Yok), Granit Xhaka (Kesin Yok), Brian Brobbey (Kesin Yok), Chemsdine Talbi (Kesin Yok)",
             "metrics": {
               "last10": "2G-3B-5M · 3G-4B-3M",
               "xg_luck": "Hüc -11.4/-4.4 · Sav -8.9/-0.7",
               "styles": "Direkt / Alçak Blok",
-              "inj_rest": "Eksik 4/3 · Dinl 3.1g / 4.2g"
+              "inj_rest": "Eksik 5/6 · Dinl 3.1g / 4.2g"
             }
           }
         },
@@ -2063,44 +2064,44 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 37.4,
-            "X": 27.5,
-            "2": 35.1
+            "1": 37.7,
+            "X": 27.6,
+            "2": 34.7
           },
           "sigma_pp": {
-            "1": 8.7,
-            "X": 6.4,
-            "2": 8.4
+            "1": 9.2,
+            "X": 7.0,
+            "2": 8.9
           },
           "bands": {
             "1": [
-              28.7,
-              46.1
+              28.5,
+              46.9
             ],
             "X": [
-              21.1,
-              33.9
+              20.6,
+              34.6
             ],
             "2": [
-              26.7,
-              43.5
+              25.8,
+              43.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 69,
+          "uncertainty_score": 75,
           "draw_affinity": 63.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.85× güçlendiriyor (kapsama %64.9 ±7.0 · bant %58–%72 · Yüksek Sapma). Beraberlik koruması (1X): Favori Newcastle United eksiklerle çıkıyor nedeniyle beraberlik (%27.5 ±6.4) kilit sigorta görevi görüyor. Newcastle United 1.34 xG / 1.64 xGA, Nottingham Forest 1.47 xG / 1.19 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Nottingham Forest 3G-4B-3M (1.30p).",
-            "variant": "Newcastle United ürettiğinden +3.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Nottingham Forest oyun gücüne göre -6.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Newcastle United hücum xG sapması (+3.6), Newcastle United savunma şansı (+5.3), 2 şüpheli oyuncu durumu net değil.",
-            "budget_role": "15/15 katkısı 1.85×",
-            "gain_15x": 1.85,
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.88× güçlendiriyor (kapsama %65.3 ±7.5 · bant %58–%73 · Yüksek Sapma). Beraberlik koruması (1X): Favori Newcastle United eksiklerle çıkıyor nedeniyle beraberlik (%27.6 ±7.0) kilit sigorta görevi görüyor. Newcastle United 1.34 xG / 1.64 xGA, Nottingham Forest 1.47 xG / 1.19 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Nottingham Forest 3G-4B-3M (1.30p).",
+            "variant": "Newcastle United ürettiğinden +3.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Nottingham Forest oyun gücüne göre -6.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Newcastle United hücum xG sapması (+3.6), Newcastle United savunma şansı (+5.3), 3 şüpheli oyuncu durumu net değil.",
+            "budget_role": "15/15 katkısı 1.88×",
+            "gain_15x": 1.88,
             "injuries_home": "Yoane Wissa (Cezalı), Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok), Malick Thiaw (Şüpheli), Joelinton (Şüpheli)",
-            "injuries_away": "Chris Wood (Kesin Yok), Nicolo Savona (Kesin Yok), Tyler Bindon (Cezalı)",
+            "injuries_away": "Chris Wood (Kesin Yok), Nicolas Dominguez (Kesin Yok), Nicolo Savona (Kesin Yok), Tyler Bindon (Cezalı), Jair Cunha (Şüpheli)",
             "metrics": {
               "last10": "5G-2B-3M · 3G-4B-3M",
               "xg_luck": "Hüc +3.6/-6.5 · Sav +5.3/-1.9",
               "styles": "Alçak Blok / Dengeli Hibrit",
-              "inj_rest": "Eksik 3/3 · Dinl 4.0g / 3.1g"
+              "inj_rest": "Eksik 3/4 · Dinl 4.0g / 3.1g"
             }
           }
         },
@@ -2114,44 +2115,44 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 34.1,
-            "X": 24.7,
-            "2": 41.1
+            "1": 34.8,
+            "X": 24.9,
+            "2": 40.2
           },
           "sigma_pp": {
-            "1": 8.1,
-            "X": 7.0,
-            "2": 8.1
+            "1": 10.0,
+            "X": 8.8,
+            "2": 10.0
           },
           "bands": {
             "1": [
-              26.0,
-              42.2
+              24.8,
+              44.8
             ],
             "X": [
-              17.7,
-              31.7
+              16.1,
+              33.7
             ],
             "2": [
-              33.0,
-              49.2
+              30.2,
+              50.2
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 67,
+          "uncertainty_score": 89,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.60× güçlendiriyor (kapsama %65.9 ±7.0 · bant %59–%73 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%24.7 ±7.0) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Aston Villa 4G-5B-1M (1.70p), Liverpool 5G-3B-2M (1.80p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.62× güçlendiriyor (kapsama %65.2 ±8.7 · bant %56–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%24.9 ±8.8) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Aston Villa 4G-5B-1M (1.70p), Liverpool 5G-3B-2M (1.80p).",
             "variant": "Aston Villa ürettiğinden +5.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Aston Villa hücum xG sapması (+5.0), Aston Villa savunma şansı (+1.9), Liverpool savunma şansı (+6.3).",
-            "budget_role": "15/15 katkısı 1.60×",
-            "gain_15x": 1.6,
-            "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok)",
-            "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Ryan Gravenberch (Şüpheli)",
+            "budget_role": "15/15 katkısı 1.62×",
+            "gain_15x": 1.62,
+            "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok), Alysson Edward (Şüpheli)",
+            "injuries_away": "Milos Kerkez (Cezalı), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
             "metrics": {
               "last10": "4G-5B-1M · 5G-3B-2M",
               "xg_luck": "Hüc +5.0/-6.7 · Sav +1.9/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/4 · Dinl 4.3g / 4.1g"
+              "inj_rest": "Eksik 4/5 · Dinl 4.3g / 4.1g"
             }
           }
         },
@@ -2169,31 +2170,31 @@
             "2": 54.5
           },
           "sigma_pp": {
-            "1": 6.1,
-            "X": 5.3,
-            "2": 6.8
+            "1": 6.4,
+            "X": 5.5,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              16.3,
-              28.5
+              16.0,
+              28.8
             ],
             "X": [
-              17.8,
-              28.4
+              17.6,
+              28.6
             ],
             "2": [
-              47.7,
-              61.3
+              47.4,
+              61.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 48,
+          "uncertainty_score": 51,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Model Chelsea ihtimalini %54.5 (±6.8 sapma · bant %48–%61, piyasa %60.5) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 0.96 xG / 1.89 xGA, Chelsea 1.78 xG / 1.53 xGA üretiyor. Son 10 maç: Ipswich Town 0G-4B-6M (0.40p), Chelsea 4G-1B-5M (1.30p).",
-            "variant": "Ipswich Town xG'sinin -3.7 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.0p).",
-            "budget_role": "Tek omurga (%54.5 ±6.8)",
+            "summary": "Model Chelsea ihtimalini %54.5 (±7.1 sapma · bant %47–%62, piyasa %60.5) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 0.96 xG / 1.89 xGA, Chelsea 1.78 xG / 1.53 xGA üretiyor. Son 10 maç: Ipswich Town 0G-4B-6M (0.40p), Chelsea 4G-1B-5M (1.30p).",
+            "variant": "Ipswich Town xG'sinin -3.7 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.0p).",
+            "budget_role": "Tek omurga (%54.5 ±7.1)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
             "injuries_away": "Levi Colwill (Cezalı), Emanuel Emegha (Kesin Yok), Jorrel Hato (Kesin Yok), Reece James (Kesin Yok), Mykhaylo Mudryk (Kesin Yok)",
@@ -2464,32 +2465,32 @@
       "cost": 320,
       "label": "32 Kolon · 320 TL",
       "sub": "5 Tam Çifte · 10 Tek",
-      "p15_pct": 0.0191,
-      "p14_plus_pct": 0.246,
-      "p13_plus_pct": 1.49,
+      "p15_pct": 0.0124,
+      "p14_plus_pct": 0.176,
+      "p13_plus_pct": 1.15,
       "p15_range": [
-        0.01,
-        0.018,
-        0.032
+        0.006,
+        0.012,
+        0.021
       ],
       "p14_range": [
-        0.15,
-        0.24,
-        0.39
+        0.1,
+        0.17,
+        0.28
       ],
       "p13_range": [
-        1.0,
-        1.4,
-        2.2
+        0.7,
+        1.1,
+        1.7
       ],
       "expected_hits": {
-        "mean": 8.6,
+        "mean": 8.5,
         "std": 1.9
       },
       "draw_stats": {
-        "x_singles": 0,
+        "x_singles": 1,
         "x_doubles": 5,
-        "x_total": 5,
+        "x_total": 6,
         "bulletin_expected_x": 3.7,
         "bulletin_x_std": 1.7
       },
@@ -2509,39 +2510,39 @@
             "2": 46.7
           },
           "sigma_pp": {
-            "1": 7.5,
-            "X": 6.1,
-            "2": 7.6
+            "1": 8.5,
+            "X": 7.0,
+            "2": 8.6
           },
           "bands": {
             "1": [
-              18.6,
-              33.6
+              17.6,
+              34.6
             ],
             "X": [
-              21.1,
-              33.3
+              20.2,
+              34.2
             ],
             "2": [
-              39.1,
-              54.3
+              38.1,
+              55.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
+          "uncertainty_score": 71,
           "draw_affinity": 46.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %73.9 ±6.3 · bant %68–%80 · Yüksek Sapma). Beraberlik koruması (X2): Leeds United xG üstü şanslı dönemden geliyor; Favori Leeds United eksiklerle çıkıyor nedeniyle beraberlik (%27.2 ±6.1) kilit sigorta görevi görüyor. Hull City 1.21 xG / 1.82 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Hull City 4G-4B-2M (1.60p), Leeds United 5G-2B-3M (1.70p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.58× güçlendiriyor (kapsama %73.9 ±7.2 · bant %67–%81 · Yüksek Sapma). Beraberlik koruması (X2): Leeds United xG üstü şanslı dönemden geliyor; Favori Leeds United eksiklerle çıkıyor nedeniyle beraberlik (%27.2 ±7.0) kilit sigorta görevi görüyor. Hull City 1.21 xG / 1.82 xGA, Leeds United 1.38 xG / 1.32 xGA üretiyor. Son 10 maç: Hull City 4G-4B-2M (1.60p), Leeds United 5G-2B-3M (1.70p).",
             "variant": "Hull City ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Hull City verdiği xGA'ya göre +13.2 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Hull City hücum xG sapması (+2.6), Hull City savunma şansı (+13.2), Leeds United savunma şansı (+9.2).",
             "budget_role": "15/15 katkısı 1.58×",
             "gain_15x": 1.58,
-            "injuries_home": "Oli McBurnie (Kesin Yok), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok), Hidemasa Morita (Kesin Yok), Matt Targett (Kesin Yok)",
-            "injuries_away": "Ethan Ampadu (Cezalı), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok)",
+            "injuries_home": "Oli McBurnie (Kesin Yok), Brooke Norton-Cuffy (Cezalı), Lucas Gourna-Douath (Cezalı), Elliot Stroud (Kesin Yok), Tim Iroegbunam (Kesin Yok)",
+            "injuries_away": "Ethan Ampadu (Cezalı), Brenden Aaronson (Kesin Yok), Mateo Joseph (Kesin Yok), Anton Stach (Şüpheli), Gabriel Gudmundsson (Şüpheli)",
             "metrics": {
               "last10": "4G-4B-2M · 5G-2B-3M",
               "xg_luck": "Hüc +2.6/-0.2 · Sav +13.2/+9.2",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 6/3 · Dinl 3.1g / 3.3g"
+              "inj_rest": "Eksik 8/3 · Dinl 3.1g / 3.3g"
             }
           }
         },
@@ -2549,11 +2550,10 @@
           "match_id": "7b8e9fbe2e01f6d226912da50200056b",
           "toto_no": 2,
           "signs": [
-            "1",
             "X"
           ],
           "alt_sign": null,
-          "role": "double",
+          "role": "single-x",
           "ai_probs": {
             "1": 37.7,
             "X": 27.9,
@@ -2582,10 +2582,10 @@
           "uncertainty_score": 65,
           "draw_affinity": 59.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.74× güçlendiriyor (kapsama %65.5 ±6.8 · bant %59–%72 · Yüksek Sapma). Beraberlik koruması (1X): Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç nedeniyle beraberlik (%27.9 ±6.6) kilit sigorta görevi görüyor. Tottenham Hotspur 1.64 xG / 1.27 xGA, Brighton and Hove Albion 1.90 xG / 1.17 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
+            "summary": "Beraberlik okuma puanı 59/100 (Güç dengesi çok yakın; İki fiziksel/direkt takım: sert ve dengeli maç). Model beraberliği %27.9 (±6.6, bant %21–%34) görüyor; 15 maçlık bültende 4–6 beraberlik dağılımını yakalamak ve kitleden ayrışmak için 320 TL kuponda akıllı Tek X seçildi. Tottenham Hotspur 1.64 xG / 1.27 xGA, Brighton and Hove Albion 1.90 xG / 1.17 xGA üretiyor. Son 10 maç: Tottenham Hotspur 5G-2B-3M (1.70p), Brighton and Hove Albion 4G-4B-2M (1.60p).",
             "variant": "Tottenham Hotspur xG'sinin -9.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Tottenham Hotspur verdiği xGA'ya göre +3.2 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan. Sapma kaynakları: Tottenham Hotspur savunma şansı (+3.2), Brighton and Hove Albion savunma şansı (+7.7), Piyasa-model ayrışması (+5.0p).",
-            "budget_role": "15/15 katkısı 1.74×",
-            "gain_15x": 1.74,
+            "budget_role": "Akıllı Tek X",
+            "gain_15x": 1.0,
             "injuries_home": "Savio (Kesin Yok), Tosin Adarabioyo (Kesin Yok), Wilson Odobert (Kesin Yok), Xavi Simons (Kesin Yok)",
             "injuries_away": "M. Junior Yalcouye (Kesin Yok), Lewis Dunk (Kesin Yok), Zadok Yohanna (Kesin Yok), Evan Ferguson (Kesin Yok), Kaoru Mitoma (Kesin Yok)",
             "metrics": {
@@ -2637,7 +2637,7 @@
             "budget_role": "Tek omurga (%53.9 ±5.9)",
             "gain_15x": 1.0,
             "injuries_home": "James Garner (Cezalı), Christian Noergaard (Kesin Yok)",
-            "injuries_away": "Mateo Kovacic (Cezalı)",
+            "injuries_away": "Mateo Kovacic (Cezalı), Jack Grealish (Şüpheli)",
             "metrics": {
               "last10": "2G-2B-6M · 3G-5B-2M",
               "xg_luck": "Hüc -5.8/+4.2 · Sav +2.9/-1.9",
@@ -2650,49 +2650,50 @@
           "match_id": "59173e89b34c91bdb63264dfe7bc8d44",
           "toto_no": 4,
           "signs": [
+            "X",
             "2"
           ],
           "alt_sign": null,
-          "role": "single",
+          "role": "double",
           "ai_probs": {
-            "1": 34.4,
-            "X": 24.2,
-            "2": 41.4
+            "1": 33.5,
+            "X": 24.6,
+            "2": 41.9
           },
           "sigma_pp": {
             "1": 9.8,
-            "X": 6.6,
-            "2": 10.3
+            "X": 7.0,
+            "2": 10.4
           },
           "bands": {
             "1": [
-              24.6,
-              44.2
+              23.7,
+              43.3
             ],
             "X": [
               17.6,
-              30.8
+              31.6
             ],
             "2": [
-              31.1,
-              51.7
+              31.5,
+              52.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 81,
+          "uncertainty_score": 83,
           "draw_affinity": 74.0,
           "analysis": {
-            "summary": "Model Brentford ihtimalini %41.4 (±10.3 sapma · bant %31–%52, piyasa %53.2) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Coventry City 1.27 xG / 1.84 xGA, Brentford 1.40 xG / 1.78 xGA üretiyor. Son 10 maç: Coventry City 3G-1B-6M (1.00p), Brentford 4G-4B-2M (1.60p).",
-            "variant": "Coventry City xG'sinin -3.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brentford xG beklentisinin +6.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Brentford hücum xG sapması (+6.5), Brentford savunma şansı (+11.5), Piyasa-model ayrışması (-11.8p).",
-            "budget_role": "Tek omurga (%41.4 ±10.3)",
-            "gain_15x": 1.0,
-            "injuries_home": "Taiwo Awoniyi (Kesin Yok), Haji Wright (Kesin Yok), Josh Eccles (Kesin Yok), Miguel Angel Brau (Kesin Yok)",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.59× güçlendiriyor (kapsama %66.5 ±8.1 · bant %58–%75 · Yüksek Sapma). Beraberlik koruması (X2): Brentford xG üstü şanslı dönemden geliyor; İki alçak blok takım: düşük tempolu kilitlenme nedeniyle beraberlik (%24.6 ±7.0) kilit sigorta görevi görüyor. Coventry City 1.27 xG / 1.84 xGA, Brentford 1.40 xG / 1.78 xGA üretiyor. Son 10 maç: Coventry City 3G-1B-6M (1.00p), Brentford 4G-4B-2M (1.60p).",
+            "variant": "Coventry City xG'sinin -3.2 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Brentford xG beklentisinin +6.5 gol üzerinde skor bulmuş; regresyon riski taşıyor. Sapma kaynakları: Brentford hücum xG sapması (+6.5), Brentford savunma şansı (+11.5), Piyasa-model ayrışması (-11.3p).",
+            "budget_role": "15/15 katkısı 1.59×",
+            "gain_15x": 1.59,
+            "injuries_home": "Caleb Yirenkyi (Cezalı), Taiwo Awoniyi (Kesin Yok), Haji Wright (Kesin Yok), Josh Eccles (Kesin Yok), Miguel Angel Brau (Kesin Yok)",
             "injuries_away": "Caoimhin Kelleher (Cezalı), Aaron Hickey (Kesin Yok), Callum Wilson (Kesin Yok), Jannik Schuster (Kesin Yok), Nathan Collins (Kesin Yok)",
             "metrics": {
               "last10": "3G-1B-6M · 4G-4B-2M",
               "xg_luck": "Hüc -3.2/+6.5 · Sav -4.5/+11.5",
               "styles": "Alçak Blok / Alçak Blok",
-              "inj_rest": "Eksik 4/7 · Dinl 3.2g / 4.2g"
+              "inj_rest": "Eksik 5/7 · Dinl 3.2g / 4.2g"
             }
           }
         },
@@ -2705,44 +2706,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 25.1,
-            "X": 24.6,
-            "2": 50.4
+            "1": 26.2,
+            "X": 25.4,
+            "2": 48.5
           },
           "sigma_pp": {
-            "1": 7.0,
-            "X": 5.9,
-            "2": 7.1
+            "1": 7.8,
+            "X": 6.7,
+            "2": 7.8
           },
           "bands": {
             "1": [
-              18.1,
-              32.1
+              18.4,
+              34.0
             ],
             "X": [
               18.7,
-              30.5
+              32.1
             ],
             "2": [
-              43.3,
-              57.5
+              40.7,
+              56.3
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 55,
-          "draw_affinity": 50.0,
+          "uncertainty_score": 64,
+          "draw_affinity": 56.0,
           "analysis": {
-            "summary": "Model Bournemouth ihtimalini %50.4 (±7.1 sapma · bant %43–%58, piyasa %46.1) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
-            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.3p).",
-            "budget_role": "Tek omurga (%50.4 ±7.1)",
+            "summary": "Model Bournemouth ihtimalini %48.5 (±7.8 sapma · bant %41–%56, piyasa %46.1) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
+            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil.",
+            "budget_role": "Tek omurga (%48.5 ±7.8)",
             "gain_15x": 1.0,
             "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Ben Chilwell (Şüpheli)",
-            "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Romain Faivre (Şüpheli)",
+            "injuries_away": "Adrien Truffert (Cezalı), Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Julian Araujo (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-2B-4M",
               "xg_luck": "Hüc +2.6/-6.2 · Sav -3.9/-3.1",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/2 · Dinl 3.0g / 4.2g"
+              "inj_rest": "Eksik 4/4 · Dinl 3.0g / 4.2g"
             }
           }
         },
@@ -2787,7 +2788,7 @@
             "budget_role": "Tek omurga (%56.8 ±7.0)",
             "gain_15x": 1.0,
             "injuries_home": "Shea Charles (Cezalı), Antonee Robinson (Cezalı), Joshua King (Kesin Yok), Oscar Bobb (Kesin Yok), Ryan Sessegnon (Kesin Yok)",
-            "injuries_away": "Bukayo Saka (Kesin Yok)",
+            "injuries_away": "Bukayo Saka (Kesin Yok), Kepa Arrizabalaga (Şüpheli)",
             "metrics": {
               "last10": "1G-5B-4M · 3G-6B-1M",
               "xg_luck": "Hüc -8.2/+2.3 · Sav +0.4/+5.3",
@@ -2805,44 +2806,44 @@
           "alt_sign": null,
           "role": "single",
           "ai_probs": {
-            "1": 60.7,
-            "X": 21.0,
+            "1": 60.4,
+            "X": 21.2,
             "2": 18.4
           },
           "sigma_pp": {
-            "1": 7.2,
-            "X": 6.4,
-            "2": 7.2
+            "1": 8.5,
+            "X": 7.5,
+            "2": 8.5
           },
           "bands": {
             "1": [
-              53.5,
-              67.9
+              51.9,
+              68.9
             ],
             "X": [
-              14.6,
-              27.4
+              13.7,
+              28.7
             ],
             "2": [
-              11.2,
-              25.6
+              9.9,
+              26.9
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 58,
+          "uncertainty_score": 73,
           "draw_affinity": 45.0,
           "analysis": {
-            "summary": "Model Manchester United ihtimalini %60.7 (±7.2 sapma · bant %54–%68, piyasa %60.5) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Manchester United 2.02 xG / 1.63 xGA, Sunderland 1.15 xG / 1.52 xGA üretiyor. Son 10 maç: Manchester United 2G-3B-5M (0.90p), Sunderland 3G-4B-3M (1.30p).",
-            "variant": "Manchester United xG'sinin -11.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Sunderland oyun gücüne göre -4.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil.",
-            "budget_role": "Tek omurga (%60.7 ±7.2)",
+            "summary": "Model Manchester United ihtimalini %60.4 (±8.5 sapma · bant %52–%69, piyasa %60.5) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 1 seçildi. Manchester United 2.02 xG / 1.63 xGA, Sunderland 1.15 xG / 1.52 xGA üretiyor. Son 10 maç: Manchester United 2G-3B-5M (0.90p), Sunderland 3G-4B-3M (1.30p).",
+            "variant": "Manchester United xG'sinin -11.4 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Sunderland oyun gücüne göre -4.4 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: 7 şüpheli oyuncu durumu net değil.",
+            "budget_role": "Tek omurga (%60.4 ±8.5)",
             "gain_15x": 1.0,
-            "injuries_home": "Leny Yoro (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok), Patrick Dorgu (Şüpheli)",
-            "injuries_away": "Granit Xhaka (Kesin Yok), Brian Brobbey (Kesin Yok), Chemsdine Talbi (Kesin Yok), Alan Browne (Şüpheli)",
+            "injuries_home": "Leny Yoro (Kesin Yok), Lisandro Martinez (Kesin Yok), Benjamin Sesko (Kesin Yok), Carlos Baleba (Kesin Yok), Manuel Ugarte (Kesin Yok)",
+            "injuries_away": "Nilson Angulo (Cezalı), Enzo Le Fee (Kesin Yok), Granit Xhaka (Kesin Yok), Brian Brobbey (Kesin Yok), Chemsdine Talbi (Kesin Yok)",
             "metrics": {
               "last10": "2G-3B-5M · 3G-4B-3M",
               "xg_luck": "Hüc -11.4/-4.4 · Sav -8.9/-0.7",
               "styles": "Direkt / Alçak Blok",
-              "inj_rest": "Eksik 4/3 · Dinl 3.1g / 4.2g"
+              "inj_rest": "Eksik 5/6 · Dinl 3.1g / 4.2g"
             }
           }
         },
@@ -2856,44 +2857,44 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 37.4,
-            "X": 27.5,
-            "2": 35.1
+            "1": 37.7,
+            "X": 27.6,
+            "2": 34.7
           },
           "sigma_pp": {
-            "1": 8.7,
-            "X": 6.4,
-            "2": 8.4
+            "1": 9.2,
+            "X": 7.0,
+            "2": 8.9
           },
           "bands": {
             "1": [
-              28.7,
-              46.1
+              28.5,
+              46.9
             ],
             "X": [
-              21.1,
-              33.9
+              20.6,
+              34.6
             ],
             "2": [
-              26.7,
-              43.5
+              25.8,
+              43.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 69,
+          "uncertainty_score": 75,
           "draw_affinity": 63.0,
           "analysis": {
-            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.85× güçlendiriyor (kapsama %64.9 ±7.0 · bant %58–%72 · Yüksek Sapma). Beraberlik koruması (1X): Favori Newcastle United eksiklerle çıkıyor nedeniyle beraberlik (%27.5 ±6.4) kilit sigorta görevi görüyor. Newcastle United 1.34 xG / 1.64 xGA, Nottingham Forest 1.47 xG / 1.19 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Nottingham Forest 3G-4B-3M (1.30p).",
-            "variant": "Newcastle United ürettiğinden +3.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Nottingham Forest oyun gücüne göre -6.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Newcastle United hücum xG sapması (+3.6), Newcastle United savunma şansı (+5.3), 2 şüpheli oyuncu durumu net değil.",
-            "budget_role": "15/15 katkısı 1.85×",
-            "gain_15x": 1.85,
+            "summary": "Bu maçı 1X ile çiftlemek 15/15 ihtimalini tek başına 1.88× güçlendiriyor (kapsama %65.3 ±7.5 · bant %58–%73 · Yüksek Sapma). Beraberlik koruması (1X): Favori Newcastle United eksiklerle çıkıyor nedeniyle beraberlik (%27.6 ±7.0) kilit sigorta görevi görüyor. Newcastle United 1.34 xG / 1.64 xGA, Nottingham Forest 1.47 xG / 1.19 xGA üretiyor. Son 10 maç: Newcastle United 5G-2B-3M (1.70p), Nottingham Forest 3G-4B-3M (1.30p).",
+            "variant": "Newcastle United ürettiğinden +3.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Nottingham Forest oyun gücüne göre -6.5 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Newcastle United hücum xG sapması (+3.6), Newcastle United savunma şansı (+5.3), 3 şüpheli oyuncu durumu net değil.",
+            "budget_role": "15/15 katkısı 1.88×",
+            "gain_15x": 1.88,
             "injuries_home": "Yoane Wissa (Cezalı), Valentino Livramento (Kesin Yok), Ewen Jaouen (Kesin Yok), Malick Thiaw (Şüpheli), Joelinton (Şüpheli)",
-            "injuries_away": "Chris Wood (Kesin Yok), Nicolo Savona (Kesin Yok), Tyler Bindon (Cezalı)",
+            "injuries_away": "Chris Wood (Kesin Yok), Nicolas Dominguez (Kesin Yok), Nicolo Savona (Kesin Yok), Tyler Bindon (Cezalı), Jair Cunha (Şüpheli)",
             "metrics": {
               "last10": "5G-2B-3M · 3G-4B-3M",
               "xg_luck": "Hüc +3.6/-6.5 · Sav +5.3/-1.9",
               "styles": "Alçak Blok / Dengeli Hibrit",
-              "inj_rest": "Eksik 3/3 · Dinl 4.0g / 3.1g"
+              "inj_rest": "Eksik 3/4 · Dinl 4.0g / 3.1g"
             }
           }
         },
@@ -2907,44 +2908,44 @@
           "alt_sign": null,
           "role": "double",
           "ai_probs": {
-            "1": 34.1,
-            "X": 24.7,
-            "2": 41.1
+            "1": 34.8,
+            "X": 24.9,
+            "2": 40.2
           },
           "sigma_pp": {
-            "1": 8.1,
-            "X": 7.0,
-            "2": 8.1
+            "1": 10.0,
+            "X": 8.8,
+            "2": 10.0
           },
           "bands": {
             "1": [
-              26.0,
-              42.2
+              24.8,
+              44.8
             ],
             "X": [
-              17.7,
-              31.7
+              16.1,
+              33.7
             ],
             "2": [
-              33.0,
-              49.2
+              30.2,
+              50.2
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 67,
+          "uncertainty_score": 89,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.60× güçlendiriyor (kapsama %65.9 ±7.0 · bant %59–%73 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%24.7 ±7.0) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Aston Villa 4G-5B-1M (1.70p), Liverpool 5G-3B-2M (1.80p).",
+            "summary": "Bu maçı X2 ile çiftlemek 15/15 ihtimalini tek başına 1.62× güçlendiriyor (kapsama %65.2 ±8.7 · bant %56–%74 · Yüksek Sapma). Beraberlik koruması (X2): Güç dengesi çok yakın; Son 10 maçta yüksek beraberlik alışkanlığı (5B + 3B) nedeniyle beraberlik (%24.9 ±8.8) kilit sigorta görevi görüyor. Aston Villa 1.50 xG / 1.56 xGA, Liverpool 1.86 xG / 1.39 xGA üretiyor. Son 10 maç: Aston Villa 4G-5B-1M (1.70p), Liverpool 5G-3B-2M (1.80p).",
             "variant": "Aston Villa ürettiğinden +5.0 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Liverpool oyun gücüne göre -6.7 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Aston Villa hücum xG sapması (+5.0), Aston Villa savunma şansı (+1.9), Liverpool savunma şansı (+6.3).",
-            "budget_role": "15/15 katkısı 1.60×",
-            "gain_15x": 1.6,
-            "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok)",
-            "injuries_away": "Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok), Ryan Gravenberch (Şüpheli)",
+            "budget_role": "15/15 katkısı 1.62×",
+            "gain_15x": 1.62,
+            "injuries_home": "V. Nilsson Lindeloef (Kesin Yok), Joao Gomes (Cezalı), Leon Goretzka (Kesin Yok), Amadou Onana (Kesin Yok), Alysson Edward (Şüpheli)",
+            "injuries_away": "Milos Kerkez (Cezalı), Conor Bradley (Kesin Yok), Hugo Ekitike (Kesin Yok), Vitezslav Jaros (Kesin Yok), Wataru Endo (Kesin Yok)",
             "metrics": {
               "last10": "4G-5B-1M · 5G-3B-2M",
               "xg_luck": "Hüc +5.0/-6.7 · Sav +1.9/+6.3",
               "styles": "Alçak Blok / Direkt",
-              "inj_rest": "Eksik 4/4 · Dinl 4.3g / 4.1g"
+              "inj_rest": "Eksik 4/5 · Dinl 4.3g / 4.1g"
             }
           }
         },
@@ -2962,31 +2963,31 @@
             "2": 54.5
           },
           "sigma_pp": {
-            "1": 6.1,
-            "X": 5.3,
-            "2": 6.8
+            "1": 6.4,
+            "X": 5.5,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              16.3,
-              28.5
+              16.0,
+              28.8
             ],
             "X": [
-              17.8,
-              28.4
+              17.6,
+              28.6
             ],
             "2": [
-              47.7,
-              61.3
+              47.4,
+              61.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 48,
+          "uncertainty_score": 51,
           "draw_affinity": 57.0,
           "analysis": {
-            "summary": "Model Chelsea ihtimalini %54.5 (±6.8 sapma · bant %48–%61, piyasa %60.5) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 0.96 xG / 1.89 xGA, Chelsea 1.78 xG / 1.53 xGA üretiyor. Son 10 maç: Ipswich Town 0G-4B-6M (0.40p), Chelsea 4G-1B-5M (1.30p).",
-            "variant": "Ipswich Town xG'sinin -3.7 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: 2 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.0p).",
-            "budget_role": "Tek omurga (%54.5 ±6.8)",
+            "summary": "Model Chelsea ihtimalini %54.5 (±7.1 sapma · bant %47–%62, piyasa %60.5) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Ipswich Town 0.96 xG / 1.89 xGA, Chelsea 1.78 xG / 1.53 xGA üretiyor. Son 10 maç: Ipswich Town 0G-4B-6M (0.40p), Chelsea 4G-1B-5M (1.30p).",
+            "variant": "Ipswich Town xG'sinin -3.7 gol altında kalmış; gerçek hücum tehdidi tabeladan yüksek. Ipswich Town verdiği pozisyondan 1.9 gol fazla yemiş; savunması tabeladan sağlam. Sapma kaynakları: 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (-6.0p).",
+            "budget_role": "Tek omurga (%54.5 ±7.1)",
             "gain_15x": 1.0,
             "injuries_home": "Kayıtlı eksik yok",
             "injuries_away": "Levi Colwill (Cezalı), Emanuel Emegha (Kesin Yok), Jorrel Hato (Kesin Yok), Reece James (Kesin Yok), Mykhaylo Mudryk (Kesin Yok)",
@@ -3477,6 +3478,24 @@
               "return": "2027-01-16"
             },
             {
+              "name": "Brooke Norton-Cuffy",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
+              "name": "Lucas Gourna-Douath",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "OS",
+              "apps": 11,
+              "goals": 1,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Elliot Stroud",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -3531,9 +3550,18 @@
               "return": "2027-01-02"
             },
             {
+              "name": "Ryan Giles",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 0,
+              "return": "2026-12-29"
+            },
+            {
               "name": "Nobel Mendy",
               "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
+              "detail": "Arka adale",
               "pos": "DF",
               "apps": 14,
               "goals": 1,
@@ -3735,6 +3763,24 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Anton Stach",
+              "status": "Şüpheli",
+              "detail": "Abdomen",
+              "pos": "OS",
+              "apps": 14,
+              "goals": 1,
+              "return": "2026-12-29"
+            },
+            {
+              "name": "Gabriel Gudmundsson",
+              "status": "Şüpheli",
+              "detail": "Kasık",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 0,
+              "return": "2026-12-29"
             }
           ]
         }
@@ -3747,26 +3793,26 @@
           "2": 46.7
         },
         "sigma_pp": {
-          "1": 7.5,
-          "X": 6.1,
-          "2": 7.6
+          "1": 8.5,
+          "X": 7.0,
+          "2": 8.6
         },
         "bands": {
           "1": [
-            18.6,
-            33.6
+            17.6,
+            34.6
           ],
           "X": [
-            21.1,
-            33.3
+            20.2,
+            34.2
           ],
           "2": [
-            39.1,
-            54.3
+            38.1,
+            55.3
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
+        "avg_sigma": 8.0,
+        "uncertainty_score": 71,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Hull City hücum xG sapması (+2.6)",
@@ -3824,13 +3870,13 @@
         "2": 3.2
       },
       "public_pct": {
-        "1": 35.3,
-        "X": 27.7,
+        "1": 34.2,
+        "X": 28.8,
         "2": 37.0
       },
       "edge": {
-        "1": 0.93,
-        "X": 1.03,
+        "1": 0.96,
+        "X": 0.99,
         "2": 1.05
       },
       "tactical": {
@@ -4351,14 +4397,14 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 7.5,
-        "X": 20.1,
-        "2": 72.4
+        "1": 7.1,
+        "X": 19.5,
+        "2": 73.4
       },
       "edge": {
-        "1": 2.49,
-        "X": 1.1,
-        "2": 0.82
+        "1": 2.63,
+        "X": 1.14,
+        "2": 0.81
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4726,6 +4772,15 @@
               "apps": 6,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Jack Grealish",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 13,
+              "goals": 0,
+              "return": ""
             }
           ]
         }
@@ -4814,14 +4869,14 @@
         "2": 1.4
       },
       "public_pct": {
-        "1": 14.5,
-        "X": 29.3,
-        "2": 56.2
+        "1": 14.7,
+        "X": 28.9,
+        "2": 56.4
       },
       "edge": {
-        "1": 1.64,
-        "X": 0.78,
-        "2": 0.95
+        "1": 1.62,
+        "X": 0.8,
+        "2": 0.94
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4993,6 +5048,15 @@
           "uefa_context": null,
           "residual_vs_opp_style": 0.24,
           "injuries": [
+            {
+              "name": "Caleb Yirenkyi",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "OS",
+              "apps": 13,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
             {
               "name": "Taiwo Awoniyi",
               "status": "Kesin Yok",
@@ -5277,36 +5341,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 34.4,
-          "X": 24.2,
-          "2": 41.4
+          "1": 33.5,
+          "X": 24.6,
+          "2": 41.9
         },
         "sigma_pp": {
           "1": 9.8,
-          "X": 6.6,
-          "2": 10.3
+          "X": 7.0,
+          "2": 10.4
         },
         "bands": {
           "1": [
-            24.6,
-            44.2
+            23.7,
+            43.3
           ],
           "X": [
             17.6,
-            30.8
+            31.6
           ],
           "2": [
-            31.1,
-            51.7
+            31.5,
+            52.3
           ]
         },
-        "avg_sigma": 8.9,
-        "uncertainty_score": 81,
+        "avg_sigma": 9.1,
+        "uncertainty_score": 83,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Brentford hücum xG sapması (+6.5)",
           "Brentford savunma şansı (+11.5)",
-          "Piyasa-model ayrışması (-11.8p)"
+          "Piyasa-model ayrışması (-11.3p)"
         ],
         "draw_affinity": 74.0,
         "draw_reasons": [
@@ -5314,7 +5378,7 @@
           "İki alçak blok takım: düşük tempolu kilitlenme",
           "Favori Brentford eksiklerle çıkıyor"
         ],
-        "best_pair": "12",
+        "best_pair": "X2",
         "best_x_pair": "X2",
         "single_pick": "2",
         "x_single_eligible": false,
@@ -5360,14 +5424,14 @@
         "2": -3.3
       },
       "public_pct": {
-        "1": 45.7,
-        "X": 29.7,
-        "2": 24.6
+        "1": 45.5,
+        "X": 29.2,
+        "2": 25.3
       },
       "edge": {
         "1": 0.63,
-        "X": 0.85,
-        "2": 1.87
+        "X": 0.87,
+        "2": 1.82
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5764,6 +5828,15 @@
           "residual_vs_opp_style": 0.06,
           "injuries": [
             {
+              "name": "Adrien Truffert",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "DF",
+              "apps": 17,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Alex Toth",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -5782,6 +5855,15 @@
               "return": "2027-02-20"
             },
             {
+              "name": "Julian Araujo",
+              "status": "Kesin Yok",
+              "detail": "Uyluk",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Romain Faivre",
               "status": "Şüpheli",
               "detail": "Arka adale",
@@ -5796,39 +5878,40 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 25.1,
-          "X": 24.6,
-          "2": 50.4
+          "1": 26.2,
+          "X": 25.4,
+          "2": 48.5
         },
         "sigma_pp": {
-          "1": 7.0,
-          "X": 5.9,
-          "2": 7.1
+          "1": 7.8,
+          "X": 6.7,
+          "2": 7.8
         },
         "bands": {
           "1": [
-            18.1,
-            32.1
+            18.4,
+            34.0
           ],
           "X": [
             18.7,
-            30.5
+            32.1
           ],
           "2": [
-            43.3,
-            57.5
+            40.7,
+            56.3
           ]
         },
-        "avg_sigma": 6.7,
-        "uncertainty_score": 55,
+        "avg_sigma": 7.4,
+        "uncertainty_score": 64,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Crystal Palace hücum xG sapması (+2.6)",
-          "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (+4.3p)"
+          "3 şüpheli oyuncu durumu net değil"
         ],
-        "draw_affinity": 50.0,
-        "draw_reasons": [],
+        "draw_affinity": 56.0,
+        "draw_reasons": [
+          "Favori Bournemouth eksiklerle çıkıyor"
+        ],
         "best_pair": "X2",
         "best_x_pair": "X2",
         "single_pick": "2",
@@ -5876,12 +5959,12 @@
       },
       "public_pct": {
         "1": 3.6,
-        "X": 12.8,
-        "2": 83.6
+        "X": 12.5,
+        "2": 83.9
       },
       "edge": {
         "1": 4.03,
-        "X": 1.66,
+        "X": 1.7,
         "2": 0.77
       },
       "tactical": {
@@ -6286,6 +6369,15 @@
               "apps": 7,
               "goals": 3,
               "return": "2027-01-02"
+            },
+            {
+              "name": "Kepa Arrizabalaga",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "KL",
+              "apps": 1,
+              "goals": 0,
+              "return": ""
             }
           ]
         }
@@ -6375,14 +6467,14 @@
         "2": -1.3
       },
       "public_pct": {
-        "1": 70.0,
-        "X": 19.6,
-        "2": 10.3
+        "1": 70.2,
+        "X": 20.4,
+        "2": 9.3
       },
       "edge": {
         "1": 0.86,
-        "X": 1.08,
-        "2": 1.79
+        "X": 1.03,
+        "2": 1.98
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6564,6 +6656,15 @@
               "return": "2027-01-02"
             },
             {
+              "name": "Lisandro Martinez",
+              "status": "Kesin Yok",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 11,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Benjamin Sesko",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -6591,6 +6692,15 @@
               "return": "2027-04-03"
             },
             {
+              "name": "Matheus Cunha",
+              "status": "Şüpheli",
+              "detail": "Hastalık",
+              "pos": "FV",
+              "apps": 15,
+              "goals": 3,
+              "return": ""
+            },
+            {
               "name": "Patrick Dorgu",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -6598,6 +6708,15 @@
               "apps": 13,
               "goals": 1,
               "return": ""
+            },
+            {
+              "name": "Matthijs de Ligt",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 3,
+              "goals": 0,
+              "return": "2026-12-30"
             }
           ]
         },
@@ -6770,6 +6889,24 @@
           "residual_vs_opp_style": -0.22,
           "injuries": [
             {
+              "name": "Nilson Angulo",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "FV",
+              "apps": 16,
+              "goals": 2,
+              "return": "2027-01-02"
+            },
+            {
+              "name": "Enzo Le Fee",
+              "status": "Kesin Yok",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 12,
+              "goals": 3,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Granit Xhaka",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -6797,6 +6934,42 @@
               "return": "2027-01-16"
             },
             {
+              "name": "Romaine Mundle",
+              "status": "Kesin Yok",
+              "detail": "Diz",
+              "pos": "FV",
+              "apps": 1,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
+              "name": "Thomas Meunier",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 11,
+              "goals": 0,
+              "return": ""
+            },
+            {
+              "name": "Chris Rigg",
+              "status": "Şüpheli",
+              "detail": "Physical discom",
+              "pos": "OS",
+              "apps": 10,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
+              "name": "Omar Alderete",
+              "status": "Şüpheli",
+              "detail": "Hastalık",
+              "pos": "DF",
+              "apps": 4,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Alan Browne",
               "status": "Şüpheli",
               "detail": "Ayak bileği",
@@ -6811,34 +6984,34 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 60.7,
-          "X": 21.0,
+          "1": 60.4,
+          "X": 21.2,
           "2": 18.4
         },
         "sigma_pp": {
-          "1": 7.2,
-          "X": 6.4,
-          "2": 7.2
+          "1": 8.5,
+          "X": 7.5,
+          "2": 8.5
         },
         "bands": {
           "1": [
-            53.5,
-            67.9
+            51.9,
+            68.9
           ],
           "X": [
-            14.6,
-            27.4
+            13.7,
+            28.7
           ],
           "2": [
-            11.2,
-            25.6
+            9.9,
+            26.9
           ]
         },
-        "avg_sigma": 6.9,
-        "uncertainty_score": 58,
+        "avg_sigma": 8.2,
+        "uncertainty_score": 73,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "2 şüpheli oyuncu durumu net değil"
+          "7 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 45.0,
         "draw_reasons": [
@@ -6891,13 +7064,13 @@
         "2": -0.5
       },
       "public_pct": {
-        "1": 65.3,
-        "X": 25.7,
+        "1": 66.2,
+        "X": 24.8,
         "2": 9.0
       },
       "edge": {
-        "1": 0.69,
-        "X": 1.04,
+        "1": 0.68,
+        "X": 1.07,
         "2": 3.13
       },
       "tactical": {
@@ -7109,7 +7282,7 @@
             {
               "name": "Joelinton",
               "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
+              "detail": "Head",
               "pos": "OS",
               "apps": 8,
               "goals": 1,
@@ -7295,6 +7468,15 @@
               "return": "2027-01-02"
             },
             {
+              "name": "Nicolas Dominguez",
+              "status": "Kesin Yok",
+              "detail": "Uyluk",
+              "pos": "OS",
+              "apps": 2,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Nicolo Savona",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -7311,6 +7493,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2026-12-29"
+            },
+            {
+              "name": "Jair Cunha",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 1,
+              "return": ""
             }
           ]
         }
@@ -7318,36 +7509,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 37.4,
-          "X": 27.5,
-          "2": 35.1
+          "1": 37.7,
+          "X": 27.6,
+          "2": 34.7
         },
         "sigma_pp": {
-          "1": 8.7,
-          "X": 6.4,
-          "2": 8.4
+          "1": 9.2,
+          "X": 7.0,
+          "2": 8.9
         },
         "bands": {
           "1": [
-            28.7,
-            46.1
+            28.5,
+            46.9
           ],
           "X": [
-            21.1,
-            33.9
+            20.6,
+            34.6
           ],
           "2": [
-            26.7,
-            43.5
+            25.8,
+            43.6
           ]
         },
-        "avg_sigma": 7.8,
-        "uncertainty_score": 69,
+        "avg_sigma": 8.4,
+        "uncertainty_score": 75,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Newcastle United hücum xG sapması (+3.6)",
           "Newcastle United savunma şansı (+5.3)",
-          "2 şüpheli oyuncu durumu net değil"
+          "3 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 63.0,
         "draw_reasons": [
@@ -7399,13 +7590,13 @@
         "2": -2.1
       },
       "public_pct": {
-        "1": 40.3,
-        "X": 30.8,
-        "2": 28.9
+        "1": 40.1,
+        "X": 31.0,
+        "2": 28.8
       },
       "edge": {
-        "1": 0.91,
-        "X": 0.8,
+        "1": 0.92,
+        "X": 0.79,
         "2": 1.34
       },
       "tactical": {
@@ -7613,6 +7804,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Alysson Edward",
+              "status": "Şüpheli",
+              "detail": "Kişisel neden",
+              "pos": "FV",
+              "apps": 15,
+              "goals": 8,
+              "return": ""
             }
           ]
         },
@@ -7785,6 +7985,15 @@
           "residual_vs_opp_style": 0.23,
           "injuries": [
             {
+              "name": "Milos Kerkez",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "DF",
+              "apps": 17,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Conor Bradley",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -7821,6 +8030,33 @@
               "return": "2027-01-16"
             },
             {
+              "name": "Virgil van Dijk",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "DF",
+              "apps": 14,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
+              "name": "Bradley Barcola",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 13,
+              "goals": 1,
+              "return": ""
+            },
+            {
+              "name": "Cody Gakpo",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 10,
+              "goals": 3,
+              "return": ""
+            },
+            {
               "name": "Ryan Gravenberch",
               "status": "Şüpheli",
               "detail": "Baldır",
@@ -7835,31 +8071,31 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 34.1,
-          "X": 24.7,
-          "2": 41.1
+          "1": 34.8,
+          "X": 24.9,
+          "2": 40.2
         },
         "sigma_pp": {
-          "1": 8.1,
-          "X": 7.0,
-          "2": 8.1
+          "1": 10.0,
+          "X": 8.8,
+          "2": 10.0
         },
         "bands": {
           "1": [
-            26.0,
-            42.2
+            24.8,
+            44.8
           ],
           "X": [
-            17.7,
-            31.7
+            16.1,
+            33.7
           ],
           "2": [
-            33.0,
-            49.2
+            30.2,
+            50.2
           ]
         },
-        "avg_sigma": 7.7,
-        "uncertainty_score": 67,
+        "avg_sigma": 9.6,
+        "uncertainty_score": 89,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Aston Villa hücum xG sapması (+5.0)",
@@ -7918,12 +8154,12 @@
       },
       "public_pct": {
         "1": 7.1,
-        "X": 17.1,
-        "2": 75.8
+        "X": 16.8,
+        "2": 76.1
       },
       "edge": {
         "1": 2.66,
-        "X": 1.2,
+        "X": 1.23,
         "2": 0.8
       },
       "tactical": {
@@ -8343,6 +8579,15 @@
               "return": ""
             },
             {
+              "name": "Alejandro Garnacho",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 4,
+              "goals": 0,
+              "return": ""
+            },
+            {
               "name": "Dario Essugo",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -8362,29 +8607,29 @@
           "2": 54.5
         },
         "sigma_pp": {
-          "1": 6.1,
-          "X": 5.3,
-          "2": 6.8
+          "1": 6.4,
+          "X": 5.5,
+          "2": 7.1
         },
         "bands": {
           "1": [
-            16.3,
-            28.5
+            16.0,
+            28.8
           ],
           "X": [
-            17.8,
-            28.4
+            17.6,
+            28.6
           ],
           "2": [
-            47.7,
-            61.3
+            47.4,
+            61.6
           ]
         },
-        "avg_sigma": 6.1,
-        "uncertainty_score": 48,
+        "avg_sigma": 6.3,
+        "uncertainty_score": 51,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "2 şüpheli oyuncu durumu net değil",
+          "3 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (-6.0p)"
         ],
         "draw_affinity": 57.0,
@@ -8440,12 +8685,12 @@
       "public_pct": {
         "1": 56.8,
         "X": 31.7,
-        "2": 11.4
+        "2": 11.5
       },
       "edge": {
         "1": 0.98,
         "X": 0.73,
-        "2": 1.83
+        "2": 1.82
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (15m) + ESPN 28-Metrik (8m)",
@@ -8904,14 +9149,14 @@
         "2": 0.1
       },
       "public_pct": {
-        "1": 54.6,
-        "X": 28.6,
-        "2": 16.8
+        "1": 54.1,
+        "X": 28.8,
+        "2": 17.2
       },
       "edge": {
-        "1": 0.77,
-        "X": 0.93,
-        "2": 1.86
+        "1": 0.78,
+        "X": 0.92,
+        "2": 1.81
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9327,7 +9572,7 @@
         "deviations": [
           "Queens Park Rangers oyun gücüne göre -2.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Queens Park Rangers kalesinde xGA'sından +2.2 gol az görmüş; savunma regresyonu riski var",
-          "Halk 1 tarafına %55 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %54 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -9366,14 +9611,14 @@
         "2": -0.3
       },
       "public_pct": {
-        "1": 23.0,
-        "X": 28.4,
-        "2": 48.5
+        "1": 21.6,
+        "X": 28.2,
+        "2": 50.1
       },
       "edge": {
-        "1": 0.69,
-        "X": 0.74,
-        "2": 1.3
+        "1": 0.73,
+        "X": 0.75,
+        "2": 1.26
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (22m)",
@@ -9799,14 +10044,14 @@
         "2": 0.8
       },
       "public_pct": {
-        "1": 62.4,
-        "X": 25.2,
-        "2": 12.4
+        "1": 62.9,
+        "X": 24.7,
+        "2": 12.5
       },
       "edge": {
-        "1": 0.82,
-        "X": 0.92,
-        "2": 2.08
+        "1": 0.81,
+        "X": 0.94,
+        "2": 2.06
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (22m) + ESPN 28-Metrik (8m)",
@@ -10208,7 +10453,7 @@
         "deviations": [
           "Cardiff City oyun gücüne göre -3.1 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Birmingham verdiği xGA'ya göre +5.6 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %62 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %63 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -10247,14 +10492,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 43.4,
-        "X": 31.6,
-        "2": 25.0
+        "1": 42.8,
+        "X": 31.4,
+        "2": 25.9
       },
       "edge": {
-        "1": 0.78,
-        "X": 0.78,
-        "2": 1.65
+        "1": 0.79,
+        "X": 0.79,
+        "2": 1.59
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (22m)",
@@ -11293,6 +11538,15 @@
               "return": ""
             },
             {
+              "name": "Antonio Espigares",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 7,
+              "goals": 0,
+              "return": ""
+            },
+            {
               "name": "Arthur Tchaptchet",
               "status": "Şüpheli",
               "detail": "Uyluk",
@@ -11480,6 +11734,15 @@
               "return": "2027-04-02"
             },
             {
+              "name": "Tiago Esgaio",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 14,
+              "goals": 0,
+              "return": ""
+            },
+            {
               "name": "Pedro Santos",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -11499,31 +11762,31 @@
           "2": 22.4
         },
         "sigma_pp": {
-          "1": 6.6,
-          "X": 5.6,
-          "2": 6.4
+          "1": 7.1,
+          "X": 6.1,
+          "2": 6.9
         },
         "bands": {
           "1": [
-            44.2,
-            57.4
+            43.7,
+            57.9
           ],
           "X": [
-            21.2,
-            32.4
+            20.7,
+            32.9
           ],
           "2": [
-            16.0,
-            28.8
+            15.5,
+            29.3
           ]
         },
-        "avg_sigma": 6.2,
-        "uncertainty_score": 49,
+        "avg_sigma": 6.7,
+        "uncertainty_score": 55,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Gil Vicente savunma şansı (+3.4)",
           "Arouca savunma şansı (+8.5)",
-          "3 şüpheli oyuncu durumu net değil"
+          "5 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 38.0,
         "draw_reasons": [],
@@ -12669,6 +12932,15 @@
               "apps": 0,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Longin Bimai",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": "2026-12-30"
             }
           ]
         },
@@ -12877,29 +13149,29 @@
           "2": 32.6
         },
         "sigma_pp": {
-          "1": 6.4,
-          "X": 5.8,
-          "2": 6.4
+          "1": 6.7,
+          "X": 6.0,
+          "2": 6.7
         },
         "bands": {
           "1": [
-            30.1,
-            42.9
+            29.8,
+            43.2
           ],
           "X": [
-            25.2,
-            36.8
+            25.0,
+            37.0
           ],
           "2": [
-            26.2,
-            39.0
+            25.9,
+            39.3
           ]
         },
-        "avg_sigma": 6.2,
-        "uncertainty_score": 49,
+        "avg_sigma": 6.5,
+        "uncertainty_score": 53,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
-          "2 şüpheli oyuncu durumu net değil"
+          "3 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 71.0,
         "draw_reasons": [
@@ -13139,6 +13411,24 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Anton Stach",
+              "status": "Şüpheli",
+              "detail": "Abdomen",
+              "pos": "OS",
+              "apps": 14,
+              "goals": 1,
+              "return": "2026-12-29"
+            },
+            {
+              "name": "Gabriel Gudmundsson",
+              "status": "Şüpheli",
+              "detail": "Kasık",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 0,
+              "return": "2026-12-29"
             }
           ]
         },
@@ -13329,30 +13619,31 @@
           "2": 25.3
         },
         "sigma_pp": {
-          "1": 5.7,
-          "X": 4.9,
-          "2": 5.9
+          "1": 6.7,
+          "X": 5.8,
+          "2": 6.8
         },
         "bands": {
           "1": [
-            43.1,
-            54.5
+            42.1,
+            55.5
           ],
           "X": [
-            21.0,
-            30.8
+            20.1,
+            31.7
           ],
           "2": [
-            19.4,
-            31.2
+            18.5,
+            32.1
           ]
         },
-        "avg_sigma": 5.5,
-        "uncertainty_score": 41,
-        "uncertainty_level": "Orta Sapma",
+        "avg_sigma": 6.4,
+        "uncertainty_score": 52,
+        "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Leeds United savunma şansı (+9.2)",
-          "Everton savunma şansı (+2.9)"
+          "Everton savunma şansı (+2.9)",
+          "2 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 46.0,
         "draw_reasons": [
@@ -14270,6 +14561,15 @@
               "return": "2027-01-02"
             },
             {
+              "name": "Lisandro Martinez",
+              "status": "Kesin Yok",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 11,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Benjamin Sesko",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -14297,6 +14597,15 @@
               "return": "2027-04-03"
             },
             {
+              "name": "Matheus Cunha",
+              "status": "Şüpheli",
+              "detail": "Hastalık",
+              "pos": "FV",
+              "apps": 15,
+              "goals": 3,
+              "return": ""
+            },
+            {
               "name": "Patrick Dorgu",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -14304,6 +14613,15 @@
               "apps": 13,
               "goals": 1,
               "return": ""
+            },
+            {
+              "name": "Matthijs de Ligt",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 3,
+              "goals": 0,
+              "return": "2026-12-30"
             }
           ]
         }
@@ -14311,35 +14629,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 48.7,
-          "X": 23.7,
-          "2": 27.6
+          "1": 49.4,
+          "X": 23.8,
+          "2": 26.8
         },
         "sigma_pp": {
-          "1": 8.7,
-          "X": 6.6,
-          "2": 8.4
+          "1": 9.7,
+          "X": 7.7,
+          "2": 9.4
         },
         "bands": {
           "1": [
-            40.0,
-            57.4
+            39.7,
+            59.1
           ],
           "X": [
-            17.1,
-            30.3
+            16.1,
+            31.5
           ],
           "2": [
-            19.2,
-            36.0
+            17.4,
+            36.2
           ]
         },
-        "avg_sigma": 7.9,
-        "uncertainty_score": 69,
+        "avg_sigma": 8.9,
+        "uncertainty_score": 82,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Brighton and Hove Albion savunma şansı (+7.7)",
-          "Piyasa-model ayrışması (-7.6p)"
+          "3 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (-6.9p)"
         ],
         "draw_affinity": 50.0,
         "draw_reasons": [
@@ -16148,6 +16467,15 @@
               "apps": 7,
               "goals": 3,
               "return": "2027-01-02"
+            },
+            {
+              "name": "Kepa Arrizabalaga",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "KL",
+              "apps": 1,
+              "goals": 0,
+              "return": ""
             }
           ]
         },
@@ -17119,6 +17447,15 @@
           "residual_vs_opp_style": 0.23,
           "injuries": [
             {
+              "name": "Milos Kerkez",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "DF",
+              "apps": 17,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Conor Bradley",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -17153,6 +17490,33 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-01-16"
+            },
+            {
+              "name": "Virgil van Dijk",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "DF",
+              "apps": 14,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
+              "name": "Bradley Barcola",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 13,
+              "goals": 1,
+              "return": ""
+            },
+            {
+              "name": "Cody Gakpo",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 10,
+              "goals": 3,
+              "return": ""
             },
             {
               "name": "Ryan Gravenberch",
@@ -17324,6 +17688,15 @@
           "residual_vs_opp_style": -0.76,
           "injuries": [
             {
+              "name": "Caleb Yirenkyi",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "OS",
+              "apps": 13,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Taiwo Awoniyi",
               "status": "Kesin Yok",
               "detail": "Ayak bileği",
@@ -17365,35 +17738,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 68.4,
-          "X": 17.2,
+          "1": 68.2,
+          "X": 17.4,
           "2": 14.4
         },
         "sigma_pp": {
-          "1": 8.0,
-          "X": 6.3,
-          "2": 7.3
+          "1": 10.0,
+          "X": 8.2,
+          "2": 9.4
         },
         "bands": {
           "1": [
-            60.4,
-            76.4
+            58.2,
+            78.2
           ],
           "X": [
-            10.9,
-            23.5
+            9.2,
+            25.6
           ],
           "2": [
-            7.1,
-            21.7
+            5.0,
+            23.8
           ]
         },
-        "avg_sigma": 7.2,
-        "uncertainty_score": 61,
+        "avg_sigma": 9.2,
+        "uncertainty_score": 85,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Liverpool savunma şansı (+6.3)",
-          "Piyasa-model ayrışması (-6.5p)"
+          "4 şüpheli oyuncu durumu net değil",
+          "Piyasa-model ayrışması (-6.7p)"
         ],
         "draw_affinity": 13.0,
         "draw_reasons": [
@@ -17616,6 +17990,15 @@
               "return": "2027-01-02"
             },
             {
+              "name": "Nicolas Dominguez",
+              "status": "Kesin Yok",
+              "detail": "Uyluk",
+              "pos": "OS",
+              "apps": 2,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Nicolo Savona",
               "status": "Kesin Yok",
               "detail": "Diz",
@@ -17632,6 +18015,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2026-12-29"
+            },
+            {
+              "name": "Jair Cunha",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 1,
+              "return": ""
             }
           ]
         },
@@ -17853,32 +18245,32 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 51.0,
-          "X": 26.6,
-          "2": 22.4
+          "1": 50.6,
+          "X": 26.8,
+          "2": 22.6
         },
         "sigma_pp": {
-          "1": 6.1,
-          "X": 5.4,
-          "2": 6.1
+          "1": 6.5,
+          "X": 5.7,
+          "2": 6.4
         },
         "bands": {
           "1": [
-            44.9,
+            44.1,
             57.1
           ],
           "X": [
-            21.2,
-            32.0
+            21.1,
+            32.5
           ],
           "2": [
-            16.3,
-            28.5
+            16.2,
+            29.0
           ]
         },
-        "avg_sigma": 5.9,
-        "uncertainty_score": 45,
-        "uncertainty_level": "Orta Sapma",
+        "avg_sigma": 6.2,
+        "uncertainty_score": 49,
+        "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [],
         "draw_affinity": 45.0,
         "draw_reasons": [
@@ -18093,6 +18485,24 @@
           "residual_vs_opp_style": 0.13,
           "injuries": [
             {
+              "name": "Nilson Angulo",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "FV",
+              "apps": 16,
+              "goals": 2,
+              "return": "2027-01-02"
+            },
+            {
+              "name": "Enzo Le Fee",
+              "status": "Kesin Yok",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 12,
+              "goals": 3,
+              "return": "2026-12-30"
+            },
+            {
               "name": "Granit Xhaka",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -18118,6 +18528,42 @@
               "apps": 9,
               "goals": 0,
               "return": "2027-01-16"
+            },
+            {
+              "name": "Romaine Mundle",
+              "status": "Kesin Yok",
+              "detail": "Diz",
+              "pos": "FV",
+              "apps": 1,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
+              "name": "Thomas Meunier",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 11,
+              "goals": 0,
+              "return": ""
+            },
+            {
+              "name": "Chris Rigg",
+              "status": "Şüpheli",
+              "detail": "Physical discom",
+              "pos": "OS",
+              "apps": 10,
+              "goals": 0,
+              "return": "2026-12-30"
+            },
+            {
+              "name": "Omar Alderete",
+              "status": "Şüpheli",
+              "detail": "Hastalık",
+              "pos": "DF",
+              "apps": 4,
+              "goals": 0,
+              "return": "2026-12-30"
             },
             {
               "name": "Alan Browne",
@@ -18298,6 +18744,24 @@
               "return": "2027-01-16"
             },
             {
+              "name": "Brooke Norton-Cuffy",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "DF",
+              "apps": 13,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
+              "name": "Lucas Gourna-Douath",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "OS",
+              "apps": 11,
+              "goals": 1,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Elliot Stroud",
               "status": "Kesin Yok",
               "detail": "Baldır",
@@ -18352,9 +18816,18 @@
               "return": "2027-01-02"
             },
             {
+              "name": "Ryan Giles",
+              "status": "Şüpheli",
+              "detail": "Baldır",
+              "pos": "DF",
+              "apps": 15,
+              "goals": 0,
+              "return": "2026-12-29"
+            },
+            {
               "name": "Nobel Mendy",
               "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
+              "detail": "Arka adale",
               "pos": "DF",
               "apps": 14,
               "goals": 1,
@@ -18366,36 +18839,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 45.5,
-          "X": 31.9,
-          "2": 22.5
+          "1": 44.7,
+          "X": 32.3,
+          "2": 23.1
         },
         "sigma_pp": {
-          "1": 7.3,
-          "X": 6.5,
-          "2": 7.5
+          "1": 7.9,
+          "X": 7.1,
+          "2": 8.1
         },
         "bands": {
           "1": [
-            38.2,
-            52.8
+            36.8,
+            52.6
           ],
           "X": [
-            25.4,
-            38.4
+            25.2,
+            39.4
           ],
           "2": [
             15.0,
-            30.0
+            31.2
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
+        "avg_sigma": 7.7,
+        "uncertainty_score": 67,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Hull City hücum xG sapması (+2.6)",
           "Hull City savunma şansı (+13.2)",
-          "3 şüpheli oyuncu durumu net değil"
+          "7 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 76.0,
         "draw_reasons": [
@@ -20055,6 +20528,15 @@
           "residual_vs_opp_style": 0.06,
           "injuries": [
             {
+              "name": "Adrien Truffert",
+              "status": "Cezalı",
+              "detail": "Sarı kart cezası",
+              "pos": "DF",
+              "apps": 17,
+              "goals": 0,
+              "return": "2027-01-02"
+            },
+            {
               "name": "Alex Toth",
               "status": "Kesin Yok",
               "detail": "Uyluk",
@@ -20071,6 +20553,15 @@
               "apps": 1,
               "goals": 0,
               "return": "2027-02-20"
+            },
+            {
+              "name": "Julian Araujo",
+              "status": "Kesin Yok",
+              "detail": "Uyluk",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": "2026-12-30"
             },
             {
               "name": "Romain Faivre",
@@ -20276,6 +20767,15 @@
               "apps": 0,
               "goals": 0,
               "return": "2027-06-01"
+            },
+            {
+              "name": "Alysson Edward",
+              "status": "Şüpheli",
+              "detail": "Kişisel neden",
+              "pos": "FV",
+              "apps": 15,
+              "goals": 8,
+              "return": ""
             }
           ]
         }
@@ -20283,36 +20783,36 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 50.1,
-          "X": 24.7,
-          "2": 25.2
+          "1": 48.2,
+          "X": 25.6,
+          "2": 26.2
         },
         "sigma_pp": {
-          "1": 7.8,
-          "X": 5.8,
-          "2": 7.5
+          "1": 8.9,
+          "X": 7.4,
+          "2": 8.9
         },
         "bands": {
           "1": [
-            42.3,
-            57.9
+            39.3,
+            57.1
           ],
           "X": [
-            18.9,
-            30.5
+            18.2,
+            33.0
           ],
           "2": [
-            17.7,
-            32.7
+            17.3,
+            35.1
           ]
         },
-        "avg_sigma": 7.0,
-        "uncertainty_score": 59,
+        "avg_sigma": 8.4,
+        "uncertainty_score": 75,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Aston Villa hücum xG sapması (+5.0)",
           "Aston Villa savunma şansı (+1.9)",
-          "Piyasa-model ayrışması (+6.8p)"
+          "2 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 58.0,
         "draw_reasons": [
@@ -24187,6 +24687,15 @@
               "apps": 0,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Lucas Soares",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "DF",
+              "apps": 10,
+              "goals": 0,
+              "return": "2027-01-02"
             }
           ]
         }
@@ -24199,26 +24708,26 @@
           "2": 15.3
         },
         "sigma_pp": {
-          "1": 6.8,
-          "X": 4.2,
-          "2": 5.5
+          "1": 6.9,
+          "X": 4.4,
+          "2": 5.6
         },
         "bands": {
           "1": [
-            57.0,
-            70.6
+            56.9,
+            70.7
           ],
           "X": [
-            16.7,
-            25.1
+            16.5,
+            25.3
           ],
           "2": [
-            9.8,
-            20.8
+            9.7,
+            20.9
           ]
         },
-        "avg_sigma": 5.5,
-        "uncertainty_score": 41,
+        "avg_sigma": 5.6,
+        "uncertainty_score": 43,
         "uncertainty_level": "Orta Sapma",
         "uncertainty_reasons": [
           "Santa Clara savunma şansı (+4.3)",
@@ -24642,6 +25151,15 @@
               "return": "2027-06-05"
             },
             {
+              "name": "Filippo Missori",
+              "status": "Kesin Yok",
+              "detail": "Çapraz bağ",
+              "pos": "DF",
+              "apps": 0,
+              "goals": 0,
+              "return": "2027-06-30"
+            },
+            {
               "name": "Ismael Kone",
               "status": "Kesin Yok",
               "detail": "Lower leg",
@@ -24674,18 +25192,18 @@
       "notes": "",
       "ai_eval": {
         "ai_probs": {
-          "1": 74.0,
+          "1": 74.1,
           "X": 15.1,
-          "2": 10.9
+          "2": 10.8
         },
         "sigma_pp": {
-          "1": 6.6,
+          "1": 6.5,
           "X": 5.5,
           "2": 6.2
         },
         "bands": {
           "1": [
-            67.4,
+            67.6,
             80.6
           ],
           "X": [
@@ -24693,8 +25211,8 @@
             20.6
           ],
           "2": [
-            4.7,
-            17.1
+            4.6,
+            17.0
           ]
         },
         "avg_sigma": 6.1,
@@ -24703,7 +25221,7 @@
         "uncertainty_reasons": [
           "Inter Milan hücum xG sapması (+11.1)",
           "3 şüpheli oyuncu durumu net değil",
-          "Piyasa-model ayrışması (-3.9p)"
+          "Piyasa-model ayrışması (-3.8p)"
         ],
         "draw_affinity": 16.0,
         "draw_reasons": [
@@ -25496,6 +26014,15 @@
               "return": ""
             },
             {
+              "name": "Alejandro Garnacho",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "FV",
+              "apps": 4,
+              "goals": 0,
+              "return": ""
+            },
+            {
               "name": "Dario Essugo",
               "status": "Şüpheli",
               "detail": "Kadro dışı / Belirsiz",
@@ -25703,7 +26230,7 @@
             {
               "name": "Joelinton",
               "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
+              "detail": "Head",
               "pos": "OS",
               "apps": 8,
               "goals": 1,
@@ -25744,7 +26271,7 @@
         "uncertainty_reasons": [
           "Newcastle United hücum xG sapması (+3.6)",
           "Newcastle United savunma şansı (+5.3)",
-          "4 şüpheli oyuncu durumu net değil"
+          "5 şüpheli oyuncu durumu net değil"
         ],
         "draw_affinity": 48.0,
         "draw_reasons": [
@@ -29380,6 +29907,15 @@
               "apps": 6,
               "goals": 0,
               "return": ""
+            },
+            {
+              "name": "Jack Grealish",
+              "status": "Şüpheli",
+              "detail": "Kadro dışı / Belirsiz",
+              "pos": "OS",
+              "apps": 13,
+              "goals": 0,
+              "return": ""
             }
           ]
         },
@@ -30397,9 +30933,18 @@
               "return": "2027-01-16"
             },
             {
+              "name": "Aymeric Laporte",
+              "status": "Şüpheli",
+              "detail": "Diz",
+              "pos": "DF",
+              "apps": 16,
+              "goals": 2,
+              "return": ""
+            },
+            {
               "name": "Benat Gerenabarrena",
               "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
+              "detail": "Diz",
               "pos": "OS",
               "apps": 14,
               "goals": 1,
@@ -30417,7 +30962,7 @@
             {
               "name": "Benat Prados",
               "status": "Şüpheli",
-              "detail": "Kadro dışı / Belirsiz",
+              "detail": "Diz",
               "pos": "OS",
               "apps": 9,
               "goals": 0,
