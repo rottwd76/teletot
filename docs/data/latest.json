@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-28T02:49:35+03:00",
+    "updated_at": "2026-12-28T05:17:55+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 65,
     "odds_credits_used": 435,
@@ -367,30 +367,30 @@
           "2": 53.5
         },
         "sigma_pp": {
-          "1": 7.5,
-          "X": 6.3,
-          "2": 7.6
+          "1": 7.0,
+          "X": 5.9,
+          "2": 7.1
         },
         "bands": {
           "1": [
-            15.0,
-            30.0
+            15.5,
+            29.5
           ],
           "X": [
-            17.8,
-            30.4
+            18.2,
+            30.0
           ],
           "2": [
-            45.9,
-            61.1
+            46.4,
+            60.6
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
+        "avg_sigma": 6.7,
+        "uncertainty_score": 55,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Crystal Palace hücum xG sapması (+2.6)",
-          "4 şüpheli oyuncu durumu net değil",
+          "3 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (+4.2p)"
         ],
         "draw_affinity": 41.0,
@@ -879,14 +879,14 @@
       "p14_plus_pct": 0.103,
       "p13_plus_pct": 0.72,
       "p15_range": [
-        0.003,
+        0.004,
         0.006,
         0.012
       ],
       "p14_range": [
         0.06,
         0.1,
-        0.17
+        0.16
       ],
       "p13_range": [
         0.5,
@@ -1120,33 +1120,33 @@
             "2": 53.5
           },
           "sigma_pp": {
-            "1": 7.5,
-            "X": 6.3,
-            "2": 7.6
+            "1": 7.0,
+            "X": 5.9,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              15.0,
-              30.0
+              15.5,
+              29.5
             ],
             "X": [
-              17.8,
-              30.4
+              18.2,
+              30.0
             ],
             "2": [
-              45.9,
-              61.1
+              46.4,
+              60.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
+          "uncertainty_score": 55,
           "draw_affinity": 41.0,
           "analysis": {
-            "summary": "Model Bournemouth ihtimalini %53.5 (±7.6 sapma · bant %46–%61, piyasa %49.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
-            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 4 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.2p).",
-            "budget_role": "Tek omurga (%53.5 ±7.6)",
+            "summary": "Model Bournemouth ihtimalini %53.5 (±7.1 sapma · bant %46–%61, piyasa %49.3) hesaplıyor. 80 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
+            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.2p).",
+            "budget_role": "Tek omurga (%53.5 ±7.1)",
             "gain_15x": 1.0,
-            "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), J. Strand Larsen (Şüpheli)",
+            "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Ben Chilwell (Şüpheli)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-2B-4M",
@@ -1912,33 +1912,33 @@
             "2": 53.5
           },
           "sigma_pp": {
-            "1": 7.5,
-            "X": 6.3,
-            "2": 7.6
+            "1": 7.0,
+            "X": 5.9,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              15.0,
-              30.0
+              15.5,
+              29.5
             ],
             "X": [
-              17.8,
-              30.4
+              18.2,
+              30.0
             ],
             "2": [
-              45.9,
-              61.1
+              46.4,
+              60.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
+          "uncertainty_score": 55,
           "draw_affinity": 41.0,
           "analysis": {
-            "summary": "Model Bournemouth ihtimalini %53.5 (±7.6 sapma · bant %46–%61, piyasa %49.3) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
-            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 4 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.2p).",
-            "budget_role": "Tek omurga (%53.5 ±7.6)",
+            "summary": "Model Bournemouth ihtimalini %53.5 (±7.1 sapma · bant %46–%61, piyasa %49.3) hesaplıyor. 160 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
+            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.2p).",
+            "budget_role": "Tek omurga (%53.5 ±7.1)",
             "gain_15x": 1.0,
-            "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), J. Strand Larsen (Şüpheli)",
+            "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Ben Chilwell (Şüpheli)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-2B-4M",
@@ -2704,33 +2704,33 @@
             "2": 53.5
           },
           "sigma_pp": {
-            "1": 7.5,
-            "X": 6.3,
-            "2": 7.6
+            "1": 7.0,
+            "X": 5.9,
+            "2": 7.1
           },
           "bands": {
             "1": [
-              15.0,
-              30.0
+              15.5,
+              29.5
             ],
             "X": [
-              17.8,
-              30.4
+              18.2,
+              30.0
             ],
             "2": [
-              45.9,
-              61.1
+              46.4,
+              60.6
             ]
           },
           "uncertainty_level": "Yüksek Sapma",
-          "uncertainty_score": 60,
+          "uncertainty_score": 55,
           "draw_affinity": 41.0,
           "analysis": {
-            "summary": "Model Bournemouth ihtimalini %53.5 (±7.6 sapma · bant %46–%61, piyasa %49.3) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
-            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 4 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.2p).",
-            "budget_role": "Tek omurga (%53.5 ±7.6)",
+            "summary": "Model Bournemouth ihtimalini %53.5 (±7.1 sapma · bant %46–%61, piyasa %49.3) hesaplıyor. 320 TL bütçede çifte haklarını sapması daha yüksek kırılgan maçlara ayırmak için kontrollü 2 seçildi. Crystal Palace 1.21 xG / 2.13 xGA, Bournemouth 1.76 xG / 1.18 xGA üretiyor. Son 10 maç: Crystal Palace 2G-4B-4M (1.00p), Bournemouth 4G-2B-4M (1.40p).",
+            "variant": "Crystal Palace ürettiğinden +2.6 gol fazla atmış; bitiricilik soğuması skoru kilitleyebilir. Bournemouth oyun gücüne göre -6.2 gol eksik üretmiş; sürpriz gol potansiyeli var. Sapma kaynakları: Crystal Palace hücum xG sapması (+2.6), 3 şüpheli oyuncu durumu net değil, Piyasa-model ayrışması (+4.2p).",
+            "budget_role": "Tek omurga (%53.5 ±7.1)",
             "gain_15x": 1.0,
-            "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), J. Strand Larsen (Şüpheli)",
+            "injuries_home": "Quinten Timber (Kesin Yok), Jean-Philippe Mateta (Kesin Yok), Ismaila Sarr (Kesin Yok), Chadi Riad (Kesin Yok), Ben Chilwell (Şüpheli)",
             "injuries_away": "Alex Toth (Kesin Yok), Juanlu Sanchez (Kesin Yok), Romain Faivre (Şüpheli)",
             "metrics": {
               "last10": "2G-4B-4M · 4G-2B-4M",
@@ -5530,15 +5530,6 @@
               "return": "2027-06-07"
             },
             {
-              "name": "J. Strand Larsen",
-              "status": "Şüpheli",
-              "detail": "Ayak bileği",
-              "pos": "FV",
-              "apps": 12,
-              "goals": 3,
-              "return": "2026-12-30"
-            },
-            {
               "name": "Ben Chilwell",
               "status": "Şüpheli",
               "detail": "Baldır",
@@ -5764,30 +5755,30 @@
           "2": 53.5
         },
         "sigma_pp": {
-          "1": 7.5,
-          "X": 6.3,
-          "2": 7.6
+          "1": 7.0,
+          "X": 5.9,
+          "2": 7.1
         },
         "bands": {
           "1": [
-            15.0,
-            30.0
+            15.5,
+            29.5
           ],
           "X": [
-            17.8,
-            30.4
+            18.2,
+            30.0
           ],
           "2": [
-            45.9,
-            61.1
+            46.4,
+            60.6
           ]
         },
-        "avg_sigma": 7.1,
-        "uncertainty_score": 60,
+        "avg_sigma": 6.7,
+        "uncertainty_score": 55,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Crystal Palace hücum xG sapması (+2.6)",
-          "4 şüpheli oyuncu durumu net değil",
+          "3 şüpheli oyuncu durumu net değil",
           "Piyasa-model ayrışması (+4.2p)"
         ],
         "draw_affinity": 41.0,
@@ -11136,11 +11127,11 @@
             {
               "name": "Ricardo Esgaio",
               "status": "Cezalı",
-              "detail": "Sarı kart cezası",
+              "detail": "Direkt kırmızı kart",
               "pos": "DF",
               "apps": 14,
               "goals": 0,
-              "return": "2026-12-28"
+              "return": ""
             },
             {
               "name": "Marvin Gilbert",
@@ -16701,15 +16692,6 @@
               "return": "2027-06-07"
             },
             {
-              "name": "J. Strand Larsen",
-              "status": "Şüpheli",
-              "detail": "Ayak bileği",
-              "pos": "FV",
-              "apps": 12,
-              "goals": 3,
-              "return": "2026-12-30"
-            },
-            {
               "name": "Ben Chilwell",
               "status": "Şüpheli",
               "detail": "Baldır",
@@ -16738,26 +16720,26 @@
           "2": 23.8
         },
         "sigma_pp": {
-          "1": 10.1,
-          "X": 8.1,
-          "2": 9.4
+          "1": 9.7,
+          "X": 7.7,
+          "2": 9.0
         },
         "bands": {
           "1": [
-            41.3,
-            61.5
+            41.7,
+            61.1
           ],
           "X": [
-            16.7,
-            32.9
+            17.1,
+            32.5
           ],
           "2": [
-            14.4,
-            33.2
+            14.8,
+            32.8
           ]
         },
-        "avg_sigma": 9.2,
-        "uncertainty_score": 85,
+        "avg_sigma": 8.8,
+        "uncertainty_score": 80,
         "uncertainty_level": "Yüksek Sapma",
         "uncertainty_reasons": [
           "Brentford hücum xG sapması (+6.5)",
@@ -24035,7 +24017,7 @@
               "status": "Cezalı",
               "detail": "Sarı kart cezası",
               "pos": "KL",
-              "apps": 13,
+              "apps": 14,
               "goals": 0,
               "return": ""
             },
