@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "5.2",
-    "updated_at": "2026-12-28T12:49:49+03:00",
+    "updated_at": "2026-12-28T15:02:19+03:00",
     "source": "The Odds API (500 Kredi) + Understat + Football-Data + ESPN + SportsGambler + SporToto",
     "odds_credits_remaining": 55,
     "odds_credits_used": 445,
@@ -9,7 +9,7 @@
     "sportoto_week": "25. Hafta",
     "sportoto_status": "masteranaliz.com (15 maç · açık bülten) + Hedef15 (15 maç yüzdesi)",
     "sportoto_first_kickoff": "2026-12-29T22:30:00+03:00",
-    "engine_status": "ESPN: 435 logo / 740 maç · xG/Stil: 234 takım · Spor Toto: 15/15 · Sakatlık: 191 takım",
+    "engine_status": "ESPN: 435 logo / 740 maç · Spor Toto profil: 15/15 · Sakatlık: 191 takım",
     "rps_signals": {
       "n_matches": 3648,
       "signals": [
@@ -730,7 +730,7 @@
         "deviations": [
           "Queens Park Rangers oyun gücüne göre -2.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Queens Park Rangers kalesinde xGA'sından +2.2 gol az görmüş; savunma regresyonu riski var",
-          "Halk 1 tarafına %59 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %57 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_13_watford_wolverha": {
@@ -823,7 +823,7 @@
         "deviations": [
           "Cardiff City oyun gücüne göre -3.1 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Birmingham verdiği xGA'ya göre +5.6 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %66 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %65 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
         ]
       },
       "st_official_15_southamp_westham": {
@@ -3288,14 +3288,14 @@
         "2": -3.8
       },
       "public_pct": {
-        "1": 43.7,
-        "X": 27.8,
-        "2": 28.5
+        "1": 41.1,
+        "X": 29.5,
+        "2": 29.5
       },
       "edge": {
-        "1": 0.49,
-        "X": 0.97,
-        "2": 1.81
+        "1": 0.52,
+        "X": 0.92,
+        "2": 1.75
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -3825,13 +3825,13 @@
       },
       "public_pct": {
         "1": 36.5,
-        "X": 27.5,
-        "2": 36.0
+        "X": 26.9,
+        "2": 36.7
       },
       "edge": {
         "1": 0.9,
-        "X": 1.03,
-        "2": 1.08
+        "X": 1.06,
+        "2": 1.06
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -4351,13 +4351,13 @@
         "2": 2.6
       },
       "public_pct": {
-        "1": 7.8,
-        "X": 19.8,
+        "1": 8.1,
+        "X": 19.6,
         "2": 72.3
       },
       "edge": {
-        "1": 2.4,
-        "X": 1.12,
+        "1": 2.31,
+        "X": 1.13,
         "2": 0.82
       },
       "tactical": {
@@ -4814,13 +4814,13 @@
         "2": 1.4
       },
       "public_pct": {
-        "1": 15.3,
-        "X": 28.9,
-        "2": 55.9
+        "1": 15.7,
+        "X": 28.2,
+        "2": 56.0
       },
       "edge": {
-        "1": 1.56,
-        "X": 0.8,
+        "1": 1.52,
+        "X": 0.82,
         "2": 0.95
       },
       "tactical": {
@@ -5360,14 +5360,14 @@
         "2": -3.3
       },
       "public_pct": {
-        "1": 45.7,
-        "X": 28.7,
-        "2": 25.6
+        "1": 46.4,
+        "X": 28.2,
+        "2": 25.3
       },
       "edge": {
-        "1": 0.63,
-        "X": 0.88,
-        "2": 1.8
+        "1": 0.62,
+        "X": 0.9,
+        "2": 1.82
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -5875,14 +5875,14 @@
         "2": 5.1
       },
       "public_pct": {
-        "1": 3.8,
-        "X": 9.9,
-        "2": 86.3
+        "1": 3.7,
+        "X": 10.4,
+        "2": 85.9
       },
       "edge": {
-        "1": 3.82,
-        "X": 2.15,
-        "2": 0.74
+        "1": 3.92,
+        "X": 2.05,
+        "2": 0.75
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6375,14 +6375,14 @@
         "2": -1.3
       },
       "public_pct": {
-        "1": 71.3,
-        "X": 19.5,
-        "2": 9.2
+        "1": 71.6,
+        "X": 18.3,
+        "2": 10.1
       },
       "edge": {
-        "1": 0.85,
-        "X": 1.08,
-        "2": 2.0
+        "1": 0.84,
+        "X": 1.15,
+        "2": 1.82
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -6891,14 +6891,14 @@
         "2": -0.5
       },
       "public_pct": {
-        "1": 67.4,
-        "X": 24.2,
-        "2": 8.5
+        "1": 68.2,
+        "X": 23.8,
+        "2": 8.0
       },
       "edge": {
-        "1": 0.67,
-        "X": 1.1,
-        "2": 3.32
+        "1": 0.66,
+        "X": 1.12,
+        "2": 3.52
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7399,14 +7399,14 @@
         "2": -2.1
       },
       "public_pct": {
-        "1": 40.1,
-        "X": 30.9,
-        "2": 29.1
+        "1": 40.6,
+        "X": 30.7,
+        "2": 28.7
       },
       "edge": {
-        "1": 0.92,
+        "1": 0.91,
         "X": 0.8,
-        "2": 1.33
+        "2": 1.35
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m)",
@@ -7917,14 +7917,14 @@
         "2": 4.6
       },
       "public_pct": {
-        "1": 8.1,
-        "X": 16.8,
-        "2": 75.2
+        "1": 7.5,
+        "X": 15.6,
+        "2": 76.9
       },
       "edge": {
-        "1": 2.33,
-        "X": 1.23,
-        "2": 0.8
+        "1": 2.52,
+        "X": 1.32,
+        "2": 0.79
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (16m) + ESPN 28-Metrik (8m)",
@@ -8438,13 +8438,13 @@
         "2": -1.0
       },
       "public_pct": {
-        "1": 58.7,
-        "X": 30.3,
+        "1": 58.2,
+        "X": 30.8,
         "2": 11.0
       },
       "edge": {
-        "1": 0.95,
-        "X": 0.77,
+        "1": 0.96,
+        "X": 0.75,
         "2": 1.9
       },
       "tactical": {
@@ -8904,14 +8904,14 @@
         "2": 0.1
       },
       "public_pct": {
-        "1": 58.6,
-        "X": 27.3,
-        "2": 14.0
+        "1": 56.6,
+        "X": 28.1,
+        "2": 15.3
       },
       "edge": {
-        "1": 0.72,
-        "X": 0.97,
-        "2": 2.23
+        "1": 0.75,
+        "X": 0.94,
+        "2": 2.04
       },
       "tactical": {
         "xg_source": "ESPN 28-Metrik (8m)",
@@ -9327,7 +9327,7 @@
         "deviations": [
           "Queens Park Rangers oyun gücüne göre -2.9 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Queens Park Rangers kalesinde xGA'sından +2.2 gol az görmüş; savunma regresyonu riski var",
-          "Halk 1 tarafına %59 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %57 yığılmış (piyasa %42.3); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -9366,14 +9366,14 @@
         "2": -0.3
       },
       "public_pct": {
-        "1": 28.2,
-        "X": 27.2,
-        "2": 44.6
+        "1": 26.0,
+        "X": 27.7,
+        "2": 46.3
       },
       "edge": {
-        "1": 0.56,
-        "X": 0.78,
-        "2": 1.42
+        "1": 0.61,
+        "X": 0.76,
+        "2": 1.37
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (22m)",
@@ -9799,14 +9799,14 @@
         "2": 0.8
       },
       "public_pct": {
-        "1": 65.7,
-        "X": 24.3,
-        "2": 10.0
+        "1": 65.1,
+        "X": 23.5,
+        "2": 11.4
       },
       "edge": {
         "1": 0.78,
-        "X": 0.95,
-        "2": 2.58
+        "X": 0.99,
+        "2": 2.26
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (22m) + ESPN 28-Metrik (8m)",
@@ -10208,7 +10208,7 @@
         "deviations": [
           "Cardiff City oyun gücüne göre -3.1 gol eksik üretmiş; sürpriz gol potansiyeli var",
           "Birmingham verdiği xGA'ya göre +5.6 gol az yemiş (kaleci şansı); kalesi beklenenden kırılgan",
-          "Halk 1 tarafına %66 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
+          "Halk 1 tarafına %65 yığılmış (piyasa %51.0); olası sapmada kuponların çoğu kırılır"
         ]
       }
     },
@@ -10247,14 +10247,14 @@
         "2": 0.0
       },
       "public_pct": {
-        "1": 44.9,
-        "X": 29.9,
-        "2": 25.1
+        "1": 44.4,
+        "X": 30.4,
+        "2": 25.2
       },
       "edge": {
-        "1": 0.76,
-        "X": 0.83,
-        "2": 1.64
+        "1": 0.77,
+        "X": 0.82,
+        "2": 1.63
       },
       "tactical": {
         "xg_source": "Şut-Kalite xG (22m)",
