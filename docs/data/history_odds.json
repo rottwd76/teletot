@@ -1,28 +1,4 @@
 {
-  "7b8e9fbe2e01f6d226912da50200056b": {
-    "opening_prob": {
-      "1": 37.8,
-      "X": 26.5,
-      "2": 35.8
-    },
-    "commence_time": "2026-12-29T19:30:00+00:00"
-  },
-  "11f8dde7b5944d106be79aee8c88f4db": {
-    "opening_prob": {
-      "1": 18.9,
-      "X": 25.6,
-      "2": 55.5
-    },
-    "commence_time": "2026-12-29T19:30:00+00:00"
-  },
-  "bcbe960e6a5b39536305f784e72be6c9": {
-    "opening_prob": {
-      "1": 20.6,
-      "X": 22.9,
-      "2": 56.5
-    },
-    "commence_time": "2026-12-29T20:15:00+00:00"
-  },
   "dd26c58d8d16d61459d2f466db206ed5": {
     "opening_prob": {
       "1": 17.8,
@@ -78,22 +54,6 @@
       "2": 55.9
     },
     "commence_time": "2026-12-30T20:15:00+00:00"
-  },
-  "56324234c01b12331f7df6a9a8afcca7": {
-    "opening_prob": {
-      "1": 33.6,
-      "X": 28.0,
-      "2": 38.4
-    },
-    "commence_time": "2026-12-29T18:45:00+00:00"
-  },
-  "f5387f42bf1e682bd490c4fd05c42f4b": {
-    "opening_prob": {
-      "1": 56.2,
-      "X": 21.9,
-      "2": 21.9
-    },
-    "commence_time": "2026-12-29T20:45:00+00:00"
   },
   "9d9180226dc7290c9f2031a598678ed0": {
     "opening_prob": {
@@ -462,30 +422,6 @@
       "2": 17.9
     },
     "commence_time": "2027-01-03T20:30:00+00:00"
-  },
-  "st_official_12_swanseac_queenspa": {
-    "opening_prob": {
-      "1": 42.2,
-      "X": 26.7,
-      "2": 31.1
-    },
-    "commence_time": "2026-12-29T19:45:00+00:00"
-  },
-  "st_official_13_watford_wolverha": {
-    "opening_prob": {
-      "1": 15.6,
-      "X": 20.8,
-      "2": 63.5
-    },
-    "commence_time": "2026-12-29T19:45:00+00:00"
-  },
-  "st_official_14_birmingh_cardiffc": {
-    "opening_prob": {
-      "1": 52.1,
-      "X": 22.9,
-      "2": 25.0
-    },
-    "commence_time": "2026-12-29T20:00:00+00:00"
   },
   "4884d49402c0dbdbce082a080b94d2eb": {
     "opening_prob": {
